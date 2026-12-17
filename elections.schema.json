@@ -28,6 +28,38 @@
           "electoral_districts": {"type": "integer", "minimum": 1},
           "candidates": {"type": "integer", "minimum": 1},
           "seats": {"type": "integer", "minimum": 1},
+          "results": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["source", "parties", "independents"],
+            "properties": {
+              "source": {"$ref": "#/$defs/source"},
+              "parties": {
+                "type": "object",
+                "minProperties": 1,
+                "propertyNames": {"pattern": "^[a-z]{2}:reg:[a-zA-Z0-9][a-zA-Z0-9.-]*$"},
+                "additionalProperties": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["name", "votes", "seats"],
+                  "properties": {
+                    "name": {"type": "string", "pattern": "\\S", "description": "Party label as printed in the election results."},
+                    "votes": {"type": "integer", "minimum": 0},
+                    "seats": {"type": "integer", "minimum": 0}
+                  }
+                }
+              },
+              "independents": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["votes", "seats"],
+                "properties": {
+                  "votes": {"type": "integer", "minimum": 0},
+                  "seats": {"type": "integer", "minimum": 0}
+                }
+              }
+            }
+          },
           "flags": {
             "type": "array",
             "minItems": 1,
@@ -37,7 +69,7 @@
               "additionalProperties": false,
               "required": ["checked_on", "comment", "source"],
               "properties": {
-                "field": {"enum": ["election_date", "term_id", "turnout_denominator", "turnout_basis", "voters", "turnout_percent", "valid_ballots", "invalid_ballots", "electoral_districts", "candidates", "seats"]},
+                "field": {"enum": ["election_date", "term_id", "turnout_denominator", "turnout_basis", "voters", "turnout_percent", "valid_ballots", "invalid_ballots", "electoral_districts", "candidates", "seats", "results"]},
                 "checked_on": {"type": "string", "format": "date"},
                 "comment": {"type": "string", "pattern": "\\S"},
                 "source": {"$ref": "#/$defs/source"}

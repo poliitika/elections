@@ -1,0 +1,137 @@
+{
+  "country_code": "ee",
+  "sources": [
+    "https://www.valimised.ee/en/previous-elections",
+    "https://www.valimised.ee/en/archive/riigikogu-parliament-elections/riigikogu-elections",
+    "https://www.valimised.ee/et/riigikogu-valimistest-muutub-valimisaktiivsuse-arvestamise-metoodika",
+    "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=51"
+  ],
+  "retrieved_on": "2026-12-17",
+  "elections": {
+    "ee:election:parliament:1992": {
+      "election_date": "1992-09-20",
+      "term_id": "ee:parliament:7",
+      "turnout_denominator": 689319,
+      "turnout_basis": "excluding_nonvoting_residents_abroad",
+      "voters": 467628,
+      "turnout_percent": 67.8,
+      "valid_ballots": 458247,
+      "invalid_ballots": 9381,
+      "electoral_districts": 12,
+      "candidates": 628,
+      "seats": 101
+    },
+    "ee:election:parliament:1995": {
+      "election_date": "1995-03-05",
+      "term_id": "ee:parliament:8",
+      "turnout_denominator": 791957,
+      "turnout_basis": "excluding_nonvoting_residents_abroad",
+      "voters": 545801,
+      "turnout_percent": 68.9,
+      "valid_ballots": 540699,
+      "invalid_ballots": 5102,
+      "electoral_districts": 11,
+      "candidates": 1256,
+      "seats": 101,
+      "flags": [
+        {
+          "field": "voters",
+          "checked_on": "2026-12-17",
+          "comment": "The parliamentary statistical volume reports 545,770 voters, 31 fewer than the election archive. We retain 545,801 because the archive lists 540,699 valid and 5,102 invalid ballots. The reason for the difference is unknown.",
+          "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=51"
+        }
+      ]
+    },
+    "ee:election:parliament:1999": {
+      "election_date": "1999-03-07",
+      "term_id": "ee:parliament:9",
+      "turnout_denominator": 857270,
+      "turnout_basis": "excluding_nonvoting_residents_abroad",
+      "voters": 492356,
+      "turnout_percent": 57.4,
+      "valid_ballots": 484239,
+      "invalid_ballots": 8117,
+      "electoral_districts": 11,
+      "candidates": 1885,
+      "seats": 101
+    },
+    "ee:election:parliament:2003": {
+      "election_date": "2003-03-02",
+      "term_id": "ee:parliament:10",
+      "turnout_denominator": 859714,
+      "turnout_basis": "excluding_nonvoting_residents_abroad",
+      "voters": 500686,
+      "turnout_percent": 58.2,
+      "valid_ballots": 494888,
+      "invalid_ballots": 5798,
+      "electoral_districts": 12,
+      "candidates": 963,
+      "seats": 101
+    },
+    "ee:election:parliament:2007": {
+      "election_date": "2007-03-04",
+      "term_id": "ee:parliament:11",
+      "turnout_denominator": 897243,
+      "turnout_basis": "excluding_nonvoting_residents_abroad",
+      "voters": 555463,
+      "turnout_percent": 61.9,
+      "valid_ballots": 550213,
+      "invalid_ballots": 5250,
+      "electoral_districts": 12,
+      "candidates": 975,
+      "seats": 101
+    },
+    "ee:election:parliament:2011": {
+      "election_date": "2011-03-06",
+      "term_id": "ee:parliament:12",
+      "turnout_denominator": 913346,
+      "turnout_basis": "excluding_nonvoting_residents_abroad",
+      "voters": 580264,
+      "turnout_percent": 63.5,
+      "valid_ballots": 575133,
+      "invalid_ballots": 5131,
+      "electoral_districts": 12,
+      "candidates": 789,
+      "seats": 101
+    },
+    "ee:election:parliament:2015": {
+      "election_date": "2015-03-01",
+      "term_id": "ee:parliament:13",
+      "turnout_denominator": 899793,
+      "turnout_basis": "excluding_nonvoting_residents_abroad",
+      "voters": 577910,
+      "turnout_percent": 64.2,
+      "valid_ballots": 574153,
+      "invalid_ballots": 3757,
+      "electoral_districts": 12,
+      "candidates": 872,
+      "seats": 101
+    },
+    "ee:election:parliament:2019": {
+      "election_date": "2019-03-03",
+      "term_id": "ee:parliament:14",
+      "turnout_denominator": 887420,
+      "turnout_basis": "excluding_nonvoting_residents_abroad",
+      "voters": 565045,
+      "turnout_percent": 63.7,
+      "valid_ballots": 561141,
+      "invalid_ballots": 3904,
+      "electoral_districts": 12,
+      "candidates": 1099,
+      "seats": 101
+    },
+    "ee:election:parliament:2023": {
+      "election_date": "2023-03-05",
+      "term_id": "ee:parliament:15",
+      "turnout_denominator": 966129,
+      "turnout_basis": "all_registered",
+      "voters": 613801,
+      "turnout_percent": 63.5,
+      "valid_ballots": 610299,
+      "invalid_ballots": 3502,
+      "electoral_districts": 12,
+      "candidates": 968,
+      "seats": 101
+    }
+  }
+}

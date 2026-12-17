@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "National parliamentary election totals",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["country_code", "sources", "retrieved_on", "elections"],
+  "properties": {
+    "country_code": {"type": "string", "pattern": "^[a-z]{2}$", "description": "Lowercase ISO 3166-1 alpha-2 code."},
+    "sources": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/source"}},
+    "retrieved_on": {"type": "string", "format": "date"},
+    "elections": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {"pattern": "^[a-z]{2}:election:parliament:[a-z0-9-]+$"},
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["election_date", "term_id", "turnout_denominator", "turnout_basis", "voters", "turnout_percent", "valid_ballots", "invalid_ballots", "electoral_districts", "candidates", "seats"],
+        "properties": {
+          "election_date": {"type": "string", "format": "date"},
+          "term_id": {"type": "string", "pattern": "^[a-z]{2}:parliament:[1-9][0-9]*$"},
+          "turnout_denominator": {"type": "integer", "minimum": 1},
+          "turnout_basis": {"enum": ["excluding_nonvoting_residents_abroad", "all_registered"]},
+          "voters": {"type": "integer", "minimum": 0},
+          "turnout_percent": {"type": "number", "minimum": 0, "maximum": 100},
+          "valid_ballots": {"type": "integer", "minimum": 0},
+          "invalid_ballots": {"type": "integer", "minimum": 0},
+          "electoral_districts": {"type": "integer", "minimum": 1},
+          "candidates": {"type": "integer", "minimum": 1},
+          "seats": {"type": "integer", "minimum": 1},
+          "flags": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["checked_on", "comment", "source"],
+              "properties": {
+                "field": {"enum": ["election_date", "term_id", "turnout_denominator", "turnout_basis", "voters", "turnout_percent", "valid_ballots", "invalid_ballots", "electoral_districts", "candidates", "seats"]},
+                "checked_on": {"type": "string", "format": "date"},
+                "comment": {"type": "string", "pattern": "\\S"},
+                "source": {"$ref": "#/$defs/source"}
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "source": {"type": "string", "format": "uri", "pattern": "^https://[^/\\s]+"}
+  }
+}

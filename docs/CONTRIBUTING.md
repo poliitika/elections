@@ -16,6 +16,20 @@ Use the election authority's published national totals. Do not fetch candidate r
 | `seats` | Types of mandates: sum of personal, district and compensation mandates. |
 | 1995 discrepancy | [XI Riigikogu statistical volume, p. 51](https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=51). The election archive's total reconciles with the ballot counts. |
 
+## Electoral districts
+
+Use the official district number as a string key, not an archive file number. `name` is an Estonian display label for the areas covered at the election, not a boundary definition. Tallinn went from four districts to three in 1995, when Tartu city became separate. Lääne-Viru and Ida-Viru formed one district in 1995 and 1999 and separate districts from 2003.
+
+For `allocated_seats`, use *Mandaate kokku* in *Mandaatide jaotus* in [Valimised Eestis 1992–2015](https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=36), PDF pages 36, 43, 49, 55, 61–62, 68–69 and 76–77 in election order. See p. 39 for Tartu city in 1992. The [commission's 2023 allocation](https://www.valimised.ee/et/vabariigi-valimiskomisjon-jaotas-riigikogu-valimiste-mandaadid) also describes the two changes from 2019. Check 2019 against the district quota denominators.
+
+For `valid_ballots`, follow the numbered district links from each archive index below. Use the numerator in *Kvoot* (valid votes / allocated seats), not the rounded quotient, turnout or county totals that may list votes abroad separately.
+
+- [1992](https://www.vvk.ee/varasemad/r92/htl_start.stm), [1995](https://www.vvk.ee/varasemad/r95/htl_start.stm), [1999](https://www.vvk.ee/varasemad/r99/htl_start.stm), [2003](https://www.vvk.ee/varasemad/r03/tulemus/eesti_tulemus.html), [2007](https://www.vvk.ee/varasemad/r07/tulemus/eesti_tulemus.html), [2019](https://rk2019.valimised.ee/et/voting-result/voting-result-main.html): use the quota. The 1992 district sum agrees with national statistics, not the legacy overview. The 1995 district sum does not reconcile; see `flags`.
+- [2011](https://www.vvk.ee/varasemad/rk2011/chart_0.html) and [2015](https://rk2015.vvk.ee/voting-results.html): use *Hääli kokku* on each district page.
+- 2023: join [results](https://rk2023.valimised.ee/resources/election-result/data.json) `subunits[].votes` to [candidate counts](https://rk2023.valimised.ee/resources/candidates/election-tree.json) `subunits[].details.numberOfCandidates` by `nr`. Only count `electoral_district` rows, never the overlapping `countrywide_list`.
+
+Check each breakdown against the national total. Omit an unreconciled measure for the whole election rather than assigning a residual to a district. Flag it with `field: "districts"` and identify the measure and any affected district numbers in the comment.
+
 ## Party results
 
 Use the national breakdown, not a district, exit poll or comparison column. Preserve election-time labels. Cite the URL in both `sources` and `results.source`.

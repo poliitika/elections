@@ -22,6 +22,21 @@ class EstonianElectionTest(unittest.TestCase):
                     self.assertEqual(row['turnout_basis'], 'all_registered' if key.endswith(':2023')
                                      else 'excluding_nonvoting_residents_abroad')
 
+    def test_districts(self):
+        for key, row in ELECTIONS.items():
+            with self.subTest(election=key):
+                districts = row['districts']
+                count = row['electoral_districts']
+                self.assertEqual(set(districts), {str(n) for n in range(1, count + 1)})
+                self.assertEqual(len({d['name'] for d in districts.values()}), count)
+                self.assertEqual(sum(d['allocated_seats'] for d in districts.values()), row['seats'])
+                coverage = {'valid_ballots': not key.endswith(':1995'), 'candidates': key.endswith(':2023')}
+                for field, expected in coverage.items():
+                    values = [d[field] for d in districts.values() if field in d]
+                    self.assertEqual(len(values), count if expected else 0, field)
+                    if expected:
+                        self.assertEqual(sum(values), row[field], field)
+
     def test_results(self):
         # National archive: lists, electoral alliances, lists winning seats.
         expected = {

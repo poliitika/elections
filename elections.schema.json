@@ -28,6 +28,23 @@
           "electoral_districts": {"type": "integer", "minimum": 1},
           "candidates": {"type": "integer", "minimum": 1},
           "seats": {"type": "integer", "minimum": 1},
+          "districts": {
+            "description": "Electoral districts keyed by their code within this election only.",
+            "type": "object",
+            "minProperties": 1,
+            "propertyNames": {"pattern": "\\S"},
+            "additionalProperties": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["name", "allocated_seats"],
+              "properties": {
+                "name": {"type": "string", "pattern": "\\S"},
+                "allocated_seats": {"type": "integer", "minimum": 1, "description": "Seats apportioned before voting."},
+                "valid_ballots": {"type": "integer", "minimum": 0},
+                "candidates": {"type": "integer", "minimum": 0}
+              }
+            }
+          },
           "results": {
             "type": "object",
             "additionalProperties": false,
@@ -80,7 +97,7 @@
               "additionalProperties": false,
               "required": ["checked_on", "comment", "source"],
               "properties": {
-                "field": {"enum": ["election_date", "term_id", "turnout_denominator", "turnout_basis", "voters", "turnout_percent", "valid_ballots", "invalid_ballots", "electoral_districts", "candidates", "seats", "results"]},
+                "field": {"enum": ["election_date", "term_id", "turnout_denominator", "turnout_basis", "voters", "turnout_percent", "valid_ballots", "invalid_ballots", "electoral_districts", "candidates", "seats", "districts", "results"]},
                 "checked_on": {"type": "string", "format": "date"},
                 "comment": {"type": "string", "pattern": "\\S"},
                 "source": {"$ref": "#/$defs/source"}

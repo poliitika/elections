@@ -2,7 +2,7 @@
 
 [Production setup and examples: PHP · Node.js · Python](docs/USAGE.md)
 
-National totals by country, without individual candidate records. [Estonia, 1992–2023](data/ee.json) · [JSON Schema](elections.schema.json) · [Sources and corrections](docs/CONTRIBUTING.md)
+National and electoral district totals by country, without individual candidate records. [Estonia, 1992–2023](data/ee.json) · [JSON Schema](elections.schema.json) · [Sources and corrections](docs/CONTRIBUTING.md)
 
 Each `data/<country_code>.json` contains an `elections` map. Estonia uses `ee:election:parliament:<year>` for its nine elections in this period. Use the complete ID as a string, not the year alone. `term_id` links to the resulting term in [parliaments](https://github.com/poliitika/parliaments/blob/main/data/ee.json). The election date is polling day, not the start of the parliamentary term.
 
@@ -23,6 +23,12 @@ const { elections } = require('./data/ee.json');
 const result = elections['ee:election:parliament:2023'].results;
 console.log(result.parties['ee:reg:80043147'].seats); // 37
 ```
+
+## Electoral districts
+
+`electoral_districts` is the count. `districts` maps each district number to its name and `allocated_seats` (seats apportioned before voting, not mandates won locally). Use the election ID and district number together. For example, `districts["10"]` included both Tartu city and county in 1992, but only Tartu city in 2023.
+
+All nine elections include allocations. District `valid_ballots` are available except in 1995, when the district figures fall 16 votes short of the national total. District `candidates` counts are available for 2023 only. Missing counts are unknown, not zero.
 
 ## Comparing turnout
 

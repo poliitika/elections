@@ -26,7 +26,26 @@
     "https://ariregister.rik.ee/est/company/80060832",
     "https://ariregister.rik.ee/est/company/80051862",
     "https://ariregister.rik.ee/est/company/80010691",
-    "https://ariregister.rik.ee/est/company/80053499"
+    "https://ariregister.rik.ee/est/company/80053499",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=36",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=39",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=43",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=49",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=55",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=61",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=62",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=68",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=69",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=76",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=77",
+    "https://www.vvk.ee/varasemad/r92/htl_start.stm",
+    "https://www.vvk.ee/varasemad/r95/htl_start.stm",
+    "https://www.vvk.ee/varasemad/r99/htl_start.stm",
+    "https://www.vvk.ee/varasemad/r03/tulemus/eesti_tulemus.html",
+    "https://www.vvk.ee/varasemad/r07/tulemus/eesti_tulemus.html",
+    "https://rk2019.valimised.ee/et/voting-result/voting-result-main.html",
+    "https://www.valimised.ee/et/vabariigi-valimiskomisjon-jaotas-riigikogu-valimiste-mandaadid",
+    "https://rk2023.valimised.ee/resources/candidates/election-tree.json"
   ],
   "retrieved_on": "2026-12-18",
   "elections": {
@@ -42,6 +61,68 @@
       "electoral_districts": 12,
       "candidates": 628,
       "seats": 101,
+      "districts": {
+        "1": {
+          "name": "Lõuna-Tallinna linnaosa",
+          "allocated_seats": 6,
+          "valid_ballots": 31550
+        },
+        "2": {
+          "name": "Põhja-Tallinna linnaosa",
+          "allocated_seats": 5,
+          "valid_ballots": 22641
+        },
+        "3": {
+          "name": "Lääne-Tallinna linnaosa",
+          "allocated_seats": 7,
+          "valid_ballots": 35080
+        },
+        "4": {
+          "name": "Ida-Tallinna linnaosa",
+          "allocated_seats": 6,
+          "valid_ballots": 30669
+        },
+        "5": {
+          "name": "Harju- ja Raplamaa",
+          "allocated_seats": 10,
+          "valid_ballots": 46488
+        },
+        "6": {
+          "name": "Hiiu-, Lääne- ja Saaremaa",
+          "allocated_seats": 8,
+          "valid_ballots": 33517
+        },
+        "7": {
+          "name": "Ida-Viru maakond ning Narva, Sillamäe ja Kohtla-Järve linn",
+          "allocated_seats": 5,
+          "valid_ballots": 26385
+        },
+        "8": {
+          "name": "Järva- ja Lääne-Virumaa",
+          "allocated_seats": 10,
+          "valid_ballots": 44084
+        },
+        "9": {
+          "name": "Jõgeva- ja Viljandimaa",
+          "allocated_seats": 11,
+          "valid_ballots": 43185
+        },
+        "10": {
+          "name": "Tartu linn ja Tartu maakond",
+          "allocated_seats": 13,
+          "valid_ballots": 56692
+        },
+        "11": {
+          "name": "Võru-, Valga- ja Põlvamaa",
+          "allocated_seats": 11,
+          "valid_ballots": 47703
+        },
+        "12": {
+          "name": "Pärnumaa",
+          "allocated_seats": 9,
+          "valid_ballots": 40253
+        }
+      },
       "results": {
         "source": "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=40",
         "parties": {},
@@ -153,7 +234,14 @@
           "votes": 19753,
           "seats": 0
         }
-      }
+      },
+      "flags": [
+        {
+          "checked_on": "2026-12-18",
+          "comment": "The legacy overview shows 689,241 eligible voters and 458,266 valid ballots. Its district turnout table totals 689,319 eligible voters and the district quota numerators sum to 458,247 valid ballots. We use the latter figures, consistent with national statistics.",
+          "source": "https://www.vvk.ee/varasemad/r92/htl_start.stm"
+        }
+      ]
     },
     "ee:election:parliament:1995": {
       "election_date": "1995-03-05",
@@ -167,14 +255,52 @@
       "electoral_districts": 11,
       "candidates": 1256,
       "seats": 101,
-      "flags": [
-        {
-          "field": "voters",
-          "checked_on": "2026-12-17",
-          "comment": "The parliamentary statistical volume reports 545,770 voters, 31 fewer than the election archive. We retain 545,801 because the archive lists 540,699 valid and 5,102 invalid ballots. The reason for the difference is unknown.",
-          "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=51"
+      "districts": {
+        "1": {
+          "name": "Tallinna Haabersti, Põhja-Tallinna ja Kristiine linnaosa",
+          "allocated_seats": 8
+        },
+        "2": {
+          "name": "Tallinna Kesklinna, Lasnamäe ja Pirita linnaosa",
+          "allocated_seats": 9
+        },
+        "3": {
+          "name": "Tallinna Mustamäe ja Nõmme linnaosa",
+          "allocated_seats": 8
+        },
+        "4": {
+          "name": "Harju- ja Raplamaa",
+          "allocated_seats": 11
+        },
+        "5": {
+          "name": "Hiiu-, Lääne- ja Saaremaa",
+          "allocated_seats": 8
+        },
+        "6": {
+          "name": "Lääne- ja Ida-Virumaa",
+          "allocated_seats": 11
+        },
+        "7": {
+          "name": "Järva- ja Viljandimaa",
+          "allocated_seats": 10
+        },
+        "8": {
+          "name": "Jõgeva- ja Tartumaa",
+          "allocated_seats": 8
+        },
+        "9": {
+          "name": "Tartu linn",
+          "allocated_seats": 9
+        },
+        "10": {
+          "name": "Võru-, Valga- ja Põlvamaa",
+          "allocated_seats": 11
+        },
+        "11": {
+          "name": "Pärnumaa",
+          "allocated_seats": 8
         }
-      ],
+      },
       "results": {
         "source": "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=45",
         "parties": {},
@@ -280,7 +406,21 @@
           "votes": 1444,
           "seats": 0
         }
-      }
+      },
+      "flags": [
+        {
+          "field": "voters",
+          "checked_on": "2026-12-17",
+          "comment": "The parliamentary statistical volume reports 545,770 voters, 31 fewer than the election archive. We retain 545,801 because the archive lists 540,699 valid and 5,102 invalid ballots. The reason for the difference is unknown.",
+          "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=51"
+        },
+        {
+          "field": "districts",
+          "checked_on": "2026-12-18",
+          "comment": "The eleven district quota numerators sum to 540,683, 16 below the published 540,699 valid ballots. District ballot counts are omitted pending reconciliation. The legacy overview also reports 545,825 participants and 5,142 invalid ballots, unlike national statistics.",
+          "source": "https://www.vvk.ee/varasemad/r95/htl_start.stm"
+        }
+      ]
     },
     "ee:election:parliament:1999": {
       "election_date": "1999-03-07",
@@ -294,6 +434,63 @@
       "electoral_districts": 11,
       "candidates": 1885,
       "seats": 101,
+      "districts": {
+        "1": {
+          "name": "Tallinna Haabersti, Põhja-Tallinna ja Kristiine linnaosa",
+          "allocated_seats": 8,
+          "valid_ballots": 38694
+        },
+        "2": {
+          "name": "Tallinna Kesklinna, Lasnamäe ja Pirita linnaosa",
+          "allocated_seats": 10,
+          "valid_ballots": 51956
+        },
+        "3": {
+          "name": "Tallinna Mustamäe ja Nõmme linnaosa",
+          "allocated_seats": 8,
+          "valid_ballots": 42944
+        },
+        "4": {
+          "name": "Harju- ja Raplamaa",
+          "allocated_seats": 12,
+          "valid_ballots": 55320
+        },
+        "5": {
+          "name": "Hiiu-, Lääne- ja Saaremaa",
+          "allocated_seats": 7,
+          "valid_ballots": 32221
+        },
+        "6": {
+          "name": "Lääne- ja Ida-Virumaa",
+          "allocated_seats": 13,
+          "valid_ballots": 63486
+        },
+        "7": {
+          "name": "Järva- ja Viljandimaa",
+          "allocated_seats": 9,
+          "valid_ballots": 42029
+        },
+        "8": {
+          "name": "Jõgeva- ja Tartumaa",
+          "allocated_seats": 8,
+          "valid_ballots": 36450
+        },
+        "9": {
+          "name": "Tartu linn",
+          "allocated_seats": 8,
+          "valid_ballots": 38846
+        },
+        "10": {
+          "name": "Võru-, Valga- ja Põlvamaa",
+          "allocated_seats": 10,
+          "valid_ballots": 45735
+        },
+        "11": {
+          "name": "Pärnumaa",
+          "allocated_seats": 8,
+          "valid_ballots": 36558
+        }
+      },
       "results": {
         "source": "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=51",
         "parties": {
@@ -376,6 +573,68 @@
       "electoral_districts": 12,
       "candidates": 963,
       "seats": 101,
+      "districts": {
+        "1": {
+          "name": "Tallinna Haabersti, Põhja-Tallinna ja Kristiine linnaosa",
+          "allocated_seats": 8,
+          "valid_ballots": 40962
+        },
+        "2": {
+          "name": "Tallinna Kesklinna, Lasnamäe ja Pirita linnaosa",
+          "allocated_seats": 10,
+          "valid_ballots": 54014
+        },
+        "3": {
+          "name": "Tallinna Mustamäe ja Nõmme linnaosa",
+          "allocated_seats": 8,
+          "valid_ballots": 44898
+        },
+        "4": {
+          "name": "Harju- ja Raplamaa",
+          "allocated_seats": 12,
+          "valid_ballots": 61978
+        },
+        "5": {
+          "name": "Hiiu-, Lääne- ja Saaremaa",
+          "allocated_seats": 7,
+          "valid_ballots": 32011
+        },
+        "6": {
+          "name": "Lääne-Virumaa",
+          "allocated_seats": 6,
+          "valid_ballots": 25894
+        },
+        "7": {
+          "name": "Ida-Virumaa",
+          "allocated_seats": 8,
+          "valid_ballots": 33269
+        },
+        "8": {
+          "name": "Järva- ja Viljandimaa",
+          "allocated_seats": 9,
+          "valid_ballots": 40226
+        },
+        "9": {
+          "name": "Jõgeva- ja Tartumaa",
+          "allocated_seats": 8,
+          "valid_ballots": 38173
+        },
+        "10": {
+          "name": "Tartu linn",
+          "allocated_seats": 8,
+          "valid_ballots": 41460
+        },
+        "11": {
+          "name": "Võru-, Valga- ja Põlvamaa",
+          "allocated_seats": 9,
+          "valid_ballots": 45943
+        },
+        "12": {
+          "name": "Pärnumaa",
+          "allocated_seats": 8,
+          "valid_ballots": 36060
+        }
+      },
       "results": {
         "source": "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=57",
         "parties": {
@@ -453,6 +712,68 @@
       "electoral_districts": 12,
       "candidates": 975,
       "seats": 101,
+      "districts": {
+        "1": {
+          "name": "Tallinna Haabersti, Põhja-Tallinna ja Kristiine linnaosa",
+          "allocated_seats": 8,
+          "valid_ballots": 47842
+        },
+        "2": {
+          "name": "Tallinna Kesklinna, Lasnamäe ja Pirita linnaosa",
+          "allocated_seats": 11,
+          "valid_ballots": 63875
+        },
+        "3": {
+          "name": "Tallinna Mustamäe ja Nõmme linnaosa",
+          "allocated_seats": 8,
+          "valid_ballots": 48945
+        },
+        "4": {
+          "name": "Harju- ja Raplamaa",
+          "allocated_seats": 13,
+          "valid_ballots": 77598
+        },
+        "5": {
+          "name": "Hiiu-, Lääne- ja Saaremaa",
+          "allocated_seats": 7,
+          "valid_ballots": 34138
+        },
+        "6": {
+          "name": "Lääne-Virumaa",
+          "allocated_seats": 6,
+          "valid_ballots": 28950
+        },
+        "7": {
+          "name": "Ida-Virumaa",
+          "allocated_seats": 8,
+          "valid_ballots": 35803
+        },
+        "8": {
+          "name": "Järva- ja Viljandimaa",
+          "allocated_seats": 8,
+          "valid_ballots": 42204
+        },
+        "9": {
+          "name": "Jõgeva- ja Tartumaa",
+          "allocated_seats": 7,
+          "valid_ballots": 40093
+        },
+        "10": {
+          "name": "Tartu linn",
+          "allocated_seats": 8,
+          "valid_ballots": 44269
+        },
+        "11": {
+          "name": "Võru-, Valga- ja Põlvamaa",
+          "allocated_seats": 9,
+          "valid_ballots": 46893
+        },
+        "12": {
+          "name": "Pärnumaa",
+          "allocated_seats": 8,
+          "valid_ballots": 39603
+        }
+      },
       "results": {
         "source": "https://www.vvk.ee/varasemad/r07/pv_aken2.html",
         "parties": {
@@ -530,6 +851,68 @@
       "electoral_districts": 12,
       "candidates": 789,
       "seats": 101,
+      "districts": {
+        "1": {
+          "name": "Tallinna Haabersti, Põhja-Tallinna ja Kristiine linnaosa",
+          "allocated_seats": 9,
+          "valid_ballots": 52722
+        },
+        "2": {
+          "name": "Tallinna Kesklinna, Lasnamäe ja Pirita linnaosa",
+          "allocated_seats": 11,
+          "valid_ballots": 71073
+        },
+        "3": {
+          "name": "Tallinna Mustamäe ja Nõmme linnaosa",
+          "allocated_seats": 8,
+          "valid_ballots": 50482
+        },
+        "4": {
+          "name": "Harju- ja Raplamaa",
+          "allocated_seats": 14,
+          "valid_ballots": 87255
+        },
+        "5": {
+          "name": "Hiiu-, Lääne- ja Saaremaa",
+          "allocated_seats": 6,
+          "valid_ballots": 34028
+        },
+        "6": {
+          "name": "Lääne-Virumaa",
+          "allocated_seats": 5,
+          "valid_ballots": 28379
+        },
+        "7": {
+          "name": "Ida-Virumaa",
+          "allocated_seats": 8,
+          "valid_ballots": 37360
+        },
+        "8": {
+          "name": "Järva- ja Viljandimaa",
+          "allocated_seats": 8,
+          "valid_ballots": 40993
+        },
+        "9": {
+          "name": "Jõgeva- ja Tartumaa",
+          "allocated_seats": 7,
+          "valid_ballots": 40317
+        },
+        "10": {
+          "name": "Tartu linn",
+          "allocated_seats": 8,
+          "valid_ballots": 45887
+        },
+        "11": {
+          "name": "Võru-, Valga- ja Põlvamaa",
+          "allocated_seats": 9,
+          "valid_ballots": 46382
+        },
+        "12": {
+          "name": "Pärnumaa",
+          "allocated_seats": 8,
+          "valid_ballots": 40255
+        }
+      },
       "results": {
         "source": "https://www.vvk.ee/varasemad/rk2011/chart_0.html",
         "parties": {
@@ -597,6 +980,68 @@
       "electoral_districts": 12,
       "candidates": 872,
       "seats": 101,
+      "districts": {
+        "1": {
+          "name": "Tallinna Haabersti, Põhja-Tallinna ja Kristiine linnaosa",
+          "allocated_seats": 9,
+          "valid_ballots": 56339
+        },
+        "2": {
+          "name": "Tallinna Kesklinna, Lasnamäe ja Pirita linnaosa",
+          "allocated_seats": 12,
+          "valid_ballots": 74328
+        },
+        "3": {
+          "name": "Tallinna Mustamäe ja Nõmme linnaosa",
+          "allocated_seats": 8,
+          "valid_ballots": 52210
+        },
+        "4": {
+          "name": "Harju- ja Raplamaa",
+          "allocated_seats": 14,
+          "valid_ballots": 87779
+        },
+        "5": {
+          "name": "Hiiu-, Lääne- ja Saaremaa",
+          "allocated_seats": 6,
+          "valid_ballots": 33673
+        },
+        "6": {
+          "name": "Lääne-Virumaa",
+          "allocated_seats": 5,
+          "valid_ballots": 26934
+        },
+        "7": {
+          "name": "Ida-Virumaa",
+          "allocated_seats": 7,
+          "valid_ballots": 34482
+        },
+        "8": {
+          "name": "Järva- ja Viljandimaa",
+          "allocated_seats": 7,
+          "valid_ballots": 38622
+        },
+        "9": {
+          "name": "Jõgeva- ja Tartumaa",
+          "allocated_seats": 8,
+          "valid_ballots": 40859
+        },
+        "10": {
+          "name": "Tartu linn",
+          "allocated_seats": 8,
+          "valid_ballots": 44907
+        },
+        "11": {
+          "name": "Võru-, Valga- ja Põlvamaa",
+          "allocated_seats": 9,
+          "valid_ballots": 44561
+        },
+        "12": {
+          "name": "Pärnumaa",
+          "allocated_seats": 8,
+          "valid_ballots": 39459
+        }
+      },
       "results": {
         "source": "https://rk2015.vvk.ee/voting-results.html",
         "parties": {
@@ -669,6 +1114,68 @@
       "electoral_districts": 12,
       "candidates": 1099,
       "seats": 101,
+      "districts": {
+        "1": {
+          "name": "Tallinna Haabersti, Põhja-Tallinna ja Kristiine linnaosa",
+          "allocated_seats": 10,
+          "valid_ballots": 56191
+        },
+        "2": {
+          "name": "Tallinna Kesklinna, Lasnamäe ja Pirita linnaosa",
+          "allocated_seats": 13,
+          "valid_ballots": 69964
+        },
+        "3": {
+          "name": "Tallinna Mustamäe ja Nõmme linnaosa",
+          "allocated_seats": 8,
+          "valid_ballots": 49882
+        },
+        "4": {
+          "name": "Harju- ja Raplamaa",
+          "allocated_seats": 15,
+          "valid_ballots": 90729
+        },
+        "5": {
+          "name": "Hiiu-, Lääne- ja Saaremaa",
+          "allocated_seats": 6,
+          "valid_ballots": 31997
+        },
+        "6": {
+          "name": "Lääne-Virumaa",
+          "allocated_seats": 5,
+          "valid_ballots": 26934
+        },
+        "7": {
+          "name": "Ida-Virumaa",
+          "allocated_seats": 7,
+          "valid_ballots": 27013
+        },
+        "8": {
+          "name": "Järva- ja Viljandimaa",
+          "allocated_seats": 7,
+          "valid_ballots": 37448
+        },
+        "9": {
+          "name": "Jõgeva- ja Tartumaa",
+          "allocated_seats": 7,
+          "valid_ballots": 41847
+        },
+        "10": {
+          "name": "Tartu linn",
+          "allocated_seats": 8,
+          "valid_ballots": 44831
+        },
+        "11": {
+          "name": "Võru-, Valga- ja Põlvamaa",
+          "allocated_seats": 8,
+          "valid_ballots": 43090
+        },
+        "12": {
+          "name": "Pärnumaa",
+          "allocated_seats": 7,
+          "valid_ballots": 41215
+        }
+      },
       "results": {
         "source": "https://rk2019.valimised.ee/et/election-result/election-result.html",
         "parties": {
@@ -741,6 +1248,80 @@
       "electoral_districts": 12,
       "candidates": 968,
       "seats": 101,
+      "districts": {
+        "1": {
+          "name": "Tallinna Haabersti, Põhja-Tallinna ja Kristiine linnaosa",
+          "allocated_seats": 10,
+          "valid_ballots": 61610,
+          "candidates": 97
+        },
+        "2": {
+          "name": "Tallinna Kesklinna, Lasnamäe ja Pirita linnaosa",
+          "allocated_seats": 13,
+          "valid_ballots": 74813,
+          "candidates": 117
+        },
+        "3": {
+          "name": "Tallinna Mustamäe ja Nõmme linnaosa",
+          "allocated_seats": 8,
+          "valid_ballots": 51084,
+          "candidates": 77
+        },
+        "4": {
+          "name": "Harju- (v.a Tallinn) ja Raplamaa",
+          "allocated_seats": 16,
+          "valid_ballots": 105586,
+          "candidates": 138
+        },
+        "5": {
+          "name": "Hiiu-, Lääne- ja Saaremaa",
+          "allocated_seats": 6,
+          "valid_ballots": 35856,
+          "candidates": 60
+        },
+        "6": {
+          "name": "Lääne-Virumaa",
+          "allocated_seats": 5,
+          "valid_ballots": 28277,
+          "candidates": 54
+        },
+        "7": {
+          "name": "Ida-Virumaa",
+          "allocated_seats": 6,
+          "valid_ballots": 29542,
+          "candidates": 65
+        },
+        "8": {
+          "name": "Järva- ja Viljandimaa",
+          "allocated_seats": 7,
+          "valid_ballots": 39297,
+          "candidates": 67
+        },
+        "9": {
+          "name": "Jõgeva- ja Tartumaa (v.a Tartu linn)",
+          "allocated_seats": 7,
+          "valid_ballots": 46891,
+          "candidates": 70
+        },
+        "10": {
+          "name": "Tartu linn",
+          "allocated_seats": 8,
+          "valid_ballots": 49068,
+          "candidates": 79
+        },
+        "11": {
+          "name": "Võru-, Valga- ja Põlvamaa",
+          "allocated_seats": 8,
+          "valid_ballots": 44403,
+          "candidates": 78
+        },
+        "12": {
+          "name": "Pärnumaa",
+          "allocated_seats": 7,
+          "valid_ballots": 43872,
+          "candidates": 66
+        }
+      },
       "results": {
         "source": "https://rk2023.valimised.ee/resources/election-result/data.json",
         "parties": {

@@ -5,6 +5,12 @@
     "https://www.valimised.ee/en/archive/riigikogu-parliament-elections/riigikogu-elections",
     "https://www.valimised.ee/et/riigikogu-valimistest-muutub-valimisaktiivsuse-arvestamise-metoodika",
     "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=51",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=37",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=40",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=44",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=45",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=51",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=57",
     "https://www.vvk.ee/varasemad/r07/pv_aken2.html",
     "https://www.vvk.ee/varasemad/rk2011/chart_0.html",
     "https://rk2015.vvk.ee/voting-results.html",
@@ -13,7 +19,14 @@
     "https://ariregister.rik.ee/est/political_party",
     "https://ariregister.rik.ee/est/company/80040344",
     "https://ariregister.rik.ee/est/company/80243584",
-    "https://ariregister.rik.ee/est/company/80060022"
+    "https://ariregister.rik.ee/est/company/80060022",
+    "https://ariregister.rik.ee/est/company/80052459",
+    "https://ariregister.rik.ee/est/company/80022725",
+    "https://ariregister.rik.ee/est/company/80131035",
+    "https://ariregister.rik.ee/est/company/80060832",
+    "https://ariregister.rik.ee/est/company/80051862",
+    "https://ariregister.rik.ee/est/company/80010691",
+    "https://ariregister.rik.ee/est/company/80053499"
   ],
   "retrieved_on": "2026-12-18",
   "elections": {
@@ -28,7 +41,119 @@
       "invalid_ballots": 9381,
       "electoral_districts": 12,
       "candidates": 628,
-      "seats": 101
+      "seats": 101,
+      "results": {
+        "source": "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=40",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "VL Isamaa",
+            "kind": "alliance",
+            "votes": 100828,
+            "seats": 29
+          },
+          {
+            "name": "VL Kindel Kodu",
+            "kind": "alliance",
+            "votes": 62329,
+            "seats": 17
+          },
+          {
+            "name": "VL Rahvarinne",
+            "kind": "alliance",
+            "votes": 56124,
+            "seats": 15
+          },
+          {
+            "name": "VL Mõõdukad",
+            "kind": "alliance",
+            "votes": 44577,
+            "seats": 12
+          },
+          {
+            "name": "Eesti Rahvusliku Sõltumatuse Partei",
+            "kind": "party_or_association",
+            "votes": 40260,
+            "seats": 10
+          },
+          {
+            "name": "VL Sõltumatud Kuningriiklased",
+            "kind": "alliance",
+            "votes": 32638,
+            "seats": 8
+          },
+          {
+            "name": "VL Eesti Kodanik",
+            "kind": "alliance",
+            "votes": 31553,
+            "seats": 8
+          },
+          {
+            "name": "VL Rohelised",
+            "kind": "alliance",
+            "votes": 12009,
+            "seats": 1
+          },
+          {
+            "name": "Eesti Ettevõtjate Erakond",
+            "kind": "party_or_association",
+            "votes": 10946,
+            "seats": 1
+          },
+          {
+            "name": "Eesti Pensionäride Liit",
+            "kind": "party_or_association",
+            "votes": 17011,
+            "seats": 0
+          },
+          {
+            "name": "Põllumeeste Kogu",
+            "kind": "party_or_association",
+            "votes": 13356,
+            "seats": 0
+          },
+          {
+            "name": "Vasakvõimalus",
+            "kind": "party_or_association",
+            "votes": 7374,
+            "seats": 0
+          },
+          {
+            "name": "Õigusvastaselt Represseeritute Rahvuslik Erakond",
+            "kind": "party_or_association",
+            "votes": 4263,
+            "seats": 0
+          },
+          {
+            "name": "Eesti Invaühingute Liit",
+            "kind": "party_or_association",
+            "votes": 2262,
+            "seats": 0
+          },
+          {
+            "name": "Halastus",
+            "kind": "party_or_association",
+            "votes": 1852,
+            "seats": 0
+          },
+          {
+            "name": "VL Demokraadid",
+            "kind": "alliance",
+            "votes": 744,
+            "seats": 0
+          },
+          {
+            "name": "Loodusseaduse Partei",
+            "kind": "party_or_association",
+            "votes": 368,
+            "seats": 0
+          }
+        ],
+        "independents": {
+          "votes": 19753,
+          "seats": 0
+        }
+      }
     },
     "ee:election:parliament:1995": {
       "election_date": "1995-03-05",
@@ -49,7 +174,113 @@
           "comment": "The parliamentary statistical volume reports 545,770 voters, 31 fewer than the election archive. We retain 545,801 because the archive lists 540,699 valid and 5,102 invalid ballots. The reason for the difference is unknown.",
           "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=51"
         }
-      ]
+      ],
+      "results": {
+        "source": "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=45",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "VL Koonderakond ja Maarahva Ühendus",
+            "kind": "alliance",
+            "votes": 174248,
+            "seats": 41
+          },
+          {
+            "name": "Eesti Reformierakond",
+            "kind": "party",
+            "votes": 87531,
+            "seats": 19
+          },
+          {
+            "name": "Keskerakond",
+            "kind": "party",
+            "votes": 76634,
+            "seats": 16
+          },
+          {
+            "name": "VL Isamaa ja ERSP Liit",
+            "kind": "alliance",
+            "votes": 42493,
+            "seats": 8
+          },
+          {
+            "name": "VL Mõõdukad",
+            "kind": "alliance",
+            "votes": 32381,
+            "seats": 6
+          },
+          {
+            "name": "VL Meie Kodu On Eestimaa",
+            "kind": "alliance",
+            "votes": 31763,
+            "seats": 6
+          },
+          {
+            "name": "Parempoolsed",
+            "kind": "party",
+            "votes": 27053,
+            "seats": 5
+          },
+          {
+            "name": "VL Parem Eesti/Eesti Kodanik",
+            "kind": "alliance",
+            "votes": 19529,
+            "seats": 0
+          },
+          {
+            "name": "Tuleviku Eesti Erakond",
+            "kind": "party",
+            "votes": 13907,
+            "seats": 0
+          },
+          {
+            "name": "VL Õiglus",
+            "kind": "alliance",
+            "votes": 12248,
+            "seats": 0
+          },
+          {
+            "name": "Eesti Talurahva Erakond",
+            "kind": "party",
+            "votes": 8146,
+            "seats": 0
+          },
+          {
+            "name": "VL Neljas Jõud",
+            "kind": "alliance",
+            "votes": 4377,
+            "seats": 0
+          },
+          {
+            "name": "Eesti Rahvuslaste Keskliit",
+            "kind": "party",
+            "votes": 3477,
+            "seats": 0
+          },
+          {
+            "name": "Metsaerakond",
+            "kind": "party",
+            "votes": 3239,
+            "seats": 0
+          },
+          {
+            "name": "Eesti Sinine Erakond",
+            "kind": "party",
+            "votes": 1913,
+            "seats": 0
+          },
+          {
+            "name": "Eesti Demokraatlik Liit",
+            "kind": "party",
+            "votes": 316,
+            "seats": 0
+          }
+        ],
+        "independents": {
+          "votes": 1444,
+          "seats": 0
+        }
+      }
     },
     "ee:election:parliament:1999": {
       "election_date": "1999-03-07",
@@ -62,7 +293,76 @@
       "invalid_ballots": 8117,
       "electoral_districts": 11,
       "candidates": 1885,
-      "seats": 101
+      "seats": 101,
+      "results": {
+        "source": "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=51",
+        "parties": {
+          "ee:reg:80053370": {
+            "name": "Eesti Keskerakond",
+            "votes": 113378,
+            "seats": 28
+          },
+          "ee:reg:80039766": {
+            "name": "Isamaaliit",
+            "votes": 77917,
+            "seats": 18
+          },
+          "ee:reg:80043147": {
+            "name": "Eesti Reformierakond",
+            "votes": 77088,
+            "seats": 18
+          },
+          "ee:reg:80052459": {
+            "name": "Mõõdukad",
+            "votes": 73630,
+            "seats": 17
+          },
+          "ee:reg:80053772": {
+            "name": "Eesti Koonderakond",
+            "votes": 36692,
+            "seats": 7
+          },
+          "ee:reg:80040344": {
+            "name": "Eesti Maarahva Erakond",
+            "votes": 35204,
+            "seats": 7
+          },
+          "ee:reg:80022725": {
+            "name": "Eestimaa Ühendatud Rahvapartei",
+            "votes": 29682,
+            "seats": 6
+          },
+          "ee:reg:80060832": {
+            "name": "Eesti Kristlik Rahvapartei",
+            "votes": 11745,
+            "seats": 0
+          },
+          "ee:reg:80057600": {
+            "name": "Vene Erakond Eestis",
+            "votes": 9825,
+            "seats": 0
+          },
+          "ee:reg:80053499": {
+            "name": "Eesti Sinine Erakond",
+            "votes": 7745,
+            "seats": 0
+          },
+          "ee:reg:80051862": {
+            "name": "Põllumeeste Kogu",
+            "votes": 2421,
+            "seats": 0
+          },
+          "ee:reg:80010691": {
+            "name": "Arengupartei",
+            "votes": 1854,
+            "seats": 0
+          }
+        },
+        "independents": {
+          "votes": 7058,
+          "seats": 0
+        }
+      }
     },
     "ee:election:parliament:2003": {
       "election_date": "2003-03-02",
@@ -75,7 +375,71 @@
       "invalid_ballots": 5798,
       "electoral_districts": 12,
       "candidates": 963,
-      "seats": 101
+      "seats": 101,
+      "results": {
+        "source": "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=57",
+        "parties": {
+          "ee:reg:80053370": {
+            "name": "Eesti Keskerakond",
+            "votes": 125709,
+            "seats": 28
+          },
+          "ee:reg:80131035": {
+            "name": "Ühendus Vabariigi Eest - Res Publica",
+            "votes": 121856,
+            "seats": 28
+          },
+          "ee:reg:80043147": {
+            "name": "Eesti Reformierakond",
+            "votes": 87551,
+            "seats": 19
+          },
+          "ee:reg:80040344": {
+            "name": "Eestimaa Rahvaliit",
+            "votes": 64463,
+            "seats": 13
+          },
+          "ee:reg:80039766": {
+            "name": "Erakond Isamaaliit",
+            "votes": 36169,
+            "seats": 7
+          },
+          "ee:reg:80052459": {
+            "name": "Rahvaerakond Mõõdukad",
+            "votes": 34837,
+            "seats": 6
+          },
+          "ee:reg:80022725": {
+            "name": "Eestimaa Ühendatud Rahvapartei",
+            "votes": 11113,
+            "seats": 0
+          },
+          "ee:reg:80060832": {
+            "name": "Eesti Kristlik Rahvapartei",
+            "votes": 5275,
+            "seats": 0
+          },
+          "ee:reg:80051885": {
+            "name": "Eesti Iseseisvuspartei",
+            "votes": 2705,
+            "seats": 0
+          },
+          "ee:reg:80060022": {
+            "name": "Eesti Sotsiaaldemokraatlik Tööpartei",
+            "votes": 2059,
+            "seats": 0
+          },
+          "ee:reg:80057600": {
+            "name": "Vene Erakond Eestis",
+            "votes": 990,
+            "seats": 0
+          }
+        },
+        "independents": {
+          "votes": 2161,
+          "seats": 0
+        }
+      }
     },
     "ee:election:parliament:2007": {
       "election_date": "2007-03-04",

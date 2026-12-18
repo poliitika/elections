@@ -22,13 +22,19 @@ Use the national breakdown, not a district, exit poll or comparison column. Pres
 
 | Year | National votes and seats |
 | --- | --- |
+| 1992 | [National results, p. 40](https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=40) and [list types, p. 37](https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=37). The nine non-alliance lists are grouped as parties or associations. |
+| 1995 | [National results, p. 45](https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=45) and [list types, p. 44](https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=44). `VL` means electoral alliance. The other nine lists are parties. |
+| 1999 | [National results, p. 51](https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=51). Use all twelve lists, not just the seven receiving seats. |
+| 2003 | [National results, p. 57](https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=57). Isamaaliit and Res Publica were separate entities. |
 | 2007 | [Votes and mandates](https://www.vvk.ee/varasemad/r07/pv_aken2.html). Read the party labels from the image alt text in column order. The first two figures are votes and seats (`-` means zero); ignore the comparison with 2003. |
 | 2011 | [Election chart](https://www.vvk.ee/varasemad/rk2011/chart_0.html). The first mandate number is the result; a dash means no seats. |
 | 2015 | [Voting results](https://rk2015.vvk.ee/voting-results.html). Ignore the change in parentheses. |
 | 2019 | [Election results](https://rk2019.valimised.ee/et/election-result/election-result.html). Use the combined independent row. |
 | 2023 | [Election result JSON](https://rk2023.valimised.ee/resources/election-result/data.json). `districtNr` is 0; read `units[].votes` and `mandates`, not `previousMandates`. |
 
-Match legal IDs in the [party directory](https://ariregister.rik.ee/est/political_party), including deregistered entities. Former names are documented in the register for [80040344](https://ariregister.rik.ee/est/company/80040344), [80243584](https://ariregister.rik.ee/est/company/80243584) and [80060022](https://ariregister.rik.ee/est/company/80060022). Do not merge legal entities on the basis of political succession alone.
+Match legal IDs in the [party directory](https://ariregister.rik.ee/est/political_party), including deregistered entities. Former names are documented in the register for [80040344](https://ariregister.rik.ee/est/company/80040344), [80243584](https://ariregister.rik.ee/est/company/80243584) and [80060022](https://ariregister.rik.ee/est/company/80060022). For 1999 and 2003, the register also documents [Mõõdukad](https://ariregister.rik.ee/est/company/80052459), [Eestimaa Ühendatud Rahvapartei](https://ariregister.rik.ee/est/company/80022725), [Res Publica](https://ariregister.rik.ee/est/company/80131035), [Eesti Kristlik Rahvapartei](https://ariregister.rik.ee/est/company/80060832), [Põllumeeste Kogu](https://ariregister.rik.ee/est/company/80051862), [Arengupartei](https://ariregister.rik.ee/est/company/80010691) and [Eesti Sinine Erakond](https://ariregister.rik.ee/est/company/80053499).
+
+Do not infer a legal ID from a later party's name or political succession. For 1992 and 1995, preserve every list in `other_lists`. Cross-check the numbers of lists, alliances and lists winning seats against the election archive's Participation in elections and Types of mandates tables.
 
 Include zero-seat parties. Never treat independent candidates as a party. Check totals against valid ballots and seats; flag disputed figures with `field: "results"` and identify the party and value in the comment. Omit an incomplete breakdown rather than inventing a residual party.
 

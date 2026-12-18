@@ -23,16 +23,22 @@ class EstonianElectionTest(unittest.TestCase):
                                      else 'excluding_nonvoting_residents_abroad')
 
     def test_results(self):
-        for key, row in ELECTIONS.items():
-            with self.subTest(election=key):
-                year = row['election_date'][:4]
-                if year in ('2007', '2011', '2015', '2019', '2023'):
-                    self.assertIn('results', row)
-                if 'results' not in row:
-                    continue
+        # National archive: lists, electoral alliances, lists winning seats.
+        expected = {
+            1992: (17, 8, 9), 1995: (16, 7, 7), 1999: (12, 0, 7),
+            2003: (11, 0, 6), 2007: (11, 0, 6), 2011: (9, 0, 4),
+            2015: (10, 0, 6), 2019: (10, 0, 5), 2023: (9, 0, 6),
+        }
+        for year, counts in expected.items():
+            with self.subTest(year=year):
+                row = ELECTIONS[f'ee:election:parliament:{year}']
                 results = row['results']
                 self.assertIn(results['source'], SNAPSHOT['sources'])
-                totals = [*results['parties'].values(), results['independents']]
+                lists = [*results['parties'].values(), *results.get('other_lists', [])]
+                self.assertEqual(len({r['name'] for r in lists}), len(lists))
+                self.assertEqual((len(lists), sum(r.get('kind') == 'alliance' for r in lists),
+                                  sum(r['seats'] > 0 for r in lists)), counts)
+                totals = [*lists, results['independents']]
                 self.assertEqual(sum(r['votes'] for r in totals), row['valid_ballots'])
                 self.assertEqual(sum(r['seats'] for r in totals), row['seats'])
 

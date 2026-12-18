@@ -26,7 +26,7 @@ class EstonianElectionTest(unittest.TestCase):
         for key, row in ELECTIONS.items():
             with self.subTest(election=key):
                 year = row['election_date'][:4]
-                if year in ('2011', '2015', '2019', '2023'):
+                if year in ('2007', '2011', '2015', '2019', '2023'):
                     self.assertIn('results', row)
                 if 'results' not in row:
                     continue

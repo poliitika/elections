@@ -22,6 +22,7 @@ Use the national breakdown, not a district, exit poll or comparison column. Pres
 
 | Year | National votes and seats |
 | --- | --- |
+| 2007 | [Votes and mandates](https://www.vvk.ee/varasemad/r07/pv_aken2.html). Read the party labels from the image alt text in column order. The first two figures are votes and seats (`-` means zero); ignore the comparison with 2003. |
 | 2011 | [Election chart](https://www.vvk.ee/varasemad/rk2011/chart_0.html). The first mandate number is the result; a dash means no seats. |
 | 2015 | [Voting results](https://rk2015.vvk.ee/voting-results.html). Ignore the change in parentheses. |
 | 2019 | [Election results](https://rk2019.valimised.ee/et/election-result/election-result.html). Use the combined independent row. |

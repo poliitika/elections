@@ -8,7 +8,7 @@ Each `data/<country_code>.json` contains an `elections` map. Estonia uses `ee:el
 
 ## Party results
 
-For 2011, 2015, 2019 and 2023, `results` includes an official `source`, `parties` keyed by [registration ID](https://github.com/poliitika/parties/blob/main/data/ee.json) and a combined `independents` total. Earlier elections have no breakdown here. Missing data is not zero.
+For 2007, 2011, 2015, 2019 and 2023, `results` includes an official `source`, `parties` keyed by [registration ID](https://github.com/poliitika/parties/blob/main/data/ee.json) and a combined `independents` total. Earlier elections have no breakdown here. Missing data is not zero.
 
 Use the election's `name` for display, not the current register name. The same legal entity can run under different names. `seats` counts mandates won at the election, not later parliamentary membership. For a party's vote share, divide `votes` by `valid_ballots`.
 

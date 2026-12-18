@@ -5,6 +5,7 @@
     "https://www.valimised.ee/en/archive/riigikogu-parliament-elections/riigikogu-elections",
     "https://www.valimised.ee/et/riigikogu-valimistest-muutub-valimisaktiivsuse-arvestamise-metoodika",
     "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=51",
+    "https://www.vvk.ee/varasemad/r07/pv_aken2.html",
     "https://www.vvk.ee/varasemad/rk2011/chart_0.html",
     "https://rk2015.vvk.ee/voting-results.html",
     "https://rk2019.valimised.ee/et/election-result/election-result.html",
@@ -14,7 +15,7 @@
     "https://ariregister.rik.ee/est/company/80243584",
     "https://ariregister.rik.ee/est/company/80060022"
   ],
-  "retrieved_on": "2026-12-17",
+  "retrieved_on": "2026-12-18",
   "elections": {
     "ee:election:parliament:1992": {
       "election_date": "1992-09-20",
@@ -87,7 +88,71 @@
       "invalid_ballots": 5250,
       "electoral_districts": 12,
       "candidates": 975,
-      "seats": 101
+      "seats": 101,
+      "results": {
+        "source": "https://www.vvk.ee/varasemad/r07/pv_aken2.html",
+        "parties": {
+          "ee:reg:80043147": {
+            "name": "Eesti Reformierakond",
+            "votes": 153044,
+            "seats": 31
+          },
+          "ee:reg:80053370": {
+            "name": "Eesti Keskerakond",
+            "votes": 143518,
+            "seats": 29
+          },
+          "ee:reg:80243584": {
+            "name": "Erakond Isamaa ja Res Publica Liit",
+            "votes": 98347,
+            "seats": 19
+          },
+          "ee:reg:80052459": {
+            "name": "Sotsiaaldemokraatlik Erakond",
+            "votes": 58363,
+            "seats": 10
+          },
+          "ee:reg:80223139": {
+            "name": "Erakond Eestimaa Rohelised",
+            "votes": 39279,
+            "seats": 6
+          },
+          "ee:reg:80040344": {
+            "name": "Eestimaa Rahvaliit",
+            "votes": 39215,
+            "seats": 6
+          },
+          "ee:reg:80060832": {
+            "name": "Erakond Eesti Kristlikud Demokraadid",
+            "votes": 9456,
+            "seats": 0
+          },
+          "ee:reg:80022725": {
+            "name": "Konstitutsioonierakond",
+            "votes": 5464,
+            "seats": 0
+          },
+          "ee:reg:80051885": {
+            "name": "Eesti Iseseisvuspartei",
+            "votes": 1273,
+            "seats": 0
+          },
+          "ee:reg:80057600": {
+            "name": "Vene Erakond Eestis",
+            "votes": 1084,
+            "seats": 0
+          },
+          "ee:reg:80060022": {
+            "name": "Eesti Vasakpartei",
+            "votes": 607,
+            "seats": 0
+          }
+        },
+        "independents": {
+          "votes": 563,
+          "seats": 0
+        }
+      }
     },
     "ee:election:parliament:2011": {
       "election_date": "2011-03-06",

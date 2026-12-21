@@ -1,6 +1,13 @@
 {
   "country_code": "lv",
   "sources": [
+    "https://www.saeima.lv/lv/sasaukumi/7-saeima/",
+    "https://www.vestnesis.lv/ta/id/218323",
+    "https://www.vestnesis.lv/ta/id/218321",
+    "https://www.vestnesis.lv/ta/id/218319",
+    "https://arhivs.cvk.lv/lv/7-saeimas-velesanu-rezultati/",
+    "https://arhivs.cvk.lv/lv/7-saeimas-kandidatu-statistika/",
+    "https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=03.10.1998",
     "https://arhivs.cvk.lv/lv/8-saeimas-velesanas/",
     "https://arhivs.cvk.lv/lv/8-saeimas-velesanu-aktivitate/",
     "https://arhivs.cvk.lv/lv/8-saeimas-velesanu-rezultati/",
@@ -44,6 +51,41 @@
   ],
   "retrieved_on": "2026-12-21",
   "elections": {
+    "lv:election:parliament:1998": {
+      "election_date": "1998-10-03",
+      "list_vote_target": "list",
+      "term_id": "lv:parliament:7",
+      "turnout_denominator": 1341942,
+      "turnout_basis": "all_registered",
+      "voters": 964667,
+      "turnout_percent": 71.89,
+      "valid_ballots": 955581,
+      "invalid_ballots": 5283,
+      "electoral_districts": 5,
+      "candidates": 1081,
+      "seats": 100,
+      "districts": {
+        "1": {"name": "Rīga", "allocated_seats": 28, "valid_ballots": 256139},
+        "2": {"name": "Vidzeme", "allocated_seats": 25, "valid_ballots": 259395},
+        "3": {"name": "Latgale", "allocated_seats": 18, "valid_ballots": 162486},
+        "4": {"name": "Kurzeme", "allocated_seats": 14, "valid_ballots": 134239},
+        "5": {"name": "Zemgale", "allocated_seats": 15, "valid_ballots": 143322}
+      },
+      "flags": [
+        {
+          "field": "invalid_ballots",
+          "checked_on": "2026-12-21",
+          "comment": "The gazette reports 5,283 invalid papers. Together with 955,581 valid papers this leaves 3,803 of the 964,667 voters unaccounted for. No national valid-envelope count was verified. Do not treat the gap as invalid papers or envelopes.",
+          "source": "https://www.vestnesis.lv/ta/id/218321"
+        },
+        {
+          "field": "turnout_denominator",
+          "checked_on": "2026-12-21",
+          "comment": "The 2011 briefing reports 1,318,317 eligible voters. The contemporaneous gazette gives 1,341,942 including 29,930 abroad, matching the published 71.89% turnout.",
+          "source": "https://www.vestnesis.lv/ta/id/236136"
+        }
+      ]
+    },
     "lv:election:parliament:2002": {
       "election_date": "2002-10-05",
       "list_vote_target": "list",

@@ -22,6 +22,9 @@ class CountryTest(unittest.TestCase):
                         self.assertNotIn('invalid_ballots', row)
                         self.assertLessEqual(row['valid_ballots'], row['valid_envelopes'])
                         self.assertLessEqual(row['valid_envelopes'], row['voters'])
+                    elif key == 'lv:election:parliament:1998':
+                        self.assertEqual(row['voters'] - row['valid_ballots'] - row['invalid_ballots'], 3803)
+                        self.assertIn('invalid_ballots', {f['field'] for f in row['flags']})
                     else:
                         self.assertEqual(row['valid_ballots'] + row['invalid_ballots'], row['voters'])
                     if ':election:parliament:' in key:
@@ -82,17 +85,17 @@ class CountryTest(unittest.TestCase):
 
     def test_latvian_envelopes(self):
         data = json.loads((ROOT / 'data/lv.json').read_text(encoding='utf-8'))
-        candidate_counts = {2002: 1019, 2006: 1024, 2010: 1234, 2011: 1092,
+        candidate_counts = {1998: 1081, 2002: 1019, 2006: 1024, 2010: 1234, 2011: 1092,
                             2014: 1156, 2018: 1461, 2022: 1829, 2026: 1428}
         for year, candidates in candidate_counts.items():
             precision = 3 if year == 2018 else 2
             row = data['elections'][f'lv:election:parliament:{year}']
             districts = row['districts'].values()
             self.assertEqual(len(districts), row['electoral_districts'])
-            for field, since in [('valid_ballots', 2002), ('voters', 2011), ('turnout_denominator', 2014)]:
+            for field, since in [('valid_ballots', 1998), ('voters', 2011), ('turnout_denominator', 2014)]:
                 if year >= since:
                     self.assertEqual(sum(d[field] for d in districts), row[field])
-            if year != 2010:
+            if year not in (1998, 2010):
                 self.assertEqual(sum(d['valid_envelopes'] for d in districts), row['valid_envelopes'])
                 for d in districts:
                     self.assertLessEqual(d['valid_ballots'], d['valid_envelopes'])

@@ -6,7 +6,7 @@ National and electoral district totals by country, without individual candidate 
 
 [Finland, 1983–2023](data/fi.json) · [Eduskunta sources](docs/FI.md). The national turnout rate includes citizens resident abroad. Advance totals start in 2011. Constituency results start in 2015, when the number of constituencies changed from 15 to 13.
 
-[Latvia, 2002–2026](data/lv.json) · [Saeima sources and counting rules](docs/LV.md). In 2002 and 2006 a candidate could stand in several constituencies, so district candidate counts overlap. Latvia reports `valid_envelopes` in place of `invalid_ballots`. The 5% threshold is based on valid envelopes, not valid list votes. A positive or negative preference mark is not a separate list vote.
+[Latvia, 1998–2026](data/lv.json) · [Saeima sources and counting rules](docs/LV.md). Through 2006 a candidate could stand in several constituencies, so district candidate counts can overlap. From 2002 the records report `valid_envelopes` in place of `invalid_ballots`. The 1998 invalid papers do not account for all voters without a valid paper; the envelope total is unknown. The 5% threshold is based on valid envelopes, not valid list votes. A positive or negative preference mark is not a separate list vote.
 
 [Lithuania, 2016–2024](data/lt.json) · [Seimas sources and ballot definitions](docs/LT.md). Turnout and ballot counts refer to the nationwide list vote. `mixed_member` separates list and single-member contests, including the runoff. Do not sum their candidate counts.
 

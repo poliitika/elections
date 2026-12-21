@@ -68,6 +68,7 @@
               "source": {"$ref": "#/$defs/source"},
               "candidates_source": {"$ref": "#/$defs/source"},
               "district_votes_source": {"$ref": "#/$defs/source"},
+              "district_candidates_source": {"$ref": "#/$defs/source"},
               "parties": {
                 "type": "object",
                 "propertyNames": {"pattern": "^[a-z]{2}:reg:[a-zA-Z0-9][a-zA-Z0-9.-]*$"},
@@ -86,7 +87,8 @@
                     "name": {"type": "string", "pattern": "\\S"},
                     "kind": {"enum": ["alliance", "party", "party_or_association"]},
                     "votes": {"type": "integer", "minimum": 0},
-                    "district_votes": {"$ref": "#/$defs/districtVotes"},
+                    "district_votes": {"$ref": "#/$defs/districtCounts"},
+                    "district_candidates": {"$ref": "#/$defs/districtCounts"},
                     "seats": {"type": "integer", "minimum": 0},
                     "candidates": {"type": "integer", "minimum": 0}
                   }
@@ -98,7 +100,8 @@
                 "required": ["votes", "seats"],
                 "properties": {
                   "votes": {"type": "integer", "minimum": 0},
-                  "district_votes": {"$ref": "#/$defs/districtVotes"},
+                  "district_votes": {"$ref": "#/$defs/districtCounts"},
+                  "district_candidates": {"$ref": "#/$defs/districtCounts"},
                   "seats": {"type": "integer", "minimum": 0},
                   "candidates": {"type": "integer", "minimum": 0}
                 }
@@ -126,9 +129,9 @@
     }
   },
   "$defs": {
-    "districtVotes": {
+    "districtCounts": {
       "type": "object",
-      "description": "Votes keyed by district code within this election.",
+      "description": "Nonnegative counts keyed by district code within this election.",
       "minProperties": 1,
       "propertyNames": {"pattern": "\\S"},
       "additionalProperties": {"type": "integer", "minimum": 0}
@@ -140,7 +143,8 @@
       "properties": {
         "name": {"type": "string", "pattern": "\\S", "description": "Election-time list label."},
         "votes": {"type": "integer", "minimum": 0},
-        "district_votes": {"$ref": "#/$defs/districtVotes"},
+        "district_votes": {"$ref": "#/$defs/districtCounts"},
+        "district_candidates": {"$ref": "#/$defs/districtCounts"},
         "seats": {"type": "integer", "minimum": 0},
         "candidates": {"type": "integer", "minimum": 0}
       }

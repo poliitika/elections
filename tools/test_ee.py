@@ -74,6 +74,26 @@ class EstonianElectionTest(unittest.TestCase):
                 self.assertEqual(sum(r['votes'] for r in totals), row['valid_ballots'])
                 self.assertEqual(sum(r['seats'] for r in totals), row['seats'])
 
+    def test_district_candidates_by_list(self):
+        for key, row in ELECTIONS.items():
+            results = row['results']
+            groups = [*results['parties'].values(), *results.get('other_lists', []), results['independents']]
+            with self.subTest(election=key):
+                if 'district_candidates_source' not in results:
+                    self.assertFalse(any('district_candidates' in group for group in groups))
+                    self.assertFalse(key.endswith(':2023'))
+                    continue
+                self.assertIn(results['district_candidates_source'], SNAPSHOT['sources'])
+                for group in groups:
+                    counts = group['district_candidates']
+                    self.assertEqual(counts.keys(), row['districts'].keys())
+                    self.assertEqual(sum(counts.values()), group['candidates'])
+                    for code, count in counts.items():
+                        if not count:
+                            self.assertEqual(group['district_votes'][code], 0)
+                for code, district in row['districts'].items():
+                    self.assertEqual(sum(g['district_candidates'][code] for g in groups), district['candidates'])
+
     @unittest.skipUnless(PARTIES.is_file(), 'Check out parties alongside elections to check links')
     def test_party_links(self):
         parties = json.loads(PARTIES.read_text(encoding='utf-8'))['parties']

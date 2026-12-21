@@ -24,6 +24,7 @@ const result = elections['ee:election:parliament:2023'].results;
 const party = result.parties['ee:reg:80043147'];
 console.log(party.seats); // 37
 console.log(party.district_votes['4']); // 42277
+console.log(party.district_candidates['4']); // 18
 ```
 
 ## Electoral districts
@@ -33,6 +34,8 @@ console.log(party.district_votes['4']); // 42277
 `elected_candidates` counts people elected who stood in that district, including recipients of nationwide compensation mandates. In 2023, district 1 had 10 allocated seats but 13 successful candidates. Both measures separately sum to 101. National `mandates_by_type` instead describes **how** those 101 seats were won: `personal`, `district` or `compensation`. Do not add these measures together.
 
 Each party, historical list and combined independent result has a `district_votes` map keyed by the same district numbers. A zero means no votes, not necessarily that the list stood there. `results.district_votes_source` links to the parliamentary table.
+
+For 2023, each group also has `district_candidates`, cited in `results.district_candidates_source`. All 120 counts reconcile both by district and by group. A zero here means the group had no candidates in that district. Never infer that from zero votes alone.
 
 All nine elections include allocations and district `valid_ballots`. For 1995 we use the parliamentary totals; the archive's district quotas differ by 16 votes (see `flags`). District `candidates` counts are available for 2011 and 2023. Missing counts are unknown, not zero.
 

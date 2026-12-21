@@ -34,7 +34,8 @@ class CountryTest(unittest.TestCase):
 
     def test_finnish_worldwide_totals(self):
         data = json.loads((ROOT / 'data/fi.json').read_text(encoding='utf-8'))
-        for year, candidates in zip(range(1983, 2024, 4), (1331, 1917, 1911, 2083, 1925 + 68, 2029, 2004, 2315, 2146, 2468, 2424)):
+        totals = (1370, 1331, 1917, 1911, 2083, 1925 + 68, 2029, 2004, 2315, 2146, 2468, 2424)
+        for year, candidates in zip(range(1979, 2024, 4), totals, strict=True):
             row = data['elections'][f'fi:election:parliament:{year}']
             self.assertEqual(row['turnout_basis'], 'all_registered')
             self.assertEqual(round(row['voters'] * 100 / row['turnout_denominator'], 1), row['turnout_percent'])

@@ -1,6 +1,8 @@
 {
   "country_code": "fi",
   "sources": [
+    "https://otos.stat.fi/handle/123456789/17131",
+    "https://otos.stat.fi/handle/123456789/17120",
     "https://otos.stat.fi/handle/123456789/17130",
     "https://otos.stat.fi/handle/123456789/17121",
     "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1969/391",
@@ -31,6 +33,40 @@
   ],
   "retrieved_on": "2026-12-21",
   "elections": {
+    "fi:election:parliament:1979": {
+      "election_date": "1979-03-18",
+      "term_id": "fi:parliament:1979",
+      "list_vote_target": "candidate",
+      "turnout_denominator": 3858553,
+      "turnout_basis": "all_registered",
+      "voters": 2906066,
+      "turnout_percent": 75.3,
+      "valid_ballots": 2894446,
+      "invalid_ballots": 11620,
+      "electoral_districts": 15,
+      "candidates": 1370,
+      "seats": 200,
+      "flags": [
+        {
+          "field": "election_date",
+          "comment": "The final report's Finnish and Swedish text (p. 7) gives 18–19 March, matching the statutory polling days. Its English summary (p. 11) incorrectly gives 12–13 March.",
+          "source": "https://otos.stat.fi/handle/123456789/17131",
+          "checked_on": "2026-12-21"
+        },
+        {
+          "field": "turnout_denominator",
+          "comment": "The preliminary bulletin gives 3,858,537 in the table and Swedish text and 3,858,538 in Finnish. Use the final report's worldwide total of 3,858,553.",
+          "source": "https://otos.stat.fi/handle/123456789/17120",
+          "checked_on": "2026-12-21"
+        },
+        {
+          "field": "turnout_percent",
+          "comment": "The preliminary bulletin's 74.9% worldwide turnout counts only valid ballots. Use the final report's 75.3% worldwide turnout, which includes invalid ballots; its 81.2% is for residents only.",
+          "source": "https://otos.stat.fi/handle/123456789/17120",
+          "checked_on": "2026-12-21"
+        }
+      ]
+    },
     "fi:election:parliament:1983": {
       "election_date": "1983-03-20",
       "term_id": "fi:parliament:1983",

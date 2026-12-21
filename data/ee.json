@@ -144,7 +144,9 @@
     "https://www.riigiteataja.ee/akt/77620",
     "https://www.riigiteataja.ee/akt/122012016007",
     "https://www.riigiteataja.ee/akt/103012020011",
-    "https://www.riigiteataja.ee/akt/120052025003"
+    "https://www.riigiteataja.ee/akt/120052025003",
+    "https://www.vvk.ee/varasemad/rk2011/election_result.html",
+    "https://rk2015.vvk.ee/detailed.html"
   ],
   "retrieved_on": "2026-12-21",
   "elections": {
@@ -2263,7 +2265,21 @@
               "11": 12483,
               "12": 11480
             },
-            "internet_votes": 52015
+            "internet_votes": 52015,
+            "district_candidates": {
+              "1": 11,
+              "2": 13,
+              "3": 10,
+              "4": 16,
+              "5": 8,
+              "6": 7,
+              "7": 10,
+              "8": 10,
+              "9": 9,
+              "10": 10,
+              "11": 11,
+              "12": 10
+            }
           },
           "ee:reg:80053370": {
             "name": "Eesti Keskerakond",
@@ -2284,7 +2300,21 @@
               "11": 8575,
               "12": 7022
             },
-            "internet_votes": 13892
+            "internet_votes": 13892,
+            "district_candidates": {
+              "1": 11,
+              "2": 13,
+              "3": 10,
+              "4": 16,
+              "5": 8,
+              "6": 7,
+              "7": 10,
+              "8": 10,
+              "9": 9,
+              "10": 10,
+              "11": 11,
+              "12": 10
+            }
           },
           "ee:reg:80243584": {
             "name": "Erakond Isamaa ja Res Publica Liit",
@@ -2305,7 +2335,21 @@
               "11": 9627,
               "12": 8798
             },
-            "internet_votes": 35735
+            "internet_votes": 35735,
+            "district_candidates": {
+              "1": 11,
+              "2": 13,
+              "3": 10,
+              "4": 16,
+              "5": 8,
+              "6": 7,
+              "7": 10,
+              "8": 10,
+              "9": 9,
+              "10": 10,
+              "11": 11,
+              "12": 10
+            }
           },
           "ee:reg:80052459": {
             "name": "Sotsiaaldemokraatlik Erakond",
@@ -2326,7 +2370,21 @@
               "11": 11988,
               "12": 5041
             },
-            "internet_votes": 25332
+            "internet_votes": 25332,
+            "district_candidates": {
+              "1": 11,
+              "2": 13,
+              "3": 10,
+              "4": 16,
+              "5": 8,
+              "6": 7,
+              "7": 10,
+              "8": 10,
+              "9": 9,
+              "10": 10,
+              "11": 11,
+              "12": 10
+            }
           },
           "ee:reg:80223139": {
             "name": "Erakond Eestimaa Rohelised",
@@ -2347,7 +2405,21 @@
               "11": 1206,
               "12": 4344
             },
-            "internet_votes": 6121
+            "internet_votes": 6121,
+            "district_candidates": {
+              "1": 10,
+              "2": 13,
+              "3": 10,
+              "4": 16,
+              "5": 8,
+              "6": 7,
+              "7": 10,
+              "8": 8,
+              "9": 9,
+              "10": 10,
+              "11": 11,
+              "12": 10
+            }
           },
           "ee:reg:80040344": {
             "name": "Eestimaa Rahvaliit",
@@ -2368,7 +2440,21 @@
               "11": 1743,
               "12": 839
             },
-            "internet_votes": 1875
+            "internet_votes": 1875,
+            "district_candidates": {
+              "1": 7,
+              "2": 6,
+              "3": 5,
+              "4": 9,
+              "5": 8,
+              "6": 6,
+              "7": 10,
+              "8": 6,
+              "9": 9,
+              "10": 6,
+              "11": 10,
+              "12": 6
+            }
           },
           "ee:reg:80057600": {
             "name": "Vene Erakond Eestis",
@@ -2389,7 +2475,21 @@
               "11": 117,
               "12": 136
             },
-            "internet_votes": 779
+            "internet_votes": 779,
+            "district_candidates": {
+              "1": 1,
+              "2": 2,
+              "3": 1,
+              "4": 1,
+              "5": 1,
+              "6": 1,
+              "7": 4,
+              "8": 1,
+              "9": 1,
+              "10": 1,
+              "11": 1,
+              "12": 1
+            }
           },
           "ee:reg:80060832": {
             "name": "Erakond Eesti Kristlikud Demokraadid",
@@ -2410,7 +2510,21 @@
               "11": 395,
               "12": 182
             },
-            "internet_votes": 590
+            "internet_votes": 590,
+            "district_candidates": {
+              "1": 2,
+              "2": 2,
+              "3": 1,
+              "4": 1,
+              "5": 1,
+              "6": 1,
+              "7": 2,
+              "8": 1,
+              "9": 1,
+              "10": 1,
+              "11": 1,
+              "12": 1
+            }
           },
           "ee:reg:80051885": {
             "name": "Eesti Iseseisvuspartei",
@@ -2431,7 +2545,21 @@
               "11": 248,
               "12": 428
             },
-            "internet_votes": 463
+            "internet_votes": 463,
+            "district_candidates": {
+              "1": 1,
+              "2": 2,
+              "3": 2,
+              "4": 2,
+              "5": 1,
+              "6": 1,
+              "7": 1,
+              "8": 1,
+              "9": 1,
+              "10": 1,
+              "11": 1,
+              "12": 2
+            }
           }
         },
         "independents": {
@@ -2452,10 +2580,25 @@
             "11": 0,
             "12": 1985
           },
-          "internet_votes": 3962
+          "internet_votes": 3962,
+          "district_candidates": {
+            "1": 3,
+            "2": 5,
+            "3": 3,
+            "4": 6,
+            "5": 4,
+            "6": 1,
+            "7": 1,
+            "8": 3,
+            "9": 2,
+            "10": 2,
+            "11": 0,
+            "12": 2
+          }
         },
         "candidates_source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/riigikogu-valimised-2011",
-        "district_votes_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=57"
+        "district_votes_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=57",
+        "district_candidates_source": "https://www.vvk.ee/varasemad/rk2011/election_result.html"
       },
       "internet_voting": {
         "source": "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika",
@@ -2492,73 +2635,85 @@
           "name": "Tallinna Haabersti, Põhja-Tallinna ja Kristiine linnaosa",
           "allocated_seats": 9,
           "valid_ballots": 56339,
-          "elected_candidates": 10
+          "elected_candidates": 10,
+          "candidates": 81
         },
         "2": {
           "name": "Tallinna Kesklinna, Lasnamäe ja Pirita linnaosa",
           "allocated_seats": 12,
           "valid_ballots": 74328,
-          "elected_candidates": 10
+          "elected_candidates": 10,
+          "candidates": 101
         },
         "3": {
           "name": "Tallinna Mustamäe ja Nõmme linnaosa",
           "allocated_seats": 8,
           "valid_ballots": 52210,
-          "elected_candidates": 9
+          "elected_candidates": 9,
+          "candidates": 71
         },
         "4": {
           "name": "Harju- ja Raplamaa",
           "allocated_seats": 14,
           "valid_ballots": 87779,
-          "elected_candidates": 14
+          "elected_candidates": 14,
+          "candidates": 115
         },
         "5": {
           "name": "Hiiu-, Lääne- ja Saaremaa",
           "allocated_seats": 6,
           "valid_ballots": 33673,
-          "elected_candidates": 7
+          "elected_candidates": 7,
+          "candidates": 54
         },
         "6": {
           "name": "Lääne-Virumaa",
           "allocated_seats": 5,
           "valid_ballots": 26934,
-          "elected_candidates": 3
+          "elected_candidates": 3,
+          "candidates": 49
         },
         "7": {
           "name": "Ida-Virumaa",
           "allocated_seats": 7,
           "valid_ballots": 34482,
-          "elected_candidates": 6
+          "elected_candidates": 6,
+          "candidates": 61
         },
         "8": {
           "name": "Järva- ja Viljandimaa",
           "allocated_seats": 7,
           "valid_ballots": 38622,
-          "elected_candidates": 9
+          "elected_candidates": 9,
+          "candidates": 61
         },
         "9": {
           "name": "Jõgeva- ja Tartumaa",
           "allocated_seats": 8,
           "valid_ballots": 40859,
-          "elected_candidates": 8
+          "elected_candidates": 8,
+          "candidates": 67
         },
         "10": {
           "name": "Tartu linn",
           "allocated_seats": 8,
           "valid_ballots": 44907,
-          "elected_candidates": 9
+          "elected_candidates": 9,
+          "candidates": 70
         },
         "11": {
           "name": "Võru-, Valga- ja Põlvamaa",
           "allocated_seats": 9,
           "valid_ballots": 44561,
-          "elected_candidates": 10
+          "elected_candidates": 10,
+          "candidates": 76
         },
         "12": {
           "name": "Pärnumaa",
           "allocated_seats": 8,
           "valid_ballots": 39459,
-          "elected_candidates": 6
+          "elected_candidates": 6,
+          "candidates": 66
         }
       },
       "results": {
@@ -2583,7 +2738,21 @@
               "11": 11034,
               "12": 11412
             },
-            "internet_votes": 66283
+            "internet_votes": 66283,
+            "district_candidates": {
+              "1": 11,
+              "2": 14,
+              "3": 10,
+              "4": 16,
+              "5": 8,
+              "6": 7,
+              "7": 9,
+              "8": 8,
+              "9": 10,
+              "10": 10,
+              "11": 11,
+              "12": 10
+            }
           },
           "ee:reg:80053370": {
             "name": "Eesti Keskerakond",
@@ -2604,7 +2773,21 @@
               "11": 8670,
               "12": 7544
             },
-            "internet_votes": 13437
+            "internet_votes": 13437,
+            "district_candidates": {
+              "1": 11,
+              "2": 14,
+              "3": 10,
+              "4": 16,
+              "5": 8,
+              "6": 7,
+              "7": 9,
+              "8": 9,
+              "9": 10,
+              "10": 10,
+              "11": 11,
+              "12": 10
+            }
           },
           "ee:reg:80052459": {
             "name": "Sotsiaaldemokraatlik Erakond",
@@ -2625,7 +2808,21 @@
               "11": 10816,
               "12": 4641
             },
-            "internet_votes": 29791
+            "internet_votes": 29791,
+            "district_candidates": {
+              "1": 11,
+              "2": 14,
+              "3": 10,
+              "4": 16,
+              "5": 8,
+              "6": 7,
+              "7": 9,
+              "8": 9,
+              "9": 10,
+              "10": 10,
+              "11": 11,
+              "12": 10
+            }
           },
           "ee:reg:80243584": {
             "name": "Erakond Isamaa ja Res Publica Liit",
@@ -2646,7 +2843,21 @@
               "11": 5637,
               "12": 5337
             },
-            "internet_votes": 30299
+            "internet_votes": 30299,
+            "district_candidates": {
+              "1": 11,
+              "2": 14,
+              "3": 10,
+              "4": 16,
+              "5": 8,
+              "6": 7,
+              "7": 9,
+              "8": 9,
+              "9": 10,
+              "10": 10,
+              "11": 11,
+              "12": 10
+            }
           },
           "ee:reg:80366548": {
             "name": "Eesti Vabaerakond",
@@ -2667,7 +2878,21 @@
               "11": 3234,
               "12": 2596
             },
-            "internet_votes": 21129
+            "internet_votes": 21129,
+            "district_candidates": {
+              "1": 11,
+              "2": 14,
+              "3": 10,
+              "4": 16,
+              "5": 8,
+              "6": 7,
+              "7": 9,
+              "8": 9,
+              "9": 10,
+              "10": 10,
+              "11": 11,
+              "12": 10
+            }
           },
           "ee:reg:80040344": {
             "name": "Eesti Konservatiivne Rahvaerakond",
@@ -2688,7 +2913,21 @@
               "11": 4275,
               "12": 7188
             },
-            "internet_votes": 12167
+            "internet_votes": 12167,
+            "district_candidates": {
+              "1": 11,
+              "2": 14,
+              "3": 10,
+              "4": 16,
+              "5": 8,
+              "6": 7,
+              "7": 9,
+              "8": 9,
+              "9": 10,
+              "10": 10,
+              "11": 11,
+              "12": 10
+            }
           },
           "ee:reg:80223139": {
             "name": "Erakond Eestimaa Rohelised",
@@ -2709,7 +2948,21 @@
               "11": 291,
               "12": 251
             },
-            "internet_votes": 2118
+            "internet_votes": 2118,
+            "district_candidates": {
+              "1": 6,
+              "2": 5,
+              "3": 5,
+              "4": 6,
+              "5": 2,
+              "6": 2,
+              "7": 2,
+              "8": 2,
+              "9": 2,
+              "10": 3,
+              "11": 3,
+              "12": 2
+            }
           },
           "ee:reg:80374223": {
             "name": "Rahva Ühtsuse Erakond",
@@ -2730,7 +2983,21 @@
               "11": 280,
               "12": 381
             },
-            "internet_votes": 586
+            "internet_votes": 586,
+            "district_candidates": {
+              "1": 3,
+              "2": 4,
+              "3": 3,
+              "4": 5,
+              "5": 2,
+              "6": 3,
+              "7": 3,
+              "8": 3,
+              "9": 1,
+              "10": 3,
+              "11": 3,
+              "12": 2
+            }
           },
           "ee:reg:80051885": {
             "name": "Eesti Iseseisvuspartei",
@@ -2751,7 +3018,21 @@
               "11": 111,
               "12": 88
             },
-            "internet_votes": 185
+            "internet_votes": 185,
+            "district_candidates": {
+              "1": 1,
+              "2": 1,
+              "3": 1,
+              "4": 1,
+              "5": 1,
+              "6": 1,
+              "7": 1,
+              "8": 1,
+              "9": 1,
+              "10": 1,
+              "11": 1,
+              "12": 1
+            }
           },
           "ee:reg:80060022": {
             "name": "Eestimaa Ühendatud Vasakpartei",
@@ -2772,7 +3053,21 @@
               "11": 40,
               "12": 21
             },
-            "internet_votes": 70
+            "internet_votes": 70,
+            "district_candidates": {
+              "1": 4,
+              "2": 3,
+              "3": 2,
+              "4": 5,
+              "5": 1,
+              "6": 1,
+              "7": 1,
+              "8": 1,
+              "9": 3,
+              "10": 2,
+              "11": 1,
+              "12": 1
+            }
           }
         },
         "independents": {
@@ -2793,16 +3088,31 @@
             "11": 173,
             "12": 0
           },
-          "internet_votes": 263
+          "internet_votes": 263,
+          "district_candidates": {
+            "1": 1,
+            "2": 4,
+            "3": 0,
+            "4": 2,
+            "5": 0,
+            "6": 0,
+            "7": 0,
+            "8": 1,
+            "9": 0,
+            "10": 1,
+            "11": 2,
+            "12": 0
+          }
         },
         "candidates_source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/riigikogu-valimised-2015",
-        "district_votes_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=45"
+        "district_votes_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=45",
+        "district_candidates_source": "https://rk2015.vvk.ee/detailed.html"
       },
       "flags": [
         {
           "field": "districts",
           "checked_on": "2026-12-21",
-          "comment": "The preliminary district counts on page 2 sum to 874 candidates, but the final list totals give 872. The affected districts have not been verified. District candidate counts are omitted.",
+          "comment": "The preliminary district counts on page 2 sum to 874 candidates. The final district results give 872, matching the final list totals. We use the final results.",
           "source": "https://www.riigikogu.ee/wpcms/wp-content/uploads/2015/01/Teemaleht_1_2015.pdf#page=2"
         }
       ],
@@ -2841,73 +3151,85 @@
           "name": "Tallinna Haabersti, Põhja-Tallinna ja Kristiine linnaosa",
           "allocated_seats": 10,
           "valid_ballots": 56191,
-          "elected_candidates": 11
+          "elected_candidates": 11,
+          "candidates": 107
         },
         "2": {
           "name": "Tallinna Kesklinna, Lasnamäe ja Pirita linnaosa",
           "allocated_seats": 13,
           "valid_ballots": 69964,
-          "elected_candidates": 13
+          "elected_candidates": 13,
+          "candidates": 134
         },
         "3": {
           "name": "Tallinna Mustamäe ja Nõmme linnaosa",
           "allocated_seats": 8,
           "valid_ballots": 49882,
-          "elected_candidates": 8
+          "elected_candidates": 8,
+          "candidates": 87
         },
         "4": {
           "name": "Harju- ja Raplamaa",
           "allocated_seats": 15,
           "valid_ballots": 90729,
-          "elected_candidates": 13
+          "elected_candidates": 13,
+          "candidates": 153
         },
         "5": {
           "name": "Hiiu-, Lääne- ja Saaremaa",
           "allocated_seats": 6,
           "valid_ballots": 31997,
-          "elected_candidates": 6
+          "elected_candidates": 6,
+          "candidates": 72
         },
         "6": {
           "name": "Lääne-Virumaa",
           "allocated_seats": 5,
           "valid_ballots": 26934,
-          "elected_candidates": 5
+          "elected_candidates": 5,
+          "candidates": 60
         },
         "7": {
           "name": "Ida-Virumaa",
           "allocated_seats": 7,
           "valid_ballots": 27013,
-          "elected_candidates": 6
+          "elected_candidates": 6,
+          "candidates": 75
         },
         "8": {
           "name": "Järva- ja Viljandimaa",
           "allocated_seats": 7,
           "valid_ballots": 37448,
-          "elected_candidates": 7
+          "elected_candidates": 7,
+          "candidates": 79
         },
         "9": {
           "name": "Jõgeva- ja Tartumaa",
           "allocated_seats": 7,
           "valid_ballots": 41847,
-          "elected_candidates": 7
+          "elected_candidates": 7,
+          "candidates": 78
         },
         "10": {
           "name": "Tartu linn",
           "allocated_seats": 8,
           "valid_ballots": 44831,
-          "elected_candidates": 8
+          "elected_candidates": 8,
+          "candidates": 83
         },
         "11": {
           "name": "Võru-, Valga- ja Põlvamaa",
           "allocated_seats": 8,
           "valid_ballots": 43090,
-          "elected_candidates": 10
+          "elected_candidates": 10,
+          "candidates": 91
         },
         "12": {
           "name": "Pärnumaa",
           "allocated_seats": 7,
           "valid_ballots": 41215,
-          "elected_candidates": 7
+          "elected_candidates": 7,
+          "candidates": 80
         }
       },
       "results": {
@@ -2932,7 +3254,21 @@
               "11": 10029,
               "12": 10860
             },
-            "internet_votes": 98732
+            "internet_votes": 98732,
+            "district_candidates": {
+              "1": 12,
+              "2": 15,
+              "3": 10,
+              "4": 17,
+              "5": 8,
+              "6": 7,
+              "7": 9,
+              "8": 9,
+              "9": 9,
+              "10": 10,
+              "11": 10,
+              "12": 9
+            }
           },
           "ee:reg:80053370": {
             "name": "Eesti Keskerakond",
@@ -2953,7 +3289,21 @@
               "11": 9197,
               "12": 7913
             },
-            "internet_votes": 28826
+            "internet_votes": 28826,
+            "district_candidates": {
+              "1": 12,
+              "2": 15,
+              "3": 10,
+              "4": 17,
+              "5": 8,
+              "6": 7,
+              "7": 9,
+              "8": 9,
+              "9": 9,
+              "10": 10,
+              "11": 10,
+              "12": 9
+            }
           },
           "ee:reg:80040344": {
             "name": "Eesti Konservatiivne Rahvaerakond",
@@ -2974,7 +3324,21 @@
               "11": 10644,
               "12": 11575
             },
-            "internet_votes": 33302
+            "internet_votes": 33302,
+            "district_candidates": {
+              "1": 12,
+              "2": 15,
+              "3": 10,
+              "4": 17,
+              "5": 8,
+              "6": 7,
+              "7": 9,
+              "8": 9,
+              "9": 9,
+              "10": 10,
+              "11": 10,
+              "12": 9
+            }
           },
           "ee:reg:80243584": {
             "name": "Isamaa Erakond",
@@ -2995,7 +3359,21 @@
               "11": 4153,
               "12": 5045
             },
-            "internet_votes": 31014
+            "internet_votes": 31014,
+            "district_candidates": {
+              "1": 12,
+              "2": 15,
+              "3": 10,
+              "4": 17,
+              "5": 8,
+              "6": 7,
+              "7": 9,
+              "8": 9,
+              "9": 9,
+              "10": 10,
+              "11": 10,
+              "12": 9
+            }
           },
           "ee:reg:80052459": {
             "name": "Sotsiaaldemokraatlik Erakond",
@@ -3016,7 +3394,21 @@
               "11": 5034,
               "12": 2780
             },
-            "internet_votes": 28276
+            "internet_votes": 28276,
+            "district_candidates": {
+              "1": 12,
+              "2": 15,
+              "3": 10,
+              "4": 17,
+              "5": 8,
+              "6": 7,
+              "7": 9,
+              "8": 9,
+              "9": 9,
+              "10": 10,
+              "11": 10,
+              "12": 9
+            }
           },
           "ee:reg:80551335": {
             "name": "Erakond Eesti 200",
@@ -3037,7 +3429,21 @@
               "11": 1909,
               "12": 1390
             },
-            "internet_votes": 13700
+            "internet_votes": 13700,
+            "district_candidates": {
+              "1": 12,
+              "2": 15,
+              "3": 10,
+              "4": 17,
+              "5": 8,
+              "6": 7,
+              "7": 9,
+              "8": 9,
+              "9": 9,
+              "10": 10,
+              "11": 10,
+              "12": 9
+            }
           },
           "ee:reg:80223139": {
             "name": "Erakond Eestimaa Rohelised",
@@ -3058,7 +3464,21 @@
               "11": 440,
               "12": 506
             },
-            "internet_votes": 5632
+            "internet_votes": 5632,
+            "district_candidates": {
+              "1": 12,
+              "2": 15,
+              "3": 10,
+              "4": 17,
+              "5": 8,
+              "6": 7,
+              "7": 9,
+              "8": 9,
+              "9": 9,
+              "10": 10,
+              "11": 10,
+              "12": 9
+            }
           },
           "ee:reg:80557923": {
             "name": "Elurikkuse Erakond",
@@ -3079,7 +3499,21 @@
               "11": 905,
               "12": 624
             },
-            "internet_votes": 3799
+            "internet_votes": 3799,
+            "district_candidates": {
+              "1": 8,
+              "2": 9,
+              "3": 4,
+              "4": 13,
+              "5": 6,
+              "6": 3,
+              "7": 2,
+              "8": 5,
+              "9": 5,
+              "10": 2,
+              "11": 9,
+              "12": 7
+            }
           },
           "ee:reg:80366548": {
             "name": "Eesti Vabaerakond",
@@ -3100,7 +3534,21 @@
               "11": 606,
               "12": 481
             },
-            "internet_votes": 2968
+            "internet_votes": 2968,
+            "district_candidates": {
+              "1": 12,
+              "2": 15,
+              "3": 10,
+              "4": 17,
+              "5": 8,
+              "6": 7,
+              "7": 9,
+              "8": 9,
+              "9": 9,
+              "10": 10,
+              "11": 10,
+              "12": 9
+            }
           },
           "ee:reg:80060022": {
             "name": "Eestimaa Ühendatud Vasakpartei",
@@ -3121,7 +3569,21 @@
               "11": 0,
               "12": 41
             },
-            "internet_votes": 149
+            "internet_votes": 149,
+            "district_candidates": {
+              "1": 1,
+              "2": 1,
+              "3": 1,
+              "4": 1,
+              "5": 1,
+              "6": 1,
+              "7": 1,
+              "8": 1,
+              "9": 1,
+              "10": 1,
+              "11": 0,
+              "12": 1
+            }
           }
         },
         "independents": {
@@ -3142,10 +3604,25 @@
             "11": 173,
             "12": 0
           },
-          "internet_votes": 643
+          "internet_votes": 643,
+          "district_candidates": {
+            "1": 2,
+            "2": 4,
+            "3": 2,
+            "4": 3,
+            "5": 1,
+            "6": 0,
+            "7": 0,
+            "8": 1,
+            "9": 0,
+            "10": 0,
+            "11": 2,
+            "12": 0
+          }
         },
         "candidates_source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/riigikogu-valimised-2019",
-        "district_votes_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=47"
+        "district_votes_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=47",
+        "district_candidates_source": "https://rk2019.valimised.ee/et/voting-result/voting-result-main.html"
       },
       "internet_voting": {
         "source": "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika",

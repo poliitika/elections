@@ -1,6 +1,10 @@
 {
   "country_code": "fi",
   "sources": [
+    "https://otos.stat.fi/handle/123456789/17136",
+    "https://otos.stat.fi/handle/123456789/17137",
+    "https://otos.stat.fi/handle/123456789/17132",
+    "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1985/370",
     "https://otos.stat.fi/handle/123456789/17135",
     "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1998/714",
     "https://tulospalvelu.vaalit.fi/EKV-2023/en/lasktila.html",
@@ -20,6 +24,48 @@
   ],
   "retrieved_on": "2026-12-21",
   "elections": {
+    "fi:election:parliament:1987": {
+      "election_date": "1987-03-15",
+      "term_id": "fi:parliament:1987",
+      "list_vote_target": "candidate",
+      "turnout_denominator": 4017039,
+      "turnout_basis": "all_registered",
+      "voters": 2895488,
+      "turnout_percent": 72.1,
+      "valid_ballots": 2880093,
+      "invalid_ballots": 15395,
+      "electoral_districts": 15,
+      "candidates": 1917,
+      "seats": 200
+    },
+    "fi:election:parliament:1991": {
+      "election_date": "1991-03-17",
+      "term_id": "fi:parliament:1991",
+      "list_vote_target": "candidate",
+      "turnout_denominator": 4060778,
+      "turnout_basis": "all_registered",
+      "voters": 2776984,
+      "turnout_percent": 68.4,
+      "valid_ballots": 2725918,
+      "invalid_ballots": 51066,
+      "electoral_districts": 15,
+      "candidates": 1911,
+      "seats": 200
+    },
+    "fi:election:parliament:1995": {
+      "election_date": "1995-03-19",
+      "term_id": "fi:parliament:1995",
+      "list_vote_target": "candidate",
+      "turnout_denominator": 4088358,
+      "turnout_basis": "all_registered",
+      "voters": 2803602,
+      "turnout_percent": 68.6,
+      "valid_ballots": 2780921,
+      "invalid_ballots": 22681,
+      "electoral_districts": 15,
+      "candidates": 2083,
+      "seats": 200
+    },
     "fi:election:parliament:1999": {
       "election_date": "1999-03-21",
       "term_id": "fi:parliament:1999",

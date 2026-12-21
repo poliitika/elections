@@ -1,4 +1,14 @@
-# Finland — Eduskunta elections, 1999–2023
+# Finland — Eduskunta elections, 1987–2023
+
+## Historical elections and terms
+
+- **15–16 March 1987:** [Statistics Finland’s final report](https://otos.stat.fi/handle/123456789/17136), p. 8 and tables 2 and 4, records 1,917 candidates and 200 seats in 15 constituencies, including Åland. `election_date` is the first of the two regular polling days; the totals cover the whole election.
+- **17 March 1991:** [Statistics Finland’s final report](https://otos.stat.fi/handle/123456789/17137), p. 11 and tables 3 and 5, records 1,911 candidates (1,885 nominated by parties and 26 by constituency associations) and 200 seats in 15 constituencies.
+- **19 March 1995:** [Statistics Finland’s final report](https://otos.stat.fi/handle/123456789/17132), pp. 9–10 and tables 4 and 7, records 2,083 candidates (1,990 nominated by parties and 93 by constituency associations) and 200 seats in 15 constituencies.
+
+Use StatFin 13sv and 13sw below for worldwide voting totals, not the resident-only turnout commonly reported. The [then-applicable candidate-ballot rule](https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1985/370) (§55) required voters to mark a candidate’s number.
+
+The term boundary is result confirmation, not polling or the first sitting: [HE 1/1998, reasons for §24](https://www.finlex.fi/fi/hallituksen-esitykset/1998/1), explains that the handover at confirmation continued the substance of [Parliament Act §3(3)](https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1928/7). The dates follow the statutes in force at each election. In 1987, [Act 370/1985, §90](https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1985/370), required confirmation and publication on the fifth day after the second polling day, **21 March 1987**; the same-day publication was exempt from the weekend deadline rule. Under [Act 434/1990, §90](https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1990/434), confirmation was five days after the single polling day: **22 March 1991** and **24 March 1995**. [HE 175/1995, reasons for §90](https://www.finlex.fi/fi/hallituksen-esitykset/1995/175), confirms the Friday timetable; [Act 1643/1995](https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1995/1643) moved confirmation to Wednesday from 1996. The 1995 term ends at the existing **24 March 1999** boundary under [Election Act §94](https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1998/714). These are statutory dates, not transcriptions of district boards’ notices.
 
 For **21 March 1999**, [Statistics Finland's election report, §§1.1–1.3](https://otos.stat.fi/handle/123456789/17135) records 1,925 party candidates and 68 candidates of constituency associations, 200 seats and 15 constituencies. The [Election Act's transitional provisions](https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1998/714) retained the earlier constituency division for this election. Use tables 13sv and 13sw below for national voting figures; the candidate and elected-member tables start in 2003.
 

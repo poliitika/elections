@@ -65,8 +65,11 @@
                 "type": "object",
                 "additionalProperties": false,
                 "required": ["election_date", "electoral_districts"],
+                "dependentRequired": {"voters": ["turnout_denominator"], "turnout_denominator": ["voters"]},
                 "properties": {
                   "election_date": {"type": "string", "format": "date"},
+                  "turnout_denominator": {"type": "integer", "minimum": 1},
+                  "voters": {"type": "integer", "minimum": 0},
                   "electoral_districts": {"type": "integer", "minimum": 1},
                   "turnout_percent": {"type": "number", "minimum": 0, "maximum": 100}
                 }

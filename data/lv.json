@@ -1,6 +1,24 @@
 {
   "country_code": "lv",
   "sources": [
+    "https://arhivs.cvk.lv/faili/gada-apkopojumi/cvk-publiskais-gada-parskats-2010.pdf",
+    "https://arhivs.cvk.lv/lv/10-saeimas-velesanu-rezultati/",
+    "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-saraksti/",
+    "https://likumi.lv/ta/id/211421",
+    "https://likumi.lv/ta/id/219791",
+    "https://arhivs.cvk.lv/faili/gada-apkopojumi/cvk-publiskais-gada-parskats-2011.pdf",
+    "https://arhivs.cvk.lv/lv/11-saeimas-velesanu-rezultati/",
+    "https://likumi.lv/ta/id/233680",
+    "https://likumi.lv/ta/id/237205",
+    "https://www.vestnesis.lv/ta/id/237313",
+    "https://www.vestnesis.lv/ta/id/236136",
+    "https://www.jelgavasnovads.lv/lv/media/1265/download?attachment=",
+    "https://arhivs.cvk.lv/lv/12-saeimas-velesanu-rezultati/",
+    "https://arhivs.cvk.lv/lv/12-saeimas-velesanu-aktivitate/",
+    "https://data.gov.lv/dati/dataset/2014-gada-12-saeimas-velesanu-rezultati-un-veletaju-aktivitate",
+    "https://lvportals.lv/dienaskartiba/265682-12-saeimas-velesanas-faktu-lapa-2014",
+    "https://likumi.lv/ta/id/266854",
+    "https://www.vestnesis.lv/op/2014/211.14",
     "https://arhivs.cvk.lv/lv/13-saeimas-velesanas/",
     "https://arhivs.cvk.lv/lv/13-saeimas-velesanu-rezultati/",
     "https://www.vestnesis.lv/op/2018/117.10",
@@ -15,6 +33,97 @@
   ],
   "retrieved_on": "2026-12-21",
   "elections": {
+    "lv:election:parliament:2010": {
+      "election_date": "2010-10-02",
+      "list_vote_target": "list",
+      "term_id": "lv:parliament:10",
+      "turnout_denominator": 1532319,
+      "turnout_basis": "all_registered",
+      "voters": 967162,
+      "turnout_percent": 63.12,
+      "valid_ballots": 944841,
+      "valid_envelopes": 965538,
+      "electoral_districts": 5,
+      "candidates": 1234,
+      "seats": 100,
+      "districts": {
+        "1": {"name": "Rīga", "allocated_seats": 29, "valid_ballots": 294907},
+        "2": {"name": "Vidzeme", "allocated_seats": 27, "valid_ballots": 264863},
+        "3": {"name": "Latgale", "allocated_seats": 16, "valid_ballots": 128155},
+        "4": {"name": "Kurzeme", "allocated_seats": 13, "valid_ballots": 120741},
+        "5": {"name": "Zemgale", "allocated_seats": 15, "valid_ballots": 136175}
+      },
+      "flags": [
+        {
+          "field": "candidates",
+          "checked_on": "2026-12-21",
+          "comment": "The CVK archive's aggregate counts across 13 lists sum to 1,235. The 2010 CVK annual report says 1,234 were registered, also the count in its 2011 election briefing; the extra entry is not explained.",
+          "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-saraksti/"
+        }
+      ]
+    },
+    "lv:election:parliament:2011": {
+      "election_date": "2011-09-17",
+      "list_vote_target": "list",
+      "term_id": "lv:parliament:11",
+      "turnout_denominator": 1543785,
+      "turnout_basis": "all_registered",
+      "voters": 917713,
+      "turnout_percent": 59.45,
+      "valid_ballots": 908214,
+      "valid_envelopes": 916469,
+      "electoral_districts": 5,
+      "candidates": 1092,
+      "seats": 100,
+      "districts": {
+        "1": {"name": "Rīga", "allocated_seats": 30, "voters": 284695, "valid_envelopes": 284223, "valid_ballots": 282337, "candidates": 331},
+        "2": {"name": "Vidzeme", "allocated_seats": 27, "voters": 263151, "valid_envelopes": 262845, "valid_ballots": 260506, "candidates": 259},
+        "3": {"name": "Latgale", "allocated_seats": 15, "voters": 116845, "valid_envelopes": 116696, "valid_ballots": 115486, "candidates": 171},
+        "4": {"name": "Kurzeme", "allocated_seats": 13, "voters": 119697, "valid_envelopes": 119551, "valid_ballots": 118200, "candidates": 165},
+        "5": {"name": "Zemgale", "allocated_seats": 15, "voters": 133325, "valid_envelopes": 133154, "valid_ballots": 131685, "candidates": 166}
+      },
+      "flags": [
+        {
+          "field": "turnout_denominator",
+          "checked_on": "2026-12-21",
+          "comment": "The CVK annual report gives 1,543,785 eligible on polling day (1,491,810 in Latvia plus 51,975 abroad). This municipal referendum briefing gives 1,543,786. The CVK's earlier count of 1,542,700 was for 26 July, not polling day.",
+          "source": "https://www.jelgavasnovads.lv/lv/media/1265/download?attachment="
+        },
+        {
+          "field": "voters",
+          "checked_on": "2026-12-21",
+          "comment": "The October CVK gazette notice gives 917,714 voters and 59.49%. The archive's five district counts sum to 917,713, matching the CVK annual report, and the election-day electorate gives 59.45%.",
+          "source": "https://www.vestnesis.lv/ta/id/237313"
+        },
+        {
+          "field": "valid_envelopes",
+          "checked_on": "2026-12-21",
+          "comment": "The CVK reports 8,256 ballot-box envelopes without a valid paper; the valid-envelope and valid-paper totals differ by 8,255. No category breakdown is inferred.",
+          "source": "https://arhivs.cvk.lv/faili/gada-apkopojumi/cvk-publiskais-gada-parskats-2011.pdf"
+        }
+      ]
+    },
+    "lv:election:parliament:2014": {
+      "election_date": "2014-10-04",
+      "list_vote_target": "list",
+      "term_id": "lv:parliament:12",
+      "turnout_denominator": 1552235,
+      "turnout_basis": "all_registered",
+      "voters": 913491,
+      "turnout_percent": 58.85,
+      "valid_ballots": 906538,
+      "valid_envelopes": 912553,
+      "electoral_districts": 5,
+      "candidates": 1156,
+      "seats": 100,
+      "districts": {
+        "1": {"name": "Rīga", "allocated_seats": 32, "turnout_denominator": 500250, "voters": 310807, "valid_envelopes": 310393, "valid_ballots": 308877},
+        "2": {"name": "Vidzeme", "allocated_seats": 26, "turnout_denominator": 401864, "voters": 253055, "valid_envelopes": 252810, "valid_ballots": 251220},
+        "3": {"name": "Latgale", "allocated_seats": 15, "turnout_denominator": 225675, "voters": 106043, "valid_envelopes": 105939, "valid_ballots": 104920},
+        "4": {"name": "Kurzeme", "allocated_seats": 13, "turnout_denominator": 198771, "voters": 116110, "valid_envelopes": 116028, "valid_ballots": 115121},
+        "5": {"name": "Zemgale", "allocated_seats": 14, "turnout_denominator": 225675, "voters": 127476, "valid_envelopes": 127383, "valid_ballots": 126400}
+      }
+    },
     "lv:election:parliament:2018": {
       "election_date": "2018-10-06",
       "list_vote_target": "list",

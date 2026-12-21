@@ -7,7 +7,20 @@
     "https://www2.lrs.lt/sip/getFile3?p_fid=85541",
     "https://www2.lrs.lt/sip/getFile3?p_fid=85536",
     "https://e-seimas.lrs.lt/rs/legalact/TAD/28a7cbf395fb11ef955ff95815eb5ce5/",
-    "https://data.ipu.org/parliament/lt/LT-LC01/election/LT-LC01-E20241013/"
+    "https://data.ipu.org/parliament/lt/LT-LC01/election/LT-LC01-E20241013/",
+    "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/055c17501b7f11eb9604df942ee8e443",
+    "https://e-seimas.lrs.lt/rs/lasupplement/TAD/055c17501b7f11eb9604df942ee8e443/211b0ebc1b7f11eb9604df942ee8e443/format/ISO_PDF/",
+    "https://e-seimas.lrs.lt/rs/lasupplement/TAD/055c17501b7f11eb9604df942ee8e443/211b0eb91b7f11eb9604df942ee8e443/format/ISO_PDF/",
+    "https://pre-prod.vrk.lt/lt/naujienos/didzioji-dauguma-seimo-rinkimus-organizavusiu-rinkimu-komisiju-nariu-buvo-moterys",
+    "https://data.ipu.org/parliament/LT/LT-LC01/election/LT-LC01-E20201011/",
+    "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/7a7645b39ea611e68987e8320e9a5185",
+    "https://e-seimas.lrs.lt/rs/lasupplement/TAD/7a7645b39ea611e68987e8320e9a5185/9435758c9ea611e68987e8320e9a5185/format/ISO_PDF/",
+    "https://e-seimas.lrs.lt/rs/lasupplement/TAD/7a7645b39ea611e68987e8320e9a5185/943575899ea611e68987e8320e9a5185/format/ISO_PDF/",
+    "https://www2.lrs.lt/sip/getFile?format=original&guid=b95417cb-21e8-44e8-9650-b07e041c4992",
+    "https://data.ipu.org/parliament/LT/LT-LC01/election/LT-LC01-E20161009/",
+    "https://www2.lrs.lt/sip/getFile3?p_fid=29459",
+    "https://cdn.osce.org/sites/default/files/f/documents/e/a/477730_0.pdf",
+    "https://e-seimas.lrs.lt/rs/legalact/TAK/d8201ec118f411e7b6c9f69dc4ecf19f/"
   ],
   "retrieved_on": "2026-12-21",
   "elections": {
@@ -37,6 +50,86 @@
           "turnout_percent": 41.31
         }
       }
+    },
+    "lt:election:parliament:2020": {
+      "election_date": "2020-10-11",
+      "term_id": "lt:parliament:13",
+      "list_vote_target": "list",
+      "turnout_denominator": 2457722,
+      "turnout_basis": "all_registered",
+      "voters": 1175026,
+      "turnout_percent": 47.81,
+      "valid_ballots": 1133561,
+      "invalid_ballots": 41465,
+      "electoral_districts": 72,
+      "candidates": 1754,
+      "seats": 141,
+      "mixed_member": {
+        "ballot_reference": "nationwide_list",
+        "list_seats": 70,
+        "list_candidates": 1724,
+        "single_member_districts": 71,
+        "single_member_candidates": 758,
+        "first_round_seats": 3,
+        "runoff": {
+          "election_date": "2020-10-25",
+          "electoral_districts": 68,
+          "turnout_denominator": 2355726,
+          "voters": 924409,
+          "turnout_percent": 39.24
+        }
+      },
+      "flags": [
+        {
+          "field": "mixed_member",
+          "checked_on": "2026-12-21",
+          "comment": "The 68 certified runoff districts sum to 924,409 voters (39.24%). ODIHR gives 917,720 votes cast (38.96%) on the same roll. The difference is unexplained.",
+          "source": "https://cdn.osce.org/sites/default/files/f/documents/e/a/477730_0.pdf"
+        }
+      ]
+    },
+    "lt:election:parliament:2016": {
+      "election_date": "2016-10-09",
+      "term_id": "lt:parliament:12",
+      "list_vote_target": "list",
+      "turnout_denominator": 2514657,
+      "turnout_basis": "all_registered",
+      "voters": 1273427,
+      "turnout_percent": 50.64,
+      "valid_ballots": 1220958,
+      "invalid_ballots": 52469,
+      "electoral_districts": 72,
+      "candidates": 1415,
+      "seats": 141,
+      "mixed_member": {
+        "ballot_reference": "nationwide_list",
+        "list_seats": 70,
+        "list_candidates": 1386,
+        "single_member_districts": 71,
+        "single_member_candidates": 673,
+        "first_round_seats": 3,
+        "runoff": {
+          "election_date": "2016-10-23",
+          "electoral_districts": 68,
+          "turnout_denominator": 2405143,
+          "voters": 916419,
+          "turnout_percent": 38.10
+        }
+      },
+      "flags": [
+        {
+          "field": "mixed_member",
+          "checked_on": "2026-12-21",
+          "comment": "The Seimas comparison table gives 37.99% for the runoff. The certified district totals and VRK annual report give 38.10%.",
+          "source": "https://www2.lrs.lt/sip/getFile3?p_fid=85541"
+        },
+        {
+          "field": "valid_ballots",
+          "checked_on": "2026-12-21",
+          "comment": "The certified valid ballot count exceeds votes credited to lists (1,220,885) by 73. The reason is unverified.",
+          "source": "https://www2.lrs.lt/sip/getFile3?p_fid=29459"
+        }
+      ]
     }
   }
 }

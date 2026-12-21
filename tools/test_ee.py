@@ -14,13 +14,21 @@ class EstonianElectionTest(unittest.TestCase):
     def test_totals(self):
         for key, row in ELECTIONS.items():
             with self.subTest(election=key):
-                self.assertEqual(key, 'ee:election:parliament:' + row['election_date'][:4])
+                year = row['election_date'][:4]
                 self.assertEqual(row['valid_ballots'] + row['invalid_ballots'], row['voters'])
                 self.assertEqual(round(100 * row['voters'] / row['turnout_denominator'], 1), row['turnout_percent'])
-                self.assertEqual(row['seats'], 101)
-                self.assertEqual(sum(row['mandates_by_type'].values()), row['seats'])
-                if row['election_date'] <= '2023-03-05':
-                    self.assertEqual(row['turnout_basis'], 'all_registered' if key.endswith(':2023')
+                if key.startswith('ee:election:european-parliament:'):
+                    self.assertEqual(key, 'ee:election:european-parliament:' + year)
+                    self.assertNotIn('term_id', row)
+                    self.assertNotIn('mandates_by_type', row)
+                    self.assertEqual(row['electoral_districts'], 1)
+                    self.assertEqual(row['seats'], 6 if year <= '2019' else 7)
+                else:
+                    self.assertEqual(key, 'ee:election:parliament:' + year)
+                    self.assertEqual(row['seats'], 101)
+                    self.assertEqual(sum(row['mandates_by_type'].values()), row['seats'])
+                if year <= '2024':
+                    self.assertEqual(row['turnout_basis'], 'all_registered' if year >= '2023'
                                      else 'excluding_nonvoting_residents_abroad')
 
     def test_districts(self):
@@ -55,9 +63,13 @@ class EstonianElectionTest(unittest.TestCase):
             2003: (11, 0, 6), 2007: (11, 0, 6), 2011: (9, 0, 4),
             2015: (10, 0, 6), 2019: (10, 0, 5), 2023: (9, 0, 6),
         }
-        for year, counts in expected.items():
-            with self.subTest(year=year):
-                row = ELECTIONS[f'ee:election:parliament:{year}']
+        european = {2004: (10, 0, 4), 2009: (11, 0, 4), 2014: (8, 0, 4), 2019: (9, 0, 4), 2024: (9, 0, 5)}
+        cases = {f'ee:election:parliament:{year}': counts for year, counts in expected.items()}
+        cases.update({f'ee:election:european-parliament:{year}': counts for year, counts in european.items()})
+        self.assertEqual(cases.keys(), ELECTIONS.keys())
+        for key, counts in cases.items():
+            with self.subTest(election=key):
+                row = ELECTIONS[key]
                 results = row['results']
                 self.assertIn(results['source'], SNAPSHOT['sources'])
                 lists = [*results['parties'].values(), *results.get('other_lists', [])]
@@ -67,19 +79,35 @@ class EstonianElectionTest(unittest.TestCase):
                 totals = [*lists, results['independents']]
                 self.assertIn(results['candidates_source'], SNAPSHOT['sources'])
                 self.assertEqual(sum(r['candidates'] for r in totals), row['candidates'])
-                self.assertIn(results['district_votes_source'], SNAPSHOT['sources'])
                 for result in totals:
                     self.assertLessEqual(result['seats'], result['candidates'])
-                    self.assertEqual(result['district_votes'].keys(), row['districts'].keys())
-                    self.assertEqual(sum(result['district_votes'].values()), result['votes'])
-                for number, district in row['districts'].items():
-                    votes = sum(r['district_votes'][number] for r in totals)
-                    self.assertEqual(votes, district['valid_ballots'], number)
+                if row['electoral_districts'] > 1:
+                    self.assertIn(results['district_votes_source'], SNAPSHOT['sources'])
+                    for result in totals:
+                        self.assertEqual(result['district_votes'].keys(), row['districts'].keys())
+                        self.assertEqual(sum(result['district_votes'].values()), result['votes'])
+                    for number, district in row['districts'].items():
+                        votes = sum(r['district_votes'][number] for r in totals)
+                        self.assertEqual(votes, district['valid_ballots'], number)
+                else:
+                    self.assertFalse(any('district_votes' in g for g in totals))
                 self.assertEqual(sum(r['votes'] for r in totals), row['valid_ballots'])
                 self.assertEqual(sum(r['seats'] for r in totals), row['seats'])
 
+    def test_additional_seat(self):
+        key = 'ee:election:european-parliament:2019'
+        self.assertEqual([k for k, row in ELECTIONS.items() if 'additional_seat' in row], [key])
+        row = ELECTIONS[key]
+        seat = row['additional_seat']
+        self.assertEqual(seat['effective_on'], '2020-02-01')
+        self.assertEqual(seat['party_id'], 'ee:reg:80243584')
+        self.assertEqual(row['results']['parties'][seat['party_id']]['seats'], 0)
+        self.assertEqual(row['seats'] + 1, 7)
+        self.assertTrue(set(seat['sources']).issubset(SNAPSHOT['sources']))
+
     def test_internet_voting(self):
-        expected = {2007: 30243, 2011: 140764, 2015: 176328, 2019: 247041, 2023: 312181}
+        national = {2007: 30243, 2011: 140764, 2015: 176328, 2019: 247041, 2023: 312181}
+        european = {2009: 58614, 2014: 103105, 2019: 155448, 2024: 153268}
         for key, row in ELECTIONS.items():
             with self.subTest(election=key):
                 year = int(row['election_date'][:4])
@@ -92,14 +120,18 @@ class EstonianElectionTest(unittest.TestCase):
                 online = row['internet_voting']
                 self.assertIn(online['source'], SNAPSHOT['sources'])
                 self.assertLessEqual(online['voters'], row['voters'])
-                self.assertEqual(online['counted_ballots'] + online['cancelled_ballots'], online['voters'])
-                self.assertEqual(online['valid_ballots'] + online.get('invalid_ballots', 0), online['counted_ballots'])
-                self.assertLessEqual(online.get('invalid_in_cancelled', 0), online['cancelled_ballots'])
+                if key == 'ee:election:european-parliament:2024':
+                    self.assertTrue(any(f.get('field') == 'internet_voting' for f in row['flags']))
+                    self.assertNotIn('counted_ballots', online)
+                else:
+                    self.assertEqual(online['counted_ballots'] + online['cancelled_ballots'], online['voters'])
+                    self.assertEqual(online['valid_ballots'] + online.get('invalid_ballots', 0), online['counted_ballots'])
+                    self.assertLessEqual(online.get('invalid_in_cancelled', 0), online['cancelled_ballots'])
                 if year == 2011:
                     self.assertEqual(online['invalid_in_cancelled'], 1)
                     self.assertNotIn('invalid_ballots', online)
-                if year in expected:
-                    self.assertEqual(online['valid_ballots'], expected[year])
+                expected = european if ':european-parliament:' in key else national
+                self.assertEqual(online['valid_ballots'], expected[year])
                 self.assertEqual(sum(g['internet_votes'] for g in groups), online['valid_ballots'])
                 for group in groups:
                     self.assertLessEqual(group['internet_votes'], group['votes'])
@@ -141,5 +173,6 @@ class EstonianElectionTest(unittest.TestCase):
     def test_term_links(self):
         terms = json.loads(TERMS.read_text(encoding='utf-8'))['terms']
         for key, row in ELECTIONS.items():
-            with self.subTest(election=key):
-                self.assertEqual(terms[row['term_id']]['election_date'], row['election_date'])
+            if ':election:parliament:' in key:
+                with self.subTest(election=key):
+                    self.assertEqual(terms[row['term_id']]['election_date'], row['election_date'])

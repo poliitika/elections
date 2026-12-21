@@ -2,7 +2,29 @@
 
 ## Estonia
 
-Use the election authority's published national totals. Do not fetch candidate rosters. For each polling year, use these sources:
+Use the election authority's published national totals. Do not fetch candidate rosters. Match the election series as well as the year.
+
+### European Parliament
+
+Use the [previous elections calendar](https://www.valimised.ee/en/previous-elections) for polling dates and [European election statistics](https://www.valimised.ee/et/valimiste-arhiiv/euroopa-parlamendi-valimised/toimunud-euroopa-parlamendi-valimised) for turnout (one decimal), ballot totals, administrative units and candidate totals. Estonia forms [one electoral district](https://www.valimised.ee/en/estonian-elections-nutshell/ascertaining-results/ascertaining-election-results-european-parliament); `1` is the dataset's sole district key, not a county code. Match each party to the contemporary registration code and preserve the source label.
+
+| Year | Votes and seats | Candidate counts by list |
+| --- | --- | --- |
+| 2004 | [National results, PDF p. 122](https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=122) | [Candidate statistics](https://vvk.ee/varasemad/ep04/statistika1.html), sum both columns |
+| 2009 | [National results, PDF p. 126](https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=126) | [Registration notice](https://vvk.ee/varasemad/ep09/index.php?id=11112) |
+| 2014 | [National results](https://ep2014.vvk.ee/voting-results.html) | [National list groups](https://ep2014.vvk.ee/detailed.html) |
+| 2019 | [National results](https://ep2019.valimised.ee/et/election-result/index.html), subject to the timing below | [National list groups](https://ep2019.valimised.ee/et/voting-result/index.html) |
+| 2024 | [National results](https://ep2024.valimised.ee/resources/election-result/main-et.html) | [Election tree](https://ep2024.valimised.ee/resources/candidates/election-tree.json), `details.numberOfCandidates` |
+
+Combine independents only for reporting. They do not form a list for mandate allocation. One independent won a seat in each of 2009 and 2014. For 2019 the national archive includes all seven seats. Use the [constitutive session](https://results.elections.europa.eu/en/national-results/estonia/2019-2024/constitutive-session/) for the initial six. Compare the [outgoing Parliament](https://results.elections.europa.eu/en/national-results/estonia/2019-2024/outgoing-parliament/) and [Article 3 of Decision 2018/937](https://www.legislation.gov.uk/eudn/2018/937/adopted). The [redistribution](https://www.europarl.europa.eu/news/en/press-room/20200130IPR71407/redistribution-of-seats-in-the-european-parliament-after-brexit) took effect on 1 February 2020. Record Isamaa's additional seat separately from both national and party seat totals.
+
+Turnout: the 2004, 2009 and 2014 *Välisriigid* rows (PDF pp. 119, 123, 127) use overseas voters who participated as the overseas base. The 2019 table incorporates overseas participants in Tallinn. Compare the election authority's methodology notice below with the [2024 detailed result](https://ep2024.valimised.ee/resources/detailed-voting-result/main-et.html), where the overseas row has 94,487 on the roll and 2,980 voting. Do not assume the two reported rates of 37.6% use identical bases.
+
+For internet votes use **EP** rows and the corresponding European election tables in the internet statistics below. In 2014 use the detailed *Nimekiri kokku* subtotals to split the three parties grouped together (33 + 418 + 1,566). In 2024 both the party sum and national detailed result give 153,268 valid online votes. The reported cancellations, counted and invalid figures do not reconcile; keep the `internet_voting` flag and omit those intermediate fields pending clarification.
+
+### Riigikogu
+
+For each polling year, use these sources:
 
 | Field | Source and calculation |
 | --- | --- |
@@ -79,7 +101,7 @@ Cite the final counts in `results.candidates_source` and `sources`. Use the same
 
 ## Internet voting
 
-Use the election authority's [internet voting statistics](https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika), linked in `internet_voting.source` and `sources`. In the first voting-method table use **RK** rows only, not EP or KOV. Read `voters`, `cancelled_ballots`, `counted_ballots`, `invalid_ballots` and `repeat_votes` in column order. Omit a dash rather than recording a measured zero. The 2011 footnote explicitly includes one invalid ballot in cancellations (`invalid_in_cancelled`). This is not an additional invalid ballot within the counted total.
+Use the election authority's [internet voting statistics](https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika), linked in `internet_voting.source` and `sources`. In the voting-method table select **RK** rows for the Riigikogu or **EP** rows for the European Parliament. Never join these tables by year alone. Read `voters`, `cancelled_ballots`, `counted_ballots`, `invalid_ballots` and `repeat_votes` in column order. Omit a dash rather than recording a measured zero. The 2011 footnote explicitly includes one invalid ballot in cancellations (`invalid_in_cancelled`). This is not an additional invalid ballot within the counted total.
 
 Read `internet_votes` by exact election-time list name in *E-hääletamise tulemus* for each parliamentary election. Use *Üksikkandidaadid kokku* once. Take `valid_ballots` from *Kõik kokku*, not the number of people who voted online or the advance-voting table. Check the sum of all groups and that no online count exceeds its corresponding all-channel vote count.
 

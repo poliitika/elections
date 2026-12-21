@@ -2,13 +2,18 @@
 
 [Production setup and examples: PHP · Node.js · Python](docs/USAGE.md)
 
-National and electoral district totals by country, without individual candidate records. [Estonia, 1992–2023](data/ee.json) · [JSON Schema](elections.schema.json) · [Sources and corrections](docs/CONTRIBUTING.md)
+National and electoral district totals by country, without individual candidate records. [Estonia, 1992–2024](data/ee.json) · [JSON Schema](elections.schema.json) · [Sources and corrections](docs/CONTRIBUTING.md)
 
-Each `data/<country_code>.json` contains an `elections` map. Estonia uses `ee:election:parliament:<year>` for its nine elections in this period. Use the complete ID as a string, not the year alone. `term_id` links to the resulting term in [parliaments](https://github.com/poliitika/parliaments/blob/main/data/ee.json). The election date is polling day, not the start of the parliamentary term.
+Each `data/<country_code>.json` contains an `elections` map. Use the full ID: in 2019 Estonia held **both** elections. `election_date` is the country's polling day, not the start of the term.
+
+- `ee:election:parliament:<year>`: nine Riigikogu elections, 1992–2023. `term_id` links to the resulting term in [parliaments](https://github.com/poliitika/parliaments/blob/main/data/ee.json).
+- `ee:election:european-parliament:<year>`: five European Parliament elections, 2004–2024. No national `term_id`. Estonia is one constituency, represented by `districts["1"]`. The national results already describe that constituency, so the per-list district maps are omitted.
+
+For the 2019 European Parliament election, `seats` counts the six seats at the opening of the term. The seventh seat took effect on 2020-02-01 after the UK's withdrawal. `additional_seat` records its date, party ID and evidence. Count it once from that date, not as a second election or as a seventh initial seat.
 
 ## Party results
 
-All nine elections have a `results.source` and three groups to consider:
+Both election series have a `results.source` and three groups to consider:
 
 - `parties`: results keyed by [registration ID](https://github.com/poliitika/parties/blob/main/data/ee.json) from 1999 onward. Empty in 1992 and 1995 because the election tables predate the verified registry entries.
 - `other_lists` (when present): election-time lists without a verified registration ID. `kind` distinguishes an electoral alliance (`alliance`), a party (`party`) and the 1992 source's combined `party_or_association` category. Do not assign an alliance's votes to its members.
@@ -33,17 +38,17 @@ console.log(party.district_candidates['4']); // 18
 
 `elected_candidates` counts people elected who stood in that district, including recipients of nationwide compensation mandates. In 2023, district 1 had 10 allocated seats but 13 successful candidates. Both measures separately sum to 101. National `mandates_by_type` instead describes **how** those 101 seats were won: `personal`, `district` or `compensation`. Do not add these measures together.
 
-Each party, historical list and combined independent result has a `district_votes` map keyed by the same district numbers. A zero means no votes, not necessarily that the list stood there. `results.district_votes_source` links to the parliamentary table.
+For the Riigikogu, each party, historical list and combined independent result has a `district_votes` map keyed by the same district numbers. A zero means no votes, not necessarily that the list stood there. `results.district_votes_source` links to the parliamentary table.
 
 For 2023, each group also has `district_candidates`, cited in `results.district_candidates_source`. All 120 counts reconcile both by district and by group. A zero here means the group had no candidates in that district. Never infer that from zero votes alone.
 
-All nine elections include allocations and district `valid_ballots`. For 1995 we use the parliamentary totals; the archive's district quotas differ by 16 votes (see `flags`). District `candidates` counts are available for 2011 and 2023. Missing counts are unknown, not zero.
+All 14 elections include allocations and district `valid_ballots`. For 1995 we use the parliamentary totals; the archive's district quotas differ by 16 votes (see `flags`). District `candidates` counts are available for the 2011 and 2023 Riigikogu elections and all five single-constituency European elections. Missing counts are unknown, not zero.
 
 ## Internet voting
 
-From 2007 through 2023, each group's `internet_votes` is the valid online **subset** of its `votes`. For example, in 2023 Eesti Reformierakond received 130,072 of its 190,632 votes online. Subtract, rather than add, to get its 60,560 paper votes.
+From 2007 for the Riigikogu and 2009 for the European Parliament, each group's `internet_votes` is the valid online **subset** of its `votes`. For example, in 2023 Eesti Reformierakond received 130,072 of its 190,632 votes online. Subtract, rather than add, to get its 60,560 paper votes.
 
-`internet_voting.voters` counts people who voted online, not submissions. `repeat_votes` counts earlier online votes replaced online. Subtract `cancelled_ballots` from `voters` to get `counted_ballots`. In 2015 and 2023, one counted ballot was invalid each year. In 2011 one invalid ballot was already included in cancellations (`invalid_in_cancelled`); do not subtract it twice. Only `internet_voting.valid_ballots` matches the sum of groups' `internet_votes` in every year. Earlier parliamentary elections have no online breakdown.
+`internet_voting.voters` counts people who voted online, not submissions. `repeat_votes` counts earlier online votes replaced online. Where available, subtract `cancelled_ballots` from `voters` to get `counted_ballots`. In 2015 and 2023, one counted ballot was invalid each year. In 2011 one invalid ballot was already included in cancellations (`invalid_in_cancelled`); do not subtract it twice. Only `internet_voting.valid_ballots` matches the sum of groups' `internet_votes` in every year. In 2024 the published intermediate counts do not reconcile. We omit those fields and include a flag, retaining the 153,268 valid online votes confirmed by both tables.
 
 ## Comparing turnout
 
@@ -52,7 +57,7 @@ From 2007 through 2023, each group's `internet_votes` is the valid online **subs
 - Through 2019, `excluding_nonvoting_residents_abroad` excludes permanent residents abroad who did not vote.
 - From 2023, `all_registered` includes all voters on the unified list, whether or not they voted.
 
-The published 63.7% in 2019 and 63.5% in 2023 are not directly comparable. We retain the official figures rather than substituting estimates. The 1995 record also has a `flags` entry explaining conflicting participation counts.
+The published Riigikogu rates of 63.7% in 2019 and 63.5% in 2023 are not directly comparable. We retain the official figures rather than substituting estimates. The 1995 record also has a `flags` entry explaining conflicting participation counts.
 
 ## Checks
 

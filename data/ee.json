@@ -72,7 +72,46 @@
     "https://www.riigikogu.ee/wp-content/uploads/2023/12/XIV-Riigikogu-koosseis.pdf#page=49",
     "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=9",
     "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika",
-    "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/toimunud-riigikogu-valimised"
+    "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/toimunud-riigikogu-valimised",
+    "https://www.valimised.ee/et/valimiste-arhiiv/euroopa-parlamendi-valimised/toimunud-euroopa-parlamendi-valimised",
+    "https://www.valimised.ee/en/estonian-elections-nutshell/ascertaining-results/ascertaining-election-results-european-parliament",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=119",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=123",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=127",
+    "https://ep2024.valimised.ee/resources/detailed-voting-result/main-et.html",
+    "https://results.elections.europa.eu/en/national-results/estonia/2019-2024/constitutive-session/",
+    "https://results.elections.europa.eu/en/national-results/estonia/2019-2024/outgoing-parliament/",
+    "https://www.legislation.gov.uk/eudn/2018/937/adopted",
+    "https://www.europarl.europa.eu/news/en/press-room/20200130IPR71407/redistribution-of-seats-in-the-european-parliament-after-brexit",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=122",
+    "https://vvk.ee/varasemad/ep04/statistika1.html",
+    "https://ariregister.rik.ee/est/company/80052459?active_tab=registry_card",
+    "https://ariregister.rik.ee/est/company/80053370",
+    "https://ariregister.rik.ee/est/company/80043147",
+    "https://ariregister.rik.ee/est/company/80039766",
+    "https://ariregister.rik.ee/est/company/80040344?active_tab=registry_card",
+    "https://ariregister.rik.ee/est/company/80131035?active_tab=registry_card",
+    "https://ariregister.rik.ee/est/company/80053499?active_tab=registry_card",
+    "https://ariregister.rik.ee/est/company/80168417",
+    "https://ariregister.rik.ee/est/company/80060022?active_tab=registry_card",
+    "https://ariregister.rik.ee/est/company/80057600",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=126",
+    "https://vvk.ee/varasemad/ep09/index.php?id=11112",
+    "https://ariregister.rik.ee/est/company/80243584?active_tab=registry_card",
+    "https://ariregister.rik.ee/est/company/80223139?active_tab=registry_card",
+    "https://ariregister.rik.ee/est/company/80060832?active_tab=registry_card",
+    "https://ariregister.rik.ee/est/company/80051862?active_tab=registry_card",
+    "https://ep2014.vvk.ee/voting-results.html",
+    "https://ep2014.vvk.ee/detailed.html",
+    "https://ariregister.rik.ee/est/company/80051885?active_tab=registry_card",
+    "https://ep2019.valimised.ee/et/election-result/index.html",
+    "https://ep2019.valimised.ee/et/voting-result/index.html",
+    "https://ariregister.rik.ee/est/company/80551335?active_tab=registry_card",
+    "https://ariregister.rik.ee/est/company/80557923",
+    "https://ep2024.valimised.ee/resources/election-result/main-et.html",
+    "https://ep2024.valimised.ee/resources/candidates/election-tree.json",
+    "https://ariregister.rik.ee/est/company/80608655?active_tab=registry_card",
+    "https://ariregister.rik.ee/est/company/80626222?active_tab=registry_card"
   ],
   "retrieved_on": "2026-12-21",
   "elections": {
@@ -3555,6 +3594,547 @@
         "repeat_votes": 10787,
         "invalid_ballots": 1
       }
+    },
+    "ee:election:european-parliament:2004": {
+      "election_date": "2004-06-13",
+      "turnout_denominator": 873809,
+      "turnout_basis": "excluding_nonvoting_residents_abroad",
+      "voters": 234485,
+      "turnout_percent": 26.8,
+      "valid_ballots": 232230,
+      "invalid_ballots": 2255,
+      "electoral_districts": 1,
+      "voting_districts": 654,
+      "polling_places_abroad": 35,
+      "candidates": 95,
+      "seats": 6,
+      "districts": {
+        "1": {
+          "name": "Eesti",
+          "allocated_seats": 6,
+          "elected_candidates": 6,
+          "valid_ballots": 232230,
+          "candidates": 95
+        }
+      },
+      "results": {
+        "source": "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=122",
+        "parties": {
+          "ee:reg:80052459": {
+            "name": "Sotsiaaldemokraatlik Erakond",
+            "votes": 85429,
+            "seats": 3,
+            "candidates": 12
+          },
+          "ee:reg:80053370": {
+            "name": "Eesti Keskerakond",
+            "votes": 40703,
+            "seats": 1,
+            "candidates": 12
+          },
+          "ee:reg:80043147": {
+            "name": "Eesti Reformierakond",
+            "votes": 28372,
+            "seats": 1,
+            "candidates": 12
+          },
+          "ee:reg:80039766": {
+            "name": "Erakond Isamaaliit",
+            "votes": 24374,
+            "seats": 1,
+            "candidates": 12
+          },
+          "ee:reg:80040344": {
+            "name": "Eestimaa Rahvaliit",
+            "votes": 18687,
+            "seats": 0,
+            "candidates": 12
+          },
+          "ee:reg:80131035": {
+            "name": "Ühendus Vabariigi Eest - Res Publica",
+            "votes": 15457,
+            "seats": 0,
+            "candidates": 12
+          },
+          "ee:reg:80053499": {
+            "name": "Demokraadid - Eesti Demokraatlik Partei",
+            "votes": 2849,
+            "seats": 0,
+            "candidates": 3
+          },
+          "ee:reg:80168417": {
+            "name": "Eesti Pensionäride Erakond",
+            "votes": 1329,
+            "seats": 0,
+            "candidates": 1
+          },
+          "ee:reg:80060022": {
+            "name": "Eesti Sotsiaaldemokraatlik Tööpartei",
+            "votes": 1057,
+            "seats": 0,
+            "candidates": 3
+          },
+          "ee:reg:80057600": {
+            "name": "Vene Erakond Eestis",
+            "votes": 805,
+            "seats": 0,
+            "candidates": 12
+          }
+        },
+        "candidates_source": "https://vvk.ee/varasemad/ep04/statistika1.html",
+        "independents": {
+          "votes": 13168,
+          "seats": 0,
+          "candidates": 4
+        }
+      }
+    },
+    "ee:election:european-parliament:2009": {
+      "election_date": "2009-06-07",
+      "turnout_denominator": 909628,
+      "turnout_basis": "excluding_nonvoting_residents_abroad",
+      "voters": 399181,
+      "turnout_percent": 43.9,
+      "valid_ballots": 396982,
+      "invalid_ballots": 2199,
+      "electoral_districts": 1,
+      "voting_districts": 627,
+      "polling_places_abroad": 39,
+      "candidates": 101,
+      "seats": 6,
+      "districts": {
+        "1": {
+          "name": "Eesti",
+          "allocated_seats": 6,
+          "elected_candidates": 6,
+          "valid_ballots": 396982,
+          "candidates": 101
+        }
+      },
+      "results": {
+        "source": "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=126",
+        "parties": {
+          "ee:reg:80053370": {
+            "name": "Eesti Keskerakond",
+            "votes": 103506,
+            "seats": 2,
+            "candidates": 12,
+            "internet_votes": 6388
+          },
+          "ee:reg:80043147": {
+            "name": "Eesti Reformierakond",
+            "votes": 60877,
+            "seats": 1,
+            "candidates": 12,
+            "internet_votes": 11759
+          },
+          "ee:reg:80243584": {
+            "name": "Isamaa ja Res Publica Liit",
+            "votes": 48492,
+            "seats": 1,
+            "candidates": 12,
+            "internet_votes": 10113
+          },
+          "ee:reg:80052459": {
+            "name": "Sotsiaaldemokraatlik Erakond",
+            "votes": 34508,
+            "seats": 1,
+            "candidates": 12,
+            "internet_votes": 6087
+          },
+          "ee:reg:80223139": {
+            "name": "Erakond Eestimaa Rohelised",
+            "votes": 10851,
+            "seats": 0,
+            "candidates": 12,
+            "internet_votes": 1945
+          },
+          "ee:reg:80040344": {
+            "name": "Eestimaa Rahvaliit",
+            "votes": 8860,
+            "seats": 0,
+            "candidates": 12,
+            "internet_votes": 769
+          },
+          "ee:reg:80060022": {
+            "name": "Eestimaa Ühendatud Vasakpartei",
+            "votes": 3519,
+            "seats": 0,
+            "candidates": 6,
+            "internet_votes": 169
+          },
+          "ee:reg:80053499": {
+            "name": "Libertas Eesti Erakond",
+            "votes": 2206,
+            "seats": 0,
+            "candidates": 6,
+            "internet_votes": 137
+          },
+          "ee:reg:80060832": {
+            "name": "Erakond Eesti Kristlikud Demokraadid",
+            "votes": 1715,
+            "seats": 0,
+            "candidates": 3,
+            "internet_votes": 177
+          },
+          "ee:reg:80057600": {
+            "name": "Vene Erakond Eestis",
+            "votes": 1267,
+            "seats": 0,
+            "candidates": 6,
+            "internet_votes": 128
+          },
+          "ee:reg:80051862": {
+            "name": "Põllumeeste Kogu",
+            "votes": 612,
+            "seats": 0,
+            "candidates": 2,
+            "internet_votes": 60
+          }
+        },
+        "candidates_source": "https://vvk.ee/varasemad/ep09/index.php?id=11112",
+        "independents": {
+          "votes": 120569,
+          "seats": 1,
+          "candidates": 6,
+          "internet_votes": 20882
+        }
+      },
+      "internet_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika",
+        "voters": 58669,
+        "valid_ballots": 58614,
+        "repeat_votes": 910,
+        "cancelled_ballots": 55,
+        "counted_ballots": 58614
+      }
+    },
+    "ee:election:european-parliament:2014": {
+      "election_date": "2014-05-25",
+      "turnout_denominator": 902873,
+      "turnout_basis": "excluding_nonvoting_residents_abroad",
+      "voters": 329766,
+      "turnout_percent": 36.5,
+      "valid_ballots": 328493,
+      "invalid_ballots": 1273,
+      "electoral_districts": 1,
+      "voting_districts": 566,
+      "polling_places_abroad": 40,
+      "candidates": 88,
+      "seats": 6,
+      "districts": {
+        "1": {
+          "name": "Eesti",
+          "allocated_seats": 6,
+          "elected_candidates": 6,
+          "valid_ballots": 328493,
+          "candidates": 88
+        }
+      },
+      "results": {
+        "source": "https://ep2014.vvk.ee/voting-results.html",
+        "parties": {
+          "ee:reg:80043147": {
+            "name": "Eesti Reformierakond",
+            "votes": 79849,
+            "seats": 2,
+            "candidates": 12,
+            "internet_votes": 33385
+          },
+          "ee:reg:80053370": {
+            "name": "Eesti Keskerakond",
+            "votes": 73419,
+            "seats": 1,
+            "candidates": 12,
+            "internet_votes": 6071
+          },
+          "ee:reg:80243584": {
+            "name": "Erakond Isamaa ja Res Publica Liit",
+            "votes": 45765,
+            "seats": 1,
+            "candidates": 12,
+            "internet_votes": 19327
+          },
+          "ee:reg:80052459": {
+            "name": "Sotsiaaldemokraatlik Erakond",
+            "votes": 44550,
+            "seats": 1,
+            "candidates": 12,
+            "internet_votes": 15552
+          },
+          "ee:reg:80040344": {
+            "name": "Eesti Konservatiivne Rahvaerakond",
+            "votes": 13247,
+            "seats": 0,
+            "candidates": 12,
+            "internet_votes": 2832
+          },
+          "ee:reg:80051885": {
+            "name": "Eesti Iseseisvuspartei",
+            "votes": 4158,
+            "seats": 0,
+            "candidates": 7,
+            "internet_votes": 1566
+          },
+          "ee:reg:80223139": {
+            "name": "Erakond Eestimaa Rohelised",
+            "votes": 986,
+            "seats": 0,
+            "candidates": 4,
+            "internet_votes": 418
+          },
+          "ee:reg:80060022": {
+            "name": "Eestimaa Ühendatud Vasakpartei",
+            "votes": 226,
+            "seats": 0,
+            "candidates": 1,
+            "internet_votes": 33
+          }
+        },
+        "candidates_source": "https://ep2014.vvk.ee/detailed.html",
+        "independents": {
+          "votes": 66293,
+          "seats": 1,
+          "candidates": 16,
+          "internet_votes": 23921
+        }
+      },
+      "internet_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika",
+        "voters": 103151,
+        "valid_ballots": 103105,
+        "repeat_votes": 2019,
+        "cancelled_ballots": 46,
+        "counted_ballots": 103105
+      }
+    },
+    "ee:election:european-parliament:2019": {
+      "election_date": "2019-05-26",
+      "turnout_denominator": 885417,
+      "turnout_basis": "excluding_nonvoting_residents_abroad",
+      "voters": 332859,
+      "turnout_percent": 37.6,
+      "valid_ballots": 332104,
+      "invalid_ballots": 755,
+      "electoral_districts": 1,
+      "voting_districts": 444,
+      "polling_places_abroad": 38,
+      "candidates": 66,
+      "seats": 6,
+      "districts": {
+        "1": {
+          "name": "Eesti",
+          "allocated_seats": 6,
+          "elected_candidates": 6,
+          "valid_ballots": 332104,
+          "candidates": 66
+        }
+      },
+      "results": {
+        "source": "https://ep2019.valimised.ee/et/election-result/index.html",
+        "parties": {
+          "ee:reg:80043147": {
+            "name": "Eesti Reformierakond",
+            "votes": 87160,
+            "seats": 2,
+            "candidates": 9,
+            "internet_votes": 54501
+          },
+          "ee:reg:80052459": {
+            "name": "Sotsiaaldemokraatlik Erakond",
+            "votes": 77375,
+            "seats": 2,
+            "candidates": 9,
+            "internet_votes": 40094
+          },
+          "ee:reg:80053370": {
+            "name": "Eesti Keskerakond",
+            "votes": 47799,
+            "seats": 1,
+            "candidates": 9,
+            "internet_votes": 10477
+          },
+          "ee:reg:80040344": {
+            "name": "Eesti Konservatiivne Rahvaerakond",
+            "votes": 42265,
+            "seats": 1,
+            "candidates": 9,
+            "internet_votes": 11923
+          },
+          "ee:reg:80243584": {
+            "name": "Isamaa Erakond",
+            "votes": 34188,
+            "seats": 0,
+            "candidates": 9,
+            "internet_votes": 15755
+          },
+          "ee:reg:80551335": {
+            "name": "Erakond Eesti 200",
+            "votes": 10700,
+            "seats": 0,
+            "candidates": 9,
+            "internet_votes": 6910
+          },
+          "ee:reg:80223139": {
+            "name": "Erakond Eestimaa Rohelised",
+            "votes": 5824,
+            "seats": 0,
+            "candidates": 3,
+            "internet_votes": 3133
+          },
+          "ee:reg:80557923": {
+            "name": "Elurikkuse Erakond",
+            "votes": 2951,
+            "seats": 0,
+            "candidates": 3,
+            "internet_votes": 1492
+          },
+          "ee:reg:80060022": {
+            "name": "Eestimaa Ühendatud Vasakpartei",
+            "votes": 221,
+            "seats": 0,
+            "candidates": 1,
+            "internet_votes": 58
+          }
+        },
+        "candidates_source": "https://ep2019.valimised.ee/et/voting-result/index.html",
+        "independents": {
+          "votes": 23621,
+          "seats": 0,
+          "candidates": 5,
+          "internet_votes": 11105
+        }
+      },
+      "internet_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika",
+        "voters": 155521,
+        "valid_ballots": 155448,
+        "repeat_votes": 2555,
+        "cancelled_ballots": 73,
+        "counted_ballots": 155448
+      },
+      "additional_seat": {
+        "effective_on": "2020-02-01",
+        "party_id": "ee:reg:80243584",
+        "sources": [
+          "https://results.elections.europa.eu/en/national-results/estonia/2019-2024/constitutive-session/",
+          "https://results.elections.europa.eu/en/national-results/estonia/2019-2024/outgoing-parliament/",
+          "https://www.legislation.gov.uk/eudn/2018/937/adopted",
+          "https://www.europarl.europa.eu/news/en/press-room/20200130IPR71407/redistribution-of-seats-in-the-european-parliament-after-brexit"
+        ]
+      }
+    },
+    "ee:election:european-parliament:2024": {
+      "election_date": "2024-06-09",
+      "turnout_denominator": 980014,
+      "turnout_basis": "all_registered",
+      "voters": 368925,
+      "turnout_percent": 37.6,
+      "valid_ballots": 367975,
+      "invalid_ballots": 950,
+      "electoral_districts": 1,
+      "voting_districts": 378,
+      "polling_places_abroad": 40,
+      "candidates": 78,
+      "seats": 7,
+      "districts": {
+        "1": {
+          "name": "Eesti",
+          "allocated_seats": 7,
+          "elected_candidates": 7,
+          "valid_ballots": 367975,
+          "candidates": 78
+        }
+      },
+      "results": {
+        "source": "https://ep2024.valimised.ee/resources/election-result/main-et.html",
+        "parties": {
+          "ee:reg:80243584": {
+            "name": "ISAMAA Erakond",
+            "votes": 79165,
+            "seats": 2,
+            "candidates": 9,
+            "internet_votes": 32926
+          },
+          "ee:reg:80052459": {
+            "name": "Sotsiaaldemokraatlik Erakond",
+            "votes": 71171,
+            "seats": 2,
+            "candidates": 9,
+            "internet_votes": 37777
+          },
+          "ee:reg:80043147": {
+            "name": "Eesti Reformierakond",
+            "votes": 66014,
+            "seats": 1,
+            "candidates": 9,
+            "internet_votes": 40405
+          },
+          "ee:reg:80040344": {
+            "name": "Eesti Konservatiivne Rahvaerakond",
+            "votes": 54580,
+            "seats": 1,
+            "candidates": 9,
+            "internet_votes": 10502
+          },
+          "ee:reg:80053370": {
+            "name": "Eesti Keskerakond",
+            "votes": 45758,
+            "seats": 1,
+            "candidates": 9,
+            "internet_votes": 8509
+          },
+          "ee:reg:80608655": {
+            "name": "Erakond Parempoolsed",
+            "votes": 25186,
+            "seats": 0,
+            "candidates": 9,
+            "internet_votes": 14816
+          },
+          "ee:reg:80626222": {
+            "name": "KOOS organisatsioon osutab suveräänsusele",
+            "votes": 11503,
+            "seats": 0,
+            "candidates": 1,
+            "internet_votes": 1413
+          },
+          "ee:reg:80551335": {
+            "name": "Erakond Eesti 200",
+            "votes": 9587,
+            "seats": 0,
+            "candidates": 9,
+            "internet_votes": 5063
+          },
+          "ee:reg:80223139": {
+            "name": "Erakond Eestimaa Rohelised",
+            "votes": 2248,
+            "seats": 0,
+            "candidates": 9,
+            "internet_votes": 1104
+          }
+        },
+        "candidates_source": "https://ep2024.valimised.ee/resources/candidates/election-tree.json",
+        "independents": {
+          "votes": 2763,
+          "seats": 0,
+          "candidates": 5,
+          "internet_votes": 753
+        }
+      },
+      "internet_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika",
+        "voters": 153848,
+        "valid_ballots": 153268,
+        "repeat_votes": 3627
+      },
+      "flags": [
+        {
+          "field": "internet_voting",
+          "checked_on": "2026-12-21",
+          "source": "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika",
+          "comment": "The online statistics report 153,848 voters, 578 cancellations, 153,269 counted ballots and 2 invalid ballots. Subtraction gives 153,270 after cancellations and 153,267 after removing invalid ballots from the reported count. Both the detailed national result and the list totals give 153,268 valid online votes. The conflicting intermediate counts are omitted."
+        }
+      ]
     }
   }
 }

@@ -30,6 +30,10 @@ class EstonianElectionTest(unittest.TestCase):
                 count = row['electoral_districts']
                 self.assertEqual(set(districts), {str(n) for n in range(1, count + 1)})
                 self.assertEqual(len({d['name'] for d in districts.values()}), count)
+                self.assertGreater(row['voting_districts'], count)
+                self.assertGreater(row['polling_places_abroad'], 0)
+                if key.endswith(':2023'):
+                    self.assertEqual((count, row['voting_districts'], row['polling_places_abroad']), (12, 405, 40))
                 self.assertEqual(sum(d['allocated_seats'] for d in districts.values()), row['seats'])
                 self.assertEqual(sum(d['elected_candidates'] for d in districts.values()), row['seats'])
                 for district in districts.values():

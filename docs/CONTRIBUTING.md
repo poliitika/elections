@@ -11,7 +11,7 @@ Use the election authority's published national totals. Do not fetch candidate r
 | `turnout_denominator`, `voters`, `turnout_percent` | [Riigikogu election statistics](https://www.valimised.ee/en/archive/riigikogu-parliament-elections/riigikogu-elections), Voter turnout: Voters, Voted, Voter turnout (%), respectively. |
 | `turnout_basis` | [Methodology change for 2023](https://www.valimised.ee/et/riigikogu-valimistest-muutub-valimisaktiivsuse-arvestamise-metoodika). This is a known change, not a disputed value. |
 | `valid_ballots`, `invalid_ballots` | Tally of ballot papers in the same statistics. |
-| `electoral_districts` | Election unit indicators: Electoral districts, not Voting districts. |
+| `electoral_districts`, `voting_districts`, `polling_places_abroad` | Election unit indicators, in column order. Cross-check [Valimisüksuste näitajad](https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/toimunud-riigikogu-valimised): *Valimisringkondi*, *Valimisjaoskondi*, *Hääletamiskohti välisriikides*. Only the first counts `districts` entries. |
 | `candidates` | Participation in elections: Candidates in total, including independents. |
 | `mandates_by_type`, `seats` | [Types of mandates](https://www.valimised.ee/en/archive/riigikogu-parliament-elections/riigikogu-elections): read personal, district and compensation counts and sum them for seats. Exclude the last column (lists elected). |
 | 1995 discrepancy | [XI Riigikogu statistical volume, p. 51](https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=51). The election archive's total reconciles with the ballot counts. |

@@ -29,7 +29,7 @@ console.log(party.district_candidates['4']); // 18
 
 ## Electoral districts
 
-`electoral_districts` is the count. `districts` maps each district number to its name and `allocated_seats` (seats apportioned before voting, not mandates won locally). Use the election ID and district number together. For example, `districts["10"]` included both Tartu city and county in 1992, but only Tartu city in 2023.
+`electoral_districts` counts constituencies that elect representatives. `voting_districts` counts administrative voting districts, and `polling_places_abroad` counts places to vote abroad, not countries. For example, in 2023 these were 12, 405 and 40 respectively. Do not add these counts together. `districts` maps each district number to its name and `allocated_seats` (seats apportioned before voting, not mandates won locally). Use the election ID and district number together. For example, `districts["10"]` included both Tartu city and county in 1992, but only Tartu city in 2023.
 
 `elected_candidates` counts people elected who stood in that district, including recipients of nationwide compensation mandates. In 2023, district 1 had 10 allocated seats but 13 successful candidates. Both measures separately sum to 101. National `mandates_by_type` instead describes **how** those 101 seats were won: `personal`, `district` or `compensation`. Do not add these measures together.
 

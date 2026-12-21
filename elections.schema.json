@@ -26,6 +26,8 @@
           "valid_ballots": {"type": "integer", "minimum": 0},
           "invalid_ballots": {"type": "integer", "minimum": 0},
           "electoral_districts": {"type": "integer", "minimum": 1},
+          "voting_districts": {"type": "integer", "minimum": 1, "description": "Administrative voting districts, not electoral constituencies."},
+          "polling_places_abroad": {"type": "integer", "minimum": 0},
           "candidates": {"type": "integer", "minimum": 1},
           "seats": {"type": "integer", "minimum": 1},
           "internet_voting": {
@@ -134,7 +136,7 @@
               "additionalProperties": false,
               "required": ["checked_on", "comment", "source"],
               "properties": {
-                "field": {"enum": ["election_date", "term_id", "turnout_denominator", "turnout_basis", "voters", "turnout_percent", "valid_ballots", "invalid_ballots", "electoral_districts", "candidates", "seats", "mandates_by_type", "districts", "results", "internet_voting"]},
+                "field": {"enum": ["election_date", "term_id", "turnout_denominator", "turnout_basis", "voters", "turnout_percent", "valid_ballots", "invalid_ballots", "electoral_districts", "voting_districts", "polling_places_abroad", "candidates", "seats", "mandates_by_type", "districts", "results", "internet_voting"]},
                 "checked_on": {"type": "string", "format": "date"},
                 "comment": {"type": "string", "pattern": "\\S"},
                 "source": {"$ref": "#/$defs/source"}

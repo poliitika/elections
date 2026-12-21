@@ -71,7 +71,8 @@
     "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=46",
     "https://www.riigikogu.ee/wp-content/uploads/2023/12/XIV-Riigikogu-koosseis.pdf#page=49",
     "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=9",
-    "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika"
+    "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika",
+    "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/toimunud-riigikogu-valimised"
   ],
   "retrieved_on": "2026-12-21",
   "elections": {
@@ -85,6 +86,8 @@
       "valid_ballots": 458247,
       "invalid_ballots": 9381,
       "electoral_districts": 12,
+      "voting_districts": 642,
+      "polling_places_abroad": 13,
       "candidates": 628,
       "seats": 101,
       "mandates_by_type": {
@@ -568,6 +571,8 @@
       "valid_ballots": 540699,
       "invalid_ballots": 5102,
       "electoral_districts": 11,
+      "voting_districts": 664,
+      "polling_places_abroad": 24,
       "candidates": 1256,
       "seats": 101,
       "mandates_by_type": {
@@ -1014,6 +1019,8 @@
       "valid_ballots": 484239,
       "invalid_ballots": 8117,
       "electoral_districts": 11,
+      "voting_districts": 666,
+      "polling_places_abroad": 32,
       "candidates": 1885,
       "seats": 101,
       "mandates_by_type": {
@@ -1361,6 +1368,8 @@
       "valid_ballots": 494888,
       "invalid_ballots": 5798,
       "electoral_districts": 12,
+      "voting_districts": 646,
+      "polling_places_abroad": 35,
       "candidates": 963,
       "seats": 101,
       "mandates_by_type": {
@@ -1699,6 +1708,8 @@
       "valid_ballots": 550213,
       "invalid_ballots": 5250,
       "electoral_districts": 12,
+      "voting_districts": 657,
+      "polling_places_abroad": 37,
       "candidates": 975,
       "seats": 101,
       "mandates_by_type": {
@@ -2057,6 +2068,8 @@
       "valid_ballots": 575133,
       "invalid_ballots": 5131,
       "electoral_districts": 12,
+      "voting_districts": 625,
+      "polling_places_abroad": 41,
       "candidates": 789,
       "seats": 101,
       "mandates_by_type": {
@@ -2386,6 +2399,8 @@
       "valid_ballots": 574153,
       "invalid_ballots": 3757,
       "electoral_districts": 12,
+      "voting_districts": 547,
+      "polling_places_abroad": 40,
       "candidates": 872,
       "seats": 101,
       "mandates_by_type": {
@@ -2732,6 +2747,8 @@
       "valid_ballots": 561141,
       "invalid_ballots": 3904,
       "electoral_districts": 12,
+      "voting_districts": 451,
+      "polling_places_abroad": 38,
       "candidates": 1099,
       "seats": 101,
       "mandates_by_type": {
@@ -3069,6 +3086,8 @@
       "valid_ballots": 610299,
       "invalid_ballots": 3502,
       "electoral_districts": 12,
+      "voting_districts": 405,
+      "polling_places_abroad": 40,
       "candidates": 968,
       "seats": 101,
       "mandates_by_type": {

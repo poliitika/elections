@@ -18,6 +18,7 @@ class EstonianElectionTest(unittest.TestCase):
                 self.assertEqual(row['valid_ballots'] + row['invalid_ballots'], row['voters'])
                 self.assertEqual(round(100 * row['voters'] / row['turnout_denominator'], 1), row['turnout_percent'])
                 self.assertEqual(row['seats'], 101)
+                self.assertEqual(sum(row['mandates_by_type'].values()), row['seats'])
                 if row['election_date'] <= '2023-03-05':
                     self.assertEqual(row['turnout_basis'], 'all_registered' if key.endswith(':2023')
                                      else 'excluding_nonvoting_residents_abroad')
@@ -30,6 +31,13 @@ class EstonianElectionTest(unittest.TestCase):
                 self.assertEqual(set(districts), {str(n) for n in range(1, count + 1)})
                 self.assertEqual(len({d['name'] for d in districts.values()}), count)
                 self.assertEqual(sum(d['allocated_seats'] for d in districts.values()), row['seats'])
+                self.assertEqual(sum(d['elected_candidates'] for d in districts.values()), row['seats'])
+                for district in districts.values():
+                    if 'candidates' in district:
+                        self.assertLessEqual(district['elected_candidates'], district['candidates'])
+                if key.endswith(':2023'):
+                    self.assertEqual(districts['1']['allocated_seats'], 10)
+                    self.assertEqual(districts['1']['elected_candidates'], 13)
                 self.assertEqual(sum(d['valid_ballots'] for d in districts.values()), row['valid_ballots'])
                 candidates = [d['candidates'] for d in districts.values() if 'candidates' in d]
                 if candidates or key.endswith((':2011', ':2023')):

@@ -61,7 +61,15 @@
     "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=57",
     "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=45",
     "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=47",
-    "https://www.riigikogu.ee/wp-content/uploads/2023/12/XIV-Riigikogu-koosseis.pdf#page=50"
+    "https://www.riigikogu.ee/wp-content/uploads/2023/12/XIV-Riigikogu-koosseis.pdf#page=50",
+    "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=10",
+    "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=11",
+    "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=12",
+    "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=54",
+    "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=56",
+    "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=44",
+    "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=46",
+    "https://www.riigikogu.ee/wp-content/uploads/2023/12/XIV-Riigikogu-koosseis.pdf#page=49"
   ],
   "retrieved_on": "2026-12-21",
   "elections": {
@@ -77,66 +85,83 @@
       "electoral_districts": 12,
       "candidates": 628,
       "seats": 101,
+      "mandates_by_type": {
+        "personal": 17,
+        "district": 24,
+        "compensation": 60
+      },
       "districts": {
         "1": {
           "name": "Lõuna-Tallinna linnaosa",
           "allocated_seats": 6,
-          "valid_ballots": 31550
+          "valid_ballots": 31550,
+          "elected_candidates": 10
         },
         "2": {
           "name": "Põhja-Tallinna linnaosa",
           "allocated_seats": 5,
-          "valid_ballots": 22641
+          "valid_ballots": 22641,
+          "elected_candidates": 7
         },
         "3": {
           "name": "Lääne-Tallinna linnaosa",
           "allocated_seats": 7,
-          "valid_ballots": 35080
+          "valid_ballots": 35080,
+          "elected_candidates": 8
         },
         "4": {
           "name": "Ida-Tallinna linnaosa",
           "allocated_seats": 6,
-          "valid_ballots": 30669
+          "valid_ballots": 30669,
+          "elected_candidates": 6
         },
         "5": {
           "name": "Harju- ja Raplamaa",
           "allocated_seats": 10,
-          "valid_ballots": 46488
+          "valid_ballots": 46488,
+          "elected_candidates": 13
         },
         "6": {
           "name": "Hiiu-, Lääne- ja Saaremaa",
           "allocated_seats": 8,
-          "valid_ballots": 33517
+          "valid_ballots": 33517,
+          "elected_candidates": 8
         },
         "7": {
           "name": "Ida-Viru maakond ning Narva, Sillamäe ja Kohtla-Järve linn",
           "allocated_seats": 5,
-          "valid_ballots": 26385
+          "valid_ballots": 26385,
+          "elected_candidates": 2
         },
         "8": {
           "name": "Järva- ja Lääne-Virumaa",
           "allocated_seats": 10,
-          "valid_ballots": 44084
+          "valid_ballots": 44084,
+          "elected_candidates": 8
         },
         "9": {
           "name": "Jõgeva- ja Viljandimaa",
           "allocated_seats": 11,
-          "valid_ballots": 43185
+          "valid_ballots": 43185,
+          "elected_candidates": 9
         },
         "10": {
           "name": "Tartu linn ja Tartu maakond",
           "allocated_seats": 13,
-          "valid_ballots": 56692
+          "valid_ballots": 56692,
+          "elected_candidates": 15
         },
         "11": {
           "name": "Võru-, Valga- ja Põlvamaa",
           "allocated_seats": 11,
-          "valid_ballots": 47703
+          "valid_ballots": 47703,
+          "elected_candidates": 10
         },
         "12": {
           "name": "Pärnumaa",
           "allocated_seats": 9,
-          "valid_ballots": 40253
+          "valid_ballots": 40253,
+          "elected_candidates": 5
         }
       },
       "results": {
@@ -543,61 +568,77 @@
       "electoral_districts": 11,
       "candidates": 1256,
       "seats": 101,
+      "mandates_by_type": {
+        "personal": 15,
+        "district": 34,
+        "compensation": 52
+      },
       "districts": {
         "1": {
           "name": "Tallinna Haabersti, Põhja-Tallinna ja Kristiine linnaosa",
           "allocated_seats": 8,
-          "valid_ballots": 42514
+          "valid_ballots": 42514,
+          "elected_candidates": 10
         },
         "2": {
           "name": "Tallinna Kesklinna, Lasnamäe ja Pirita linnaosa",
           "allocated_seats": 9,
-          "valid_ballots": 56038
+          "valid_ballots": 56038,
+          "elected_candidates": 12
         },
         "3": {
           "name": "Tallinna Mustamäe ja Nõmme linnaosa",
           "allocated_seats": 8,
-          "valid_ballots": 48391
+          "valid_ballots": 48391,
+          "elected_candidates": 10
         },
         "4": {
           "name": "Harju- ja Raplamaa",
           "allocated_seats": 11,
-          "valid_ballots": 59621
+          "valid_ballots": 59621,
+          "elected_candidates": 7
         },
         "5": {
           "name": "Hiiu-, Lääne- ja Saaremaa",
           "allocated_seats": 8,
-          "valid_ballots": 38000
+          "valid_ballots": 38000,
+          "elected_candidates": 7
         },
         "6": {
           "name": "Lääne- ja Ida-Virumaa",
           "allocated_seats": 11,
-          "valid_ballots": 63029
+          "valid_ballots": 63029,
+          "elected_candidates": 8
         },
         "7": {
           "name": "Järva- ja Viljandimaa",
           "allocated_seats": 10,
-          "valid_ballots": 50010
+          "valid_ballots": 50010,
+          "elected_candidates": 9
         },
         "8": {
           "name": "Jõgeva- ja Tartumaa",
           "allocated_seats": 8,
-          "valid_ballots": 41862
+          "valid_ballots": 41862,
+          "elected_candidates": 8
         },
         "9": {
           "name": "Tartu linn",
           "allocated_seats": 9,
-          "valid_ballots": 41333
+          "valid_ballots": 41333,
+          "elected_candidates": 13
         },
         "10": {
           "name": "Võru-, Valga- ja Põlvamaa",
           "allocated_seats": 11,
-          "valid_ballots": 55463
+          "valid_ballots": 55463,
+          "elected_candidates": 7
         },
         "11": {
           "name": "Pärnumaa",
           "allocated_seats": 8,
-          "valid_ballots": 44438
+          "valid_ballots": 44438,
+          "elected_candidates": 10
         }
       },
       "results": {
@@ -973,61 +1014,77 @@
       "electoral_districts": 11,
       "candidates": 1885,
       "seats": 101,
+      "mandates_by_type": {
+        "personal": 11,
+        "district": 44,
+        "compensation": 46
+      },
       "districts": {
         "1": {
           "name": "Tallinna Haabersti, Põhja-Tallinna ja Kristiine linnaosa",
           "allocated_seats": 8,
-          "valid_ballots": 38694
+          "valid_ballots": 38694,
+          "elected_candidates": 11
         },
         "2": {
           "name": "Tallinna Kesklinna, Lasnamäe ja Pirita linnaosa",
           "allocated_seats": 10,
-          "valid_ballots": 51956
+          "valid_ballots": 51956,
+          "elected_candidates": 9
         },
         "3": {
           "name": "Tallinna Mustamäe ja Nõmme linnaosa",
           "allocated_seats": 8,
-          "valid_ballots": 42944
+          "valid_ballots": 42944,
+          "elected_candidates": 11
         },
         "4": {
           "name": "Harju- ja Raplamaa",
           "allocated_seats": 12,
-          "valid_ballots": 55320
+          "valid_ballots": 55320,
+          "elected_candidates": 11
         },
         "5": {
           "name": "Hiiu-, Lääne- ja Saaremaa",
           "allocated_seats": 7,
-          "valid_ballots": 32221
+          "valid_ballots": 32221,
+          "elected_candidates": 6
         },
         "6": {
           "name": "Lääne- ja Ida-Virumaa",
           "allocated_seats": 13,
-          "valid_ballots": 63486
+          "valid_ballots": 63486,
+          "elected_candidates": 10
         },
         "7": {
           "name": "Järva- ja Viljandimaa",
           "allocated_seats": 9,
-          "valid_ballots": 42029
+          "valid_ballots": 42029,
+          "elected_candidates": 7
         },
         "8": {
           "name": "Jõgeva- ja Tartumaa",
           "allocated_seats": 8,
-          "valid_ballots": 36450
+          "valid_ballots": 36450,
+          "elected_candidates": 9
         },
         "9": {
           "name": "Tartu linn",
           "allocated_seats": 8,
-          "valid_ballots": 38846
+          "valid_ballots": 38846,
+          "elected_candidates": 9
         },
         "10": {
           "name": "Võru-, Valga- ja Põlvamaa",
           "allocated_seats": 10,
-          "valid_ballots": 45735
+          "valid_ballots": 45735,
+          "elected_candidates": 10
         },
         "11": {
           "name": "Pärnumaa",
           "allocated_seats": 8,
-          "valid_ballots": 36558
+          "valid_ballots": 36558,
+          "elected_candidates": 8
         }
       },
       "results": {
@@ -1296,66 +1353,83 @@
       "electoral_districts": 12,
       "candidates": 963,
       "seats": 101,
+      "mandates_by_type": {
+        "personal": 14,
+        "district": 60,
+        "compensation": 27
+      },
       "districts": {
         "1": {
           "name": "Tallinna Haabersti, Põhja-Tallinna ja Kristiine linnaosa",
           "allocated_seats": 8,
-          "valid_ballots": 40962
+          "valid_ballots": 40962,
+          "elected_candidates": 10
         },
         "2": {
           "name": "Tallinna Kesklinna, Lasnamäe ja Pirita linnaosa",
           "allocated_seats": 10,
-          "valid_ballots": 54014
+          "valid_ballots": 54014,
+          "elected_candidates": 11
         },
         "3": {
           "name": "Tallinna Mustamäe ja Nõmme linnaosa",
           "allocated_seats": 8,
-          "valid_ballots": 44898
+          "valid_ballots": 44898,
+          "elected_candidates": 7
         },
         "4": {
           "name": "Harju- ja Raplamaa",
           "allocated_seats": 12,
-          "valid_ballots": 61978
+          "valid_ballots": 61978,
+          "elected_candidates": 13
         },
         "5": {
           "name": "Hiiu-, Lääne- ja Saaremaa",
           "allocated_seats": 7,
-          "valid_ballots": 32011
+          "valid_ballots": 32011,
+          "elected_candidates": 5
         },
         "6": {
           "name": "Lääne-Virumaa",
           "allocated_seats": 6,
-          "valid_ballots": 25894
+          "valid_ballots": 25894,
+          "elected_candidates": 7
         },
         "7": {
           "name": "Ida-Virumaa",
           "allocated_seats": 8,
-          "valid_ballots": 33269
+          "valid_ballots": 33269,
+          "elected_candidates": 7
         },
         "8": {
           "name": "Järva- ja Viljandimaa",
           "allocated_seats": 9,
-          "valid_ballots": 40226
+          "valid_ballots": 40226,
+          "elected_candidates": 8
         },
         "9": {
           "name": "Jõgeva- ja Tartumaa",
           "allocated_seats": 8,
-          "valid_ballots": 38173
+          "valid_ballots": 38173,
+          "elected_candidates": 8
         },
         "10": {
           "name": "Tartu linn",
           "allocated_seats": 8,
-          "valid_ballots": 41460
+          "valid_ballots": 41460,
+          "elected_candidates": 8
         },
         "11": {
           "name": "Võru-, Valga- ja Põlvamaa",
           "allocated_seats": 9,
-          "valid_ballots": 45943
+          "valid_ballots": 45943,
+          "elected_candidates": 10
         },
         "12": {
           "name": "Pärnumaa",
           "allocated_seats": 8,
-          "valid_ballots": 36060
+          "valid_ballots": 36060,
+          "elected_candidates": 7
         }
       },
       "results": {
@@ -1617,66 +1691,83 @@
       "electoral_districts": 12,
       "candidates": 975,
       "seats": 101,
+      "mandates_by_type": {
+        "personal": 10,
+        "district": 65,
+        "compensation": 26
+      },
       "districts": {
         "1": {
           "name": "Tallinna Haabersti, Põhja-Tallinna ja Kristiine linnaosa",
           "allocated_seats": 8,
-          "valid_ballots": 47842
+          "valid_ballots": 47842,
+          "elected_candidates": 10
         },
         "2": {
           "name": "Tallinna Kesklinna, Lasnamäe ja Pirita linnaosa",
           "allocated_seats": 11,
-          "valid_ballots": 63875
+          "valid_ballots": 63875,
+          "elected_candidates": 11
         },
         "3": {
           "name": "Tallinna Mustamäe ja Nõmme linnaosa",
           "allocated_seats": 8,
-          "valid_ballots": 48945
+          "valid_ballots": 48945,
+          "elected_candidates": 11
         },
         "4": {
           "name": "Harju- ja Raplamaa",
           "allocated_seats": 13,
-          "valid_ballots": 77598
+          "valid_ballots": 77598,
+          "elected_candidates": 12
         },
         "5": {
           "name": "Hiiu-, Lääne- ja Saaremaa",
           "allocated_seats": 7,
-          "valid_ballots": 34138
+          "valid_ballots": 34138,
+          "elected_candidates": 7
         },
         "6": {
           "name": "Lääne-Virumaa",
           "allocated_seats": 6,
-          "valid_ballots": 28950
+          "valid_ballots": 28950,
+          "elected_candidates": 4
         },
         "7": {
           "name": "Ida-Virumaa",
           "allocated_seats": 8,
-          "valid_ballots": 35803
+          "valid_ballots": 35803,
+          "elected_candidates": 6
         },
         "8": {
           "name": "Järva- ja Viljandimaa",
           "allocated_seats": 8,
-          "valid_ballots": 42204
+          "valid_ballots": 42204,
+          "elected_candidates": 10
         },
         "9": {
           "name": "Jõgeva- ja Tartumaa",
           "allocated_seats": 7,
-          "valid_ballots": 40093
+          "valid_ballots": 40093,
+          "elected_candidates": 5
         },
         "10": {
           "name": "Tartu linn",
           "allocated_seats": 8,
-          "valid_ballots": 44269
+          "valid_ballots": 44269,
+          "elected_candidates": 9
         },
         "11": {
           "name": "Võru-, Valga- ja Põlvamaa",
           "allocated_seats": 9,
-          "valid_ballots": 46893
+          "valid_ballots": 46893,
+          "elected_candidates": 9
         },
         "12": {
           "name": "Pärnumaa",
           "allocated_seats": 8,
-          "valid_ballots": 39603
+          "valid_ballots": 39603,
+          "elected_candidates": 7
         }
       },
       "results": {
@@ -1938,78 +2029,95 @@
       "electoral_districts": 12,
       "candidates": 789,
       "seats": 101,
+      "mandates_by_type": {
+        "personal": 14,
+        "district": 68,
+        "compensation": 19
+      },
       "districts": {
         "1": {
           "name": "Tallinna Haabersti, Põhja-Tallinna ja Kristiine linnaosa",
           "allocated_seats": 9,
           "valid_ballots": 52722,
-          "candidates": 68
+          "candidates": 68,
+          "elected_candidates": 10
         },
         "2": {
           "name": "Tallinna Kesklinna, Lasnamäe ja Pirita linnaosa",
           "allocated_seats": 11,
           "valid_ballots": 71073,
-          "candidates": 82
+          "candidates": 82,
+          "elected_candidates": 10
         },
         "3": {
           "name": "Tallinna Mustamäe ja Nõmme linnaosa",
           "allocated_seats": 8,
           "valid_ballots": 50482,
-          "candidates": 62
+          "candidates": 62,
+          "elected_candidates": 7
         },
         "4": {
           "name": "Harju- ja Raplamaa",
           "allocated_seats": 14,
           "valid_ballots": 87255,
-          "candidates": 99
+          "candidates": 99,
+          "elected_candidates": 14
         },
         "5": {
           "name": "Hiiu-, Lääne- ja Saaremaa",
           "allocated_seats": 6,
           "valid_ballots": 34028,
-          "candidates": 55
+          "candidates": 55,
+          "elected_candidates": 8
         },
         "6": {
           "name": "Lääne-Virumaa",
           "allocated_seats": 5,
           "valid_ballots": 28379,
-          "candidates": 45
+          "candidates": 45,
+          "elected_candidates": 5
         },
         "7": {
           "name": "Ida-Virumaa",
           "allocated_seats": 8,
           "valid_ballots": 37360,
-          "candidates": 68
+          "candidates": 68,
+          "elected_candidates": 8
         },
         "8": {
           "name": "Järva- ja Viljandimaa",
           "allocated_seats": 8,
           "valid_ballots": 40993,
-          "candidates": 60
+          "candidates": 60,
+          "elected_candidates": 10
         },
         "9": {
           "name": "Jõgeva- ja Tartumaa",
           "allocated_seats": 7,
           "valid_ballots": 40317,
-          "candidates": 59
+          "candidates": 59,
+          "elected_candidates": 6
         },
         "10": {
           "name": "Tartu linn",
           "allocated_seats": 8,
           "valid_ballots": 45887,
-          "candidates": 61
+          "candidates": 61,
+          "elected_candidates": 7
         },
         "11": {
           "name": "Võru-, Valga- ja Põlvamaa",
           "allocated_seats": 9,
           "valid_ballots": 46382,
-          "candidates": 68
+          "candidates": 68,
+          "elected_candidates": 10
         },
         "12": {
           "name": "Pärnumaa",
           "allocated_seats": 8,
           "valid_ballots": 40255,
-          "candidates": 62
+          "candidates": 62,
+          "elected_candidates": 6
         }
       },
       "results": {
@@ -2231,66 +2339,83 @@
       "electoral_districts": 12,
       "candidates": 872,
       "seats": 101,
+      "mandates_by_type": {
+        "personal": 13,
+        "district": 66,
+        "compensation": 22
+      },
       "districts": {
         "1": {
           "name": "Tallinna Haabersti, Põhja-Tallinna ja Kristiine linnaosa",
           "allocated_seats": 9,
-          "valid_ballots": 56339
+          "valid_ballots": 56339,
+          "elected_candidates": 10
         },
         "2": {
           "name": "Tallinna Kesklinna, Lasnamäe ja Pirita linnaosa",
           "allocated_seats": 12,
-          "valid_ballots": 74328
+          "valid_ballots": 74328,
+          "elected_candidates": 10
         },
         "3": {
           "name": "Tallinna Mustamäe ja Nõmme linnaosa",
           "allocated_seats": 8,
-          "valid_ballots": 52210
+          "valid_ballots": 52210,
+          "elected_candidates": 9
         },
         "4": {
           "name": "Harju- ja Raplamaa",
           "allocated_seats": 14,
-          "valid_ballots": 87779
+          "valid_ballots": 87779,
+          "elected_candidates": 14
         },
         "5": {
           "name": "Hiiu-, Lääne- ja Saaremaa",
           "allocated_seats": 6,
-          "valid_ballots": 33673
+          "valid_ballots": 33673,
+          "elected_candidates": 7
         },
         "6": {
           "name": "Lääne-Virumaa",
           "allocated_seats": 5,
-          "valid_ballots": 26934
+          "valid_ballots": 26934,
+          "elected_candidates": 3
         },
         "7": {
           "name": "Ida-Virumaa",
           "allocated_seats": 7,
-          "valid_ballots": 34482
+          "valid_ballots": 34482,
+          "elected_candidates": 6
         },
         "8": {
           "name": "Järva- ja Viljandimaa",
           "allocated_seats": 7,
-          "valid_ballots": 38622
+          "valid_ballots": 38622,
+          "elected_candidates": 9
         },
         "9": {
           "name": "Jõgeva- ja Tartumaa",
           "allocated_seats": 8,
-          "valid_ballots": 40859
+          "valid_ballots": 40859,
+          "elected_candidates": 8
         },
         "10": {
           "name": "Tartu linn",
           "allocated_seats": 8,
-          "valid_ballots": 44907
+          "valid_ballots": 44907,
+          "elected_candidates": 9
         },
         "11": {
           "name": "Võru-, Valga- ja Põlvamaa",
           "allocated_seats": 9,
-          "valid_ballots": 44561
+          "valid_ballots": 44561,
+          "elected_candidates": 10
         },
         "12": {
           "name": "Pärnumaa",
           "allocated_seats": 8,
-          "valid_ballots": 39459
+          "valid_ballots": 39459,
+          "elected_candidates": 6
         }
       },
       "results": {
@@ -2532,66 +2657,83 @@
       "electoral_districts": 12,
       "candidates": 1099,
       "seats": 101,
+      "mandates_by_type": {
+        "personal": 13,
+        "district": 68,
+        "compensation": 20
+      },
       "districts": {
         "1": {
           "name": "Tallinna Haabersti, Põhja-Tallinna ja Kristiine linnaosa",
           "allocated_seats": 10,
-          "valid_ballots": 56191
+          "valid_ballots": 56191,
+          "elected_candidates": 11
         },
         "2": {
           "name": "Tallinna Kesklinna, Lasnamäe ja Pirita linnaosa",
           "allocated_seats": 13,
-          "valid_ballots": 69964
+          "valid_ballots": 69964,
+          "elected_candidates": 13
         },
         "3": {
           "name": "Tallinna Mustamäe ja Nõmme linnaosa",
           "allocated_seats": 8,
-          "valid_ballots": 49882
+          "valid_ballots": 49882,
+          "elected_candidates": 8
         },
         "4": {
           "name": "Harju- ja Raplamaa",
           "allocated_seats": 15,
-          "valid_ballots": 90729
+          "valid_ballots": 90729,
+          "elected_candidates": 13
         },
         "5": {
           "name": "Hiiu-, Lääne- ja Saaremaa",
           "allocated_seats": 6,
-          "valid_ballots": 31997
+          "valid_ballots": 31997,
+          "elected_candidates": 6
         },
         "6": {
           "name": "Lääne-Virumaa",
           "allocated_seats": 5,
-          "valid_ballots": 26934
+          "valid_ballots": 26934,
+          "elected_candidates": 5
         },
         "7": {
           "name": "Ida-Virumaa",
           "allocated_seats": 7,
-          "valid_ballots": 27013
+          "valid_ballots": 27013,
+          "elected_candidates": 6
         },
         "8": {
           "name": "Järva- ja Viljandimaa",
           "allocated_seats": 7,
-          "valid_ballots": 37448
+          "valid_ballots": 37448,
+          "elected_candidates": 7
         },
         "9": {
           "name": "Jõgeva- ja Tartumaa",
           "allocated_seats": 7,
-          "valid_ballots": 41847
+          "valid_ballots": 41847,
+          "elected_candidates": 7
         },
         "10": {
           "name": "Tartu linn",
           "allocated_seats": 8,
-          "valid_ballots": 44831
+          "valid_ballots": 44831,
+          "elected_candidates": 8
         },
         "11": {
           "name": "Võru-, Valga- ja Põlvamaa",
           "allocated_seats": 8,
-          "valid_ballots": 43090
+          "valid_ballots": 43090,
+          "elected_candidates": 10
         },
         "12": {
           "name": "Pärnumaa",
           "allocated_seats": 7,
-          "valid_ballots": 41215
+          "valid_ballots": 41215,
+          "elected_candidates": 7
         }
       },
       "results": {
@@ -2833,78 +2975,95 @@
       "electoral_districts": 12,
       "candidates": 968,
       "seats": 101,
+      "mandates_by_type": {
+        "personal": 9,
+        "district": 66,
+        "compensation": 26
+      },
       "districts": {
         "1": {
           "name": "Tallinna Haabersti, Põhja-Tallinna ja Kristiine linnaosa",
           "allocated_seats": 10,
           "valid_ballots": 61610,
-          "candidates": 97
+          "candidates": 97,
+          "elected_candidates": 13
         },
         "2": {
           "name": "Tallinna Kesklinna, Lasnamäe ja Pirita linnaosa",
           "allocated_seats": 13,
           "valid_ballots": 74813,
-          "candidates": 117
+          "candidates": 117,
+          "elected_candidates": 14
         },
         "3": {
           "name": "Tallinna Mustamäe ja Nõmme linnaosa",
           "allocated_seats": 8,
           "valid_ballots": 51084,
-          "candidates": 77
+          "candidates": 77,
+          "elected_candidates": 7
         },
         "4": {
           "name": "Harju- (v.a Tallinn) ja Raplamaa",
           "allocated_seats": 16,
           "valid_ballots": 105586,
-          "candidates": 138
+          "candidates": 138,
+          "elected_candidates": 15
         },
         "5": {
           "name": "Hiiu-, Lääne- ja Saaremaa",
           "allocated_seats": 6,
           "valid_ballots": 35856,
-          "candidates": 60
+          "candidates": 60,
+          "elected_candidates": 5
         },
         "6": {
           "name": "Lääne-Virumaa",
           "allocated_seats": 5,
           "valid_ballots": 28277,
-          "candidates": 54
+          "candidates": 54,
+          "elected_candidates": 4
         },
         "7": {
           "name": "Ida-Virumaa",
           "allocated_seats": 6,
           "valid_ballots": 29542,
-          "candidates": 65
+          "candidates": 65,
+          "elected_candidates": 3
         },
         "8": {
           "name": "Järva- ja Viljandimaa",
           "allocated_seats": 7,
           "valid_ballots": 39297,
-          "candidates": 67
+          "candidates": 67,
+          "elected_candidates": 7
         },
         "9": {
           "name": "Jõgeva- ja Tartumaa (v.a Tartu linn)",
           "allocated_seats": 7,
           "valid_ballots": 46891,
-          "candidates": 70
+          "candidates": 70,
+          "elected_candidates": 6
         },
         "10": {
           "name": "Tartu linn",
           "allocated_seats": 8,
           "valid_ballots": 49068,
-          "candidates": 79
+          "candidates": 79,
+          "elected_candidates": 8
         },
         "11": {
           "name": "Võru-, Valga- ja Põlvamaa",
           "allocated_seats": 8,
           "valid_ballots": 44403,
-          "candidates": 78
+          "candidates": 78,
+          "elected_candidates": 11
         },
         "12": {
           "name": "Pärnumaa",
           "allocated_seats": 7,
           "valid_ballots": 43872,
-          "candidates": 66
+          "candidates": 66,
+          "elected_candidates": 8
         }
       },
       "results": {

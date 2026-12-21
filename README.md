@@ -30,6 +30,8 @@ console.log(party.district_votes['4']); // 42277
 
 `electoral_districts` is the count. `districts` maps each district number to its name and `allocated_seats` (seats apportioned before voting, not mandates won locally). Use the election ID and district number together. For example, `districts["10"]` included both Tartu city and county in 1992, but only Tartu city in 2023.
 
+`elected_candidates` counts people elected who stood in that district, including recipients of nationwide compensation mandates. In 2023, district 1 had 10 allocated seats but 13 successful candidates. Both measures separately sum to 101. National `mandates_by_type` instead describes **how** those 101 seats were won: `personal`, `district` or `compensation`. Do not add these measures together.
+
 Each party, historical list and combined independent result has a `district_votes` map keyed by the same district numbers. A zero means no votes, not necessarily that the list stood there. `results.district_votes_source` links to the parliamentary table.
 
 All nine elections include allocations and district `valid_ballots`. For 1995 we use the parliamentary totals; the archive's district quotas differ by 16 votes (see `flags`). District `candidates` counts are available for 2011 and 2023. Missing counts are unknown, not zero.

@@ -28,6 +28,16 @@
           "electoral_districts": {"type": "integer", "minimum": 1},
           "candidates": {"type": "integer", "minimum": 1},
           "seats": {"type": "integer", "minimum": 1},
+          "mandates_by_type": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["personal", "district", "compensation"],
+            "properties": {
+              "personal": {"type": "integer", "minimum": 0},
+              "district": {"type": "integer", "minimum": 0},
+              "compensation": {"type": "integer", "minimum": 0}
+            }
+          },
           "districts": {
             "description": "Electoral districts keyed by their code within this election only.",
             "type": "object",
@@ -40,6 +50,7 @@
               "properties": {
                 "name": {"type": "string", "pattern": "\\S"},
                 "allocated_seats": {"type": "integer", "minimum": 1, "description": "Seats apportioned before voting."},
+                "elected_candidates": {"type": "integer", "minimum": 0, "description": "All candidates elected who stood here, including compensation mandates."},
                 "valid_ballots": {"type": "integer", "minimum": 0},
                 "candidates": {"type": "integer", "minimum": 0}
               }
@@ -103,7 +114,7 @@
               "additionalProperties": false,
               "required": ["checked_on", "comment", "source"],
               "properties": {
-                "field": {"enum": ["election_date", "term_id", "turnout_denominator", "turnout_basis", "voters", "turnout_percent", "valid_ballots", "invalid_ballots", "electoral_districts", "candidates", "seats", "districts", "results"]},
+                "field": {"enum": ["election_date", "term_id", "turnout_denominator", "turnout_basis", "voters", "turnout_percent", "valid_ballots", "invalid_ballots", "electoral_districts", "candidates", "seats", "mandates_by_type", "districts", "results"]},
                 "checked_on": {"type": "string", "format": "date"},
                 "comment": {"type": "string", "pattern": "\\S"},
                 "source": {"$ref": "#/$defs/source"}

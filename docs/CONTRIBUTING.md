@@ -13,7 +13,7 @@ Use the election authority's published national totals. Do not fetch candidate r
 | `valid_ballots`, `invalid_ballots` | Tally of ballot papers in the same statistics. |
 | `electoral_districts` | Election unit indicators: Electoral districts, not Voting districts. |
 | `candidates` | Participation in elections: Candidates in total, including independents. |
-| `seats` | Types of mandates: sum of personal, district and compensation mandates. |
+| `mandates_by_type`, `seats` | [Types of mandates](https://www.valimised.ee/en/archive/riigikogu-parliament-elections/riigikogu-elections): read personal, district and compensation counts and sum them for seats. Exclude the last column (lists elected). |
 | 1995 discrepancy | [XI Riigikogu statistical volume, p. 51](https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=51). The election archive's total reconciles with the ballot counts. |
 
 ## Electoral districts
@@ -21,6 +21,8 @@ Use the election authority's published national totals. Do not fetch candidate r
 Use the official district number as a string key, not an archive file number. `name` is an Estonian display label for the areas covered at the election, not a boundary definition. Tallinn went from four districts to three in 1995, when Tartu city became separate. Lääne-Viru and Ida-Viru formed one district in 1995 and 1999 and separate districts from 2003.
 
 For `allocated_seats`, use *Mandaate kokku* in *Mandaatide jaotus* in [Valimised Eestis 1992–2015](https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=36), PDF pages 36, 43, 49, 55, 61–62, 68–69 and 76–77 in election order. See p. 39 for Tartu city in 1992. The [commission's 2023 allocation](https://www.valimised.ee/et/vabariigi-valimiskomisjon-jaotas-riigikogu-valimiste-mandaadid) also describes the two changes from 2019. Check 2019 against the district quota denominators.
+
+For `elected_candidates`, use *Valituks osutunud kandidaate* in the parliamentary *Valimisringkonnad* tables. Count all winners by the district where they stood, including compensation mandates. Read the actual count, not the change from the previous election. PDF pages in election order: [1992–2003](https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=10) 10, 11, 11, 12; [2007–2011](https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=54) 54, 56; [2015–2019](https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=44) 44, 46; [2023](https://www.riigikogu.ee/wp-content/uploads/2023/12/XIV-Riigikogu-koosseis.pdf#page=49) 49.
 
 For `valid_ballots`, follow the numbered district links from each archive index below. Use the numerator in *Kvoot* (valid votes / allocated seats), not the rounded quotient, turnout or county totals that may list votes abroad separately.
 

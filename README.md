@@ -51,9 +51,9 @@ console.log(party.district_candidates['4']); // 18
 
 For the Riigikogu, each party, historical list and combined independent result has a `district_votes` map keyed by the same district numbers. A zero means no votes, not necessarily that the list stood there. `results.district_votes_source` links to the parliamentary table.
 
-For Riigikogu elections from 2011 through 2023, each group also has `district_candidates`, cited in `results.district_candidates_source`. All 504 counts reconcile both by district and by group. A zero here means the group had no candidates in that district. Never infer that from zero votes alone.
+For all Riigikogu elections except 1999, each group also has `district_candidates`, cited in `results.district_candidates_source`. All 1,195 counts reconcile both by district and by group. In 1999 the detailed returns show 1,884 candidates against 1,885 in the final summary. We retain the official summary and omit that district breakdown. A zero here means the group had no candidates in that district. Never infer that from zero votes alone.
 
-All 14 parliamentary elections include allocations and district `valid_ballots`. For 1995 we use the parliamentary totals; the archive's district quotas differ by 16 votes (see `flags`). District `candidates` counts are available for Riigikogu elections from 2011 through 2023 and all five single-constituency European elections. Missing counts are unknown, not zero.
+All 14 parliamentary elections include allocations and district `valid_ballots`. For 1995 we use the parliamentary totals; the archive's district quotas differ by 16 votes (see `flags`). District `candidates` counts are available for all Riigikogu elections except 1999 and all five single-constituency European elections. Missing counts are unknown, not zero.
 
 ## Internet voting
 

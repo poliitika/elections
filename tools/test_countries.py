@@ -39,12 +39,27 @@ class CountryTest(unittest.TestCase):
             self.assertEqual(row['electoral_districts'], 15 if year < 2015 else 13)
         self.assertEqual(row['voters'], 3078010 + 32028)
         self.assertEqual(row['turnout_denominator'], 4277487 + 262950)
-        self.assertEqual(set(row['districts']), {f'{i:02}' for i in range(1, 14)})
-        districts = row['districts'].values()
-        for field in ('turnout_denominator', 'voters', 'valid_ballots', 'candidates'):
-            self.assertEqual(sum(d[field] for d in districts), row[field])
-        self.assertEqual(sum(d['allocated_seats'] for d in districts), row['seats'])
-        self.assertEqual(row['districts']['05']['allocated_seats'], 1)
+
+    def test_finnish_advance_voting_and_constituencies(self):
+        data = json.loads((ROOT / 'data/fi.json').read_text(encoding='utf-8'))
+        polling_districts = {2015: 2142, 2019: 1943, 2023: 1808}
+        for year, residents, abroad in [(2011, 1319878, 22894), (2015, 1363488, 23470),
+                                        (2019, 1555387, 30721), (2023, 1730789, 30887)]:
+            row = data['elections'][f'fi:election:parliament:{year}']
+            self.assertIn(row['advance_voting']['source'], data['sources'])
+            self.assertEqual(row['advance_voting']['total'], residents + abroad)
+            if year == 2011:
+                continue
+            self.assertEqual(row['voting_districts'], polling_districts[year])
+            self.assertEqual(set(row['districts']), {f'{i:02}' for i in range(1, 14)})
+            districts = row['districts'].values()
+            for field in ('turnout_denominator', 'voters', 'valid_ballots', 'candidates'):
+                self.assertEqual(sum(d[field] for d in districts), row[field])
+            self.assertEqual(sum(d['allocated_seats'] for d in districts), row['seats'])
+            self.assertEqual(row['districts']['05']['allocated_seats'], 1)
+            if year == 2015:
+                self.assertEqual(row['districts']['04']['valid_ballots'], 122331)
+                self.assertIn('districts', {f['field'] for f in row['flags']})
 
     def test_lithuanian_ballots_and_runoff(self):
         data = json.loads((ROOT / 'data/lt.json').read_text(encoding='utf-8'))

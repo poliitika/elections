@@ -21,6 +21,14 @@ Use Statistics Finland's StatFin API with English table metadata at the links be
 - [13sm](https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13sm.px): `EH` (candidates), checked against the total in [13st](https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13st.px). [13t4](https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13t4.px): total elected MPs. Do not apply current constituency boundaries retrospectively: [two mergers](https://stat.fi/til/evaa/2015/evaa_2015_2015-04-30_laa_001_en.html) reduced 15 constituencies to 13 starting in 2015.
 - Polling days: IPU [2003](https://data.ipu.org/election-summary/HTML/2111_03.htm), [2007](https://data.ipu.org/election-summary/HTML/2111_07.htm), [2011](https://data.ipu.org/election-summary/HTML/2111_11.htm), then the [OSCE/ODIHR calendar](https://www.osce.org/odihr/elections/finland).
 
+## Advance voting and constituencies
+
+[13yk](https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13yk.px) gives `advance_voting.total` for 2011–2023. Select *All advance polling stations, total* for the whole country and both sexes combined. The totals include citizens living abroad; place of residence does not identify where a vote was cast. The resident and nonresident subtotals reconcile in all four elections. [13sy](https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13sy.px) confirms the 2019 and 2023 totals.
+
+For [2015](https://tulospalvelu.vaalit.fi/E-2015/e-2015_alu_maa.xml.zip), [2019](https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_alu_maa.xml.zip) and [2023](https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_alu_maa.xml.zip), use the Ministry’s inspection count for constituency names, codes and seat allocations. Sum `number-of-polling-districts` across constituencies to check national `voting_districts`. Match StatFin 13sv, 13sw, 13sm and 13t4 by the `VP` code, not row order (Åland appears last). Avoid the historical subdivisions of VP08 and VP09 in the same tables.
+
+In 2015 the Ministry reports three more voters and three more valid ballots than StatFin, all in Satakunta (04). The national advance counts also differ by three; election-day totals agree. We use StatFin consistently for turnout, advance voters and valid ballots. The cause of the discrepancy is unconfirmed. The equivalent counts agree for 2019 and 2023.
+
 ## 2023 cross-checks
 
 - **Polling day: 2 April 2023.** See the [OSCE/ODIHR election calendar](https://www.osce.org/odihr/elections/finland) and the Finnish [Election Act](https://www.finlex.fi/fi/lainsaadanto/1998/714), §§107 and 189 (ordinary date and Easter exception). The Ministry of Justice [results archive](https://tulospalvelu.vaalit.fi/EKV-2023/en/lasktila.html) shows the inspection count as finished. `fi:parliament:2023` uses the incoming term's start year, not a parliamentary ordinal. Under §§58 and 76 of the Act a voter marks one candidate's number, so `list_vote_target` is `candidate`.

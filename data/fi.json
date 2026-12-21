@@ -23,7 +23,11 @@
     "https://stat.fi/til/evaa/2015/evaa_2015_2015-04-30_laa_001_en.html",
     "https://data.ipu.org/election-summary/HTML/2111_03.htm",
     "https://data.ipu.org/election-summary/HTML/2111_07.htm",
-    "https://data.ipu.org/election-summary/HTML/2111_11.htm"
+    "https://data.ipu.org/election-summary/HTML/2111_11.htm",
+    "https://tulospalvelu.vaalit.fi/E-2015/e-2015_alu_maa.xml.zip",
+    "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_alu_maa.xml.zip",
+    "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13yk.px",
+    "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13sy.px"
   ],
   "retrieved_on": "2026-12-21",
   "elections": {
@@ -151,7 +155,11 @@
       "invalid_ballots": 16294,
       "electoral_districts": 15,
       "candidates": 2315,
-      "seats": 200
+      "seats": 200,
+      "advance_voting": {
+        "source": "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13yk.px",
+        "total": 1342772
+      }
     },
     "fi:election:parliament:2015": {
       "election_date": "2015-04-19",
@@ -165,7 +173,53 @@
       "invalid_ballots": 15397,
       "electoral_districts": 13,
       "candidates": 2146,
-      "seats": 200
+      "seats": 200,
+      "voting_districts": 2142,
+      "districts": {
+        "01": {"name": "Helsingin vaalipiiri", "allocated_seats": 22, "turnout_denominator": 521875, "voters": 362247, "valid_ballots": 359875, "candidates": 269},
+        "02": {"name": "Uudenmaan vaalipiiri", "allocated_seats": 35, "turnout_denominator": 747900, "voters": 522469, "valid_ballots": 520119, "candidates": 394},
+        "03": {"name": "Varsinais-Suomen vaalipiiri", "allocated_seats": 17, "turnout_denominator": 387499, "voters": 264597, "valid_ballots": 263394, "candidates": 166},
+        "04": {"name": "Satakunnan vaalipiiri", "allocated_seats": 8, "turnout_denominator": 185799, "voters": 123003, "valid_ballots": 122331, "candidates": 126},
+        "05": {"name": "Ahvenanmaan maakunnan vaalipiiri", "allocated_seats": 1, "turnout_denominator": 27017, "voters": 12479, "valid_ballots": 12187, "candidates": 7},
+        "06": {"name": "Hämeen vaalipiiri", "allocated_seats": 14, "turnout_denominator": 308319, "voters": 203765, "valid_ballots": 202446, "candidates": 127},
+        "07": {"name": "Pirkanmaan vaalipiiri", "allocated_seats": 19, "turnout_denominator": 409815, "voters": 279355, "valid_ballots": 278073, "candidates": 203},
+        "08": {"name": "Kaakkois-Suomen vaalipiiri", "allocated_seats": 17, "turnout_denominator": 387403, "voters": 246895, "valid_ballots": 245545, "candidates": 149},
+        "09": {"name": "Savo-Karjalan vaalipiiri", "allocated_seats": 16, "turnout_denominator": 342671, "voters": 217977, "valid_ballots": 216880, "candidates": 139},
+        "10": {"name": "Vaasan vaalipiiri", "allocated_seats": 16, "turnout_denominator": 369917, "voters": 246905, "valid_ballots": 245817, "candidates": 156},
+        "11": {"name": "Keski-Suomen vaalipiiri", "allocated_seats": 10, "turnout_denominator": 226176, "voters": 151906, "valid_ballots": 151269, "candidates": 127},
+        "12": {"name": "Oulun vaalipiiri", "allocated_seats": 18, "turnout_denominator": 386036, "voters": 250800, "valid_ballots": 249652, "candidates": 165},
+        "13": {"name": "Lapin vaalipiiri", "allocated_seats": 7, "turnout_denominator": 162906, "voters": 101458, "valid_ballots": 100871, "candidates": 118}
+      },
+      "flags": [
+        {
+          "field": "districts",
+          "checked_on": "2026-12-21",
+          "source": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_alu_maa.xml.zip",
+          "comment": "In Satakunta (04), the Ministry inspection file gives 123,006 voters and 122,334 valid ballots. StatFin 13sv and 13sw give 123,003 and 122,331. The other 12 constituencies agree."
+        },
+        {
+          "field": "voters",
+          "checked_on": "2026-12-21",
+          "source": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_alu_maa.xml.zip",
+          "comment": "StatFin counts 2,983,856 voters. The Ministry inspection file counts 2,983,859."
+        },
+        {
+          "field": "valid_ballots",
+          "checked_on": "2026-12-21",
+          "source": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_alu_maa.xml.zip",
+          "comment": "StatFin counts 2,968,459 valid ballots. The Ministry inspection file counts 2,968,462. Both report 15,397 invalid ballots."
+        },
+        {
+          "field": "advance_voting",
+          "checked_on": "2026-12-21",
+          "source": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_alu_maa.xml.zip",
+          "comment": "StatFin 13yk counts 1,386,958 advance voters, compared with 1,386,961 in the Ministry inspection file. Both imply 1,596,898 election-day voters."
+        }
+      ],
+      "advance_voting": {
+        "source": "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13yk.px",
+        "total": 1386958
+      }
     },
     "fi:election:parliament:2019": {
       "election_date": "2019-04-14",
@@ -179,7 +233,27 @@
       "invalid_ballots": 17844,
       "electoral_districts": 13,
       "candidates": 2468,
-      "seats": 200
+      "seats": 200,
+      "voting_districts": 1943,
+      "districts": {
+        "01": {"name": "Helsingin vaalipiiri", "allocated_seats": 22, "turnout_denominator": 540883, "voters": 388764, "valid_ballots": 385560, "candidates": 286},
+        "02": {"name": "Uudenmaan vaalipiiri", "allocated_seats": 36, "turnout_denominator": 776914, "voters": 549257, "valid_ballots": 546672, "candidates": 492},
+        "03": {"name": "Varsinais-Suomen vaalipiiri", "allocated_seats": 17, "turnout_denominator": 394180, "voters": 277600, "valid_ballots": 276401, "candidates": 191},
+        "04": {"name": "Satakunnan vaalipiiri", "allocated_seats": 8, "turnout_denominator": 181239, "voters": 125506, "valid_ballots": 124871, "candidates": 117},
+        "05": {"name": "Ahvenanmaan maakunnan vaalipiiri", "allocated_seats": 1, "turnout_denominator": 27664, "voters": 13209, "valid_ballots": 13076, "candidates": 5},
+        "06": {"name": "Hämeen vaalipiiri", "allocated_seats": 14, "turnout_denominator": 305915, "voters": 207393, "valid_ballots": 205738, "candidates": 155},
+        "07": {"name": "Pirkanmaan vaalipiiri", "allocated_seats": 19, "turnout_denominator": 421389, "voters": 300505, "valid_ballots": 299154, "candidates": 251},
+        "08": {"name": "Kaakkois-Suomen vaalipiiri", "allocated_seats": 17, "turnout_denominator": 376784, "voters": 246529, "valid_ballots": 244974, "candidates": 179},
+        "09": {"name": "Savo-Karjalan vaalipiiri", "allocated_seats": 15, "turnout_denominator": 340227, "voters": 222769, "valid_ballots": 221529, "candidates": 165},
+        "10": {"name": "Vaasan vaalipiiri", "allocated_seats": 16, "turnout_denominator": 367339, "voters": 252159, "valid_ballots": 250901, "candidates": 168},
+        "11": {"name": "Keski-Suomen vaalipiiri", "allocated_seats": 10, "turnout_denominator": 227335, "voters": 155237, "valid_ballots": 154375, "candidates": 153},
+        "12": {"name": "Oulun vaalipiiri", "allocated_seats": 18, "turnout_denominator": 389112, "voters": 260336, "valid_ballots": 258858, "candidates": 184},
+        "13": {"name": "Lapin vaalipiiri", "allocated_seats": 7, "turnout_denominator": 161059, "voters": 100496, "valid_ballots": 99807, "candidates": 122}
+      },
+      "advance_voting": {
+        "source": "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13yk.px",
+        "total": 1586108
+      }
     },
     "fi:election:parliament:2023": {
       "election_date": "2023-04-02",
@@ -208,6 +282,11 @@
         "11": {"name": "Keski-Suomen vaalipiiri", "allocated_seats": 10, "turnout_denominator": 226335, "voters": 153987, "valid_ballots": 153254, "candidates": 146},
         "12": {"name": "Oulun vaalipiiri", "allocated_seats": 18, "turnout_denominator": 393643, "voters": 262709, "valid_ballots": 261715, "candidates": 177},
         "13": {"name": "Lapin vaalipiiri", "allocated_seats": 6, "turnout_denominator": 159503, "voters": 98415, "valid_ballots": 97904, "candidates": 112}
+      },
+      "voting_districts": 1808,
+      "advance_voting": {
+        "source": "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13yk.px",
+        "total": 1761676
       }
     }
   }

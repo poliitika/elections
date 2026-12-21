@@ -69,7 +69,8 @@
     "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=56",
     "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=44",
     "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=46",
-    "https://www.riigikogu.ee/wp-content/uploads/2023/12/XIV-Riigikogu-koosseis.pdf#page=49"
+    "https://www.riigikogu.ee/wp-content/uploads/2023/12/XIV-Riigikogu-koosseis.pdf#page=49",
+    "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=9"
   ],
   "retrieved_on": "2026-12-21",
   "elections": {
@@ -1339,7 +1340,15 @@
         },
         "candidates_source": "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=50",
         "district_votes_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=19"
-      }
+      },
+      "flags": [
+        {
+          "field": "candidates",
+          "checked_on": "2026-12-21",
+          "comment": "Parliamentary table 1.1 reports 1,884 candidates. The final election authority table and the sum of the 12 lists and 19 independents give 1,885. The reason for the one-candidate difference is unknown.",
+          "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=9"
+        }
+      ]
     },
     "ee:election:parliament:2003": {
       "election_date": "2003-03-02",
@@ -2643,7 +2652,15 @@
         },
         "candidates_source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/riigikogu-valimised-2015",
         "district_votes_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=45"
-      }
+      },
+      "flags": [
+        {
+          "field": "districts",
+          "checked_on": "2026-12-21",
+          "comment": "The preliminary district counts on page 2 sum to 874 candidates, but the final list totals give 872. The affected districts have not been verified. District candidate counts are omitted.",
+          "source": "https://www.riigikogu.ee/wpcms/wp-content/uploads/2015/01/Teemaleht_1_2015.pdf#page=2"
+        }
+      ]
     },
     "ee:election:parliament:2019": {
       "election_date": "2019-03-03",

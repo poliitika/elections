@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "National and European Parliament election totals",
+  "title": "Parliamentary and municipal election totals",
   "type": "object",
   "additionalProperties": false,
   "required": ["country_code", "sources", "retrieved_on", "elections"],
@@ -11,11 +11,15 @@
     "elections": {
       "type": "object",
       "minProperties": 1,
-      "propertyNames": {"pattern": "^[a-z]{2}:election:(parliament|european-parliament):[a-z0-9-]+$"},
+      "propertyNames": {"pattern": "^[a-z]{2}:election:(parliament|european-parliament|municipal):[a-z0-9-]+$"},
       "allOf": [{
         "patternProperties": {
-          ":election:parliament:": {"required": ["term_id"], "properties": {"additional_seat": false}},
-          ":election:european-parliament:": {"properties": {"term_id": false, "mandates_by_type": false}}
+          ":election:parliament:": {"required": ["term_id"], "properties": {"additional_seat": false, "municipal": false}},
+          ":election:european-parliament:": {"properties": {"term_id": false, "mandates_by_type": false, "municipal": false}},
+          ":election:municipal:": {
+            "required": ["municipal"],
+            "properties": {"term_id": false, "additional_seat": false, "mandates_by_type": false, "results": false, "districts": false}
+          }
         }
       }],
       "additionalProperties": {
@@ -37,6 +41,19 @@
           "polling_places_abroad": {"type": "integer", "minimum": 0},
           "candidates": {"type": "integer", "minimum": 1},
           "seats": {"type": "integer", "minimum": 1},
+          "municipal": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["source", "municipalities", "independent_candidates"],
+            "dependentRequired": {"party_candidates": ["alliance_candidates"], "alliance_candidates": ["party_candidates"]},
+            "properties": {
+              "source": {"$ref": "#/$defs/source"},
+              "municipalities": {"type": "integer", "minimum": 1},
+              "party_candidates": {"type": "integer", "minimum": 0},
+              "alliance_candidates": {"type": "integer", "minimum": 0},
+              "independent_candidates": {"type": "integer", "minimum": 0}
+            }
+          },
           "additional_seat": {
             "description": "One seat taking effect after the initial allocation, excluded from election and list seat counts.",
             "type": "object",
@@ -155,7 +172,7 @@
               "additionalProperties": false,
               "required": ["checked_on", "comment", "source"],
               "properties": {
-                "field": {"enum": ["election_date", "term_id", "turnout_denominator", "turnout_basis", "voters", "turnout_percent", "valid_ballots", "invalid_ballots", "electoral_districts", "voting_districts", "polling_places_abroad", "candidates", "seats", "mandates_by_type", "districts", "results", "internet_voting", "additional_seat", "list_vote_target"]},
+                "field": {"enum": ["election_date", "term_id", "turnout_denominator", "turnout_basis", "voters", "turnout_percent", "valid_ballots", "invalid_ballots", "electoral_districts", "voting_districts", "polling_places_abroad", "candidates", "seats", "mandates_by_type", "districts", "results", "internet_voting", "additional_seat", "list_vote_target", "municipal"]},
                 "checked_on": {"type": "string", "format": "date"},
                 "comment": {"type": "string", "pattern": "\\S"},
                 "source": {"$ref": "#/$defs/source"}

@@ -116,7 +116,23 @@
     "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=116",
     "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=117",
     "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=118",
-    "https://www.valimised.ee/en/estonian-elections-nutshell/ascertaining-results/ascertaining-election-results-riigikogu-elections"
+    "https://www.valimised.ee/en/estonian-elections-nutshell/ascertaining-results/ascertaining-election-results-riigikogu-elections",
+    "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
+    "https://www.valimised.ee/et/valimiste-meelespea/tulemuste-kindlakstegemine/valimistulemuste-kindlakstegemine-kohaliku",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=90",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=92",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=95",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=99",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=104",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=107",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=115",
+    "https://kov2013.vvk.ee/party-results.html",
+    "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/kohaliku-omavalitsuse-volikogu-valimised-2021",
+    "https://kov2021.valimised.ee/resources/candidates/election-tree.json",
+    "https://kov2021.valimised.ee/resources/detailed-voting-result/data.json",
+    "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/kohaliku-omavalitsuse-volikogu-valimised-2025",
+    "https://kov2025.valimised.ee/resources/candidates/election-tree.json",
+    "https://kov2025.valimised.ee/resources/detailed-voting-result/data.json"
   ],
   "retrieved_on": "2026-12-21",
   "elections": {
@@ -4154,6 +4170,254 @@
           "comment": "The online statistics report 153,848 voters, 578 cancellations, 153,269 counted ballots and 2 invalid ballots. Subtraction gives 153,270 after cancellations and 153,267 after removing invalid ballots from the reported count. Both the detailed national result and the list totals give 153,268 valid online votes. The conflicting intermediate counts are omitted."
         }
       ]
+    },
+    "ee:election:municipal:1993": {
+      "election_date": "1993-10-17",
+      "list_vote_target": "candidate",
+      "turnout_denominator": 880296,
+      "turnout_basis": "all_registered",
+      "voters": 463443,
+      "turnout_percent": 52.6,
+      "valid_ballots": 454720,
+      "invalid_ballots": 8723,
+      "electoral_districts": 322,
+      "voting_districts": 706,
+      "candidates": 8971,
+      "seats": 3522,
+      "municipal": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
+        "municipalities": 254,
+        "independent_candidates": 807
+      },
+      "flags": [
+        {
+          "field": "seats",
+          "checked_on": "2026-12-21",
+          "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
+          "comment": "The mandate table and consolidated report list 3522 seats. The archive breakdown of elected candidates totals 3483. Seats are not a count of confirmed officeholders."
+        }
+      ]
+    },
+    "ee:election:municipal:1996": {
+      "election_date": "1996-10-20",
+      "list_vote_target": "candidate",
+      "turnout_denominator": 879034,
+      "turnout_basis": "all_registered",
+      "voters": 461653,
+      "turnout_percent": 52.5,
+      "valid_ballots": 456882,
+      "invalid_ballots": 4771,
+      "electoral_districts": 273,
+      "voting_districts": 678,
+      "candidates": 11128,
+      "seats": 3453,
+      "municipal": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
+        "municipalities": 254,
+        "independent_candidates": 409
+      },
+      "flags": [
+        {
+          "field": "valid_ballots",
+          "checked_on": "2026-12-21",
+          "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
+          "comment": "The web archive gives 457007 valid and 4616 invalid ballots, 30 short of turnout. The consolidated report (PDF pp. 99 and 104) gives 456882 and 4771, reconciling to 461653 voters."
+        }
+      ]
+    },
+    "ee:election:municipal:1999": {
+      "election_date": "1999-10-17",
+      "list_vote_target": "candidate",
+      "turnout_denominator": 1052404,
+      "turnout_basis": "all_registered",
+      "voters": 524442,
+      "turnout_percent": 49.8,
+      "valid_ballots": 518582,
+      "invalid_ballots": 5860,
+      "electoral_districts": 264,
+      "voting_districts": 668,
+      "candidates": 12801,
+      "seats": 3355,
+      "municipal": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
+        "municipalities": 247,
+        "independent_candidates": 159
+      },
+      "flags": [
+        {
+          "field": "voters",
+          "checked_on": "2026-12-21",
+          "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
+          "comment": "The web archive reports 524453 voters. The consolidated report (PDF pp. 99 and 107) records 524442, equal to valid plus invalid ballots."
+        }
+      ]
+    },
+    "ee:election:municipal:2002": {
+      "election_date": "2002-10-20",
+      "list_vote_target": "candidate",
+      "turnout_denominator": 1021439,
+      "turnout_basis": "all_registered",
+      "voters": 536044,
+      "turnout_percent": 52.5,
+      "valid_ballots": 529596,
+      "invalid_ballots": 6448,
+      "electoral_districts": 251,
+      "voting_districts": 656,
+      "candidates": 15203,
+      "seats": 3273,
+      "municipal": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
+        "municipalities": 241,
+        "independent_candidates": 121
+      }
+    },
+    "ee:election:municipal:2005": {
+      "election_date": "2005-10-16",
+      "list_vote_target": "candidate",
+      "turnout_denominator": 1059292,
+      "turnout_basis": "all_registered",
+      "voters": 502504,
+      "turnout_percent": 47.4,
+      "valid_ballots": 496336,
+      "invalid_ballots": 6168,
+      "electoral_districts": 240,
+      "voting_districts": 660,
+      "candidates": 14656,
+      "seats": 3111,
+      "municipal": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
+        "municipalities": 227,
+        "independent_candidates": 67,
+        "party_candidates": 10972,
+        "alliance_candidates": 3617
+      }
+    },
+    "ee:election:municipal:2009": {
+      "election_date": "2009-10-18",
+      "list_vote_target": "candidate",
+      "turnout_denominator": 1094317,
+      "turnout_basis": "all_registered",
+      "voters": 662813,
+      "turnout_percent": 60.6,
+      "valid_ballots": 658213,
+      "invalid_ballots": 4600,
+      "electoral_districts": 234,
+      "voting_districts": 632,
+      "candidates": 15322,
+      "seats": 3076,
+      "municipal": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
+        "municipalities": 226,
+        "independent_candidates": 159,
+        "party_candidates": 9074,
+        "alliance_candidates": 6089
+      }
+    },
+    "ee:election:municipal:2013": {
+      "election_date": "2013-10-20",
+      "list_vote_target": "candidate",
+      "turnout_denominator": 1086935,
+      "turnout_basis": "all_registered",
+      "voters": 630050,
+      "turnout_percent": 58.0,
+      "valid_ballots": 625336,
+      "invalid_ballots": 4714,
+      "electoral_districts": 222,
+      "voting_districts": 582,
+      "candidates": 14784,
+      "seats": 2951,
+      "municipal": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
+        "municipalities": 215,
+        "independent_candidates": 101,
+        "party_candidates": 9393,
+        "alliance_candidates": 5290
+      },
+      "flags": [
+        {
+          "field": "valid_ballots",
+          "checked_on": "2026-12-21",
+          "source": "https://kov2013.vvk.ee/party-results.html",
+          "comment": "The party results page shows 625334 votes. The archive and consolidated report (PDF pp. 99 and 115) give 625336 valid ballots, which with 4714 invalid ballots match turnout."
+        }
+      ]
+    },
+    "ee:election:municipal:2017": {
+      "election_date": "2017-10-15",
+      "list_vote_target": "candidate",
+      "turnout_denominator": 1100647,
+      "turnout_basis": "all_registered",
+      "voters": 586519,
+      "turnout_percent": 53.3,
+      "valid_ballots": 582542,
+      "invalid_ballots": 3977,
+      "electoral_districts": 106,
+      "voting_districts": 557,
+      "candidates": 11804,
+      "seats": 1729,
+      "municipal": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
+        "municipalities": 79,
+        "independent_candidates": 59,
+        "party_candidates": 7140,
+        "alliance_candidates": 4605
+      }
+    },
+    "ee:election:municipal:2021": {
+      "election_date": "2021-10-17",
+      "list_vote_target": "candidate",
+      "turnout_denominator": 1074046,
+      "turnout_basis": "all_registered",
+      "voters": 587359,
+      "turnout_percent": 54.7,
+      "valid_ballots": 584901,
+      "invalid_ballots": 2458,
+      "electoral_districts": 89,
+      "voting_districts": 448,
+      "candidates": 10025,
+      "seats": 1717,
+      "municipal": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
+        "municipalities": 79,
+        "independent_candidates": 43,
+        "party_candidates": 6322,
+        "alliance_candidates": 3660
+      },
+      "flags": [
+        {
+          "field": "valid_ballots",
+          "checked_on": "2026-12-21",
+          "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
+          "comment": "The archive reports 584900 valid and 2459 invalid. Detailed results and the sum of all groups give 584901 valid, with 2458 invalid in the detailed results. Both splits give 587359 participants."
+        },
+        {
+          "field": "voters",
+          "checked_on": "2026-12-21",
+          "source": "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika",
+          "comment": "The internet voting overview lists 587361 participants. Both the municipal archive and detailed results report 587359."
+        }
+      ]
+    },
+    "ee:election:municipal:2025": {
+      "election_date": "2025-10-19",
+      "list_vote_target": "candidate",
+      "turnout_denominator": 1003829,
+      "turnout_basis": "all_registered",
+      "voters": 594117,
+      "turnout_percent": 59.2,
+      "valid_ballots": 591562,
+      "invalid_ballots": 2555,
+      "electoral_districts": 85,
+      "voting_districts": 356,
+      "candidates": 9665,
+      "seats": 1684,
+      "municipal": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
+        "municipalities": 78,
+        "independent_candidates": 66,
+        "party_candidates": 6254,
+        "alliance_candidates": 3345
+      }
     }
   }
 }

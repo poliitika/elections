@@ -1,11 +1,12 @@
-# Parliamentary elections
+# Parliamentary and municipal elections
 
 [Production setup and examples: PHP · Node.js · Python](docs/USAGE.md)
 
-National and electoral district totals by country, without individual candidate records. [Estonia, 1992–2024](data/ee.json) · [JSON Schema](elections.schema.json) · [Sources and corrections](docs/CONTRIBUTING.md)
+National and electoral district totals by country, without individual candidate records. [Estonia, 1992–2025](data/ee.json) · [JSON Schema](elections.schema.json) · [Sources and corrections](docs/CONTRIBUTING.md)
 
-Each `data/<country_code>.json` contains an `elections` map. Use the full ID: in 2019 Estonia held **both** elections. `election_date` is the country's polling day, not the start of the term.
+Each `data/<country_code>.json` contains an `elections` map. Use the full ID: Estonia held two different elections in both 2009 and 2019. `election_date` is the country's polling day, not the start of the term.
 
+- `ee:election:municipal:<year>`: ten regular municipal council elections, 1993–2025. `municipal.municipalities` counts councils in the published summary. `seats` counts mandates across these councils, not necessarily filled seats. `municipal.independent_candidates` is available throughout; separate `party_candidates` and `alliance_candidates` begin in 2005. These count nominations, not memberships. A local district number alone does not identify a constituency nationally.
 - `ee:election:parliament:<year>`: nine Riigikogu elections, 1992–2023. `term_id` links to the resulting term in [parliaments](https://github.com/poliitika/parliaments/blob/main/data/ee.json).
 - `ee:election:european-parliament:<year>`: five European Parliament elections, 2004–2024. No national `term_id`. Estonia is one constituency, represented by `districts["1"]`. The national results already describe that constituency, so the per-list district maps are omitted.
 
@@ -15,7 +16,7 @@ For the 2019 European Parliament election, `seats` counts the six seats at the o
 
 ## Party results
 
-Both election series have a `results.source` and three groups to consider:
+Both parliamentary series have a `results.source` and three groups to consider:
 
 - `parties`: results keyed by [registration ID](https://github.com/poliitika/parties/blob/main/data/ee.json) from 1999 onward. Empty in 1992 and 1995 because the election tables predate the verified registry entries.
 - `other_lists` (when present): election-time lists without a verified registration ID. `kind` distinguishes an electoral alliance (`alliance`), a party (`party`) and the 1992 source's combined `party_or_association` category. Do not assign an alliance's votes to its members.
@@ -44,7 +45,7 @@ For the Riigikogu, each party, historical list and combined independent result h
 
 For 2023, each group also has `district_candidates`, cited in `results.district_candidates_source`. All 120 counts reconcile both by district and by group. A zero here means the group had no candidates in that district. Never infer that from zero votes alone.
 
-All 14 elections include allocations and district `valid_ballots`. For 1995 we use the parliamentary totals; the archive's district quotas differ by 16 votes (see `flags`). District `candidates` counts are available for the 2011 and 2023 Riigikogu elections and all five single-constituency European elections. Missing counts are unknown, not zero.
+All 14 parliamentary elections include allocations and district `valid_ballots`. For 1995 we use the parliamentary totals; the archive's district quotas differ by 16 votes (see `flags`). District `candidates` counts are available for the 2011 and 2023 Riigikogu elections and all five single-constituency European elections. Missing counts are unknown, not zero.
 
 ## Internet voting
 
@@ -56,8 +57,8 @@ From 2007 for the Riigikogu and 2009 for the European Parliament, each group's `
 
 `voters` counts participants, including invalid ballots. `turnout_denominator` is the published base for `turnout_percent`, **not necessarily the full electoral roll**. Check `turnout_basis` before comparing years:
 
-- Through 2019, `excluding_nonvoting_residents_abroad` excludes permanent residents abroad who did not vote.
-- From 2023, `all_registered` includes all voters on the unified list, whether or not they voted.
+- Parliamentary elections through 2019: `excluding_nonvoting_residents_abroad` excludes permanent residents abroad who did not vote.
+- Parliamentary elections from 2023 and municipal elections: `all_registered` includes everyone on the relevant voter lists. For municipal elections these are local rolls. Eligibility rules change over time; identical bases do not imply identical electorates.
 
 The published Riigikogu rates of 63.7% in 2019 and 63.5% in 2023 are not directly comparable. We retain the official figures rather than substituting estimates. The 1995 record also has a `flags` entry explaining conflicting participation counts.
 

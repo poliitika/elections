@@ -27,6 +27,12 @@
         "additionalProperties": false,
         "required": ["election_date", "turnout_denominator", "turnout_basis", "voters", "turnout_percent", "valid_ballots", "electoral_districts", "candidates", "seats"],
         "oneOf": [{"required": ["invalid_ballots"]}, {"required": ["valid_envelopes"]}],
+        "dependentSchemas": {
+          "mixed_member": {
+            "required": ["term_id", "list_vote_target"],
+            "properties": {"list_vote_target": {"const": "list"}, "results": false, "mandates_by_type": false}
+          }
+        },
         "properties": {
           "election_date": {"type": "string", "format": "date"},
           "list_vote_target": {"enum": ["candidate", "list"], "description": "What the voter selects when supporting a list. Does not apply to independents."},
@@ -43,6 +49,30 @@
           "polling_places_abroad": {"type": "integer", "minimum": 0},
           "candidates": {"type": "integer", "minimum": 1},
           "seats": {"type": "integer", "minimum": 1},
+          "mixed_member": {
+            "description": "One nationwide list ballot and single-member districts. Top-level turnout and ballot counts refer to the indicated ballot on election_date. Candidate counts can overlap between tiers.",
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["ballot_reference", "list_seats", "list_candidates", "single_member_districts", "single_member_candidates", "first_round_seats"],
+            "properties": {
+              "ballot_reference": {"const": "nationwide_list"},
+              "list_seats": {"type": "integer", "minimum": 1},
+              "list_candidates": {"type": "integer", "minimum": 1},
+              "single_member_districts": {"type": "integer", "minimum": 1},
+              "single_member_candidates": {"type": "integer", "minimum": 1},
+              "first_round_seats": {"type": "integer", "minimum": 0, "description": "Single-member seats decided on election_date."},
+              "runoff": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["election_date", "electoral_districts"],
+                "properties": {
+                  "election_date": {"type": "string", "format": "date"},
+                  "electoral_districts": {"type": "integer", "minimum": 1},
+                  "turnout_percent": {"type": "number", "minimum": 0, "maximum": 100}
+                }
+              }
+            }
+          },
           "municipal": {
             "type": "object",
             "additionalProperties": false,
@@ -221,7 +251,7 @@
               "additionalProperties": false,
               "required": ["checked_on", "comment", "source"],
               "properties": {
-                "field": {"enum": ["election_date", "term_id", "turnout_denominator", "turnout_basis", "voters", "turnout_percent", "valid_ballots", "invalid_ballots", "valid_envelopes", "electoral_districts", "voting_districts", "polling_places_abroad", "candidates", "seats", "mandates_by_type", "districts", "results", "internet_voting", "additional_seat", "list_vote_target", "municipal"]},
+                "field": {"enum": ["election_date", "term_id", "turnout_denominator", "turnout_basis", "voters", "turnout_percent", "valid_ballots", "invalid_ballots", "valid_envelopes", "electoral_districts", "voting_districts", "polling_places_abroad", "candidates", "seats", "mandates_by_type", "districts", "results", "internet_voting", "additional_seat", "list_vote_target", "municipal", "mixed_member"]},
                 "checked_on": {"type": "string", "format": "date"},
                 "comment": {"type": "string", "pattern": "\\S"},
                 "source": {"$ref": "#/$defs/source"}

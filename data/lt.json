@@ -1,0 +1,42 @@
+{
+  "country_code": "lt",
+  "sources": [
+    "https://www2.lrs.lt/sip/portal.show?p_k=2&p_r=8787",
+    "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/ba0c2d3099e711ef955ff95815eb5ce5",
+    "https://e-seimas.lrs.lt/rs/lasupplement/TAD/ba0c2d3099e711ef955ff95815eb5ce5/bb44110599e711ef955ff95815eb5ce5/format/ISO_PDF/",
+    "https://www2.lrs.lt/sip/getFile3?p_fid=85541",
+    "https://www2.lrs.lt/sip/getFile3?p_fid=85536",
+    "https://e-seimas.lrs.lt/rs/legalact/TAD/28a7cbf395fb11ef955ff95815eb5ce5/",
+    "https://data.ipu.org/parliament/lt/LT-LC01/election/LT-LC01-E20241013/"
+  ],
+  "retrieved_on": "2026-12-21",
+  "elections": {
+    "lt:election:parliament:2024": {
+      "election_date": "2024-10-13",
+      "term_id": "lt:parliament:14",
+      "list_vote_target": "list",
+      "turnout_denominator": 2384368,
+      "turnout_basis": "all_registered",
+      "voters": 1244617,
+      "turnout_percent": 52.20,
+      "valid_ballots": 1220570,
+      "invalid_ballots": 24047,
+      "electoral_districts": 72,
+      "candidates": 1740,
+      "seats": 141,
+      "mixed_member": {
+        "ballot_reference": "nationwide_list",
+        "list_seats": 70,
+        "list_candidates": 1721,
+        "single_member_districts": 71,
+        "single_member_candidates": 699,
+        "first_round_seats": 8,
+        "runoff": {
+          "election_date": "2024-10-27",
+          "electoral_districts": 63,
+          "turnout_percent": 41.31
+        }
+      }
+    }
+  }
+}

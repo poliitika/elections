@@ -8,7 +8,13 @@ National and electoral district totals by country, without individual candidate 
 
 [Latvia, 2022 and 2026](data/lv.json) · [Saeima sources and counting rules](docs/LV.md). Latvia reports `valid_envelopes` in place of `invalid_ballots`. The 5% threshold is based on valid envelopes, not valid list votes. A positive or negative preference mark is not a separate list vote.
 
-Each `data/<country_code>.json` contains an `elections` map. Use the full ID: Estonia held two different elections in both 2009 and 2019. `election_date` is the country's polling day, not the start of the term.
+[Lithuania, 2024](data/lt.json) · [Seimas sources and ballot definitions](docs/LT.md). Turnout and ballot counts refer to the nationwide list vote. `mixed_member` separates list and single-member contests, including the runoff. Do not sum their candidate counts.
+
+Each `data/<country_code>.json` contains an `elections` map. Use the full ID: Estonia held two different elections in both 2009 and 2019. `election_date` is the main polling day, not the start of the term. Parliamentary `term_id` values link to [parliaments](https://github.com/poliitika/parliaments/tree/main/data).
+
+## Estonia
+
+The following coverage and counting rules apply to Estonia only.
 
 - `ee:election:municipal:<year>`: ten regular municipal council elections, 1993–2025. `municipal.municipalities` counts councils in the published summary. `seats` counts mandates across these councils, not necessarily filled seats. `municipal.independent_candidates` is available throughout; separate `party_candidates` and `alliance_candidates` begin in 2005. These count nominations, not memberships. A local district number alone does not identify a constituency nationally.
 - `ee:election:parliament:<year>`: nine Riigikogu elections, 1992–2023. `term_id` links to the resulting term in [parliaments](https://github.com/poliitika/parliaments/blob/main/data/ee.json).

@@ -40,6 +40,20 @@ class CountryTest(unittest.TestCase):
         self.assertEqual(row['voters'], 3078010 + 32028)
         self.assertEqual(row['turnout_denominator'], 4277487 + 262950)
 
+    def test_lithuanian_ballots_and_runoff(self):
+        data = json.loads((ROOT / 'data/lt.json').read_text(encoding='utf-8'))
+        row = data['elections']['lt:election:parliament:2024']
+        tiers = row['mixed_member']
+        runoff = tiers['runoff']
+        self.assertEqual(tiers['ballot_reference'], 'nationwide_list')
+        self.assertEqual(round(row['voters'] * 100 / row['turnout_denominator'], 2), row['turnout_percent'])
+        self.assertEqual(row['electoral_districts'], 1 + tiers['single_member_districts'])
+        self.assertEqual(row['seats'], tiers['list_seats'] + tiers['single_member_districts'])
+        self.assertEqual(tiers['first_round_seats'] + runoff['electoral_districts'], tiers['single_member_districts'])
+        self.assertEqual((row['candidates'], tiers['list_candidates'], tiers['single_member_candidates']), (1740, 1721, 699))
+        self.assertEqual((row['election_date'], runoff['election_date']), ('2024-10-13', '2024-10-27'))
+        self.assertEqual((runoff['electoral_districts'], runoff['turnout_percent']), (63, 41.31))
+
     def test_latvian_envelopes(self):
         data = json.loads((ROOT / 'data/lv.json').read_text(encoding='utf-8'))
         row = data['elections']['lv:election:parliament:2022']

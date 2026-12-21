@@ -181,6 +181,26 @@ class EstonianElectionTest(unittest.TestCase):
         self.assertEqual(row['seats'] + 1, 7)
         self.assertTrue(set(seat['sources']).issubset(SNAPSHOT['sources']))
 
+    def test_municipal_internet_voting(self):
+        expected = {2005: 9287, 2009: 104313, 2013: 133662, 2017: 185871, 2021: 273620, 2025: 270815}
+        for row in MUNICIPAL.values():
+            year = int(row['election_date'][:4])
+            if year < 2005:
+                self.assertNotIn('internet_voting', row)
+                continue
+            online = row['internet_voting']
+            self.assertIn(online['source'], SNAPSHOT['sources'])
+            self.assertEqual(online['valid_ballots'], expected[year])
+            self.assertLessEqual(online['valid_ballots'], online['voters'])
+            self.assertLessEqual(online['voters'], row['voters'])
+            if year in (2013, 2021, 2025):
+                self.assertTrue(any(f.get('field') == 'internet_voting' for f in row['flags']))
+            if year in (2013, 2021):
+                self.assertNotIn('counted_ballots', online)
+                continue
+            self.assertEqual(online['voters'] - online['cancelled_ballots'], online['counted_ballots'])
+            self.assertEqual(online['counted_ballots'] - online.get('invalid_ballots', 0), online['valid_ballots'])
+
     def test_internet_voting(self):
         national = {2007: 30243, 2011: 140764, 2015: 176328, 2019: 247041, 2023: 312181}
         european = {2009: 58614, 2014: 103105, 2019: 155448, 2024: 153268}

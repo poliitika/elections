@@ -136,7 +136,15 @@
     "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/kohaliku-omavalitsuse-volikogu-valimised",
     "https://kov2017.valimised.ee/valimistulemus.html",
     "https://kov2021.valimised.ee/resources/election-result/data.json",
-    "https://kov2025.valimised.ee/resources/election-result/data.json"
+    "https://kov2025.valimised.ee/resources/election-result/data.json",
+    "https://www.valimised.ee/et/toimunud-valimiste-arhiiv",
+    "https://www.valimised.ee/et/volikogu-liikmete-arv-sugisestel-valimistel-veidi-vaheneb",
+    "https://www.valimised.ee/et/tapsustatud-andmetel-osales-kohalikel-valimistel-592-valijatest",
+    "https://www.riigiteataja.ee/akt/28535",
+    "https://www.riigiteataja.ee/akt/77620",
+    "https://www.riigiteataja.ee/akt/122012016007",
+    "https://www.riigiteataja.ee/akt/103012020011",
+    "https://www.riigiteataja.ee/akt/120052025003"
   ],
   "retrieved_on": "2026-12-21",
   "elections": {
@@ -4199,6 +4207,12 @@
           "checked_on": "2026-12-21",
           "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
           "comment": "The mandate table and consolidated report list 3522 seats. The archive breakdown of elected candidates totals 3483. Seats are not a count of confirmed officeholders."
+        },
+        {
+          "field": "municipal",
+          "checked_on": "2026-12-21",
+          "source": "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=90",
+          "comment": "The summary lists 254 municipalities for the election cycle, but the report describes 253 of 255 voting on 17 October. The summary count is not polling-day coverage; the exact scope of later voting in each total is unclear."
         }
       ]
     },
@@ -4294,6 +4308,14 @@
         "independent_candidates": 67,
         "party_candidates": 10972,
         "alliance_candidates": 3617
+      },
+      "internet_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika",
+        "voters": 9317,
+        "valid_ballots": 9287,
+        "repeat_votes": 364,
+        "cancelled_ballots": 30,
+        "counted_ballots": 9287
       }
     },
     "ee:election:municipal:2009": {
@@ -4315,6 +4337,14 @@
         "independent_candidates": 159,
         "party_candidates": 9074,
         "alliance_candidates": 6089
+      },
+      "internet_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika",
+        "voters": 104413,
+        "valid_ballots": 104313,
+        "repeat_votes": 2373,
+        "cancelled_ballots": 100,
+        "counted_ballots": 104313
       }
     },
     "ee:election:municipal:2013": {
@@ -4343,8 +4373,20 @@
           "checked_on": "2026-12-21",
           "source": "https://kov2013.vvk.ee/party-results.html",
           "comment": "The party results page shows 625334 votes. The archive and consolidated report (PDF pp. 99 and 115) give 625336 valid ballots, which with 4714 invalid ballots match turnout."
+        },
+        {
+          "field": "internet_voting",
+          "checked_on": "2026-12-21",
+          "source": "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika",
+          "comment": "The online group totals and the counted column both give 133662. The table also lists one invalid ballot, but subtracting it after 146 cancellations would give 133661. The published group sum is retained; intermediate figures are omitted pending clarification."
         }
-      ]
+      ],
+      "internet_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika",
+        "voters": 133808,
+        "valid_ballots": 133662,
+        "repeat_votes": 3045
+      }
     },
     "ee:election:municipal:2017": {
       "election_date": "2017-10-15",
@@ -4423,6 +4465,14 @@
             "seats": 3
           }
         }
+      },
+      "internet_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika",
+        "voters": 186034,
+        "valid_ballots": 185871,
+        "repeat_votes": 4527,
+        "cancelled_ballots": 163,
+        "counted_ballots": 185871
       }
     },
     "ee:election:municipal:2021": {
@@ -5396,8 +5446,20 @@
           "checked_on": "2026-12-21",
           "source": "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika",
           "comment": "The internet voting overview lists 587361 participants. Both the municipal archive and detailed results report 587359."
+        },
+        {
+          "field": "internet_voting",
+          "checked_on": "2026-12-21",
+          "source": "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika",
+          "comment": "The online table gives 275587 voters, 1966 cancellations, 273620 counted and one invalid. The detailed result and group sum both give 273620 valid. The scope of the counted column differs from the subtraction result of 273621; intermediate figures are omitted."
         }
-      ]
+      ],
+      "internet_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika",
+        "voters": 275587,
+        "valid_ballots": 273620,
+        "repeat_votes": 23598
+      }
     },
     "ee:election:municipal:2025": {
       "election_date": "2025-10-19",
@@ -6358,7 +6420,24 @@
             "candidates": 66
           }
         }
-      }
+      },
+      "internet_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika",
+        "voters": 272206,
+        "valid_ballots": 270815,
+        "repeat_votes": 7182,
+        "cancelled_ballots": 1388,
+        "counted_ballots": 270818,
+        "invalid_ballots": 3
+      },
+      "flags": [
+        {
+          "field": "internet_voting",
+          "checked_on": "2026-12-21",
+          "source": "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika",
+          "comment": "The online summary labels 270815 as counted and also lists three invalid ballots. The participation notice gives 270818 entering the count, consistent with voters minus cancellations. We use 270818 before invalid ballots and the detailed result of 270815 valid."
+        }
+      ]
     }
   }
 }

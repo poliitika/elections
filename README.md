@@ -14,6 +14,12 @@ For the 2019 European Parliament election, `seats` counts the six seats at the o
 
 `list_vote_target` records what a voter selected on the ballot. In the 2009 European election voters chose a `list` or an independent, so candidates on party lists had no individual vote count, not even zero. In the other Estonian elections here voters selected a `candidate`. This does not describe the ranking rules for compensation seats.
 
+## Municipal councils
+
+For 2021 and 2025, `municipal.councils` maps the election authority's four-character codes to the council size and counts by nomination type and local district. Keep leading zeros. Use the election ID, council code and district number together. For example, `ee:election:municipal:2025` → `municipal.councils["0784"]` gives Tallinn's 79 seats and 1,121 candidacies, with 140 in `district_candidates["1"]`. The district and nomination breakdowns count the same candidacies.
+
+Do not join on the municipality name: the 2021 Jõhvi (`0251`) and Toila (`0803`) councils have a single 2025 election entry (`0250`). Use the election-time source label, not a current directory name.
+
 ## Party results
 
 Both parliamentary series have a `results.source` and three groups to consider:

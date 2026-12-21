@@ -4381,7 +4381,892 @@
         "municipalities": 79,
         "independent_candidates": 43,
         "party_candidates": 6322,
-        "alliance_candidates": 3660
+        "alliance_candidates": 3660,
+        "council_sources": [
+          "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/kohaliku-omavalitsuse-volikogu-valimised-2021",
+          "https://kov2021.valimised.ee/resources/candidates/election-tree.json"
+        ],
+        "councils": {
+          "0130": {
+            "name": "Alutaguse vald",
+            "seats": 15,
+            "candidates": 81,
+            "party_candidates": 38,
+            "alliance_candidates": 43,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 81
+            }
+          },
+          "0141": {
+            "name": "Anija vald",
+            "seats": 19,
+            "candidates": 73,
+            "party_candidates": 54,
+            "alliance_candidates": 18,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 73
+            }
+          },
+          "0142": {
+            "name": "Antsla vald",
+            "seats": 17,
+            "candidates": 66,
+            "party_candidates": 17,
+            "alliance_candidates": 49,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 66
+            }
+          },
+          "0171": {
+            "name": "Elva vald",
+            "seats": 29,
+            "candidates": 159,
+            "party_candidates": 125,
+            "alliance_candidates": 34,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 159
+            }
+          },
+          "0184": {
+            "name": "Haapsalu linn",
+            "seats": 25,
+            "candidates": 110,
+            "party_candidates": 65,
+            "alliance_candidates": 44,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 110
+            }
+          },
+          "0191": {
+            "name": "Haljala vald",
+            "seats": 17,
+            "candidates": 136,
+            "party_candidates": 49,
+            "alliance_candidates": 86,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 136
+            }
+          },
+          "0198": {
+            "name": "Harku vald",
+            "seats": 21,
+            "candidates": 110,
+            "party_candidates": 94,
+            "alliance_candidates": 16,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 110
+            }
+          },
+          "0205": {
+            "name": "Hiiumaa vald",
+            "seats": 23,
+            "candidates": 112,
+            "party_candidates": 92,
+            "alliance_candidates": 20,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 112
+            }
+          },
+          "0214": {
+            "name": "Häädemeeste vald",
+            "seats": 19,
+            "candidates": 93,
+            "party_candidates": 15,
+            "alliance_candidates": 78,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 93
+            }
+          },
+          "0245": {
+            "name": "Jõelähtme vald",
+            "seats": 17,
+            "candidates": 67,
+            "party_candidates": 66,
+            "alliance_candidates": 0,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 67
+            }
+          },
+          "0247": {
+            "name": "Jõgeva vald",
+            "seats": 27,
+            "candidates": 182,
+            "party_candidates": 137,
+            "alliance_candidates": 43,
+            "independent_candidates": 2,
+            "district_candidates": {
+              "1": 182
+            }
+          },
+          "0251": {
+            "name": "Jõhvi vald",
+            "seats": 21,
+            "candidates": 152,
+            "party_candidates": 62,
+            "alliance_candidates": 90,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 152
+            }
+          },
+          "0255": {
+            "name": "Järva vald",
+            "seats": 21,
+            "candidates": 123,
+            "party_candidates": 105,
+            "alliance_candidates": 17,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 123
+            }
+          },
+          "0272": {
+            "name": "Kadrina vald",
+            "seats": 19,
+            "candidates": 93,
+            "party_candidates": 11,
+            "alliance_candidates": 82,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 93
+            }
+          },
+          "0283": {
+            "name": "Kambja vald",
+            "seats": 21,
+            "candidates": 94,
+            "party_candidates": 53,
+            "alliance_candidates": 40,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 94
+            }
+          },
+          "0284": {
+            "name": "Kanepi vald",
+            "seats": 17,
+            "candidates": 63,
+            "party_candidates": 63,
+            "alliance_candidates": 0,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 63
+            }
+          },
+          "0291": {
+            "name": "Kastre vald",
+            "seats": 17,
+            "candidates": 44,
+            "party_candidates": 6,
+            "alliance_candidates": 38,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 44
+            }
+          },
+          "0293": {
+            "name": "Kehtna vald",
+            "seats": 21,
+            "candidates": 69,
+            "party_candidates": 16,
+            "alliance_candidates": 53,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 69
+            }
+          },
+          "0296": {
+            "name": "Keila linn",
+            "seats": 21,
+            "candidates": 96,
+            "party_candidates": 81,
+            "alliance_candidates": 15,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 96
+            }
+          },
+          "0303": {
+            "name": "Kihnu vald",
+            "seats": 9,
+            "candidates": 27,
+            "party_candidates": 0,
+            "alliance_candidates": 27,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 27
+            }
+          },
+          "0305": {
+            "name": "Kiili vald",
+            "seats": 17,
+            "candidates": 51,
+            "party_candidates": 11,
+            "alliance_candidates": 40,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 51
+            }
+          },
+          "0317": {
+            "name": "Kohila vald",
+            "seats": 21,
+            "candidates": 84,
+            "party_candidates": 59,
+            "alliance_candidates": 25,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 84
+            }
+          },
+          "0321": {
+            "name": "Kohtla-Järve linn",
+            "seats": 25,
+            "candidates": 174,
+            "party_candidates": 128,
+            "alliance_candidates": 44,
+            "independent_candidates": 2,
+            "district_candidates": {
+              "1": 174
+            }
+          },
+          "0338": {
+            "name": "Kose vald",
+            "seats": 19,
+            "candidates": 135,
+            "party_candidates": 24,
+            "alliance_candidates": 111,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 135
+            }
+          },
+          "0353": {
+            "name": "Kuusalu vald",
+            "seats": 19,
+            "candidates": 119,
+            "party_candidates": 41,
+            "alliance_candidates": 78,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 119
+            }
+          },
+          "0424": {
+            "name": "Loksa linn",
+            "seats": 15,
+            "candidates": 43,
+            "party_candidates": 33,
+            "alliance_candidates": 10,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 43
+            }
+          },
+          "0430": {
+            "name": "Lääneranna vald",
+            "seats": 21,
+            "candidates": 90,
+            "party_candidates": 44,
+            "alliance_candidates": 46,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 90
+            }
+          },
+          "0431": {
+            "name": "Lääne-Harju vald",
+            "seats": 21,
+            "candidates": 80,
+            "party_candidates": 38,
+            "alliance_candidates": 42,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 80
+            }
+          },
+          "0432": {
+            "name": "Luunja vald",
+            "seats": 17,
+            "candidates": 82,
+            "party_candidates": 9,
+            "alliance_candidates": 73,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 82
+            }
+          },
+          "0441": {
+            "name": "Lääne-Nigula vald",
+            "seats": 25,
+            "candidates": 127,
+            "party_candidates": 79,
+            "alliance_candidates": 48,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 127
+            }
+          },
+          "0442": {
+            "name": "Lüganuse vald",
+            "seats": 19,
+            "candidates": 120,
+            "party_candidates": 57,
+            "alliance_candidates": 62,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 120
+            }
+          },
+          "0446": {
+            "name": "Maardu linn",
+            "seats": 21,
+            "candidates": 111,
+            "party_candidates": 75,
+            "alliance_candidates": 36,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 111
+            }
+          },
+          "0478": {
+            "name": "Muhu vald",
+            "seats": 15,
+            "candidates": 31,
+            "party_candidates": 31,
+            "alliance_candidates": 0,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 31
+            }
+          },
+          "0480": {
+            "name": "Mulgi vald",
+            "seats": 21,
+            "candidates": 123,
+            "party_candidates": 102,
+            "alliance_candidates": 21,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 123
+            }
+          },
+          "0486": {
+            "name": "Mustvee vald",
+            "seats": 21,
+            "candidates": 130,
+            "party_candidates": 86,
+            "alliance_candidates": 42,
+            "independent_candidates": 2,
+            "district_candidates": {
+              "1": 130
+            }
+          },
+          "0502": {
+            "name": "Märjamaa vald",
+            "seats": 21,
+            "candidates": 67,
+            "party_candidates": 19,
+            "alliance_candidates": 47,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 67
+            }
+          },
+          "0511": {
+            "name": "Narva linn",
+            "seats": 17,
+            "candidates": 255,
+            "party_candidates": 140,
+            "alliance_candidates": 114,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 255
+            }
+          },
+          "0514": {
+            "name": "Narva-Jõesuu linn",
+            "seats": 31,
+            "candidates": 79,
+            "party_candidates": 31,
+            "alliance_candidates": 47,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 79
+            }
+          },
+          "0528": {
+            "name": "Nõo vald",
+            "seats": 15,
+            "candidates": 99,
+            "party_candidates": 6,
+            "alliance_candidates": 93,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 99
+            }
+          },
+          "0557": {
+            "name": "Otepää vald",
+            "seats": 17,
+            "candidates": 91,
+            "party_candidates": 50,
+            "alliance_candidates": 41,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 91
+            }
+          },
+          "0567": {
+            "name": "Paide linn",
+            "seats": 23,
+            "candidates": 146,
+            "party_candidates": 85,
+            "alliance_candidates": 61,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 146
+            }
+          },
+          "0586": {
+            "name": "Peipsiääre vald",
+            "seats": 21,
+            "candidates": 151,
+            "party_candidates": 12,
+            "alliance_candidates": 139,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 52,
+              "2": 21,
+              "3": 32,
+              "4": 46
+            }
+          },
+          "0615": {
+            "name": "Põhja-Sakala vald",
+            "seats": 21,
+            "candidates": 135,
+            "party_candidates": 72,
+            "alliance_candidates": 62,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 135
+            }
+          },
+          "0618": {
+            "name": "Põltsamaa vald",
+            "seats": 21,
+            "candidates": 116,
+            "party_candidates": 63,
+            "alliance_candidates": 52,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 116
+            }
+          },
+          "0622": {
+            "name": "Põlva vald",
+            "seats": 27,
+            "candidates": 136,
+            "party_candidates": 113,
+            "alliance_candidates": 23,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 136
+            }
+          },
+          "0624": {
+            "name": "Pärnu linn",
+            "seats": 39,
+            "candidates": 267,
+            "party_candidates": 240,
+            "alliance_candidates": 27,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 267
+            }
+          },
+          "0638": {
+            "name": "Põhja-Pärnumaa vald",
+            "seats": 21,
+            "candidates": 81,
+            "party_candidates": 8,
+            "alliance_candidates": 73,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 81
+            }
+          },
+          "0651": {
+            "name": "Raasiku vald",
+            "seats": 17,
+            "candidates": 59,
+            "party_candidates": 7,
+            "alliance_candidates": 51,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 59
+            }
+          },
+          "0653": {
+            "name": "Rae vald",
+            "seats": 25,
+            "candidates": 107,
+            "party_candidates": 106,
+            "alliance_candidates": 0,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 107
+            }
+          },
+          "0661": {
+            "name": "Rakvere vald",
+            "seats": 19,
+            "candidates": 61,
+            "party_candidates": 31,
+            "alliance_candidates": 29,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 61
+            }
+          },
+          "0663": {
+            "name": "Rakvere linn",
+            "seats": 21,
+            "candidates": 204,
+            "party_candidates": 147,
+            "alliance_candidates": 57,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 204
+            }
+          },
+          "0668": {
+            "name": "Rapla vald",
+            "seats": 27,
+            "candidates": 99,
+            "party_candidates": 59,
+            "alliance_candidates": 40,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 99
+            }
+          },
+          "0689": {
+            "name": "Ruhnu vald",
+            "seats": 7,
+            "candidates": 19,
+            "party_candidates": 0,
+            "alliance_candidates": 19,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 19
+            }
+          },
+          "0698": {
+            "name": "Rõuge vald",
+            "seats": 19,
+            "candidates": 123,
+            "party_candidates": 25,
+            "alliance_candidates": 98,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 123
+            }
+          },
+          "0708": {
+            "name": "Räpina vald",
+            "seats": 21,
+            "candidates": 120,
+            "party_candidates": 87,
+            "alliance_candidates": 32,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 120
+            }
+          },
+          "0712": {
+            "name": "Saarde vald",
+            "seats": 15,
+            "candidates": 74,
+            "party_candidates": 17,
+            "alliance_candidates": 56,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 74
+            }
+          },
+          "0714": {
+            "name": "Saaremaa vald",
+            "seats": 31,
+            "candidates": 264,
+            "party_candidates": 208,
+            "alliance_candidates": 56,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 264
+            }
+          },
+          "0719": {
+            "name": "Saku vald",
+            "seats": 21,
+            "candidates": 114,
+            "party_candidates": 42,
+            "alliance_candidates": 72,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 114
+            }
+          },
+          "0725": {
+            "name": "Saue vald",
+            "seats": 27,
+            "candidates": 132,
+            "party_candidates": 90,
+            "alliance_candidates": 41,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 132
+            }
+          },
+          "0732": {
+            "name": "Setomaa vald",
+            "seats": 15,
+            "candidates": 67,
+            "party_candidates": 26,
+            "alliance_candidates": 41,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 67
+            }
+          },
+          "0735": {
+            "name": "Sillamäe linn",
+            "seats": 21,
+            "candidates": 73,
+            "party_candidates": 70,
+            "alliance_candidates": 3,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 73
+            }
+          },
+          "0784": {
+            "name": "Tallinn",
+            "seats": 79,
+            "candidates": 1182,
+            "party_candidates": 1132,
+            "alliance_candidates": 42,
+            "independent_candidates": 8,
+            "district_candidates": {
+              "1": 148,
+              "2": 182,
+              "3": 114,
+              "4": 193,
+              "5": 166,
+              "6": 131,
+              "7": 98,
+              "8": 150
+            }
+          },
+          "0792": {
+            "name": "Tapa vald",
+            "seats": 21,
+            "candidates": 167,
+            "party_candidates": 101,
+            "alliance_candidates": 66,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 167
+            }
+          },
+          "0793": {
+            "name": "Tartu linn",
+            "seats": 49,
+            "candidates": 382,
+            "party_candidates": 381,
+            "alliance_candidates": 0,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 382
+            }
+          },
+          "0796": {
+            "name": "Tartu vald",
+            "seats": 25,
+            "candidates": 126,
+            "party_candidates": 19,
+            "alliance_candidates": 107,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 126
+            }
+          },
+          "0803": {
+            "name": "Toila vald",
+            "seats": 17,
+            "candidates": 93,
+            "party_candidates": 12,
+            "alliance_candidates": 81,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 93
+            }
+          },
+          "0809": {
+            "name": "Tori vald",
+            "seats": 23,
+            "candidates": 108,
+            "party_candidates": 52,
+            "alliance_candidates": 55,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 108
+            }
+          },
+          "0824": {
+            "name": "Tõrva vald",
+            "seats": 21,
+            "candidates": 117,
+            "party_candidates": 93,
+            "alliance_candidates": 24,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 117
+            }
+          },
+          "0834": {
+            "name": "Türi vald",
+            "seats": 23,
+            "candidates": 169,
+            "party_candidates": 44,
+            "alliance_candidates": 125,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 169
+            }
+          },
+          "0855": {
+            "name": "Valga vald",
+            "seats": 25,
+            "candidates": 90,
+            "party_candidates": 63,
+            "alliance_candidates": 27,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 90
+            }
+          },
+          "0890": {
+            "name": "Viimsi vald",
+            "seats": 21,
+            "candidates": 144,
+            "party_candidates": 104,
+            "alliance_candidates": 39,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 144
+            }
+          },
+          "0897": {
+            "name": "Viljandi linn",
+            "seats": 27,
+            "candidates": 169,
+            "party_candidates": 140,
+            "alliance_candidates": 27,
+            "independent_candidates": 2,
+            "district_candidates": {
+              "1": 169
+            }
+          },
+          "0899": {
+            "name": "Viljandi vald",
+            "seats": 27,
+            "candidates": 149,
+            "party_candidates": 148,
+            "alliance_candidates": 0,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 149
+            }
+          },
+          "0901": {
+            "name": "Vinni vald",
+            "seats": 17,
+            "candidates": 90,
+            "party_candidates": 49,
+            "alliance_candidates": 40,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 90
+            }
+          },
+          "0903": {
+            "name": "Viru-Nigula vald",
+            "seats": 21,
+            "candidates": 117,
+            "party_candidates": 21,
+            "alliance_candidates": 95,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 117
+            }
+          },
+          "0907": {
+            "name": "Vormsi vald",
+            "seats": 7,
+            "candidates": 32,
+            "party_candidates": 7,
+            "alliance_candidates": 24,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 32
+            }
+          },
+          "0917": {
+            "name": "Võru vald",
+            "seats": 21,
+            "candidates": 98,
+            "party_candidates": 59,
+            "alliance_candidates": 38,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 98
+            }
+          },
+          "0919": {
+            "name": "Võru linn",
+            "seats": 21,
+            "candidates": 121,
+            "party_candidates": 120,
+            "alliance_candidates": 0,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 121
+            }
+          },
+          "0928": {
+            "name": "Väike-Maarja vald",
+            "seats": 19,
+            "candidates": 82,
+            "party_candidates": 57,
+            "alliance_candidates": 25,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 82
+            }
+          }
+        }
       },
       "flags": [
         {
@@ -4416,7 +5301,878 @@
         "municipalities": 78,
         "independent_candidates": 66,
         "party_candidates": 6254,
-        "alliance_candidates": 3345
+        "alliance_candidates": 3345,
+        "council_sources": [
+          "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/kohaliku-omavalitsuse-volikogu-valimised-2025",
+          "https://kov2025.valimised.ee/resources/candidates/election-tree.json"
+        ],
+        "councils": {
+          "0130": {
+            "name": "Alutaguse vald",
+            "seats": 15,
+            "candidates": 73,
+            "party_candidates": 27,
+            "alliance_candidates": 45,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 73
+            }
+          },
+          "0141": {
+            "name": "Anija vald",
+            "seats": 19,
+            "candidates": 73,
+            "party_candidates": 33,
+            "alliance_candidates": 40,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 73
+            }
+          },
+          "0145": {
+            "name": "Antsla vald",
+            "seats": 17,
+            "candidates": 63,
+            "party_candidates": 30,
+            "alliance_candidates": 33,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 63
+            }
+          },
+          "0171": {
+            "name": "Elva vald",
+            "seats": 25,
+            "candidates": 152,
+            "party_candidates": 124,
+            "alliance_candidates": 28,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 152
+            }
+          },
+          "0184": {
+            "name": "Haapsalu linn",
+            "seats": 25,
+            "candidates": 118,
+            "party_candidates": 58,
+            "alliance_candidates": 60,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 118
+            }
+          },
+          "0191": {
+            "name": "Haljala vald",
+            "seats": 17,
+            "candidates": 149,
+            "party_candidates": 47,
+            "alliance_candidates": 102,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 149
+            }
+          },
+          "0198": {
+            "name": "Harku vald",
+            "seats": 21,
+            "candidates": 115,
+            "party_candidates": 80,
+            "alliance_candidates": 34,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 115
+            }
+          },
+          "0205": {
+            "name": "Hiiumaa vald",
+            "seats": 23,
+            "candidates": 102,
+            "party_candidates": 83,
+            "alliance_candidates": 18,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 102
+            }
+          },
+          "0214": {
+            "name": "Häädemeeste vald",
+            "seats": 19,
+            "candidates": 92,
+            "party_candidates": 38,
+            "alliance_candidates": 53,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 92
+            }
+          },
+          "0245": {
+            "name": "Jõelähtme vald",
+            "seats": 19,
+            "candidates": 84,
+            "party_candidates": 84,
+            "alliance_candidates": 0,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 84
+            }
+          },
+          "0247": {
+            "name": "Jõgeva vald",
+            "seats": 27,
+            "candidates": 171,
+            "party_candidates": 101,
+            "alliance_candidates": 67,
+            "independent_candidates": 3,
+            "district_candidates": {
+              "1": 171
+            }
+          },
+          "0250": {
+            "name": "Jõhvi vald (ühinevad Jõhvi vald ja Toila vald)",
+            "seats": 21,
+            "candidates": 174,
+            "party_candidates": 79,
+            "alliance_candidates": 95,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 174
+            }
+          },
+          "0255": {
+            "name": "Järva vald",
+            "seats": 21,
+            "candidates": 102,
+            "party_candidates": 88,
+            "alliance_candidates": 13,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 102
+            }
+          },
+          "0272": {
+            "name": "Kadrina vald",
+            "seats": 19,
+            "candidates": 85,
+            "party_candidates": 20,
+            "alliance_candidates": 64,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 85
+            }
+          },
+          "0283": {
+            "name": "Kambja vald",
+            "seats": 21,
+            "candidates": 133,
+            "party_candidates": 70,
+            "alliance_candidates": 62,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 133
+            }
+          },
+          "0284": {
+            "name": "Kanepi vald",
+            "seats": 17,
+            "candidates": 69,
+            "party_candidates": 69,
+            "alliance_candidates": 0,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 69
+            }
+          },
+          "0291": {
+            "name": "Kastre vald",
+            "seats": 17,
+            "candidates": 47,
+            "party_candidates": 15,
+            "alliance_candidates": 32,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 47
+            }
+          },
+          "0293": {
+            "name": "Kehtna vald",
+            "seats": 21,
+            "candidates": 74,
+            "party_candidates": 32,
+            "alliance_candidates": 42,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 74
+            }
+          },
+          "0296": {
+            "name": "Keila linn",
+            "seats": 21,
+            "candidates": 112,
+            "party_candidates": 71,
+            "alliance_candidates": 41,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 112
+            }
+          },
+          "0303": {
+            "name": "Kihnu vald",
+            "seats": 9,
+            "candidates": 32,
+            "party_candidates": 10,
+            "alliance_candidates": 21,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 32
+            }
+          },
+          "0305": {
+            "name": "Kiili vald",
+            "seats": 17,
+            "candidates": 51,
+            "party_candidates": 21,
+            "alliance_candidates": 29,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 51
+            }
+          },
+          "0317": {
+            "name": "Kohila vald",
+            "seats": 21,
+            "candidates": 112,
+            "party_candidates": 61,
+            "alliance_candidates": 51,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 112
+            }
+          },
+          "0321": {
+            "name": "Kohtla-Järve linn",
+            "seats": 25,
+            "candidates": 151,
+            "party_candidates": 104,
+            "alliance_candidates": 45,
+            "independent_candidates": 2,
+            "district_candidates": {
+              "1": 151
+            }
+          },
+          "0338": {
+            "name": "Kose vald",
+            "seats": 21,
+            "candidates": 106,
+            "party_candidates": 44,
+            "alliance_candidates": 62,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 106
+            }
+          },
+          "0353": {
+            "name": "Kuusalu vald",
+            "seats": 19,
+            "candidates": 117,
+            "party_candidates": 63,
+            "alliance_candidates": 54,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 117
+            }
+          },
+          "0424": {
+            "name": "Loksa linn",
+            "seats": 15,
+            "candidates": 47,
+            "party_candidates": 32,
+            "alliance_candidates": 15,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 47
+            }
+          },
+          "0430": {
+            "name": "Lääneranna vald",
+            "seats": 17,
+            "candidates": 88,
+            "party_candidates": 34,
+            "alliance_candidates": 51,
+            "independent_candidates": 3,
+            "district_candidates": {
+              "1": 88
+            }
+          },
+          "0431": {
+            "name": "Lääne-Harju vald",
+            "seats": 21,
+            "candidates": 75,
+            "party_candidates": 24,
+            "alliance_candidates": 50,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 75
+            }
+          },
+          "0432": {
+            "name": "Luunja vald",
+            "seats": 17,
+            "candidates": 108,
+            "party_candidates": 30,
+            "alliance_candidates": 78,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 108
+            }
+          },
+          "0441": {
+            "name": "Lääne-Nigula vald",
+            "seats": 25,
+            "candidates": 100,
+            "party_candidates": 72,
+            "alliance_candidates": 28,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 100
+            }
+          },
+          "0442": {
+            "name": "Lüganuse vald",
+            "seats": 19,
+            "candidates": 113,
+            "party_candidates": 56,
+            "alliance_candidates": 55,
+            "independent_candidates": 2,
+            "district_candidates": {
+              "1": 113
+            }
+          },
+          "0446": {
+            "name": "Maardu linn",
+            "seats": 21,
+            "candidates": 123,
+            "party_candidates": 90,
+            "alliance_candidates": 33,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 123
+            }
+          },
+          "0478": {
+            "name": "Muhu vald",
+            "seats": 15,
+            "candidates": 35,
+            "party_candidates": 13,
+            "alliance_candidates": 21,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 35
+            }
+          },
+          "0480": {
+            "name": "Mulgi vald",
+            "seats": 21,
+            "candidates": 134,
+            "party_candidates": 74,
+            "alliance_candidates": 60,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 134
+            }
+          },
+          "0486": {
+            "name": "Mustvee vald",
+            "seats": 17,
+            "candidates": 92,
+            "party_candidates": 43,
+            "alliance_candidates": 48,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 92
+            }
+          },
+          "0502": {
+            "name": "Märjamaa vald",
+            "seats": 21,
+            "candidates": 98,
+            "party_candidates": 55,
+            "alliance_candidates": 43,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 98
+            }
+          },
+          "0511": {
+            "name": "Narva linn",
+            "seats": 31,
+            "candidates": 209,
+            "party_candidates": 74,
+            "alliance_candidates": 134,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 209
+            }
+          },
+          "0515": {
+            "name": "Narva-Jõesuu linn",
+            "seats": 15,
+            "candidates": 63,
+            "party_candidates": 31,
+            "alliance_candidates": 31,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 63
+            }
+          },
+          "0528": {
+            "name": "Nõo vald",
+            "seats": 15,
+            "candidates": 81,
+            "party_candidates": 30,
+            "alliance_candidates": 51,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 81
+            }
+          },
+          "0557": {
+            "name": "Otepää vald",
+            "seats": 17,
+            "candidates": 76,
+            "party_candidates": 55,
+            "alliance_candidates": 21,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 76
+            }
+          },
+          "0567": {
+            "name": "Paide linn",
+            "seats": 23,
+            "candidates": 118,
+            "party_candidates": 106,
+            "alliance_candidates": 10,
+            "independent_candidates": 2,
+            "district_candidates": {
+              "1": 118
+            }
+          },
+          "0586": {
+            "name": "Peipsiääre vald",
+            "seats": 21,
+            "candidates": 131,
+            "party_candidates": 44,
+            "alliance_candidates": 87,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 131
+            }
+          },
+          "0615": {
+            "name": "Põhja-Sakala vald",
+            "seats": 19,
+            "candidates": 127,
+            "party_candidates": 42,
+            "alliance_candidates": 85,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 127
+            }
+          },
+          "0618": {
+            "name": "Põltsamaa vald",
+            "seats": 21,
+            "candidates": 151,
+            "party_candidates": 84,
+            "alliance_candidates": 67,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 151
+            }
+          },
+          "0622": {
+            "name": "Põlva vald",
+            "seats": 27,
+            "candidates": 145,
+            "party_candidates": 82,
+            "alliance_candidates": 63,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 145
+            }
+          },
+          "0624": {
+            "name": "Pärnu linn",
+            "seats": 39,
+            "candidates": 245,
+            "party_candidates": 188,
+            "alliance_candidates": 56,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 245
+            }
+          },
+          "0637": {
+            "name": "Põhja-Pärnumaa vald",
+            "seats": 21,
+            "candidates": 105,
+            "party_candidates": 28,
+            "alliance_candidates": 76,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 105
+            }
+          },
+          "0651": {
+            "name": "Raasiku vald",
+            "seats": 17,
+            "candidates": 53,
+            "party_candidates": 4,
+            "alliance_candidates": 49,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 53
+            }
+          },
+          "0653": {
+            "name": "Rae vald",
+            "seats": 25,
+            "candidates": 126,
+            "party_candidates": 126,
+            "alliance_candidates": 0,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 126
+            }
+          },
+          "0661": {
+            "name": "Rakvere vald",
+            "seats": 19,
+            "candidates": 58,
+            "party_candidates": 27,
+            "alliance_candidates": 31,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 58
+            }
+          },
+          "0663": {
+            "name": "Rakvere linn",
+            "seats": 21,
+            "candidates": 143,
+            "party_candidates": 139,
+            "alliance_candidates": 3,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 143
+            }
+          },
+          "0668": {
+            "name": "Rapla vald",
+            "seats": 27,
+            "candidates": 108,
+            "party_candidates": 68,
+            "alliance_candidates": 39,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 108
+            }
+          },
+          "0689": {
+            "name": "Ruhnu vald",
+            "seats": 7,
+            "candidates": 20,
+            "party_candidates": 0,
+            "alliance_candidates": 19,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 20
+            }
+          },
+          "0698": {
+            "name": "Rõuge vald",
+            "seats": 19,
+            "candidates": 106,
+            "party_candidates": 71,
+            "alliance_candidates": 32,
+            "independent_candidates": 3,
+            "district_candidates": {
+              "1": 106
+            }
+          },
+          "0708": {
+            "name": "Räpina vald",
+            "seats": 21,
+            "candidates": 117,
+            "party_candidates": 91,
+            "alliance_candidates": 26,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 117
+            }
+          },
+          "0712": {
+            "name": "Saarde vald",
+            "seats": 15,
+            "candidates": 65,
+            "party_candidates": 27,
+            "alliance_candidates": 37,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 65
+            }
+          },
+          "0714": {
+            "name": "Saaremaa vald",
+            "seats": 31,
+            "candidates": 249,
+            "party_candidates": 179,
+            "alliance_candidates": 65,
+            "independent_candidates": 5,
+            "district_candidates": {
+              "1": 249
+            }
+          },
+          "0719": {
+            "name": "Saku vald",
+            "seats": 21,
+            "candidates": 100,
+            "party_candidates": 35,
+            "alliance_candidates": 65,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 100
+            }
+          },
+          "0725": {
+            "name": "Saue vald",
+            "seats": 27,
+            "candidates": 132,
+            "party_candidates": 88,
+            "alliance_candidates": 43,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 132
+            }
+          },
+          "0732": {
+            "name": "Setomaa vald",
+            "seats": 15,
+            "candidates": 67,
+            "party_candidates": 23,
+            "alliance_candidates": 44,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 67
+            }
+          },
+          "0736": {
+            "name": "Sillamäe linn",
+            "seats": 21,
+            "candidates": 64,
+            "party_candidates": 51,
+            "alliance_candidates": 12,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 64
+            }
+          },
+          "0784": {
+            "name": "Tallinn",
+            "seats": 79,
+            "candidates": 1121,
+            "party_candidates": 1093,
+            "alliance_candidates": 15,
+            "independent_candidates": 13,
+            "district_candidates": {
+              "1": 140,
+              "2": 168,
+              "3": 113,
+              "4": 183,
+              "5": 145,
+              "6": 125,
+              "7": 94,
+              "8": 153
+            }
+          },
+          "0792": {
+            "name": "Tapa vald",
+            "seats": 21,
+            "candidates": 157,
+            "party_candidates": 88,
+            "alliance_candidates": 69,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 157
+            }
+          },
+          "0793": {
+            "name": "Tartu linn",
+            "seats": 49,
+            "candidates": 391,
+            "party_candidates": 363,
+            "alliance_candidates": 26,
+            "independent_candidates": 2,
+            "district_candidates": {
+              "1": 391
+            }
+          },
+          "0796": {
+            "name": "Tartu vald",
+            "seats": 25,
+            "candidates": 108,
+            "party_candidates": 37,
+            "alliance_candidates": 71,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 108
+            }
+          },
+          "0806": {
+            "name": "Tori vald",
+            "seats": 23,
+            "candidates": 97,
+            "party_candidates": 52,
+            "alliance_candidates": 44,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 97
+            }
+          },
+          "0824": {
+            "name": "Tõrva vald",
+            "seats": 21,
+            "candidates": 120,
+            "party_candidates": 73,
+            "alliance_candidates": 47,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 120
+            }
+          },
+          "0834": {
+            "name": "Türi vald",
+            "seats": 23,
+            "candidates": 117,
+            "party_candidates": 63,
+            "alliance_candidates": 54,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 117
+            }
+          },
+          "0857": {
+            "name": "Valga vald",
+            "seats": 25,
+            "candidates": 123,
+            "party_candidates": 98,
+            "alliance_candidates": 24,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 123
+            }
+          },
+          "0890": {
+            "name": "Viimsi vald",
+            "seats": 21,
+            "candidates": 142,
+            "party_candidates": 105,
+            "alliance_candidates": 36,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 142
+            }
+          },
+          "0897": {
+            "name": "Viljandi linn",
+            "seats": 27,
+            "candidates": 143,
+            "party_candidates": 114,
+            "alliance_candidates": 28,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 143
+            }
+          },
+          "0899": {
+            "name": "Viljandi vald",
+            "seats": 27,
+            "candidates": 158,
+            "party_candidates": 130,
+            "alliance_candidates": 27,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 158
+            }
+          },
+          "0901": {
+            "name": "Vinni vald",
+            "seats": 17,
+            "candidates": 103,
+            "party_candidates": 48,
+            "alliance_candidates": 54,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 103
+            }
+          },
+          "0903": {
+            "name": "Viru-Nigula vald",
+            "seats": 19,
+            "candidates": 114,
+            "party_candidates": 64,
+            "alliance_candidates": 50,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 114
+            }
+          },
+          "0907": {
+            "name": "Vormsi vald",
+            "seats": 7,
+            "candidates": 16,
+            "party_candidates": 12,
+            "alliance_candidates": 4,
+            "independent_candidates": 0,
+            "district_candidates": {
+              "1": 16
+            }
+          },
+          "0917": {
+            "name": "Võru vald",
+            "seats": 21,
+            "candidates": 125,
+            "party_candidates": 90,
+            "alliance_candidates": 34,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 125
+            }
+          },
+          "0919": {
+            "name": "Võru linn",
+            "seats": 21,
+            "candidates": 117,
+            "party_candidates": 116,
+            "alliance_candidates": 0,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 117
+            }
+          },
+          "0928": {
+            "name": "Väike-Maarja vald",
+            "seats": 17,
+            "candidates": 84,
+            "party_candidates": 40,
+            "alliance_candidates": 43,
+            "independent_candidates": 1,
+            "district_candidates": {
+              "1": 84
+            }
+          }
+        }
       }
     }
   }

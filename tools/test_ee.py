@@ -64,6 +64,29 @@ class EstonianElectionTest(unittest.TestCase):
             for flag in row.get('flags', []):
                 self.assertIn(flag['source'], SNAPSHOT['sources'])
 
+    def test_council_counts(self):
+        for year in (2021, 2025):
+            row = MUNICIPAL[f'ee:election:municipal:{year}']
+            local = row['municipal']
+            self.assertTrue(set(local['council_sources']).issubset(SNAPSHOT['sources']))
+            councils = local['councils']
+            self.assertEqual(len(councils), local['municipalities'])
+            groups = ('party_candidates', 'alliance_candidates', 'independent_candidates')
+            for code, council in councils.items():
+                self.assertRegex(code, '^[0-9]{4}$')
+                self.assertEqual(sum(council[k] for k in groups), council['candidates'])
+                self.assertEqual(sum(council['district_candidates'].values()), council['candidates'])
+                self.assertGreaterEqual(council['candidates'], council['seats'])
+            for k in groups + ('seats', 'candidates'):
+                self.assertEqual(sum(c[k] for c in councils.values()), local[k] if k in groups else row[k])
+            sizes = {k: len(v['district_candidates']) for k, v in councils.items()}
+            self.assertEqual(sum(sizes.values()), row['electoral_districts'])
+            self.assertEqual({k: n for k, n in sizes.items() if n > 1},
+                             {'0784': 8, '0586': 4} if year == 2021 else {'0784': 8})
+            self.assertEqual(councils['0784']['name'], 'Tallinn')
+            self.assertEqual(set(councils) & {'0250', '0251', '0803'},
+                             {'0251', '0803'} if year == 2021 else {'0250'})
+
     def test_districts(self):
         for key, row in PARLIAMENTARY.items():
             with self.subTest(election=key):

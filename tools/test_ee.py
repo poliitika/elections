@@ -30,12 +30,11 @@ class EstonianElectionTest(unittest.TestCase):
                 self.assertEqual(set(districts), {str(n) for n in range(1, count + 1)})
                 self.assertEqual(len({d['name'] for d in districts.values()}), count)
                 self.assertEqual(sum(d['allocated_seats'] for d in districts.values()), row['seats'])
-                coverage = {'valid_ballots': not key.endswith(':1995'), 'candidates': key.endswith(':2023')}
-                for field, expected in coverage.items():
-                    values = [d[field] for d in districts.values() if field in d]
-                    self.assertEqual(len(values), count if expected else 0, field)
-                    if expected:
-                        self.assertEqual(sum(values), row[field], field)
+                self.assertEqual(sum(d['valid_ballots'] for d in districts.values()), row['valid_ballots'])
+                candidates = [d['candidates'] for d in districts.values() if 'candidates' in d]
+                if candidates or key.endswith((':2011', ':2023')):
+                    self.assertEqual(len(candidates), count)
+                    self.assertEqual(sum(candidates), row['candidates'])
 
     def test_results(self):
         # National archive: lists, electoral alliances, lists winning seats.

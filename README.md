@@ -28,7 +28,7 @@ console.log(result.parties['ee:reg:80043147'].seats); // 37
 
 `electoral_districts` is the count. `districts` maps each district number to its name and `allocated_seats` (seats apportioned before voting, not mandates won locally). Use the election ID and district number together. For example, `districts["10"]` included both Tartu city and county in 1992, but only Tartu city in 2023.
 
-All nine elections include allocations. District `valid_ballots` are available except in 1995, when the district figures fall 16 votes short of the national total. District `candidates` counts are available for 2023 only. Missing counts are unknown, not zero.
+All nine elections include allocations and district `valid_ballots`. For 1995 we use the parliamentary totals; the archive's district quotas differ by 16 votes (see `flags`). District `candidates` counts are available for 2011 and 2023. Missing counts are unknown, not zero.
 
 ## Comparing turnout
 

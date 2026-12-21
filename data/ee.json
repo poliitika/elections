@@ -45,9 +45,11 @@
     "https://www.vvk.ee/varasemad/r07/tulemus/eesti_tulemus.html",
     "https://rk2019.valimised.ee/et/voting-result/voting-result-main.html",
     "https://www.valimised.ee/et/vabariigi-valimiskomisjon-jaotas-riigikogu-valimiste-mandaadid",
-    "https://rk2023.valimised.ee/resources/candidates/election-tree.json"
+    "https://rk2023.valimised.ee/resources/candidates/election-tree.json",
+    "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=19",
+    "https://www.riigikogu.ee/wpcms/wp-content/uploads/2015/01/Teemaleht_1_2015.pdf#page=2"
   ],
-  "retrieved_on": "2026-12-18",
+  "retrieved_on": "2026-12-21",
   "elections": {
     "ee:election:parliament:1992": {
       "election_date": "1992-09-20",
@@ -258,47 +260,58 @@
       "districts": {
         "1": {
           "name": "Tallinna Haabersti, Põhja-Tallinna ja Kristiine linnaosa",
-          "allocated_seats": 8
+          "allocated_seats": 8,
+          "valid_ballots": 42514
         },
         "2": {
           "name": "Tallinna Kesklinna, Lasnamäe ja Pirita linnaosa",
-          "allocated_seats": 9
+          "allocated_seats": 9,
+          "valid_ballots": 56038
         },
         "3": {
           "name": "Tallinna Mustamäe ja Nõmme linnaosa",
-          "allocated_seats": 8
+          "allocated_seats": 8,
+          "valid_ballots": 48391
         },
         "4": {
           "name": "Harju- ja Raplamaa",
-          "allocated_seats": 11
+          "allocated_seats": 11,
+          "valid_ballots": 59621
         },
         "5": {
           "name": "Hiiu-, Lääne- ja Saaremaa",
-          "allocated_seats": 8
+          "allocated_seats": 8,
+          "valid_ballots": 38000
         },
         "6": {
           "name": "Lääne- ja Ida-Virumaa",
-          "allocated_seats": 11
+          "allocated_seats": 11,
+          "valid_ballots": 63029
         },
         "7": {
           "name": "Järva- ja Viljandimaa",
-          "allocated_seats": 10
+          "allocated_seats": 10,
+          "valid_ballots": 50010
         },
         "8": {
           "name": "Jõgeva- ja Tartumaa",
-          "allocated_seats": 8
+          "allocated_seats": 8,
+          "valid_ballots": 41862
         },
         "9": {
           "name": "Tartu linn",
-          "allocated_seats": 9
+          "allocated_seats": 9,
+          "valid_ballots": 41333
         },
         "10": {
           "name": "Võru-, Valga- ja Põlvamaa",
-          "allocated_seats": 11
+          "allocated_seats": 11,
+          "valid_ballots": 55463
         },
         "11": {
           "name": "Pärnumaa",
-          "allocated_seats": 8
+          "allocated_seats": 8,
+          "valid_ballots": 44438
         }
       },
       "results": {
@@ -416,8 +429,8 @@
         },
         {
           "field": "districts",
-          "checked_on": "2026-12-18",
-          "comment": "The eleven district quota numerators sum to 540,683, 16 below the published 540,699 valid ballots. District ballot counts are omitted pending reconciliation. The legacy overview also reports 545,825 participants and 5,142 invalid ballots, unlike national statistics.",
+          "checked_on": "2026-12-21",
+          "comment": "The archive quota numerators for districts 8, 9 and 10 are 41,861, 41,331 and 55,450. We use 41,862, 41,333 and 55,463 from parliamentary table 1.4.2, which reconcile to 540,699 valid ballots nationwide. The reason for the 16-vote difference is unknown. The legacy overview also reports 545,825 participants and 5,142 invalid ballots, unlike national statistics.",
           "source": "https://www.vvk.ee/varasemad/r95/htl_start.stm"
         }
       ]
@@ -855,62 +868,74 @@
         "1": {
           "name": "Tallinna Haabersti, Põhja-Tallinna ja Kristiine linnaosa",
           "allocated_seats": 9,
-          "valid_ballots": 52722
+          "valid_ballots": 52722,
+          "candidates": 68
         },
         "2": {
           "name": "Tallinna Kesklinna, Lasnamäe ja Pirita linnaosa",
           "allocated_seats": 11,
-          "valid_ballots": 71073
+          "valid_ballots": 71073,
+          "candidates": 82
         },
         "3": {
           "name": "Tallinna Mustamäe ja Nõmme linnaosa",
           "allocated_seats": 8,
-          "valid_ballots": 50482
+          "valid_ballots": 50482,
+          "candidates": 62
         },
         "4": {
           "name": "Harju- ja Raplamaa",
           "allocated_seats": 14,
-          "valid_ballots": 87255
+          "valid_ballots": 87255,
+          "candidates": 99
         },
         "5": {
           "name": "Hiiu-, Lääne- ja Saaremaa",
           "allocated_seats": 6,
-          "valid_ballots": 34028
+          "valid_ballots": 34028,
+          "candidates": 55
         },
         "6": {
           "name": "Lääne-Virumaa",
           "allocated_seats": 5,
-          "valid_ballots": 28379
+          "valid_ballots": 28379,
+          "candidates": 45
         },
         "7": {
           "name": "Ida-Virumaa",
           "allocated_seats": 8,
-          "valid_ballots": 37360
+          "valid_ballots": 37360,
+          "candidates": 68
         },
         "8": {
           "name": "Järva- ja Viljandimaa",
           "allocated_seats": 8,
-          "valid_ballots": 40993
+          "valid_ballots": 40993,
+          "candidates": 60
         },
         "9": {
           "name": "Jõgeva- ja Tartumaa",
           "allocated_seats": 7,
-          "valid_ballots": 40317
+          "valid_ballots": 40317,
+          "candidates": 59
         },
         "10": {
           "name": "Tartu linn",
           "allocated_seats": 8,
-          "valid_ballots": 45887
+          "valid_ballots": 45887,
+          "candidates": 61
         },
         "11": {
           "name": "Võru-, Valga- ja Põlvamaa",
           "allocated_seats": 9,
-          "valid_ballots": 46382
+          "valid_ballots": 46382,
+          "candidates": 68
         },
         "12": {
           "name": "Pärnumaa",
           "allocated_seats": 8,
-          "valid_ballots": 40255
+          "valid_ballots": 40255,
+          "candidates": 62
         }
       },
       "results": {

@@ -80,7 +80,12 @@ class EstonianElectionTest(unittest.TestCase):
         for key, row in ELECTIONS.items():
             if 'results' in row:
                 with self.subTest(election=key):
-                    self.assertFalse(row['results']['parties'].keys() - parties.keys())
+                    for party_id in row['results']['parties']:
+                        party = parties[party_id]
+                        if 'registered_on' in party:
+                            self.assertLessEqual(party['registered_on'], row['election_date'], party_id)
+                        if 'deregistered_on' in party:
+                            self.assertLess(row['election_date'], party['deregistered_on'], party_id)
 
     @unittest.skipUnless(TERMS.is_file(), 'Check out parliaments alongside elections to check links')
     def test_term_links(self):

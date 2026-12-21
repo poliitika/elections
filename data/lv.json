@@ -1,12 +1,37 @@
 {
   "country_code": "lv",
   "sources": [
+    "https://likumi.lv/ta/id/332998",
+    "https://arhivs.cvk.lv/lv/14-saeimas-velesanas/",
+    "https://arhivs.cvk.lv/lv/14-saeimas-velesanu-rezultati/",
+    "https://www.cvk.lv/jaunums/izlozeti-15-saeimas-velesanam-registreto-deputatu-kandidatu-sarakstu-kartas-numuri",
     "https://www.cvk.lv/saeima-2026-rezultati",
     "https://www.cvk.lv/jaunums/cvk-apstiprina-15-saeimas-velesanu-rezultatus",
     "https://likumi.lv/ta/id/35261-saeimas-velesanu-likums"
   ],
   "retrieved_on": "2026-12-21",
   "elections": {
+    "lv:election:parliament:2022": {
+      "election_date": "2022-10-01",
+      "list_vote_target": "list",
+      "term_id": "lv:parliament:14",
+      "turnout_denominator": 1542407,
+      "turnout_basis": "all_registered",
+      "voters": 916368,
+      "turnout_percent": 59.41,
+      "valid_ballots": 903639,
+      "valid_envelopes": 914022,
+      "electoral_districts": 5,
+      "candidates": 1829,
+      "seats": 100,
+      "districts": {
+        "1": {"name": "Rīga", "allocated_seats": 36, "turnout_denominator": 565297, "voters": 298339, "valid_envelopes": 296928, "valid_ballots": 294095},
+        "2": {"name": "Vidzeme", "allocated_seats": 26, "turnout_denominator": 396278, "voters": 262572, "valid_envelopes": 262137, "valid_ballots": 258710},
+        "3": {"name": "Latgale", "allocated_seats": 13, "turnout_denominator": 194825, "voters": 111319, "valid_envelopes": 111159, "valid_ballots": 109994},
+        "4": {"name": "Kurzeme", "allocated_seats": 12, "turnout_denominator": 180070, "voters": 114977, "valid_envelopes": 114855, "valid_ballots": 113437},
+        "5": {"name": "Zemgale", "allocated_seats": 13, "turnout_denominator": 205937, "voters": 129161, "valid_envelopes": 128943, "valid_ballots": 127403}
+      }
+    },
     "lv:election:parliament:2026": {
       "election_date": "2026-10-03",
       "list_vote_target": "list",

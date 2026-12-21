@@ -6,7 +6,7 @@ National and electoral district totals by country, without individual candidate 
 
 [Finland, 2003–2023](data/fi.json) · [Eduskunta sources](docs/FI.md). The national turnout rate includes citizens resident abroad. The number of constituencies changed from 15 to 13 in 2015.
 
-[Latvia, 2026](data/lv.json) · [Saeima sources and counting rules](docs/LV.md). Latvia reports `valid_envelopes` in place of `invalid_ballots`. The 5% threshold is based on valid envelopes, not valid list votes. A positive or negative preference mark is not a separate list vote.
+[Latvia, 2022 and 2026](data/lv.json) · [Saeima sources and counting rules](docs/LV.md). Latvia reports `valid_envelopes` in place of `invalid_ballots`. The 5% threshold is based on valid envelopes, not valid list votes. A positive or negative preference mark is not a separate list vote.
 
 Each `data/<country_code>.json` contains an `elections` map. Use the full ID: Estonia held two different elections in both 2009 and 2019. `election_date` is the country's polling day, not the start of the term.
 

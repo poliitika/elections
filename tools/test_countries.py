@@ -42,6 +42,17 @@ class CountryTest(unittest.TestCase):
 
     def test_latvian_envelopes(self):
         data = json.loads((ROOT / 'data/lv.json').read_text(encoding='utf-8'))
+        row = data['elections']['lv:election:parliament:2022']
+        districts = row['districts'].values()
+        self.assertEqual(len(districts), row['electoral_districts'])
+        for field in ('turnout_denominator', 'voters', 'valid_envelopes', 'valid_ballots'):
+            self.assertEqual(sum(d[field] for d in districts), row[field])
+        for d in districts:
+            self.assertLessEqual(d['valid_ballots'], d['valid_envelopes'])
+            self.assertLessEqual(d['valid_envelopes'], d['voters'])
+        self.assertEqual(sum(d['allocated_seats'] for d in districts), row['seats'])
+        self.assertEqual(round(row['voters'] * 100 / row['turnout_denominator'], 2), row['turnout_percent'])
+        self.assertEqual(row['candidates'], 1829)
         row = data['elections']['lv:election:parliament:2026']
         self.assertEqual(row['voters'] - row['valid_envelopes'], 2158)
         self.assertEqual(row['valid_envelopes'] - row['valid_ballots'], 10644)

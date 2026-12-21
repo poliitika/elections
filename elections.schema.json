@@ -197,11 +197,13 @@
               "type": "object",
               "additionalProperties": false,
               "required": ["name", "allocated_seats"],
+              "dependentRequired": {"turnout_percent": ["turnout_denominator"]},
               "properties": {
                 "name": {"type": "string", "pattern": "\\S"},
                 "allocated_seats": {"type": "integer", "minimum": 1, "description": "Seats apportioned before voting."},
                 "elected_candidates": {"type": "integer", "minimum": 0, "description": "All candidates elected who stood here, including compensation mandates."},
                 "turnout_denominator": {"type": "integer", "minimum": 1},
+                "turnout_percent": {"type": "number", "minimum": 0, "maximum": 100},
                 "voters": {"type": "integer", "minimum": 0},
                 "valid_envelopes": {"type": "integer", "minimum": 0},
                 "valid_ballots": {"type": "integer", "minimum": 0},

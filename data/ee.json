@@ -149,7 +149,10 @@
     "https://rk2015.vvk.ee/detailed.html",
     "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=38",
     "https://opendata.valimised.ee/api/KOV_2021/POSTELECTION_PARTICIPATION_INFO.xml",
-    "https://opendata.valimised.ee/api/KOV_2025/POSTELECTION_PARTICIPATION_INFO.xml"
+    "https://opendata.valimised.ee/api/KOV_2025/POSTELECTION_PARTICIPATION_INFO.xml",
+    "https://www.riigikogu.ee/wp-content/uploads/2023/12/XIV-Riigikogu-koosseis.pdf#page=44",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=35",
+    "https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=52"
   ],
   "retrieved_on": "2026-12-21",
   "elections": {
@@ -179,84 +182,108 @@
           "allocated_seats": 6,
           "valid_ballots": 31550,
           "elected_candidates": 10,
-          "candidates": 46
+          "candidates": 46,
+          "turnout_denominator": 43531,
+          "turnout_percent": 73.7
         },
         "2": {
           "name": "Põhja-Tallinna linnaosa",
           "allocated_seats": 5,
           "valid_ballots": 22641,
           "elected_candidates": 7,
-          "candidates": 33
+          "candidates": 33,
+          "turnout_denominator": 32086,
+          "turnout_percent": 72.2
         },
         "3": {
           "name": "Lääne-Tallinna linnaosa",
           "allocated_seats": 7,
           "valid_ballots": 35080,
           "elected_candidates": 8,
-          "candidates": 43
+          "candidates": 43,
+          "turnout_denominator": 48980,
+          "turnout_percent": 73.0
         },
         "4": {
           "name": "Ida-Tallinna linnaosa",
           "allocated_seats": 6,
           "valid_ballots": 30669,
           "elected_candidates": 6,
-          "candidates": 43
+          "candidates": 43,
+          "turnout_denominator": 44671,
+          "turnout_percent": 70.4
         },
         "5": {
           "name": "Harju- ja Raplamaa",
           "allocated_seats": 10,
           "valid_ballots": 46488,
           "elected_candidates": 13,
-          "candidates": 68
+          "candidates": 68,
+          "turnout_denominator": 70734,
+          "turnout_percent": 67.1
         },
         "6": {
           "name": "Hiiu-, Lääne- ja Saaremaa",
           "allocated_seats": 8,
           "valid_ballots": 33517,
           "elected_candidates": 8,
-          "candidates": 54
+          "candidates": 54,
+          "turnout_denominator": 52285,
+          "turnout_percent": 65.5
         },
         "7": {
           "name": "Ida-Viru maakond ning Narva, Sillamäe ja Kohtla-Järve linn",
           "allocated_seats": 5,
           "valid_ballots": 26385,
           "elected_candidates": 2,
-          "candidates": 35
+          "candidates": 35,
+          "turnout_denominator": 37980,
+          "turnout_percent": 71.1
         },
         "8": {
           "name": "Järva- ja Lääne-Virumaa",
           "allocated_seats": 10,
           "valid_ballots": 44084,
           "elected_candidates": 8,
-          "candidates": 53
+          "candidates": 53,
+          "turnout_denominator": 70183,
+          "turnout_percent": 63.9
         },
         "9": {
           "name": "Jõgeva- ja Viljandimaa",
           "allocated_seats": 11,
           "valid_ballots": 43185,
           "elected_candidates": 9,
-          "candidates": 58
+          "candidates": 58,
+          "turnout_denominator": 69998,
+          "turnout_percent": 63.0
         },
         "10": {
           "name": "Tartu linn ja Tartu maakond",
           "allocated_seats": 13,
           "valid_ballots": 56692,
           "elected_candidates": 15,
-          "candidates": 83
+          "candidates": 83,
+          "turnout_denominator": 86783,
+          "turnout_percent": 66.7
         },
         "11": {
           "name": "Võru-, Valga- ja Põlvamaa",
           "allocated_seats": 11,
           "valid_ballots": 47703,
           "elected_candidates": 10,
-          "candidates": 63
+          "candidates": 63,
+          "turnout_denominator": 72946,
+          "turnout_percent": 66.8
         },
         "12": {
           "name": "Pärnumaa",
           "allocated_seats": 9,
           "valid_ballots": 40253,
           "elected_candidates": 5,
-          "candidates": 49
+          "candidates": 49,
+          "turnout_denominator": 59142,
+          "turnout_percent": 69.4
         }
       },
       "results": {
@@ -936,77 +963,99 @@
           "allocated_seats": 8,
           "valid_ballots": 42514,
           "elected_candidates": 10,
-          "candidates": 108
+          "candidates": 108,
+          "turnout_denominator": 58993,
+          "turnout_percent": 72.7
         },
         "2": {
           "name": "Tallinna Kesklinna, Lasnamäe ja Pirita linnaosa",
           "allocated_seats": 9,
           "valid_ballots": 56038,
           "elected_candidates": 12,
-          "candidates": 118
+          "candidates": 118,
+          "turnout_denominator": 79238,
+          "turnout_percent": 71.2
         },
         "3": {
           "name": "Tallinna Mustamäe ja Nõmme linnaosa",
           "allocated_seats": 8,
           "valid_ballots": 48391,
           "elected_candidates": 10,
-          "candidates": 124
+          "candidates": 124,
+          "turnout_denominator": 64938,
+          "turnout_percent": 75.0
         },
         "4": {
           "name": "Harju- ja Raplamaa",
           "allocated_seats": 11,
           "valid_ballots": 59621,
           "elected_candidates": 7,
-          "candidates": 135
+          "candidates": 135,
+          "turnout_denominator": 86590,
+          "turnout_percent": 69.5
         },
         "5": {
           "name": "Hiiu-, Lääne- ja Saaremaa",
           "allocated_seats": 8,
           "valid_ballots": 38000,
           "elected_candidates": 7,
-          "candidates": 97
+          "candidates": 97,
+          "turnout_denominator": 56225,
+          "turnout_percent": 68.2
         },
         "6": {
           "name": "Lääne- ja Ida-Virumaa",
           "allocated_seats": 11,
           "valid_ballots": 63029,
           "elected_candidates": 8,
-          "candidates": 132
+          "candidates": 132,
+          "turnout_denominator": 95634,
+          "turnout_percent": 66.5
         },
         "7": {
           "name": "Järva- ja Viljandimaa",
           "allocated_seats": 10,
           "valid_ballots": 50010,
           "elected_candidates": 9,
-          "candidates": 114
+          "candidates": 114,
+          "turnout_denominator": 74854,
+          "turnout_percent": 67.5
         },
         "8": {
           "name": "Jõgeva- ja Tartumaa",
           "allocated_seats": 8,
           "valid_ballots": 41862,
           "elected_candidates": 8,
-          "candidates": 97
+          "candidates": 97,
+          "turnout_denominator": 63700,
+          "turnout_percent": 66.7
         },
         "9": {
           "name": "Tartu linn",
           "allocated_seats": 9,
           "valid_ballots": 41333,
           "elected_candidates": 13,
-          "candidates": 113
+          "candidates": 113,
+          "turnout_denominator": 64261,
+          "turnout_percent": 65.0
         },
         "10": {
           "name": "Võru-, Valga- ja Põlvamaa",
           "allocated_seats": 11,
           "valid_ballots": 55463,
           "elected_candidates": 7,
-          "candidates": 126
+          "candidates": 126,
+          "turnout_denominator": 83119,
+          "turnout_percent": 67.4
         },
         "11": {
           "name": "Pärnumaa",
           "allocated_seats": 8,
           "valid_ballots": 44438,
           "elected_candidates": 10,
-          "candidates": 92
+          "candidates": 92,
+          "turnout_denominator": 64405,
+          "turnout_percent": 69.6
         }
       },
       "results": {
@@ -1589,6 +1638,12 @@
           "checked_on": "2026-12-21",
           "comment": "The archive quota numerators for districts 8, 9 and 10 are 41,861, 41,331 and 55,450. We use 41,862, 41,333 and 55,463 from parliamentary table 1.4.2, which reconcile to 540,699 valid ballots nationwide. The reason for the 16-vote difference is unknown. The legacy overview also reports 545,825 participants and 5,142 invalid ballots, unlike national statistics.",
           "source": "https://www.vvk.ee/varasemad/r95/htl_start.stm"
+        },
+        {
+          "field": "turnout_denominator",
+          "checked_on": "2026-12-21",
+          "source": "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=35",
+          "comment": "The commission report gives 791,988 eligible voters. The parliamentary district table sums to 791,957, matching the current election archive."
         }
       ],
       "advance_voting": {
@@ -1621,67 +1676,89 @@
           "name": "Tallinna Haabersti, Põhja-Tallinna ja Kristiine linnaosa",
           "allocated_seats": 8,
           "valid_ballots": 38694,
-          "elected_candidates": 11
+          "elected_candidates": 11,
+          "turnout_denominator": 66284,
+          "turnout_percent": 59.3
         },
         "2": {
           "name": "Tallinna Kesklinna, Lasnamäe ja Pirita linnaosa",
           "allocated_seats": 10,
           "valid_ballots": 51956,
-          "elected_candidates": 9
+          "elected_candidates": 9,
+          "turnout_denominator": 90234,
+          "turnout_percent": 58.3
         },
         "3": {
           "name": "Tallinna Mustamäe ja Nõmme linnaosa",
           "allocated_seats": 8,
           "valid_ballots": 42944,
-          "elected_candidates": 11
+          "elected_candidates": 11,
+          "turnout_denominator": 67292,
+          "turnout_percent": 64.7
         },
         "4": {
           "name": "Harju- ja Raplamaa",
           "allocated_seats": 12,
           "valid_ballots": 55320,
-          "elected_candidates": 11
+          "elected_candidates": 11,
+          "turnout_denominator": 97982,
+          "turnout_percent": 57.4
         },
         "5": {
           "name": "Hiiu-, Lääne- ja Saaremaa",
           "allocated_seats": 7,
           "valid_ballots": 32221,
-          "elected_candidates": 6
+          "elected_candidates": 6,
+          "turnout_denominator": 59672,
+          "turnout_percent": 54.9
         },
         "6": {
           "name": "Lääne- ja Ida-Virumaa",
           "allocated_seats": 13,
           "valid_ballots": 63486,
-          "elected_candidates": 10
+          "elected_candidates": 10,
+          "turnout_denominator": 113873,
+          "turnout_percent": 56.7
         },
         "7": {
           "name": "Järva- ja Viljandimaa",
           "allocated_seats": 9,
           "valid_ballots": 42029,
-          "elected_candidates": 7
+          "elected_candidates": 7,
+          "turnout_denominator": 76426,
+          "turnout_percent": 55.8
         },
         "8": {
           "name": "Jõgeva- ja Tartumaa",
           "allocated_seats": 8,
           "valid_ballots": 36450,
-          "elected_candidates": 9
+          "elected_candidates": 9,
+          "turnout_denominator": 65898,
+          "turnout_percent": 56.5
         },
         "9": {
           "name": "Tartu linn",
           "allocated_seats": 8,
           "valid_ballots": 38846,
-          "elected_candidates": 9
+          "elected_candidates": 9,
+          "turnout_denominator": 68926,
+          "turnout_percent": 57.4
         },
         "10": {
           "name": "Võru-, Valga- ja Põlvamaa",
           "allocated_seats": 10,
           "valid_ballots": 45735,
-          "elected_candidates": 10
+          "elected_candidates": 10,
+          "turnout_denominator": 83726,
+          "turnout_percent": 55.8
         },
         "11": {
           "name": "Pärnumaa",
           "allocated_seats": 8,
           "valid_ballots": 36558,
-          "elected_candidates": 8
+          "elected_candidates": 8,
+          "turnout_denominator": 66957,
+          "turnout_percent": 55.5
         }
       },
       "results": {
@@ -1984,84 +2061,108 @@
           "allocated_seats": 8,
           "valid_ballots": 40962,
           "elected_candidates": 10,
-          "candidates": 80
+          "candidates": 80,
+          "turnout_denominator": 66225,
+          "turnout_percent": 62.5
         },
         "2": {
           "name": "Tallinna Kesklinna, Lasnamäe ja Pirita linnaosa",
           "allocated_seats": 10,
           "valid_ballots": 54014,
           "elected_candidates": 11,
-          "candidates": 94
+          "candidates": 94,
+          "turnout_denominator": 88474,
+          "turnout_percent": 61.5
         },
         "3": {
           "name": "Tallinna Mustamäe ja Nõmme linnaosa",
           "allocated_seats": 8,
           "valid_ballots": 44898,
           "elected_candidates": 7,
-          "candidates": 81
+          "candidates": 81,
+          "turnout_denominator": 66064,
+          "turnout_percent": 68.5
         },
         "4": {
           "name": "Harju- ja Raplamaa",
           "allocated_seats": 12,
           "valid_ballots": 61978,
           "elected_candidates": 13,
-          "candidates": 105
+          "candidates": 105,
+          "turnout_denominator": 106646,
+          "turnout_percent": 58.7
         },
         "5": {
           "name": "Hiiu-, Lääne- ja Saaremaa",
           "allocated_seats": 7,
           "valid_ballots": 32011,
           "elected_candidates": 5,
-          "candidates": 69
+          "candidates": 69,
+          "turnout_denominator": 58680,
+          "turnout_percent": 55.0
         },
         "6": {
           "name": "Lääne-Virumaa",
           "allocated_seats": 6,
           "valid_ballots": 25894,
           "elected_candidates": 7,
-          "candidates": 59
+          "candidates": 59,
+          "turnout_denominator": 48357,
+          "turnout_percent": 54.2
         },
         "7": {
           "name": "Ida-Virumaa",
           "allocated_seats": 8,
           "valid_ballots": 33269,
           "elected_candidates": 7,
-          "candidates": 80
+          "candidates": 80,
+          "turnout_denominator": 64818,
+          "turnout_percent": 52.2
         },
         "8": {
           "name": "Järva- ja Viljandimaa",
           "allocated_seats": 9,
           "valid_ballots": 40226,
           "elected_candidates": 8,
-          "candidates": 82
+          "candidates": 82,
+          "turnout_denominator": 74268,
+          "turnout_percent": 54.7
         },
         "9": {
           "name": "Jõgeva- ja Tartumaa",
           "allocated_seats": 8,
           "valid_ballots": 38173,
           "elected_candidates": 8,
-          "candidates": 74
+          "candidates": 74,
+          "turnout_denominator": 65206,
+          "turnout_percent": 59.4
         },
         "10": {
           "name": "Tartu linn",
           "allocated_seats": 8,
           "valid_ballots": 41460,
           "elected_candidates": 8,
-          "candidates": 75
+          "candidates": 75,
+          "turnout_denominator": 72565,
+          "turnout_percent": 57.7
         },
         "11": {
           "name": "Võru-, Valga- ja Põlvamaa",
           "allocated_seats": 9,
           "valid_ballots": 45943,
           "elected_candidates": 10,
-          "candidates": 84
+          "candidates": 84,
+          "turnout_denominator": 81236,
+          "turnout_percent": 57.3
         },
         "12": {
           "name": "Pärnumaa",
           "allocated_seats": 8,
           "valid_ballots": 36060,
           "elected_candidates": 7,
-          "candidates": 80
+          "candidates": 80,
+          "turnout_denominator": 67175,
+          "turnout_percent": 54.3
         }
       },
       "results": {
@@ -2484,7 +2585,15 @@
         "total": 125389,
         "at_residence": 105688,
         "outside_residence": 19701
-      }
+      },
+      "flags": [
+        {
+          "field": "districts",
+          "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=52",
+          "checked_on": "2026-12-21",
+          "comment": "Two parliamentary tables give the same district turnout rates. Weighted by the published electorates they imply 58.185%, versus 58.239% from the national counts. The difference exceeds the 0.05 percentage points expected from rounding to the nearest tenth. No district voter counts are inferred."
+        }
+      ]
     },
     "ee:election:parliament:2007": {
       "election_date": "2007-03-04",
@@ -2512,84 +2621,108 @@
           "allocated_seats": 8,
           "valid_ballots": 47842,
           "elected_candidates": 10,
-          "candidates": 86
+          "candidates": 86,
+          "turnout_denominator": 72714,
+          "turnout_percent": 66.3
         },
         "2": {
           "name": "Tallinna Kesklinna, Lasnamäe ja Pirita linnaosa",
           "allocated_seats": 11,
           "valid_ballots": 63875,
           "elected_candidates": 11,
-          "candidates": 110
+          "candidates": 110,
+          "turnout_denominator": 99299,
+          "turnout_percent": 64.8
         },
         "3": {
           "name": "Tallinna Mustamäe ja Nõmme linnaosa",
           "allocated_seats": 8,
           "valid_ballots": 48945,
           "elected_candidates": 11,
-          "candidates": 86
+          "candidates": 86,
+          "turnout_denominator": 69664,
+          "turnout_percent": 70.8
         },
         "4": {
           "name": "Harju- ja Raplamaa",
           "allocated_seats": 13,
           "valid_ballots": 77598,
           "elected_candidates": 12,
-          "candidates": 111
+          "candidates": 111,
+          "turnout_denominator": 119603,
+          "turnout_percent": 65.4
         },
         "5": {
           "name": "Hiiu-, Lääne- ja Saaremaa",
           "allocated_seats": 7,
           "valid_ballots": 34138,
           "elected_candidates": 7,
-          "candidates": 68
+          "candidates": 68,
+          "turnout_denominator": 58611,
+          "turnout_percent": 58.8
         },
         "6": {
           "name": "Lääne-Virumaa",
           "allocated_seats": 6,
           "valid_ballots": 28950,
           "elected_candidates": 4,
-          "candidates": 59
+          "candidates": 59,
+          "turnout_denominator": 49561,
+          "turnout_percent": 59.0
         },
         "7": {
           "name": "Ida-Virumaa",
           "allocated_seats": 8,
           "valid_ballots": 35803,
           "elected_candidates": 6,
-          "candidates": 81
+          "candidates": 81,
+          "turnout_denominator": 68582,
+          "turnout_percent": 53.0
         },
         "8": {
           "name": "Järva- ja Viljandimaa",
           "allocated_seats": 8,
           "valid_ballots": 42204,
           "elected_candidates": 10,
-          "candidates": 75
+          "candidates": 75,
+          "turnout_denominator": 71965,
+          "turnout_percent": 59.2
         },
         "9": {
           "name": "Jõgeva- ja Tartumaa",
           "allocated_seats": 7,
           "valid_ballots": 40093,
           "elected_candidates": 5,
-          "candidates": 69
+          "candidates": 69,
+          "turnout_denominator": 65703,
+          "turnout_percent": 61.8
         },
         "10": {
           "name": "Tartu linn",
           "allocated_seats": 8,
           "valid_ballots": 44269,
           "elected_candidates": 9,
-          "candidates": 72
+          "candidates": 72,
+          "turnout_denominator": 71347,
+          "turnout_percent": 62.7
         },
         "11": {
           "name": "Võru-, Valga- ja Põlvamaa",
           "allocated_seats": 9,
           "valid_ballots": 46893,
           "elected_candidates": 9,
-          "candidates": 82
+          "candidates": 82,
+          "turnout_denominator": 80888,
+          "turnout_percent": 58.6
         },
         "12": {
           "name": "Pärnumaa",
           "allocated_seats": 8,
           "valid_ballots": 39603,
           "elected_candidates": 7,
-          "candidates": 76
+          "candidates": 76,
+          "turnout_denominator": 69306,
+          "turnout_percent": 57.7
         }
       },
       "results": {
@@ -3061,84 +3194,108 @@
           "allocated_seats": 9,
           "valid_ballots": 52722,
           "candidates": 68,
-          "elected_candidates": 10
+          "elected_candidates": 10,
+          "turnout_denominator": 76189,
+          "turnout_percent": 69.7
         },
         "2": {
           "name": "Tallinna Kesklinna, Lasnamäe ja Pirita linnaosa",
           "allocated_seats": 11,
           "valid_ballots": 71073,
           "candidates": 82,
-          "elected_candidates": 10
+          "elected_candidates": 10,
+          "turnout_denominator": 104478,
+          "turnout_percent": 68.4
         },
         "3": {
           "name": "Tallinna Mustamäe ja Nõmme linnaosa",
           "allocated_seats": 8,
           "valid_ballots": 50482,
           "candidates": 62,
-          "elected_candidates": 7
+          "elected_candidates": 7,
+          "turnout_denominator": 69816,
+          "turnout_percent": 72.8
         },
         "4": {
           "name": "Harju- ja Raplamaa",
           "allocated_seats": 14,
           "valid_ballots": 87255,
           "candidates": 99,
-          "elected_candidates": 14
+          "elected_candidates": 14,
+          "turnout_denominator": 130270,
+          "turnout_percent": 67.5
         },
         "5": {
           "name": "Hiiu-, Lääne- ja Saaremaa",
           "allocated_seats": 6,
           "valid_ballots": 34028,
           "candidates": 55,
-          "elected_candidates": 8
+          "elected_candidates": 8,
+          "turnout_denominator": 58583,
+          "turnout_percent": 58.5
         },
         "6": {
           "name": "Lääne-Virumaa",
           "allocated_seats": 5,
           "valid_ballots": 28379,
           "candidates": 45,
-          "elected_candidates": 5
+          "elected_candidates": 5,
+          "turnout_denominator": 48875,
+          "turnout_percent": 58.7
         },
         "7": {
           "name": "Ida-Virumaa",
           "allocated_seats": 8,
           "valid_ballots": 37360,
           "candidates": 68,
-          "elected_candidates": 8
+          "elected_candidates": 8,
+          "turnout_denominator": 67604,
+          "turnout_percent": 56.2
         },
         "8": {
           "name": "Järva- ja Viljandimaa",
           "allocated_seats": 8,
           "valid_ballots": 40993,
           "candidates": 60,
-          "elected_candidates": 10
+          "elected_candidates": 10,
+          "turnout_denominator": 70092,
+          "turnout_percent": 59.0
         },
         "9": {
           "name": "Jõgeva- ja Tartumaa",
           "allocated_seats": 7,
           "valid_ballots": 40317,
           "candidates": 59,
-          "elected_candidates": 6
+          "elected_candidates": 6,
+          "turnout_denominator": 67504,
+          "turnout_percent": 60.4
         },
         "10": {
           "name": "Tartu linn",
           "allocated_seats": 8,
           "valid_ballots": 45887,
           "candidates": 61,
-          "elected_candidates": 7
+          "elected_candidates": 7,
+          "turnout_denominator": 70968,
+          "turnout_percent": 65.1
         },
         "11": {
           "name": "Võru-, Valga- ja Põlvamaa",
           "allocated_seats": 9,
           "valid_ballots": 46382,
           "candidates": 68,
-          "elected_candidates": 10
+          "elected_candidates": 10,
+          "turnout_denominator": 79857,
+          "turnout_percent": 58.8
         },
         "12": {
           "name": "Pärnumaa",
           "allocated_seats": 8,
           "valid_ballots": 40255,
           "candidates": 62,
-          "elected_candidates": 6
+          "elected_candidates": 6,
+          "turnout_denominator": 69110,
+          "turnout_percent": 58.8
         }
       },
       "results": {
@@ -3541,84 +3698,108 @@
           "allocated_seats": 9,
           "valid_ballots": 56339,
           "elected_candidates": 10,
-          "candidates": 81
+          "candidates": 81,
+          "turnout_denominator": 82205,
+          "turnout_percent": 68.9
         },
         "2": {
           "name": "Tallinna Kesklinna, Lasnamäe ja Pirita linnaosa",
           "allocated_seats": 12,
           "valid_ballots": 74328,
           "elected_candidates": 10,
-          "candidates": 101
+          "candidates": 101,
+          "turnout_denominator": 110233,
+          "turnout_percent": 67.7
         },
         "3": {
           "name": "Tallinna Mustamäe ja Nõmme linnaosa",
           "allocated_seats": 8,
           "valid_ballots": 52210,
           "elected_candidates": 9,
-          "candidates": 71
+          "candidates": 71,
+          "turnout_denominator": 72276,
+          "turnout_percent": 72.6
         },
         "4": {
           "name": "Harju- ja Raplamaa",
           "allocated_seats": 14,
           "valid_ballots": 87779,
           "elected_candidates": 14,
-          "candidates": 115
+          "candidates": 115,
+          "turnout_denominator": 129068,
+          "turnout_percent": 68.4
         },
         "5": {
           "name": "Hiiu-, Lääne- ja Saaremaa",
           "allocated_seats": 6,
           "valid_ballots": 33673,
           "elected_candidates": 7,
-          "candidates": 54
+          "candidates": 54,
+          "turnout_denominator": 56033,
+          "turnout_percent": 60.4
         },
         "6": {
           "name": "Lääne-Virumaa",
           "allocated_seats": 5,
           "valid_ballots": 26934,
           "elected_candidates": 3,
-          "candidates": 49
+          "candidates": 49,
+          "turnout_denominator": 45899,
+          "turnout_percent": 59.2
         },
         "7": {
           "name": "Ida-Virumaa",
           "allocated_seats": 7,
           "valid_ballots": 34482,
           "elected_candidates": 6,
-          "candidates": 61
+          "candidates": 61,
+          "turnout_denominator": 63380,
+          "turnout_percent": 55.0
         },
         "8": {
           "name": "Järva- ja Viljandimaa",
           "allocated_seats": 7,
           "valid_ballots": 38622,
           "elected_candidates": 9,
-          "candidates": 61
+          "candidates": 61,
+          "turnout_denominator": 65256,
+          "turnout_percent": 59.7
         },
         "9": {
           "name": "Jõgeva- ja Tartumaa",
           "allocated_seats": 8,
           "valid_ballots": 40859,
           "elected_candidates": 8,
-          "candidates": 67
+          "candidates": 67,
+          "turnout_denominator": 66106,
+          "turnout_percent": 62.3
         },
         "10": {
           "name": "Tartu linn",
           "allocated_seats": 8,
           "valid_ballots": 44907,
           "elected_candidates": 9,
-          "candidates": 70
+          "candidates": 70,
+          "turnout_denominator": 68149,
+          "turnout_percent": 66.3
         },
         "11": {
           "name": "Võru-, Valga- ja Põlvamaa",
           "allocated_seats": 9,
           "valid_ballots": 44561,
           "elected_candidates": 10,
-          "candidates": 76
+          "candidates": 76,
+          "turnout_denominator": 75542,
+          "turnout_percent": 59.5
         },
         "12": {
           "name": "Pärnumaa",
           "allocated_seats": 8,
           "valid_ballots": 39459,
           "elected_candidates": 6,
-          "candidates": 66
+          "candidates": 66,
+          "turnout_denominator": 65646,
+          "turnout_percent": 60.6
         }
       },
       "results": {
@@ -4025,6 +4206,12 @@
           "checked_on": "2026-12-21",
           "source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/toimunud-riigikogu-valimised",
           "comment": "The advance voting table reports 176,328 electronic votes, not the 176,491 voters in the internet voting statistics. The advance total uses the table's own count. Do not add these figures or substitute one for the other."
+        },
+        {
+          "field": "advance_voting",
+          "checked_on": "2026-12-21",
+          "source": "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=35",
+          "comment": "The commission report includes 176,491 online voters in its total of 296,177. The current archive counts 176,328 valid online votes, giving 296,014. Both give the same paper counts."
         }
       ],
       "internet_voting": {
@@ -4070,84 +4257,108 @@
           "allocated_seats": 10,
           "valid_ballots": 56191,
           "elected_candidates": 11,
-          "candidates": 107
+          "candidates": 107,
+          "turnout_denominator": 85469,
+          "turnout_percent": 66.4
         },
         "2": {
           "name": "Tallinna Kesklinna, Lasnamäe ja Pirita linnaosa",
           "allocated_seats": 13,
           "valid_ballots": 69964,
           "elected_candidates": 13,
-          "candidates": 134
+          "candidates": 134,
+          "turnout_denominator": 111135,
+          "turnout_percent": 63.3
         },
         "3": {
           "name": "Tallinna Mustamäe ja Nõmme linnaosa",
           "allocated_seats": 8,
           "valid_ballots": 49882,
           "elected_candidates": 8,
-          "candidates": 87
+          "candidates": 87,
+          "turnout_denominator": 71882,
+          "turnout_percent": 69.8
         },
         "4": {
           "name": "Harju- ja Raplamaa",
           "allocated_seats": 15,
           "valid_ballots": 90729,
           "elected_candidates": 13,
-          "candidates": 153
+          "candidates": 153,
+          "turnout_denominator": 133437,
+          "turnout_percent": 68.4
         },
         "5": {
           "name": "Hiiu-, Lääne- ja Saaremaa",
           "allocated_seats": 6,
           "valid_ballots": 31997,
           "elected_candidates": 6,
-          "candidates": 72
+          "candidates": 72,
+          "turnout_denominator": 51093,
+          "turnout_percent": 63.0
         },
         "6": {
           "name": "Lääne-Virumaa",
           "allocated_seats": 5,
           "valid_ballots": 26934,
           "elected_candidates": 5,
-          "candidates": 60
+          "candidates": 60,
+          "turnout_denominator": 44583,
+          "turnout_percent": 60.8
         },
         "7": {
           "name": "Ida-Virumaa",
           "allocated_seats": 7,
           "valid_ballots": 27013,
           "elected_candidates": 6,
-          "candidates": 75
+          "candidates": 75,
+          "turnout_denominator": 56836,
+          "turnout_percent": 48.2
         },
         "8": {
           "name": "Järva- ja Viljandimaa",
           "allocated_seats": 7,
           "valid_ballots": 37448,
           "elected_candidates": 7,
-          "candidates": 79
+          "candidates": 79,
+          "turnout_denominator": 61657,
+          "turnout_percent": 61.2
         },
         "9": {
           "name": "Jõgeva- ja Tartumaa",
           "allocated_seats": 7,
           "valid_ballots": 41847,
           "elected_candidates": 7,
-          "candidates": 78
+          "candidates": 78,
+          "turnout_denominator": 66245,
+          "turnout_percent": 63.7
         },
         "10": {
           "name": "Tartu linn",
           "allocated_seats": 8,
           "valid_ballots": 44831,
           "elected_candidates": 8,
-          "candidates": 83
+          "candidates": 83,
+          "turnout_denominator": 67525,
+          "turnout_percent": 66.7
         },
         "11": {
           "name": "Võru-, Valga- ja Põlvamaa",
           "allocated_seats": 8,
           "valid_ballots": 43090,
           "elected_candidates": 10,
-          "candidates": 91
+          "candidates": 91,
+          "turnout_denominator": 70706,
+          "turnout_percent": 61.5
         },
         "12": {
           "name": "Pärnumaa",
           "allocated_seats": 7,
           "valid_ballots": 41215,
           "elected_candidates": 7,
-          "candidates": 80
+          "candidates": 80,
+          "turnout_denominator": 66852,
+          "turnout_percent": 62.0
         }
       },
       "results": {
@@ -4556,7 +4767,15 @@
         "at_residence": 59089,
         "outside_residence": 40088,
         "electronic": 247232
-      }
+      },
+      "flags": [
+        {
+          "field": "polling_places_abroad",
+          "checked_on": "2026-12-21",
+          "source": "https://www.riigikogu.ee/wp-content/uploads/2023/12/XIV-Riigikogu-koosseis.pdf#page=44",
+          "comment": "The election archive lists 38 polling places abroad. The parliamentary comparison lists 40. The reason for the difference is unconfirmed."
+        }
+      ]
     },
     "ee:election:parliament:2023": {
       "election_date": "2023-03-05",
@@ -4584,84 +4803,108 @@
           "allocated_seats": 10,
           "valid_ballots": 61610,
           "candidates": 97,
-          "elected_candidates": 13
+          "elected_candidates": 13,
+          "turnout_denominator": 95660,
+          "turnout_percent": 64.8
         },
         "2": {
           "name": "Tallinna Kesklinna, Lasnamäe ja Pirita linnaosa",
           "allocated_seats": 13,
           "valid_ballots": 74813,
           "candidates": 117,
-          "elected_candidates": 14
+          "elected_candidates": 14,
+          "turnout_denominator": 121703,
+          "turnout_percent": 61.8
         },
         "3": {
           "name": "Tallinna Mustamäe ja Nõmme linnaosa",
           "allocated_seats": 8,
           "valid_ballots": 51084,
           "candidates": 77,
-          "elected_candidates": 7
+          "elected_candidates": 7,
+          "turnout_denominator": 74270,
+          "turnout_percent": 69.1
         },
         "4": {
           "name": "Harju- (v.a Tallinn) ja Raplamaa",
           "allocated_seats": 16,
           "valid_ballots": 105586,
           "candidates": 138,
-          "elected_candidates": 15
+          "elected_candidates": 15,
+          "turnout_denominator": 151230,
+          "turnout_percent": 70.1
         },
         "5": {
           "name": "Hiiu-, Lääne- ja Saaremaa",
           "allocated_seats": 6,
           "valid_ballots": 35856,
           "candidates": 60,
-          "elected_candidates": 5
+          "elected_candidates": 5,
+          "turnout_denominator": 54833,
+          "turnout_percent": 65.7
         },
         "6": {
           "name": "Lääne-Virumaa",
           "allocated_seats": 5,
           "valid_ballots": 28277,
           "candidates": 54,
-          "elected_candidates": 4
+          "elected_candidates": 4,
+          "turnout_denominator": 46777,
+          "turnout_percent": 60.8
         },
         "7": {
           "name": "Ida-Virumaa",
           "allocated_seats": 6,
           "valid_ballots": 29542,
           "candidates": 65,
-          "elected_candidates": 3
+          "elected_candidates": 3,
+          "turnout_denominator": 63897,
+          "turnout_percent": 46.6
         },
         "8": {
           "name": "Järva- ja Viljandimaa",
           "allocated_seats": 7,
           "valid_ballots": 39297,
           "candidates": 67,
-          "elected_candidates": 7
+          "elected_candidates": 7,
+          "turnout_denominator": 64186,
+          "turnout_percent": 61.6
         },
         "9": {
           "name": "Jõgeva- ja Tartumaa (v.a Tartu linn)",
           "allocated_seats": 7,
           "valid_ballots": 46891,
           "candidates": 70,
-          "elected_candidates": 6
+          "elected_candidates": 6,
+          "turnout_denominator": 72900,
+          "turnout_percent": 64.8
         },
         "10": {
           "name": "Tartu linn",
           "allocated_seats": 8,
           "valid_ballots": 49068,
           "candidates": 79,
-          "elected_candidates": 8
+          "elected_candidates": 8,
+          "turnout_denominator": 73456,
+          "turnout_percent": 67.1
         },
         "11": {
           "name": "Võru-, Valga- ja Põlvamaa",
           "allocated_seats": 8,
           "valid_ballots": 44403,
           "candidates": 78,
-          "elected_candidates": 11
+          "elected_candidates": 11,
+          "turnout_denominator": 76214,
+          "turnout_percent": 58.7
         },
         "12": {
           "name": "Pärnumaa",
           "allocated_seats": 7,
           "valid_ballots": 43872,
           "candidates": 66,
-          "elected_candidates": 8
+          "elected_candidates": 8,
+          "turnout_denominator": 71003,
+          "turnout_percent": 62.1
         }
       },
       "results": {
@@ -5033,6 +5276,24 @@
           "checked_on": "2026-12-21",
           "source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/toimunud-riigikogu-valimised",
           "comment": "The advance voting table reports 312,181 electronic votes, not the 313,514 voters in the internet voting statistics. The advance total uses the table's own count. Do not add these figures or substitute one for the other."
+        },
+        {
+          "field": "polling_places_abroad",
+          "checked_on": "2026-12-21",
+          "source": "https://www.riigikogu.ee/wp-content/uploads/2023/12/XIV-Riigikogu-koosseis.pdf#page=44",
+          "comment": "The election archive lists 40 polling places abroad. The parliamentary comparison lists 41. The reason for the difference is unconfirmed."
+        },
+        {
+          "field": "advance_voting",
+          "checked_on": "2026-12-21",
+          "source": "https://www.riigikogu.ee/wp-content/uploads/2023/12/XIV-Riigikogu-koosseis.pdf#page=44",
+          "comment": "The parliamentary comparison reports 11,087 voting outside their home constituency in Estonia. The archive reports 12,913 outside their area of residence. The difference equals the 1,826 paper voters abroad, but the categories are not explicitly reconciled."
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-21",
+          "source": "https://www.riigikogu.ee/wp-content/uploads/2023/12/XIV-Riigikogu-koosseis.pdf#page=44",
+          "comment": "The parliamentary comparison lists 11 independents. The election summary and candidate tree agree on 10."
         }
       ],
       "internet_voting": {

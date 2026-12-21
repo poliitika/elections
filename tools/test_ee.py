@@ -121,6 +121,16 @@ class EstonianElectionTest(unittest.TestCase):
                     self.assertEqual((count, row['voting_districts'], row['polling_places_abroad']), (12, 405, 40))
                 self.assertEqual(sum(d['allocated_seats'] for d in districts.values()), row['seats'])
                 self.assertEqual(sum(d['elected_candidates'] for d in districts.values()), row['seats'])
+                if ':parliament:' in key:
+                    self.assertEqual(sum(d['turnout_denominator'] for d in districts.values()), row['turnout_denominator'])
+                    # Each district rate is published to one decimal place, not as a voter count.
+                    weighted = sum(d['turnout_denominator'] * d['turnout_percent'] for d in districts.values())
+                    difference = (weighted - 100 * row['voters']) / row['turnout_denominator']
+                    if key.endswith(':2003'):
+                        self.assertAlmostEqual(difference, -0.053403, places=6)
+                        self.assertTrue(any(f.get('field') == 'districts' for f in row['flags']))
+                    else:
+                        self.assertLessEqual(abs(difference), 0.05)
                 for district in districts.values():
                     if 'candidates' in district:
                         self.assertLessEqual(district['elected_candidates'], district['candidates'])

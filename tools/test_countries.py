@@ -29,6 +29,17 @@ class CountryTest(unittest.TestCase):
                         if terms is not None:
                             self.assertEqual(terms[row['term_id']]['election_date'], row['election_date'])
 
+    def test_finnish_worldwide_totals(self):
+        data = json.loads((ROOT / 'data/fi.json').read_text(encoding='utf-8'))
+        for year, candidates in zip(range(2003, 2024, 4), (2029, 2004, 2315, 2146, 2468, 2424)):
+            row = data['elections'][f'fi:election:parliament:{year}']
+            self.assertEqual(row['turnout_basis'], 'all_registered')
+            self.assertEqual(round(row['voters'] * 100 / row['turnout_denominator'], 1), row['turnout_percent'])
+            self.assertEqual((row['candidates'], row['seats']), (candidates, 200))
+            self.assertEqual(row['electoral_districts'], 15 if year < 2015 else 13)
+        self.assertEqual(row['voters'], 3078010 + 32028)
+        self.assertEqual(row['turnout_denominator'], 4277487 + 262950)
+
     def test_latvian_envelopes(self):
         data = json.loads((ROOT / 'data/lv.json').read_text(encoding='utf-8'))
         row = data['elections']['lv:election:parliament:2026']

@@ -1,6 +1,8 @@
 {
   "country_code": "fi",
   "sources": [
+    "https://otos.stat.fi/handle/123456789/17135",
+    "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1998/714",
     "https://tulospalvelu.vaalit.fi/EKV-2023/en/lasktila.html",
     "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_alu_maa.xml.zip",
     "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13sx.px",
@@ -18,6 +20,20 @@
   ],
   "retrieved_on": "2026-12-21",
   "elections": {
+    "fi:election:parliament:1999": {
+      "election_date": "1999-03-21",
+      "term_id": "fi:parliament:1999",
+      "list_vote_target": "candidate",
+      "turnout_denominator": 4152430,
+      "turnout_basis": "all_registered",
+      "voters": 2710095,
+      "turnout_percent": 65.3,
+      "valid_ballots": 2681291,
+      "invalid_ballots": 28804,
+      "electoral_districts": 15,
+      "candidates": 1993,
+      "seats": 200
+    },
     "fi:election:parliament:2003": {
       "election_date": "2003-03-16",
       "term_id": "fi:parliament:2003",
@@ -100,7 +116,22 @@
       "invalid_ballots": 14434,
       "electoral_districts": 13,
       "candidates": 2424,
-      "seats": 200
+      "seats": 200,
+      "districts": {
+        "01": {"name": "Helsingin vaalipiiri", "allocated_seats": 23, "turnout_denominator": 546375, "voters": 391480, "valid_ballots": 388501, "candidates": 293},
+        "02": {"name": "Uudenmaan vaalipiiri", "allocated_seats": 37, "turnout_denominator": 801205, "voters": 567240, "valid_ballots": 565306, "candidates": 485},
+        "03": {"name": "Varsinais-Suomen vaalipiiri", "allocated_seats": 17, "turnout_denominator": 398903, "voters": 279834, "valid_ballots": 278772, "candidates": 214},
+        "04": {"name": "Satakunnan vaalipiiri", "allocated_seats": 8, "turnout_denominator": 176653, "voters": 120134, "valid_ballots": 119611, "candidates": 124},
+        "05": {"name": "Ahvenanmaan maakunnan vaalipiiri", "allocated_seats": 1, "turnout_denominator": 28236, "voters": 13510, "valid_ballots": 13383, "candidates": 15},
+        "06": {"name": "Hämeen vaalipiiri", "allocated_seats": 14, "turnout_denominator": 310047, "voters": 208647, "valid_ballots": 207266, "candidates": 144},
+        "07": {"name": "Pirkanmaan vaalipiiri", "allocated_seats": 20, "turnout_denominator": 437155, "voters": 311098, "valid_ballots": 309941, "candidates": 239},
+        "08": {"name": "Kaakkois-Suomen vaalipiiri", "allocated_seats": 15, "turnout_denominator": 353468, "voters": 229626, "valid_ballots": 228628, "candidates": 158},
+        "09": {"name": "Savo-Karjalan vaalipiiri", "allocated_seats": 15, "turnout_denominator": 343887, "voters": 225244, "valid_ballots": 224357, "candidates": 156},
+        "10": {"name": "Vaasan vaalipiiri", "allocated_seats": 16, "turnout_denominator": 365027, "voters": 248114, "valid_ballots": 246966, "candidates": 161},
+        "11": {"name": "Keski-Suomen vaalipiiri", "allocated_seats": 10, "turnout_denominator": 226335, "voters": 153987, "valid_ballots": 153254, "candidates": 146},
+        "12": {"name": "Oulun vaalipiiri", "allocated_seats": 18, "turnout_denominator": 393643, "voters": 262709, "valid_ballots": 261715, "candidates": 177},
+        "13": {"name": "Lapin vaalipiiri", "allocated_seats": 6, "turnout_denominator": 159503, "voters": 98415, "valid_ballots": 97904, "candidates": 112}
+      }
     }
   }
 }

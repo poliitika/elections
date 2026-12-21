@@ -31,7 +31,7 @@ class CountryTest(unittest.TestCase):
 
     def test_finnish_worldwide_totals(self):
         data = json.loads((ROOT / 'data/fi.json').read_text(encoding='utf-8'))
-        for year, candidates in zip(range(2003, 2024, 4), (2029, 2004, 2315, 2146, 2468, 2424)):
+        for year, candidates in zip(range(1999, 2024, 4), (1925 + 68, 2029, 2004, 2315, 2146, 2468, 2424)):
             row = data['elections'][f'fi:election:parliament:{year}']
             self.assertEqual(row['turnout_basis'], 'all_registered')
             self.assertEqual(round(row['voters'] * 100 / row['turnout_denominator'], 1), row['turnout_percent'])
@@ -39,6 +39,12 @@ class CountryTest(unittest.TestCase):
             self.assertEqual(row['electoral_districts'], 15 if year < 2015 else 13)
         self.assertEqual(row['voters'], 3078010 + 32028)
         self.assertEqual(row['turnout_denominator'], 4277487 + 262950)
+        self.assertEqual(set(row['districts']), {f'{i:02}' for i in range(1, 14)})
+        districts = row['districts'].values()
+        for field in ('turnout_denominator', 'voters', 'valid_ballots', 'candidates'):
+            self.assertEqual(sum(d[field] for d in districts), row[field])
+        self.assertEqual(sum(d['allocated_seats'] for d in districts), row['seats'])
+        self.assertEqual(row['districts']['05']['allocated_seats'], 1)
 
     def test_lithuanian_ballots_and_runoff(self):
         data = json.loads((ROOT / 'data/lt.json').read_text(encoding='utf-8'))

@@ -152,7 +152,8 @@
     "https://opendata.valimised.ee/api/KOV_2025/POSTELECTION_PARTICIPATION_INFO.xml",
     "https://www.riigikogu.ee/wp-content/uploads/2023/12/XIV-Riigikogu-koosseis.pdf#page=44",
     "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=35",
-    "https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=52"
+    "https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=52",
+    "https://rk2023.valimised.ee/resources/detailed-voting-result/data.json"
   ],
   "retrieved_on": "2026-12-21",
   "elections": {
@@ -935,7 +936,12 @@
           "comment": "The district results include 26 independent entries. All 25 listed on page 38 are accounted for. The additional district 12 row is absent from that table and is excluded from counts. Its status is unresolved.",
           "source": "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=38"
         }
-      ]
+      ],
+      "voting_abroad": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/toimunud-riigikogu-valimised",
+        "total": 9349,
+        "paper": 9349
+      }
     },
     "ee:election:parliament:1995": {
       "election_date": "1995-03-05",
@@ -1649,6 +1655,11 @@
       "advance_voting": {
         "source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/toimunud-riigikogu-valimised",
         "total": 125101
+      },
+      "voting_abroad": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/toimunud-riigikogu-valimised",
+        "total": 6678,
+        "paper": 6678
       }
     },
     "ee:election:parliament:1999": {
@@ -2033,6 +2044,15 @@
         "total": 71455,
         "at_residence": 63150,
         "outside_residence": 8305
+      },
+      "voting_abroad": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/toimunud-riigikogu-valimised",
+        "total": 3294,
+        "paper": 3294
+      },
+      "home_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/toimunud-riigikogu-valimised",
+        "total": 14834
       }
     },
     "ee:election:parliament:2003": {
@@ -2593,7 +2613,16 @@
           "checked_on": "2026-12-21",
           "comment": "Two parliamentary tables give the same district turnout rates. Weighted by the published electorates they imply 58.185%, versus 58.239% from the national counts. The difference exceeds the 0.05 percentage points expected from rounding to the nearest tenth. No district voter counts are inferred."
         }
-      ]
+      ],
+      "voting_abroad": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/toimunud-riigikogu-valimised",
+        "total": 1915,
+        "paper": 1915
+      },
+      "home_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/toimunud-riigikogu-valimised",
+        "total": 12682
+      }
     },
     "ee:election:parliament:2007": {
       "election_date": "2007-03-04",
@@ -3166,6 +3195,24 @@
         "at_residence": 103144,
         "outside_residence": 38099,
         "electronic": 30275
+      },
+      "voting_abroad": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/toimunud-riigikogu-valimised",
+        "total": 2265,
+        "paper": 2146,
+        "electronic": 119
+      },
+      "flags": [
+        {
+          "field": "home_voting",
+          "checked_on": "2026-12-21",
+          "source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/toimunud-riigikogu-valimised",
+          "comment": "The archive gives 1.9% of participants voting at home. Its count of 11,030 out of 555,463 gives 2.0% rounded. We retain the count."
+        }
+      ],
+      "home_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/toimunud-riigikogu-valimised",
+        "total": 11030
       }
     },
     "ee:election:parliament:2011": {
@@ -3670,6 +3717,16 @@
         "at_residence": 83099,
         "outside_residence": 26098,
         "electronic": 140846
+      },
+      "voting_abroad": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/toimunud-riigikogu-valimised",
+        "total": 2763,
+        "paper": 1568,
+        "electronic": 1195
+      },
+      "home_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/toimunud-riigikogu-valimised",
+        "total": 7648
       }
     },
     "ee:election:parliament:2015": {
@@ -4229,6 +4286,16 @@
         "at_residence": 71352,
         "outside_residence": 48334,
         "electronic": 176328
+      },
+      "voting_abroad": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/toimunud-riigikogu-valimised",
+        "total": 3998,
+        "paper": 1251,
+        "electronic": 2747
+      },
+      "home_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/toimunud-riigikogu-valimised",
+        "total": 6242
       }
     },
     "ee:election:parliament:2019": {
@@ -4775,7 +4842,17 @@
           "source": "https://www.riigikogu.ee/wp-content/uploads/2023/12/XIV-Riigikogu-koosseis.pdf#page=44",
           "comment": "The election archive lists 38 polling places abroad. The parliamentary comparison lists 40. The reason for the difference is unconfirmed."
         }
-      ]
+      ],
+      "voting_abroad": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/toimunud-riigikogu-valimised",
+        "total": 6454,
+        "paper": 2107,
+        "electronic": 4347
+      },
+      "home_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/toimunud-riigikogu-valimised",
+        "total": 5127
+      }
     },
     "ee:election:parliament:2023": {
       "election_date": "2023-03-05",
@@ -4805,7 +4882,8 @@
           "candidates": 97,
           "elected_candidates": 13,
           "turnout_denominator": 95660,
-          "turnout_percent": 64.8
+          "turnout_percent": 64.8,
+          "voters": 62010
         },
         "2": {
           "name": "Tallinna Kesklinna, Lasnamäe ja Pirita linnaosa",
@@ -4814,7 +4892,8 @@
           "candidates": 117,
           "elected_candidates": 14,
           "turnout_denominator": 121703,
-          "turnout_percent": 61.8
+          "turnout_percent": 61.8,
+          "voters": 75264
         },
         "3": {
           "name": "Tallinna Mustamäe ja Nõmme linnaosa",
@@ -4823,7 +4902,8 @@
           "candidates": 77,
           "elected_candidates": 7,
           "turnout_denominator": 74270,
-          "turnout_percent": 69.1
+          "turnout_percent": 69.1,
+          "voters": 51310
         },
         "4": {
           "name": "Harju- (v.a Tallinn) ja Raplamaa",
@@ -4832,7 +4912,8 @@
           "candidates": 138,
           "elected_candidates": 15,
           "turnout_denominator": 151230,
-          "turnout_percent": 70.1
+          "turnout_percent": 70.1,
+          "voters": 106075
         },
         "5": {
           "name": "Hiiu-, Lääne- ja Saaremaa",
@@ -4841,7 +4922,8 @@
           "candidates": 60,
           "elected_candidates": 5,
           "turnout_denominator": 54833,
-          "turnout_percent": 65.7
+          "turnout_percent": 65.7,
+          "voters": 36017
         },
         "6": {
           "name": "Lääne-Virumaa",
@@ -4850,7 +4932,8 @@
           "candidates": 54,
           "elected_candidates": 4,
           "turnout_denominator": 46777,
-          "turnout_percent": 60.8
+          "turnout_percent": 60.8,
+          "voters": 28449
         },
         "7": {
           "name": "Ida-Virumaa",
@@ -4859,7 +4942,8 @@
           "candidates": 65,
           "elected_candidates": 3,
           "turnout_denominator": 63897,
-          "turnout_percent": 46.6
+          "turnout_percent": 46.6,
+          "voters": 29807
         },
         "8": {
           "name": "Järva- ja Viljandimaa",
@@ -4868,7 +4952,8 @@
           "candidates": 67,
           "elected_candidates": 7,
           "turnout_denominator": 64186,
-          "turnout_percent": 61.6
+          "turnout_percent": 61.6,
+          "voters": 39544
         },
         "9": {
           "name": "Jõgeva- ja Tartumaa (v.a Tartu linn)",
@@ -4877,7 +4962,8 @@
           "candidates": 70,
           "elected_candidates": 6,
           "turnout_denominator": 72900,
-          "turnout_percent": 64.8
+          "turnout_percent": 64.8,
+          "voters": 47204
         },
         "10": {
           "name": "Tartu linn",
@@ -4886,7 +4972,8 @@
           "candidates": 79,
           "elected_candidates": 8,
           "turnout_denominator": 73456,
-          "turnout_percent": 67.1
+          "turnout_percent": 67.1,
+          "voters": 49263
         },
         "11": {
           "name": "Võru-, Valga- ja Põlvamaa",
@@ -4895,7 +4982,8 @@
           "candidates": 78,
           "elected_candidates": 11,
           "turnout_denominator": 76214,
-          "turnout_percent": 58.7
+          "turnout_percent": 58.7,
+          "voters": 44745
         },
         "12": {
           "name": "Pärnumaa",
@@ -4904,7 +4992,8 @@
           "candidates": 66,
           "elected_candidates": 8,
           "turnout_denominator": 71003,
-          "turnout_percent": 62.1
+          "turnout_percent": 62.1,
+          "voters": 44113
         }
       },
       "results": {
@@ -5294,6 +5383,12 @@
           "checked_on": "2026-12-21",
           "source": "https://www.riigikogu.ee/wp-content/uploads/2023/12/XIV-Riigikogu-koosseis.pdf#page=44",
           "comment": "The parliamentary comparison lists 11 independents. The election summary and candidate tree agree on 10."
+        },
+        {
+          "field": "home_voting",
+          "checked_on": "2026-12-21",
+          "source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/toimunud-riigikogu-valimised",
+          "comment": "The archive gives 3,502 home voters, identical to the invalid ballot count. The detailed result and parliamentary comparison both give 3,663 home voters."
         }
       ],
       "internet_voting": {
@@ -5311,6 +5406,16 @@
         "at_residence": 128769,
         "outside_residence": 12913,
         "electronic": 312181
+      },
+      "voting_abroad": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/toimunud-riigikogu-valimised",
+        "total": 9090,
+        "paper": 1826,
+        "electronic": 7264
+      },
+      "home_voting": {
+        "source": "https://rk2023.valimised.ee/resources/detailed-voting-result/data.json",
+        "total": 3663
       }
     },
     "ee:election:european-parliament:2004": {
@@ -5412,6 +5517,15 @@
         "total": 69015,
         "at_residence": 51145,
         "outside_residence": 17870
+      },
+      "voting_abroad": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/euroopa-parlamendi-valimised/toimunud-euroopa-parlamendi-valimised",
+        "total": 1509,
+        "paper": 1509
+      },
+      "home_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/euroopa-parlamendi-valimised/toimunud-euroopa-parlamendi-valimised",
+        "total": 4142
       }
     },
     "ee:election:european-parliament:2009": {
@@ -5540,6 +5654,16 @@
         "at_residence": 55814,
         "outside_residence": 14793,
         "electronic": 58669
+      },
+      "voting_abroad": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/euroopa-parlamendi-valimised/toimunud-euroopa-parlamendi-valimised",
+        "total": 1307,
+        "paper": 1004,
+        "electronic": 303
+      },
+      "home_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/euroopa-parlamendi-valimised/toimunud-euroopa-parlamendi-valimised",
+        "total": 3689
       }
     },
     "ee:election:european-parliament:2014": {
@@ -5647,6 +5771,16 @@
         "at_residence": 45543,
         "outside_residence": 25617,
         "electronic": 103151
+      },
+      "voting_abroad": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/euroopa-parlamendi-valimised/toimunud-euroopa-parlamendi-valimised",
+        "total": 1657,
+        "paper": 572,
+        "electronic": 1085
+      },
+      "home_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/euroopa-parlamendi-valimised/toimunud-euroopa-parlamendi-valimised",
+        "total": 2858
       }
     },
     "ee:election:european-parliament:2019": {
@@ -5771,6 +5905,16 @@
         "at_residence": 38299,
         "outside_residence": 30210,
         "electronic": 155521
+      },
+      "voting_abroad": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/euroopa-parlamendi-valimised/toimunud-euroopa-parlamendi-valimised",
+        "total": 3112,
+        "paper": 754,
+        "electronic": 2358
+      },
+      "home_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/euroopa-parlamendi-valimised/toimunud-euroopa-parlamendi-valimised",
+        "total": 2086
       }
     },
     "ee:election:european-parliament:2024": {
@@ -5898,6 +6042,16 @@
         "outside_residence": 53782,
         "residence_unspecified": 495,
         "electronic": 153269
+      },
+      "voting_abroad": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/euroopa-parlamendi-valimised/toimunud-euroopa-parlamendi-valimised",
+        "total": 2980,
+        "paper": 522,
+        "electronic": 2458
+      },
+      "home_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/euroopa-parlamendi-valimised/toimunud-euroopa-parlamendi-valimised",
+        "total": 1100
       }
     },
     "ee:election:municipal:1993": {
@@ -5999,6 +6153,10 @@
         "total": 95449,
         "at_residence": 87909,
         "outside_residence": 7540
+      },
+      "home_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
+        "total": 16299
       }
     },
     "ee:election:municipal:2002": {
@@ -6024,6 +6182,10 @@
         "total": 105637,
         "at_residence": 96872,
         "outside_residence": 8765
+      },
+      "home_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
+        "total": 17158
       }
     },
     "ee:election:municipal:2005": {
@@ -6068,7 +6230,11 @@
           "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
           "comment": "The advance voting table reports 9,287 electronic votes, not the 9,317 voters in the internet voting statistics. The advance total uses the table's own count. Do not add these figures or substitute one for the other."
         }
-      ]
+      ],
+      "home_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
+        "total": 11026
+      }
     },
     "ee:election:municipal:2009": {
       "election_date": "2009-10-18",
@@ -6112,7 +6278,11 @@
           "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
           "comment": "The advance voting table reports 104,313 electronic votes, not the 104,413 voters in the internet voting statistics. The advance total uses the table's own count. Do not add these figures or substitute one for the other."
         }
-      ]
+      ],
+      "home_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
+        "total": 9703
+      }
     },
     "ee:election:municipal:2013": {
       "election_date": "2013-10-20",
@@ -6146,6 +6316,12 @@
           "checked_on": "2026-12-21",
           "source": "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika",
           "comment": "The online group totals and the counted column both give 133662. The table also lists one invalid ballot, but subtracting it after 146 cancellations would give 133661. The published group sum is retained; intermediate figures are omitted pending clarification."
+        },
+        {
+          "field": "home_voting",
+          "checked_on": "2026-12-21",
+          "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
+          "comment": "The archive gives 1.0% of participants voting at home. Its count of 9,327 out of 630,050 gives 1.5% rounded. We retain the count."
         }
       ],
       "internet_voting": {
@@ -6160,6 +6336,10 @@
         "at_residence": 90543,
         "outside_residence": 40857,
         "electronic": 133808
+      },
+      "home_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
+        "total": 9327
       }
     },
     "ee:election:municipal:2017": {
@@ -6254,6 +6434,10 @@
         "at_residence": 72668,
         "outside_residence": 48220,
         "electronic": 186034
+      },
+      "home_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
+        "total": 6439
       }
     },
     "ee:election:municipal:2021": {
@@ -7412,6 +7596,10 @@
         "at_residence": 86062,
         "outside_residence": 63761,
         "electronic": 273620
+      },
+      "home_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
+        "total": 4446
       }
     },
     "ee:election:municipal:2025": {
@@ -8547,7 +8735,11 @@
           "source": "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika",
           "comment": "The online summary labels 270815 as counted and also lists three invalid ballots. The participation notice gives 270818 entering the count, consistent with voters minus cancellations. We use 270818 before invalid ballots and the detailed result of 270815 valid."
         }
-      ]
+      ],
+      "home_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
+        "total": 2273
+      }
     }
   }
 }

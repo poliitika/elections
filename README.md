@@ -59,7 +59,7 @@ console.log(party.district_candidates['4']); // 18
 
 `electoral_districts` counts constituencies that elect representatives. `voting_districts` counts administrative voting districts, and `polling_places_abroad` counts places to vote abroad, not countries. For example, in 2023 these were 12, 405 and 40 respectively. Do not add these counts together. `districts` maps each district number to its name and `allocated_seats` (seats apportioned before voting, not mandates won locally). Use the election ID and district number together. For example, `districts["10"]` included both Tartu city and county in 1992, but only Tartu city in 2023.
 
-For all 106 Riigikogu district records, `turnout_denominator` is the published electorate for turnout and `turnout_percent` is rounded to one decimal place. The denominators sum to the national basis. Do not recover exact voter counts by multiplying rounded percentages by electorates.
+For all 106 Riigikogu district records, `turnout_denominator` is the published electorate for turnout and `turnout_percent` is rounded to one decimal place. The denominators sum to the national basis. Exact district `voters` are available for 2023. Do not recover missing counts by multiplying rounded percentages by electorates.
 
 `elected_candidates` counts people elected who stood in that district, including recipients of nationwide compensation mandates. In 2023, district 1 had 10 allocated seats but 13 successful candidates. Both measures separately sum to 101. National `mandates_by_type` instead describes **how** those 101 seats were won: `personal`, `district` or `compensation`. Do not add these measures together.
 
@@ -68,6 +68,12 @@ For the Riigikogu, each party, historical list and combined independent result h
 For all Riigikogu elections except 1999, each group also has `district_candidates`, cited in `results.district_candidates_source`. All 1,195 counts reconcile both by district and by group. In 1999 the detailed returns show 1,884 candidates against 1,885 in the final summary. We retain the official summary and omit that district breakdown. A zero here means the group had no candidates in that district. Never infer that from zero votes alone.
 
 All 14 parliamentary elections include allocations and district `valid_ballots`. For 1995 we use the parliamentary totals; the archive's district quotas differ by 16 votes (see `flags`). District `candidates` counts are available for all Riigikogu elections except 1999 and all five single-constituency European elections. Missing counts are unknown, not zero.
+
+## Home voting and voting abroad
+
+`home_voting.total` counts people who voted at home, not all voters in their area of residence. Counts are available from 1999. For the 2023 Riigikogu election, the detailed results and parliamentary report give 3,663; the archive gives 3,502, the number of invalid ballots. See `flags`.
+
+`voting_abroad` gives the election archive’s `total`, `paper` and, where applicable, `electronic` figures for Riigikogu and European Parliament elections. This is not a measure of all voters temporarily outside the country. The electronic component overlaps `internet_voting`. Neither home nor overseas figures should be added to turnout.
 
 ## Advance voting
 

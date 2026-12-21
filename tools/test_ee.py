@@ -135,6 +135,10 @@ class EstonianElectionTest(unittest.TestCase):
                     if 'candidates' in district:
                         self.assertLessEqual(district['elected_candidates'], district['candidates'])
                 if key.endswith(':2023'):
+                    self.assertEqual(sum(d['voters'] for d in districts.values()), row['voters'])
+                    for d in districts.values():
+                        self.assertLessEqual(d['valid_ballots'], d['voters'])
+                        self.assertEqual(round(100 * d['voters'] / d['turnout_denominator'], 1), d['turnout_percent'])
                     self.assertEqual(districts['1']['allocated_seats'], 10)
                     self.assertEqual(districts['1']['elected_candidates'], 13)
                 self.assertEqual(sum(d['valid_ballots'] for d in districts.values()), row['valid_ballots'])
@@ -191,6 +195,25 @@ class EstonianElectionTest(unittest.TestCase):
         self.assertEqual(row['results']['parties'][seat['party_id']]['seats'], 0)
         self.assertEqual(row['seats'] + 1, 7)
         self.assertTrue(set(seat['sources']).issubset(SNAPSHOT['sources']))
+
+    def test_home_and_overseas_voting(self):
+        for key, row in ELECTIONS.items():
+            with self.subTest(election=key):
+                self.assertEqual('home_voting' in row, int(key[-4:]) >= 1999)
+                if 'home_voting' in row:
+                    self.assertIn(row['home_voting']['source'], SNAPSHOT['sources'])
+                    self.assertLessEqual(row['home_voting']['total'], row['voters'])
+                self.assertEqual('voting_abroad' in row, key in PARLIAMENTARY)
+                if key in PARLIAMENTARY:
+                    abroad = row['voting_abroad']
+                    self.assertIn(abroad['source'], SNAPSHOT['sources'])
+                    self.assertEqual('electronic' in abroad, 'internet_voting' in row)
+                    self.assertEqual(abroad['paper'] + abroad.get('electronic', 0), abroad['total'])
+                    self.assertLessEqual(abroad['total'], row['voters'])
+        row = ELECTIONS['ee:election:parliament:2023']
+        self.assertEqual(row['home_voting']['total'], 3663)
+        self.assertEqual(row['voting_abroad']['total'], 1826 + 7264)
+        self.assertIn('home_voting', {f['field'] for f in row['flags']})
 
     def test_advance_voting(self):
         missing = {'ee:election:parliament:1992', 'ee:election:municipal:2025'}

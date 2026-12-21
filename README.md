@@ -8,7 +8,7 @@ National and electoral district totals by country, without individual candidate 
 
 [Latvia, 1998–2026](data/lv.json) · [Saeima sources and counting rules](docs/LV.md). Through 2006 a candidate could stand in several constituencies, so district candidate counts can overlap. From 2002 the records report `valid_envelopes` in place of `invalid_ballots`. The 1998 invalid papers do not account for all voters without a valid paper; the envelope total is unknown. The 5% threshold is based on valid envelopes, not valid list votes. A positive or negative preference mark is not a separate list vote.
 
-[Lithuania, 2016–2024](data/lt.json) · [Seimas sources and ballot definitions](docs/LT.md). Turnout and ballot counts refer to the nationwide list vote. `mixed_member` separates list and single-member contests, including the runoff. Do not sum their candidate counts.
+[Lithuania, 2012–2024](data/lt.json) · [Seimas sources and ballot definitions](docs/LT.md). Turnout and ballot counts refer to the nationwide list vote. `mixed_member` separates list and single-member contests, including runoffs and reruns. Do not sum the two tiers’ candidate counts. Check `candidate_basis`: registered candidates need not all have stood on polling day. In 2012 only 139 of 141 seats were filled in October; two districts voted again in March 2013.
 
 Each `data/<country_code>.json` contains an `elections` map. Use the full ID: Estonia held two different elections in both 2009 and 2019. `election_date` is the main polling day, not the start of the term. Parliamentary `term_id` values link to [parliaments](https://github.com/poliitika/parliaments/tree/main/data).
 

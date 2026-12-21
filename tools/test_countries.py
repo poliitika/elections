@@ -66,7 +66,8 @@ class CountryTest(unittest.TestCase):
 
     def test_lithuanian_ballots_and_runoff(self):
         data = json.loads((ROOT / 'data/lt.json').read_text(encoding='utf-8'))
-        for year, candidates, runoff_count, pct in [(2016, (1415, 1386, 673), 68, 38.10),
+        for year, candidates, runoff_count, pct in [(2012, (1927, 1872, 978), 67, 35.91),
+                                                     (2016, (1415, 1386, 673), 68, 38.10),
                                                      (2020, (1754, 1724, 758), 68, 39.24),
                                                      (2024, (1740, 1721, 699), 63, 41.31)]:
             row = data['elections'][f'lt:election:parliament:{year}']
@@ -76,7 +77,17 @@ class CountryTest(unittest.TestCase):
             self.assertEqual(round(row['voters'] * 100 / row['turnout_denominator'], 2), row['turnout_percent'])
             self.assertEqual(row['electoral_districts'], 1 + tiers['single_member_districts'])
             self.assertEqual(row['seats'], tiers['list_seats'] + tiers['single_member_districts'])
-            self.assertEqual(tiers['first_round_seats'] + runoff_count, tiers['single_member_districts'])
+            self.assertEqual(row['candidate_basis'], 'stood' if year == 2016 else 'registered')
+            annulled = tiers.get('rerun', {}).get('districts', {})
+            before_runoff = sum(stage == 'first_round' for stage in annulled.values())
+            self.assertEqual(tiers['first_round_seats'] + runoff_count + before_runoff, tiers['single_member_districts'])
+            if year == 2012:
+                self.assertEqual(annulled, {'48': 'runoff', '52': 'first_round'})
+                self.assertEqual(row['seats'] - len(annulled), 139)
+                self.assertLess(runoff['election_date'], tiers['rerun']['election_date'])
+                self.assertLess(tiers['rerun']['election_date'], tiers['rerun']['runoff_date'])
+            else:
+                self.assertNotIn('rerun', tiers)
             self.assertEqual((row['candidates'], tiers['list_candidates'], tiers['single_member_candidates']), candidates)
             self.assertLess(row['election_date'], runoff['election_date'])
             self.assertEqual((runoff['electoral_districts'], runoff['turnout_percent']), (runoff_count, pct))

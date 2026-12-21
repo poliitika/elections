@@ -20,7 +20,15 @@
     "https://data.ipu.org/parliament/LT/LT-LC01/election/LT-LC01-E20161009/",
     "https://www2.lrs.lt/sip/getFile3?p_fid=29459",
     "https://cdn.osce.org/sites/default/files/f/documents/e/a/477730_0.pdf",
-    "https://e-seimas.lrs.lt/rs/legalact/TAK/d8201ec118f411e7b6c9f69dc4ecf19f/"
+    "https://e-seimas.lrs.lt/rs/legalact/TAK/d8201ec118f411e7b6c9f69dc4ecf19f/",
+    "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rezultatai_daugiamand_apygardose/rezultatai_daugiamand_apygardose1turas.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rezultatai_vienmand_apygardose2/rezultatai_vienmand_apygardose2turas.html",
+    "https://cdn.osce.org/sites/default/files/f/documents/8/9/98586.pdf#page=12",
+    "https://e-seimas.lrs.lt/rs/legalact/TAD/TAIS.435571/",
+    "https://e-seimas.lrs.lt/rs/actualedition/TAIS.436318/XktAUqNnNH/",
+    "https://www.vrk.lt/statiniai/puslapiai/2013_seimo_rinkimai/output_lt/rinkimu_diena/index.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2013_seimo_rinkimai/output_lt/rezultatai_vienmand_apygardose/rezultatai_vienmand_apygardose1turas.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2013_seimo_rinkimai/output_lt/rezultatai_vienmand_apygardose2/rezultatai_vienmand_apygardose2turas.html"
   ],
   "retrieved_on": "2026-12-21",
   "elections": {
@@ -36,6 +44,7 @@
       "invalid_ballots": 24047,
       "electoral_districts": 72,
       "candidates": 1740,
+      "candidate_basis": "registered",
       "seats": 141,
       "mixed_member": {
         "ballot_reference": "nationwide_list",
@@ -63,6 +72,7 @@
       "invalid_ballots": 41465,
       "electoral_districts": 72,
       "candidates": 1754,
+      "candidate_basis": "registered",
       "seats": 141,
       "mixed_member": {
         "ballot_reference": "nationwide_list",
@@ -100,6 +110,7 @@
       "invalid_ballots": 52469,
       "electoral_districts": 72,
       "candidates": 1415,
+      "candidate_basis": "stood",
       "seats": 141,
       "mixed_member": {
         "ballot_reference": "nationwide_list",
@@ -128,6 +139,49 @@
           "checked_on": "2026-12-21",
           "comment": "The certified valid ballot count exceeds votes credited to lists (1,220,885) by 73. The reason is unverified.",
           "source": "https://www2.lrs.lt/sip/getFile3?p_fid=29459"
+        }
+      ]
+    },
+    "lt:election:parliament:2012": {
+      "election_date": "2012-10-14",
+      "term_id": "lt:parliament:11",
+      "list_vote_target": "list",
+      "turnout_denominator": 2588418,
+      "turnout_basis": "all_registered",
+      "voters": 1370014,
+      "turnout_percent": 52.93,
+      "valid_ballots": 1312090,
+      "invalid_ballots": 57924,
+      "electoral_districts": 72,
+      "candidates": 1927,
+      "candidate_basis": "registered",
+      "seats": 141,
+      "mixed_member": {
+        "ballot_reference": "nationwide_list",
+        "list_seats": 70,
+        "list_candidates": 1872,
+        "single_member_districts": 71,
+        "single_member_candidates": 978,
+        "first_round_seats": 3,
+        "runoff": {
+          "election_date": "2012-10-28",
+          "electoral_districts": 67,
+          "turnout_denominator": 2438641,
+          "voters": 875681,
+          "turnout_percent": 35.91
+        },
+        "rerun": {
+          "districts": {"48": "runoff", "52": "first_round"},
+          "election_date": "2013-03-03",
+          "runoff_date": "2013-03-17"
+        }
+      },
+      "flags": [
+        {
+          "field": "candidates",
+          "checked_on": "2026-12-21",
+          "comment": "ODIHR reports 1,927 registered candidates, 19 withdrawals and 15 deregistrations. The final number of distinct participants was not verified. Do not subtract these counts from the registration figure.",
+          "source": "https://cdn.osce.org/sites/default/files/f/documents/8/9/98586.pdf#page=12"
         }
       ]
     }

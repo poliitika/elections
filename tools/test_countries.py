@@ -56,20 +56,20 @@ class CountryTest(unittest.TestCase):
 
     def test_latvian_envelopes(self):
         data = json.loads((ROOT / 'data/lv.json').read_text(encoding='utf-8'))
-        row = data['elections']['lv:election:parliament:2022']
-        districts = row['districts'].values()
-        self.assertEqual(len(districts), row['electoral_districts'])
-        for field in ('turnout_denominator', 'voters', 'valid_envelopes', 'valid_ballots'):
-            self.assertEqual(sum(d[field] for d in districts), row[field])
-        for d in districts:
-            self.assertLessEqual(d['valid_ballots'], d['valid_envelopes'])
-            self.assertLessEqual(d['valid_envelopes'], d['voters'])
-        self.assertEqual(sum(d['allocated_seats'] for d in districts), row['seats'])
-        self.assertEqual(round(row['voters'] * 100 / row['turnout_denominator'], 2), row['turnout_percent'])
-        self.assertEqual(row['candidates'], 1829)
+        for year, candidates, precision in [(2018, 1461, 3), (2022, 1829, 2), (2026, 1428, 2)]:
+            row = data['elections'][f'lv:election:parliament:{year}']
+            districts = row['districts'].values()
+            self.assertEqual(len(districts), row['electoral_districts'])
+            for field in ('turnout_denominator', 'voters', 'valid_envelopes', 'valid_ballots'):
+                self.assertEqual(sum(d[field] for d in districts), row[field])
+            for d in districts:
+                self.assertLessEqual(d['valid_ballots'], d['valid_envelopes'])
+                self.assertLessEqual(d['valid_envelopes'], d['voters'])
+            self.assertEqual(sum(d['allocated_seats'] for d in districts), row['seats'])
+            self.assertEqual(round(row['voters'] * 100 / row['turnout_denominator'], precision), row['turnout_percent'])
+            self.assertEqual(row['candidates'], candidates)
         row = data['elections']['lv:election:parliament:2026']
         self.assertEqual(row['voters'] - row['valid_envelopes'], 2158)
         self.assertEqual(row['valid_envelopes'] - row['valid_ballots'], 10644)
-        self.assertEqual(row['candidates'], sum([522, 347, 180, 172, 207]))
-        self.assertEqual(round(row['voters'] * 100 / row['turnout_denominator'], 2), row['turnout_percent'])
+        self.assertEqual(row['candidates'], sum(d['candidates'] for d in row['districts'].values()))
         self.assertEqual((row['electoral_districts'], row['seats']), (5, 100))

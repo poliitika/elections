@@ -1,0 +1,39 @@
+{
+  "country_code": "lv",
+  "sources": [
+    "https://www.cvk.lv/saeima-2026-rezultati",
+    "https://www.cvk.lv/jaunums/cvk-apstiprina-15-saeimas-velesanu-rezultatus",
+    "https://likumi.lv/ta/id/35261-saeimas-velesanu-likums"
+  ],
+  "retrieved_on": "2026-12-21",
+  "elections": {
+    "lv:election:parliament:2026": {
+      "election_date": "2026-10-03",
+      "list_vote_target": "list",
+      "term_id": "lv:parliament:15",
+      "turnout_denominator": 1557615,
+      "turnout_basis": "all_registered",
+      "voters": 806648,
+      "turnout_percent": 51.79,
+      "valid_ballots": 793846,
+      "valid_envelopes": 804490,
+      "electoral_districts": 5,
+      "candidates": 1428,
+      "seats": 100,
+      "flags": [
+        {
+          "field": "turnout_percent",
+          "checked_on": "2026-12-21",
+          "comment": "The result page shows 51.78%. The approved 51.79% matches 806,648 divided by 1,557,615 rounded to two decimals.",
+          "source": "https://www.cvk.lv/saeima-2026-rezultati"
+        },
+        {
+          "field": "valid_envelopes",
+          "checked_on": "2026-12-21",
+          "comment": "The approval notice's categories for valid envelopes without a valid paper sum to 10,645. The reported totals imply 10,644. No category breakdown is inferred.",
+          "source": "https://www.cvk.lv/jaunums/cvk-apstiprina-15-saeimas-velesanu-rezultatus"
+        }
+      ]
+    }
+  }
+}

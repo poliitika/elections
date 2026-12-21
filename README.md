@@ -4,6 +4,8 @@
 
 National and electoral district totals by country, without individual candidate records. [Estonia, 1992–2025](data/ee.json) · [JSON Schema](elections.schema.json) · [Sources and corrections](docs/CONTRIBUTING.md)
 
+[Latvia, 2026](data/lv.json) · [Saeima sources and counting rules](docs/LV.md). Latvia reports `valid_envelopes` in place of `invalid_ballots`. The 5% threshold is based on valid envelopes, not valid list votes. A positive or negative preference mark is not a separate list vote.
+
 Each `data/<country_code>.json` contains an `elections` map. Use the full ID: Estonia held two different elections in both 2009 and 2019. `election_date` is the country's polling day, not the start of the term.
 
 - `ee:election:municipal:<year>`: ten regular municipal council elections, 1993–2025. `municipal.municipalities` counts councils in the published summary. `seats` counts mandates across these councils, not necessarily filled seats. `municipal.independent_candidates` is available throughout; separate `party_candidates` and `alliance_candidates` begin in 2005. These count nominations, not memberships. A local district number alone does not identify a constituency nationally.

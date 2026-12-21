@@ -25,7 +25,8 @@
       "additionalProperties": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["election_date", "turnout_denominator", "turnout_basis", "voters", "turnout_percent", "valid_ballots", "invalid_ballots", "electoral_districts", "candidates", "seats"],
+        "required": ["election_date", "turnout_denominator", "turnout_basis", "voters", "turnout_percent", "valid_ballots", "electoral_districts", "candidates", "seats"],
+        "oneOf": [{"required": ["invalid_ballots"]}, {"required": ["valid_envelopes"]}],
         "properties": {
           "election_date": {"type": "string", "format": "date"},
           "list_vote_target": {"enum": ["candidate", "list"], "description": "What the voter selects when supporting a list. Does not apply to independents."},
@@ -36,6 +37,7 @@
           "turnout_percent": {"type": "number", "minimum": 0, "maximum": 100},
           "valid_ballots": {"type": "integer", "minimum": 0},
           "invalid_ballots": {"type": "integer", "minimum": 0},
+          "valid_envelopes": {"type": "integer", "minimum": 0, "description": "Valid voting envelopes where the count of physical invalid papers is not equivalent to voters minus valid papers."},
           "electoral_districts": {"type": "integer", "minimum": 1},
           "voting_districts": {"type": "integer", "minimum": 1, "description": "Administrative voting districts, not electoral constituencies."},
           "polling_places_abroad": {"type": "integer", "minimum": 0},
@@ -216,7 +218,7 @@
               "additionalProperties": false,
               "required": ["checked_on", "comment", "source"],
               "properties": {
-                "field": {"enum": ["election_date", "term_id", "turnout_denominator", "turnout_basis", "voters", "turnout_percent", "valid_ballots", "invalid_ballots", "electoral_districts", "voting_districts", "polling_places_abroad", "candidates", "seats", "mandates_by_type", "districts", "results", "internet_voting", "additional_seat", "list_vote_target", "municipal"]},
+                "field": {"enum": ["election_date", "term_id", "turnout_denominator", "turnout_basis", "voters", "turnout_percent", "valid_ballots", "invalid_ballots", "valid_envelopes", "electoral_districts", "voting_districts", "polling_places_abroad", "candidates", "seats", "mandates_by_type", "districts", "results", "internet_voting", "additional_seat", "list_vote_target", "municipal"]},
                 "checked_on": {"type": "string", "format": "date"},
                 "comment": {"type": "string", "pattern": "\\S"},
                 "source": {"$ref": "#/$defs/source"}

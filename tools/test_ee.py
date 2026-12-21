@@ -74,6 +74,32 @@ class EstonianElectionTest(unittest.TestCase):
                 self.assertEqual(sum(r['votes'] for r in totals), row['valid_ballots'])
                 self.assertEqual(sum(r['seats'] for r in totals), row['seats'])
 
+    def test_internet_voting(self):
+        expected = {2007: 30243, 2011: 140764, 2015: 176328, 2019: 247041, 2023: 312181}
+        for key, row in ELECTIONS.items():
+            with self.subTest(election=key):
+                year = int(row['election_date'][:4])
+                results = row['results']
+                groups = [*results['parties'].values(), *results.get('other_lists', []), results['independents']]
+                if year < 2007:
+                    self.assertNotIn('internet_voting', row)
+                    self.assertFalse(any('internet_votes' in g for g in groups))
+                    continue
+                online = row['internet_voting']
+                self.assertIn(online['source'], SNAPSHOT['sources'])
+                self.assertLessEqual(online['voters'], row['voters'])
+                self.assertEqual(online['counted_ballots'] + online['cancelled_ballots'], online['voters'])
+                self.assertEqual(online['valid_ballots'] + online.get('invalid_ballots', 0), online['counted_ballots'])
+                self.assertLessEqual(online.get('invalid_in_cancelled', 0), online['cancelled_ballots'])
+                if year == 2011:
+                    self.assertEqual(online['invalid_in_cancelled'], 1)
+                    self.assertNotIn('invalid_ballots', online)
+                if year in expected:
+                    self.assertEqual(online['valid_ballots'], expected[year])
+                self.assertEqual(sum(g['internet_votes'] for g in groups), online['valid_ballots'])
+                for group in groups:
+                    self.assertLessEqual(group['internet_votes'], group['votes'])
+
     def test_district_candidates_by_list(self):
         for key, row in ELECTIONS.items():
             results = row['results']

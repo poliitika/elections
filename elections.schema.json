@@ -28,6 +28,21 @@
           "electoral_districts": {"type": "integer", "minimum": 1},
           "candidates": {"type": "integer", "minimum": 1},
           "seats": {"type": "integer", "minimum": 1},
+          "internet_voting": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["source", "voters", "cancelled_ballots", "counted_ballots", "valid_ballots", "repeat_votes"],
+            "properties": {
+              "source": {"$ref": "#/$defs/source"},
+              "voters": {"type": "integer", "minimum": 0},
+              "cancelled_ballots": {"type": "integer", "minimum": 0},
+              "invalid_in_cancelled": {"type": "integer", "minimum": 1, "description": "Invalid ballots already included in cancelled_ballots, not counted_ballots."},
+              "counted_ballots": {"type": "integer", "minimum": 0},
+              "valid_ballots": {"type": "integer", "minimum": 0},
+              "invalid_ballots": {"type": "integer", "minimum": 0, "description": "Invalid ballots separately reported within counted internet ballots."},
+              "repeat_votes": {"type": "integer", "minimum": 0, "description": "Earlier submissions replaced by a later internet vote, not additional voters."}
+            }
+          },
           "mandates_by_type": {
             "type": "object",
             "additionalProperties": false,
@@ -87,6 +102,7 @@
                     "name": {"type": "string", "pattern": "\\S"},
                     "kind": {"enum": ["alliance", "party", "party_or_association"]},
                     "votes": {"type": "integer", "minimum": 0},
+                    "internet_votes": {"type": "integer", "minimum": 0},
                     "district_votes": {"$ref": "#/$defs/districtCounts"},
                     "district_candidates": {"$ref": "#/$defs/districtCounts"},
                     "seats": {"type": "integer", "minimum": 0},
@@ -100,6 +116,7 @@
                 "required": ["votes", "seats"],
                 "properties": {
                   "votes": {"type": "integer", "minimum": 0},
+                  "internet_votes": {"type": "integer", "minimum": 0},
                   "district_votes": {"$ref": "#/$defs/districtCounts"},
                   "district_candidates": {"$ref": "#/$defs/districtCounts"},
                   "seats": {"type": "integer", "minimum": 0},
@@ -117,7 +134,7 @@
               "additionalProperties": false,
               "required": ["checked_on", "comment", "source"],
               "properties": {
-                "field": {"enum": ["election_date", "term_id", "turnout_denominator", "turnout_basis", "voters", "turnout_percent", "valid_ballots", "invalid_ballots", "electoral_districts", "candidates", "seats", "mandates_by_type", "districts", "results"]},
+                "field": {"enum": ["election_date", "term_id", "turnout_denominator", "turnout_basis", "voters", "turnout_percent", "valid_ballots", "invalid_ballots", "electoral_districts", "candidates", "seats", "mandates_by_type", "districts", "results", "internet_voting"]},
                 "checked_on": {"type": "string", "format": "date"},
                 "comment": {"type": "string", "pattern": "\\S"},
                 "source": {"$ref": "#/$defs/source"}
@@ -143,6 +160,7 @@
       "properties": {
         "name": {"type": "string", "pattern": "\\S", "description": "Election-time list label."},
         "votes": {"type": "integer", "minimum": 0},
+        "internet_votes": {"type": "integer", "minimum": 0},
         "district_votes": {"$ref": "#/$defs/districtCounts"},
         "district_candidates": {"$ref": "#/$defs/districtCounts"},
         "seats": {"type": "integer", "minimum": 0},

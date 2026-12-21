@@ -70,7 +70,8 @@
     "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=44",
     "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=46",
     "https://www.riigikogu.ee/wp-content/uploads/2023/12/XIV-Riigikogu-koosseis.pdf#page=49",
-    "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=9"
+    "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=9",
+    "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika"
   ],
   "retrieved_on": "2026-12-21",
   "elections": {
@@ -1800,7 +1801,8 @@
               "10": 15335,
               "11": 11629,
               "12": 11003
-            }
+            },
+            "internet_votes": 10438
           },
           "ee:reg:80053370": {
             "name": "Eesti Keskerakond",
@@ -1820,7 +1822,8 @@
               "10": 7171,
               "11": 10310,
               "12": 8823
-            }
+            },
+            "internet_votes": 2765
           },
           "ee:reg:80243584": {
             "name": "Erakond Isamaa ja Res Publica Liit",
@@ -1840,7 +1843,8 @@
               "10": 9607,
               "11": 6650,
               "12": 7854
-            }
+            },
+            "internet_votes": 8067
           },
           "ee:reg:80052459": {
             "name": "Sotsiaaldemokraatlik Erakond",
@@ -1860,7 +1864,8 @@
               "10": 5996,
               "11": 8360,
               "12": 4285
-            }
+            },
+            "internet_votes": 4020
           },
           "ee:reg:80223139": {
             "name": "Erakond Eestimaa Rohelised",
@@ -1880,7 +1885,8 @@
               "10": 3593,
               "11": 2439,
               "12": 3232
-            }
+            },
+            "internet_votes": 3221
           },
           "ee:reg:80040344": {
             "name": "Eestimaa Rahvaliit",
@@ -1900,7 +1906,8 @@
               "10": 1624,
               "11": 6523,
               "12": 3271
-            }
+            },
+            "internet_votes": 1085
           },
           "ee:reg:80060832": {
             "name": "Erakond Eesti Kristlikud Demokraadid",
@@ -1920,7 +1927,8 @@
               "10": 544,
               "11": 683,
               "12": 544
-            }
+            },
+            "internet_votes": 345
           },
           "ee:reg:80022725": {
             "name": "Konstitutsioonierakond",
@@ -1940,7 +1948,8 @@
               "10": 227,
               "11": 106,
               "12": 135
-            }
+            },
+            "internet_votes": 120
           },
           "ee:reg:80051885": {
             "name": "Eesti Iseseisvuspartei",
@@ -1960,7 +1969,8 @@
               "10": 0,
               "11": 133,
               "12": 243
-            }
+            },
+            "internet_votes": 91
           },
           "ee:reg:80057600": {
             "name": "Vene Erakond Eestis",
@@ -1980,7 +1990,8 @@
               "10": 81,
               "11": 26,
               "12": 78
-            }
+            },
+            "internet_votes": 30
           },
           "ee:reg:80060022": {
             "name": "Eesti Vasakpartei",
@@ -2000,7 +2011,8 @@
               "10": 91,
               "11": 34,
               "12": 43
-            }
+            },
+            "internet_votes": 35
           }
         },
         "independents": {
@@ -2020,10 +2032,19 @@
             "10": 0,
             "11": 0,
             "12": 92
-          }
+          },
+          "internet_votes": 26
         },
         "candidates_source": "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=62",
         "district_votes_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=55"
+      },
+      "internet_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika",
+        "voters": 30275,
+        "cancelled_ballots": 32,
+        "counted_ballots": 30243,
+        "valid_ballots": 30243,
+        "repeat_votes": 789
       }
     },
     "ee:election:parliament:2011": {
@@ -2150,7 +2171,8 @@
               "10": 15798,
               "11": 12483,
               "12": 11480
-            }
+            },
+            "internet_votes": 52015
           },
           "ee:reg:80053370": {
             "name": "Eesti Keskerakond",
@@ -2170,7 +2192,8 @@
               "10": 7106,
               "11": 8575,
               "12": 7022
-            }
+            },
+            "internet_votes": 13892
           },
           "ee:reg:80243584": {
             "name": "Erakond Isamaa ja Res Publica Liit",
@@ -2190,7 +2213,8 @@
               "10": 11156,
               "11": 9627,
               "12": 8798
-            }
+            },
+            "internet_votes": 35735
           },
           "ee:reg:80052459": {
             "name": "Sotsiaaldemokraatlik Erakond",
@@ -2210,7 +2234,8 @@
               "10": 8593,
               "11": 11988,
               "12": 5041
-            }
+            },
+            "internet_votes": 25332
           },
           "ee:reg:80223139": {
             "name": "Erakond Eestimaa Rohelised",
@@ -2230,7 +2255,8 @@
               "10": 1674,
               "11": 1206,
               "12": 4344
-            }
+            },
+            "internet_votes": 6121
           },
           "ee:reg:80040344": {
             "name": "Eestimaa Rahvaliit",
@@ -2250,7 +2276,8 @@
               "10": 542,
               "11": 1743,
               "12": 839
-            }
+            },
+            "internet_votes": 1875
           },
           "ee:reg:80057600": {
             "name": "Vene Erakond Eestis",
@@ -2270,7 +2297,8 @@
               "10": 242,
               "11": 117,
               "12": 136
-            }
+            },
+            "internet_votes": 779
           },
           "ee:reg:80060832": {
             "name": "Erakond Eesti Kristlikud Demokraadid",
@@ -2290,7 +2318,8 @@
               "10": 153,
               "11": 395,
               "12": 182
-            }
+            },
+            "internet_votes": 590
           },
           "ee:reg:80051885": {
             "name": "Eesti Iseseisvuspartei",
@@ -2310,7 +2339,8 @@
               "10": 341,
               "11": 248,
               "12": 428
-            }
+            },
+            "internet_votes": 463
           }
         },
         "independents": {
@@ -2330,10 +2360,20 @@
             "10": 282,
             "11": 0,
             "12": 1985
-          }
+          },
+          "internet_votes": 3962
         },
         "candidates_source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/riigikogu-valimised-2011",
         "district_votes_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=57"
+      },
+      "internet_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika",
+        "voters": 140846,
+        "cancelled_ballots": 82,
+        "counted_ballots": 140764,
+        "valid_ballots": 140764,
+        "repeat_votes": 4384,
+        "invalid_in_cancelled": 1
       }
     },
     "ee:election:parliament:2015": {
@@ -2448,7 +2488,8 @@
               "10": 14984,
               "11": 11034,
               "12": 11412
-            }
+            },
+            "internet_votes": 66283
           },
           "ee:reg:80053370": {
             "name": "Eesti Keskerakond",
@@ -2468,7 +2509,8 @@
               "10": 6787,
               "11": 8670,
               "12": 7544
-            }
+            },
+            "internet_votes": 13437
           },
           "ee:reg:80052459": {
             "name": "Sotsiaaldemokraatlik Erakond",
@@ -2488,7 +2530,8 @@
               "10": 7541,
               "11": 10816,
               "12": 4641
-            }
+            },
+            "internet_votes": 29791
           },
           "ee:reg:80243584": {
             "name": "Erakond Isamaa ja Res Publica Liit",
@@ -2508,7 +2551,8 @@
               "10": 6478,
               "11": 5637,
               "12": 5337
-            }
+            },
+            "internet_votes": 30299
           },
           "ee:reg:80366548": {
             "name": "Eesti Vabaerakond",
@@ -2528,7 +2572,8 @@
               "10": 5003,
               "11": 3234,
               "12": 2596
-            }
+            },
+            "internet_votes": 21129
           },
           "ee:reg:80040344": {
             "name": "Eesti Konservatiivne Rahvaerakond",
@@ -2548,7 +2593,8 @@
               "10": 3109,
               "11": 4275,
               "12": 7188
-            }
+            },
+            "internet_votes": 12167
           },
           "ee:reg:80223139": {
             "name": "Erakond Eestimaa Rohelised",
@@ -2568,7 +2614,8 @@
               "10": 725,
               "11": 291,
               "12": 251
-            }
+            },
+            "internet_votes": 2118
           },
           "ee:reg:80374223": {
             "name": "Rahva Ühtsuse Erakond",
@@ -2588,7 +2635,8 @@
               "10": 108,
               "11": 280,
               "12": 381
-            }
+            },
+            "internet_votes": 586
           },
           "ee:reg:80051885": {
             "name": "Eesti Iseseisvuspartei",
@@ -2608,7 +2656,8 @@
               "10": 39,
               "11": 111,
               "12": 88
-            }
+            },
+            "internet_votes": 185
           },
           "ee:reg:80060022": {
             "name": "Eestimaa Ühendatud Vasakpartei",
@@ -2628,7 +2677,8 @@
               "10": 22,
               "11": 40,
               "12": 21
-            }
+            },
+            "internet_votes": 70
           }
         },
         "independents": {
@@ -2648,7 +2698,8 @@
             "10": 111,
             "11": 173,
             "12": 0
-          }
+          },
+          "internet_votes": 263
         },
         "candidates_source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/riigikogu-valimised-2015",
         "district_votes_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=45"
@@ -2660,7 +2711,16 @@
           "comment": "The preliminary district counts on page 2 sum to 874 candidates, but the final list totals give 872. The affected districts have not been verified. District candidate counts are omitted.",
           "source": "https://www.riigikogu.ee/wpcms/wp-content/uploads/2015/01/Teemaleht_1_2015.pdf#page=2"
         }
-      ]
+      ],
+      "internet_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika",
+        "voters": 176491,
+        "cancelled_ballots": 162,
+        "counted_ballots": 176329,
+        "valid_ballots": 176328,
+        "repeat_votes": 4593,
+        "invalid_ballots": 1
+      }
     },
     "ee:election:parliament:2019": {
       "election_date": "2019-03-03",
@@ -2774,7 +2834,8 @@
               "10": 15504,
               "11": 10029,
               "12": 10860
-            }
+            },
+            "internet_votes": 98732
           },
           "ee:reg:80053370": {
             "name": "Eesti Keskerakond",
@@ -2794,7 +2855,8 @@
               "10": 6099,
               "11": 9197,
               "12": 7913
-            }
+            },
+            "internet_votes": 28826
           },
           "ee:reg:80040344": {
             "name": "Eesti Konservatiivne Rahvaerakond",
@@ -2814,7 +2876,8 @@
               "10": 7641,
               "11": 10644,
               "12": 11575
-            }
+            },
+            "internet_votes": 33302
           },
           "ee:reg:80243584": {
             "name": "Isamaa Erakond",
@@ -2834,7 +2897,8 @@
               "10": 5416,
               "11": 4153,
               "12": 5045
-            }
+            },
+            "internet_votes": 31014
           },
           "ee:reg:80052459": {
             "name": "Sotsiaaldemokraatlik Erakond",
@@ -2854,7 +2918,8 @@
               "10": 5087,
               "11": 5034,
               "12": 2780
-            }
+            },
+            "internet_votes": 28276
           },
           "ee:reg:80551335": {
             "name": "Erakond Eesti 200",
@@ -2874,7 +2939,8 @@
               "10": 2677,
               "11": 1909,
               "12": 1390
-            }
+            },
+            "internet_votes": 13700
           },
           "ee:reg:80223139": {
             "name": "Erakond Eestimaa Rohelised",
@@ -2894,7 +2960,8 @@
               "10": 939,
               "11": 440,
               "12": 506
-            }
+            },
+            "internet_votes": 5632
           },
           "ee:reg:80557923": {
             "name": "Elurikkuse Erakond",
@@ -2914,7 +2981,8 @@
               "10": 601,
               "11": 905,
               "12": 624
-            }
+            },
+            "internet_votes": 3799
           },
           "ee:reg:80366548": {
             "name": "Eesti Vabaerakond",
@@ -2934,7 +3002,8 @@
               "10": 837,
               "11": 606,
               "12": 481
-            }
+            },
+            "internet_votes": 2968
           },
           "ee:reg:80060022": {
             "name": "Eestimaa Ühendatud Vasakpartei",
@@ -2954,7 +3023,8 @@
               "10": 30,
               "11": 0,
               "12": 41
-            }
+            },
+            "internet_votes": 149
           }
         },
         "independents": {
@@ -2974,10 +3044,19 @@
             "10": 0,
             "11": 173,
             "12": 0
-          }
+          },
+          "internet_votes": 643
         },
         "candidates_source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/riigikogu-valimised-2019",
         "district_votes_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=47"
+      },
+      "internet_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika",
+        "voters": 247232,
+        "cancelled_ballots": 191,
+        "counted_ballots": 247041,
+        "valid_ballots": 247041,
+        "repeat_votes": 6340
       }
     },
     "ee:election:parliament:2023": {
@@ -3118,7 +3197,8 @@
               "10": 10,
               "11": 10,
               "12": 9
-            }
+            },
+            "internet_votes": 130072
           },
           "ee:reg:80040344": {
             "name": "Eesti Konservatiivne Rahvaerakond",
@@ -3152,7 +3232,8 @@
               "10": 10,
               "11": 10,
               "12": 9
-            }
+            },
+            "internet_votes": 27363
           },
           "ee:reg:80053370": {
             "name": "Eesti Keskerakond",
@@ -3186,7 +3267,8 @@
               "10": 10,
               "11": 10,
               "12": 9
-            }
+            },
+            "internet_votes": 28575
           },
           "ee:reg:80551335": {
             "name": "Erakond Eesti 200",
@@ -3220,7 +3302,8 @@
               "10": 10,
               "11": 10,
               "12": 9
-            }
+            },
+            "internet_votes": 52574
           },
           "ee:reg:80052459": {
             "name": "Sotsiaaldemokraatlik Erakond",
@@ -3254,7 +3337,8 @@
               "10": 10,
               "11": 10,
               "12": 9
-            }
+            },
+            "internet_votes": 33253
           },
           "ee:reg:80243584": {
             "name": "ISAMAA Erakond",
@@ -3288,7 +3372,8 @@
               "10": 10,
               "11": 10,
               "12": 9
-            }
+            },
+            "internet_votes": 24688
           },
           "ee:reg:80060022": {
             "name": "EESTIMAA ÜHENDATUD VASAKPARTEI",
@@ -3322,7 +3407,8 @@
               "10": 2,
               "11": 0,
               "12": 1
-            }
+            },
+            "internet_votes": 2520
           },
           "ee:reg:80608655": {
             "name": "Erakond Parempoolsed",
@@ -3356,7 +3442,8 @@
               "10": 10,
               "11": 10,
               "12": 9
-            }
+            },
+            "internet_votes": 8328
           },
           "ee:reg:80223139": {
             "name": "Erakond Eestimaa Rohelised",
@@ -3390,7 +3477,8 @@
               "10": 7,
               "11": 7,
               "12": 2
-            }
+            },
+            "internet_votes": 3410
           }
         },
         "independents": {
@@ -3424,7 +3512,8 @@
             "10": 0,
             "11": 1,
             "12": 0
-          }
+          },
+          "internet_votes": 1398
         },
         "candidates_source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/riigikogu-valimised-2023",
         "district_votes_source": "https://www.riigikogu.ee/wp-content/uploads/2023/12/XIV-Riigikogu-koosseis.pdf#page=50",
@@ -3437,7 +3526,16 @@
           "comment": "The multi-year participation table lists 12 independents. The 2023 summary and the candidate tree both report 10. Only 10 plus the 958 party candidates matches the final total of 968.",
           "source": "https://www.valimised.ee/en/archive/riigikogu-parliament-elections/riigikogu-elections"
         }
-      ]
+      ],
+      "internet_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika",
+        "voters": 313514,
+        "cancelled_ballots": 1332,
+        "counted_ballots": 312182,
+        "valid_ballots": 312181,
+        "repeat_votes": 10787,
+        "invalid_ballots": 1
+      }
     }
   }
 }

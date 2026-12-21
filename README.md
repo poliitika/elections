@@ -39,6 +39,12 @@ For 2023, each group also has `district_candidates`, cited in `results.district_
 
 All nine elections include allocations and district `valid_ballots`. For 1995 we use the parliamentary totals; the archive's district quotas differ by 16 votes (see `flags`). District `candidates` counts are available for 2011 and 2023. Missing counts are unknown, not zero.
 
+## Internet voting
+
+From 2007 through 2023, each group's `internet_votes` is the valid online **subset** of its `votes`. For example, in 2023 Eesti Reformierakond received 130,072 of its 190,632 votes online. Subtract, rather than add, to get its 60,560 paper votes.
+
+`internet_voting.voters` counts people who voted online, not submissions. `repeat_votes` counts earlier online votes replaced online. Subtract `cancelled_ballots` from `voters` to get `counted_ballots`. In 2015 and 2023, one counted ballot was invalid each year. In 2011 one invalid ballot was already included in cancellations (`invalid_in_cancelled`); do not subtract it twice. Only `internet_voting.valid_ballots` matches the sum of groups' `internet_votes` in every year. Earlier parliamentary elections have no online breakdown.
+
 ## Comparing turnout
 
 `voters` counts participants, including invalid ballots. `turnout_denominator` is the published base for `turnout_percent`, **not necessarily the full electoral roll**. Check `turnout_basis` before comparing years:

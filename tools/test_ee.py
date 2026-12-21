@@ -15,6 +15,8 @@ class EstonianElectionTest(unittest.TestCase):
         for key, row in ELECTIONS.items():
             with self.subTest(election=key):
                 year = row['election_date'][:4]
+                closed = key == 'ee:election:european-parliament:2009'
+                self.assertEqual(row['list_vote_target'], 'list' if closed else 'candidate')
                 self.assertEqual(row['valid_ballots'] + row['invalid_ballots'], row['voters'])
                 self.assertEqual(round(100 * row['voters'] / row['turnout_denominator'], 1), row['turnout_percent'])
                 if key.startswith('ee:election:european-parliament:'):

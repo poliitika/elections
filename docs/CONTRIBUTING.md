@@ -4,6 +4,8 @@
 
 Use the election authority's published national totals. Do not fetch candidate rosters. Match the election series as well as the year.
 
+For `list_vote_target`, check the [Riigikogu system](https://www.valimised.ee/en/estonian-elections-nutshell/ascertaining-results/ascertaining-election-results-riigikogu-elections) and [historical rules](https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=27), PDF pp. 27–34. For European elections, [PDF pp. 116–118](https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=116) document the open lists in 2004, closed lists in 2009 and return to candidate votes in 2014. See the 2019 detailed table headings and current European rules below for 2019 and 2024. The value describes the ballot, not the method of distributing seats.
+
 ### European Parliament
 
 Use the [previous elections calendar](https://www.valimised.ee/en/previous-elections) for polling dates and [European election statistics](https://www.valimised.ee/et/valimiste-arhiiv/euroopa-parlamendi-valimised/toimunud-euroopa-parlamendi-valimised) for turnout (one decimal), ballot totals, administrative units and candidate totals. Estonia forms [one electoral district](https://www.valimised.ee/en/estonian-elections-nutshell/ascertaining-results/ascertaining-election-results-european-parliament); `1` is the dataset's sole district key, not a county code. Match each party to the contemporary registration code and preserve the source label.

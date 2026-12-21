@@ -24,6 +24,7 @@
         "required": ["election_date", "turnout_denominator", "turnout_basis", "voters", "turnout_percent", "valid_ballots", "invalid_ballots", "electoral_districts", "candidates", "seats"],
         "properties": {
           "election_date": {"type": "string", "format": "date"},
+          "list_vote_target": {"enum": ["candidate", "list"], "description": "What the voter selects when supporting a list. Does not apply to independents."},
           "term_id": {"type": "string", "pattern": "^[a-z]{2}:parliament:[1-9][0-9]*$"},
           "turnout_denominator": {"type": "integer", "minimum": 1},
           "turnout_basis": {"enum": ["excluding_nonvoting_residents_abroad", "all_registered"]},
@@ -154,7 +155,7 @@
               "additionalProperties": false,
               "required": ["checked_on", "comment", "source"],
               "properties": {
-                "field": {"enum": ["election_date", "term_id", "turnout_denominator", "turnout_basis", "voters", "turnout_percent", "valid_ballots", "invalid_ballots", "electoral_districts", "voting_districts", "polling_places_abroad", "candidates", "seats", "mandates_by_type", "districts", "results", "internet_voting", "additional_seat"]},
+                "field": {"enum": ["election_date", "term_id", "turnout_denominator", "turnout_basis", "voters", "turnout_percent", "valid_ballots", "invalid_ballots", "electoral_districts", "voting_districts", "polling_places_abroad", "candidates", "seats", "mandates_by_type", "districts", "results", "internet_voting", "additional_seat", "list_vote_target"]},
                 "checked_on": {"type": "string", "format": "date"},
                 "comment": {"type": "string", "pattern": "\\S"},
                 "source": {"$ref": "#/$defs/source"}

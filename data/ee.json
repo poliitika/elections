@@ -111,12 +111,18 @@
     "https://ep2024.valimised.ee/resources/election-result/main-et.html",
     "https://ep2024.valimised.ee/resources/candidates/election-tree.json",
     "https://ariregister.rik.ee/est/company/80608655?active_tab=registry_card",
-    "https://ariregister.rik.ee/est/company/80626222?active_tab=registry_card"
+    "https://ariregister.rik.ee/est/company/80626222?active_tab=registry_card",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=27",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=116",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=117",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=118",
+    "https://www.valimised.ee/en/estonian-elections-nutshell/ascertaining-results/ascertaining-election-results-riigikogu-elections"
   ],
   "retrieved_on": "2026-12-21",
   "elections": {
     "ee:election:parliament:1992": {
       "election_date": "1992-09-20",
+      "list_vote_target": "candidate",
       "term_id": "ee:parliament:7",
       "turnout_denominator": 689319,
       "turnout_basis": "excluding_nonvoting_residents_abroad",
@@ -602,6 +608,7 @@
     },
     "ee:election:parliament:1995": {
       "election_date": "1995-03-05",
+      "list_vote_target": "candidate",
       "term_id": "ee:parliament:8",
       "turnout_denominator": 791957,
       "turnout_basis": "excluding_nonvoting_residents_abroad",
@@ -1050,6 +1057,7 @@
     },
     "ee:election:parliament:1999": {
       "election_date": "1999-03-07",
+      "list_vote_target": "candidate",
       "term_id": "ee:parliament:9",
       "turnout_denominator": 857270,
       "turnout_basis": "excluding_nonvoting_residents_abroad",
@@ -1399,6 +1407,7 @@
     },
     "ee:election:parliament:2003": {
       "election_date": "2003-03-02",
+      "list_vote_target": "candidate",
       "term_id": "ee:parliament:10",
       "turnout_denominator": 859714,
       "turnout_basis": "excluding_nonvoting_residents_abroad",
@@ -1739,6 +1748,7 @@
     },
     "ee:election:parliament:2007": {
       "election_date": "2007-03-04",
+      "list_vote_target": "candidate",
       "term_id": "ee:parliament:11",
       "turnout_denominator": 897243,
       "turnout_basis": "excluding_nonvoting_residents_abroad",
@@ -2099,6 +2109,7 @@
     },
     "ee:election:parliament:2011": {
       "election_date": "2011-03-06",
+      "list_vote_target": "candidate",
       "term_id": "ee:parliament:12",
       "turnout_denominator": 913346,
       "turnout_basis": "excluding_nonvoting_residents_abroad",
@@ -2430,6 +2441,7 @@
     },
     "ee:election:parliament:2015": {
       "election_date": "2015-03-01",
+      "list_vote_target": "candidate",
       "term_id": "ee:parliament:13",
       "turnout_denominator": 899793,
       "turnout_basis": "excluding_nonvoting_residents_abroad",
@@ -2778,6 +2790,7 @@
     },
     "ee:election:parliament:2019": {
       "election_date": "2019-03-03",
+      "list_vote_target": "candidate",
       "term_id": "ee:parliament:14",
       "turnout_denominator": 887420,
       "turnout_basis": "excluding_nonvoting_residents_abroad",
@@ -3117,6 +3130,7 @@
     },
     "ee:election:parliament:2023": {
       "election_date": "2023-03-05",
+      "list_vote_target": "candidate",
       "term_id": "ee:parliament:15",
       "turnout_denominator": 966129,
       "turnout_basis": "all_registered",
@@ -3597,6 +3611,7 @@
     },
     "ee:election:european-parliament:2004": {
       "election_date": "2004-06-13",
+      "list_vote_target": "candidate",
       "turnout_denominator": 873809,
       "turnout_basis": "excluding_nonvoting_residents_abroad",
       "voters": 234485,
@@ -3691,6 +3706,7 @@
     },
     "ee:election:european-parliament:2009": {
       "election_date": "2009-06-07",
+      "list_vote_target": "list",
       "turnout_denominator": 909628,
       "turnout_basis": "excluding_nonvoting_residents_abroad",
       "voters": 399181,
@@ -3811,6 +3827,7 @@
     },
     "ee:election:european-parliament:2014": {
       "election_date": "2014-05-25",
+      "list_vote_target": "candidate",
       "turnout_denominator": 902873,
       "turnout_basis": "excluding_nonvoting_residents_abroad",
       "voters": 329766,
@@ -3910,6 +3927,7 @@
     },
     "ee:election:european-parliament:2019": {
       "election_date": "2019-05-26",
+      "list_vote_target": "candidate",
       "turnout_denominator": 885417,
       "turnout_basis": "excluding_nonvoting_residents_abroad",
       "voters": 332859,
@@ -4026,6 +4044,7 @@
     },
     "ee:election:european-parliament:2024": {
       "election_date": "2024-06-09",
+      "list_vote_target": "candidate",
       "turnout_denominator": 980014,
       "turnout_basis": "all_registered",
       "voters": 368925,

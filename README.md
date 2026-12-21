@@ -11,6 +11,8 @@ Each `data/<country_code>.json` contains an `elections` map. Use the full ID: in
 
 For the 2019 European Parliament election, `seats` counts the six seats at the opening of the term. The seventh seat took effect on 2020-02-01 after the UK's withdrawal. `additional_seat` records its date, party ID and evidence. Count it once from that date, not as a second election or as a seventh initial seat.
 
+`list_vote_target` records what a voter selected on the ballot. In the 2009 European election voters chose a `list` or an independent, so candidates on party lists had no individual vote count, not even zero. In the other Estonian elections here voters selected a `candidate`. This does not describe the ranking rules for compensation seats.
+
 ## Party results
 
 Both election series have a `results.source` and three groups to consider:

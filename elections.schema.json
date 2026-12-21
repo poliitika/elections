@@ -25,7 +25,16 @@
       "additionalProperties": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["election_date", "turnout_denominator", "turnout_basis", "voters", "turnout_percent", "valid_ballots", "electoral_districts", "candidates", "seats"],
+        "required": ["election_date", "turnout_basis", "voters", "turnout_percent", "valid_ballots", "electoral_districts", "candidates", "seats"],
+        "if": {"properties": {"turnout_basis": {"const": "unverified"}}},
+        "then": {
+          "required": ["flags"],
+          "properties": {
+            "turnout_denominator": false,
+            "flags": {"contains": {"required": ["field"], "properties": {"field": {"const": "turnout_basis"}}}}
+          }
+        },
+        "else": {"required": ["turnout_denominator"]},
         "oneOf": [{"required": ["invalid_ballots"]}, {"required": ["valid_envelopes"]}],
         "dependentSchemas": {
           "mixed_member": {
@@ -38,7 +47,7 @@
           "list_vote_target": {"enum": ["candidate", "list"], "description": "What the voter selects when supporting a list. Does not apply to independents."},
           "term_id": {"type": "string", "pattern": "^[a-z]{2}:parliament:[1-9][0-9]*$"},
           "turnout_denominator": {"type": "integer", "minimum": 1},
-          "turnout_basis": {"enum": ["excluding_nonvoting_residents_abroad", "all_registered"]},
+          "turnout_basis": {"enum": ["excluding_nonvoting_residents_abroad", "all_registered", "unverified"], "description": "Use unverified only for a published turnout rate without a verified denominator. Explain the issue in flags."},
           "voters": {"type": "integer", "minimum": 0},
           "turnout_percent": {"type": "number", "minimum": 0, "maximum": 100},
           "valid_ballots": {"type": "integer", "minimum": 0},

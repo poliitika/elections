@@ -1,6 +1,13 @@
 {
   "country_code": "lv",
   "sources": [
+    "https://www.saeima.lv/lv/sasaukumi/6-saeima/",
+    "https://arhivs.cvk.lv/lv/6-saeimas-velesanas/",
+    "https://www.vestnesis.lv/ta/id/37396",
+    "https://www.vestnesis.lv/ta/id/37397",
+    "https://www.vestnesis.lv/ta/id/48652",
+    "https://www.vestnesis.lv/ta/id/51461",
+    "https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=30.09.1995",
     "https://www.saeima.lv/lv/sasaukumi/7-saeima/",
     "https://www.vestnesis.lv/ta/id/218323",
     "https://www.vestnesis.lv/ta/id/218321",
@@ -51,6 +58,46 @@
   ],
   "retrieved_on": "2026-12-21",
   "elections": {
+    "lv:election:parliament:1995": {
+      "election_date": "1995-09-30",
+      "list_vote_target": "list",
+      "term_id": "lv:parliament:6",
+      "turnout_basis": "unverified",
+      "voters": 955392,
+      "turnout_percent": 71.9,
+      "valid_ballots": 951007,
+      "valid_envelopes": 955392,
+      "electoral_districts": 5,
+      "candidates": 1007,
+      "seats": 100,
+      "districts": {
+        "1": {"name": "Rīga", "allocated_seats": 27, "valid_ballots": 244366},
+        "2": {"name": "Vidzeme", "allocated_seats": 25, "valid_ballots": 259911},
+        "3": {"name": "Latgale", "allocated_seats": 19, "valid_ballots": 166902},
+        "4": {"name": "Kurzeme", "allocated_seats": 14, "valid_ballots": 135992},
+        "5": {"name": "Zemgale", "allocated_seats": 15, "valid_ballots": 143836}
+      },
+      "flags": [
+        {
+          "field": "turnout_basis",
+          "checked_on": "2026-12-21",
+          "comment": "The 2011 CVK briefing gives 1,312,638 eligible voters. With its reported 955,392 voters this gives 72.78%, not the published 71.9%. No denominator was inferred.",
+          "source": "https://www.vestnesis.lv/ta/id/236136"
+        },
+        {
+          "field": "turnout_basis",
+          "checked_on": "2026-12-21",
+          "comment": "The 1998 CVK referendum report cites 1,311,446 eligible citizens at the sixth Saeima election. This would give 72.85%, also inconsistent with 71.9%.",
+          "source": "https://www.vestnesis.lv/ta/id/51461"
+        },
+        {
+          "field": "valid_envelopes",
+          "checked_on": "2026-12-21",
+          "comment": "The retrospective fact sheet reports 14,331 invalid papers. This is not the difference between the final valid envelopes and valid papers (4,385). Do not use the difference as an invalid-paper count.",
+          "source": "https://www.vestnesis.lv/ta/id/218321"
+        }
+      ]
+    },
     "lv:election:parliament:1998": {
       "election_date": "1998-10-03",
       "list_vote_target": "list",

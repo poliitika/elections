@@ -1,5 +1,21 @@
 # Latvia: Saeima elections
 
+## 8th Saeima, 2002
+
+The [CVK overview](https://arhivs.cvk.lv/lv/8-saeimas-velesanas/) dates the election to **5 October 2002**. The [detailed turnout table](https://arhivs.cvk.lv/lv/8-saeimas-velesanu-aktivitate/) gives 1,398,156 eligible voters (including 32,315 abroad), 997,754 voters and **71.36%** turnout. That percentage matches the counts and the [CVK's 2011 briefing](https://www.vestnesis.lv/ta/id/236136). The overview instead prints 71.51% nationally and 25.44% abroad (the detailed table gives 23.18% abroad); the [2006 final notice](https://www.vestnesis.lv/ta/id/146624) retrospectively gives 71.9% for 2002.
+
+The [CVK results](https://arhivs.cvk.lv/lv/8-saeimas-velesanu-rezultati/) show 995,085 valid envelopes and 990,249 valid papers, the sum of all 20 list vote totals. The five district totals reconcile to both national counts. [CVK Decision No. 2](https://www.vestnesis.lv/ta/id/63464) apportioned 28, 26, 17, 14 and 15 seats in Rīga, Vidzeme, Latgale, Kurzeme and Zemgale, matching the district results. The turnout table puts Latgale at 148,570 voters, fewer than its 158,044 valid envelopes. The Latgale and Zemgale turnout rows appear transposed; their electorates and voters are omitted rather than swapped. The [aggregate candidate statistics](https://arhivs.cvk.lv/lv/8-saeimas-kandidatu-statistika/) count 1,019 people nationally. District counts include candidates who stood in more than one district and do not sum to that national count.
+
+The 8th Saeima [first sat on 5 November 2002](https://www.saeima.lv/steno/2002_8/st0511.htm); its term ends at the 9th Saeima's first sitting on 7 November 2006.
+
+## 9th Saeima, 2006
+
+The [final CVK notice](https://www.vestnesis.lv/ta/id/146624) records **7 October 2006**, 1,490,636 eligible voters on polling day, 908,979 voters (**60.98%**), 907,460 valid envelopes and 901,665 valid papers. The [CVK overview](https://arhivs.cvk.lv/lv/9-saeimas-velesanas/) confirms 1,024 registered candidates on 19 lists; the [aggregate candidate statistics](https://arhivs.cvk.lv/lv/9-saeimas-kandidatu-statistika/) give district counts that include repeat candidacies. The [district results](https://arhivs.cvk.lv/lv/9-saeimas-velesanu-rezultati/) sum to the national paper and envelope totals. [CVK Decision No. 7](https://likumi.lv/ta/id/137698) apportioned 29, 26, 16, 14 and 15 seats in the same district order, matching the final results.
+
+The [CVK turnout table](https://arhivs.cvk.lv/lv/9-saeimas-velesanu-aktivitate/) covers only the 953 domestic polling stations (901,173 voters), not the additional 53 stations abroad. Its 62.23% domestic turnout uses the 7 June electorate, not the polling-day electorate; the CVK overview gives 61.88% domestically. The four non-Rīga districts' voter counts are recorded; Rīga's domestic count is not the full constituency total. District polling-day electorates and Rīga's full voter count are omitted.
+
+The 9th Saeima [first sat on 7 November 2006](https://www.saeima.lv/lv/sasaukumi/9-saeima/stenogrammas/latvijas-republikas-9-saeimas-rudens-sesijas-pirma-sede-2006-gada-7-novembri/); its term ends at the [10th Saeima's first sitting on 2 November 2010](https://www.saeima.lv/lv/sasaukumi/10-saeima/stenogrammas/latvijas-republikas-10-saeimas-rudens-sesijas-pirma-sede-2010-gada-2-novembri/).
+
 ## 10th Saeima, 2010
 
 The [CVK annual report](https://arhivs.cvk.lv/faili/gada-apkopojumi/cvk-publiskais-gada-parskats-2010.pdf#page=5) gives **2 October 2010**, 1,532,319 eligible voters (including 42,724 abroad), 967,162 voters (63.12%), 965,538 valid envelopes and 944,841 valid papers. It records 1,234 registered candidates on 13 lists, as does the CVK's [2011 election briefing](https://www.vestnesis.lv/ta/id/236136); the [archive's list-level counts](https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-saraksti/) sum to 1,235 and do not explain the extra entry. The [pre-election order](https://likumi.lv/ta/id/211421) and [final seat decision](https://likumi.lv/ta/id/219791) agree on 29, 27, 16, 13 and 15 seats in Rīga, Vidzeme, Latgale, Kurzeme and Zemgale, respectively. The [district results](https://arhivs.cvk.lv/lv/10-saeimas-velesanu-rezultati/) verify valid papers; district electorates, voters and valid envelopes were not verified and are omitted.

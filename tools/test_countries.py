@@ -31,7 +31,7 @@ class CountryTest(unittest.TestCase):
 
     def test_finnish_worldwide_totals(self):
         data = json.loads((ROOT / 'data/fi.json').read_text(encoding='utf-8'))
-        for year, candidates in zip(range(1987, 2024, 4), (1917, 1911, 2083, 1925 + 68, 2029, 2004, 2315, 2146, 2468, 2424)):
+        for year, candidates in zip(range(1983, 2024, 4), (1331, 1917, 1911, 2083, 1925 + 68, 2029, 2004, 2315, 2146, 2468, 2424)):
             row = data['elections'][f'fi:election:parliament:{year}']
             self.assertEqual(row['turnout_basis'], 'all_registered')
             self.assertEqual(round(row['voters'] * 100 / row['turnout_denominator'], 1), row['turnout_percent'])
@@ -67,18 +67,24 @@ class CountryTest(unittest.TestCase):
 
     def test_latvian_envelopes(self):
         data = json.loads((ROOT / 'data/lv.json').read_text(encoding='utf-8'))
-        for year, candidates, precision in [(2010, 1234, 2), (2011, 1092, 2), (2014, 1156, 2),
-                                             (2018, 1461, 3), (2022, 1829, 2), (2026, 1428, 2)]:
+        candidate_counts = {2002: 1019, 2006: 1024, 2010: 1234, 2011: 1092,
+                            2014: 1156, 2018: 1461, 2022: 1829, 2026: 1428}
+        for year, candidates in candidate_counts.items():
+            precision = 3 if year == 2018 else 2
             row = data['elections'][f'lv:election:parliament:{year}']
             districts = row['districts'].values()
             self.assertEqual(len(districts), row['electoral_districts'])
-            fields = ('turnout_denominator', 'voters', 'valid_envelopes', 'valid_ballots')
-            for field in fields[{2010: 3, 2011: 1}.get(year, 0):]:
-                self.assertEqual(sum(d[field] for d in districts), row[field])
+            for field, since in [('valid_ballots', 2002), ('voters', 2011), ('turnout_denominator', 2014)]:
+                if year >= since:
+                    self.assertEqual(sum(d[field] for d in districts), row[field])
             if year != 2010:
+                self.assertEqual(sum(d['valid_envelopes'] for d in districts), row['valid_envelopes'])
                 for d in districts:
                     self.assertLessEqual(d['valid_ballots'], d['valid_envelopes'])
-                    self.assertLessEqual(d['valid_envelopes'], d['voters'])
+                    if 'voters' in d:
+                        self.assertLessEqual(d['valid_envelopes'], d['voters'])
+            if year in (2002, 2006):
+                self.assertGreater(sum(d['candidates'] for d in districts), candidates)
             if year in (2011, 2026):
                 self.assertEqual(sum(d['candidates'] for d in districts), candidates)
             self.assertEqual(sum(d['allocated_seats'] for d in districts), row['seats'])

@@ -1,6 +1,17 @@
 {
   "country_code": "lv",
   "sources": [
+    "https://arhivs.cvk.lv/lv/8-saeimas-velesanas/",
+    "https://arhivs.cvk.lv/lv/8-saeimas-velesanu-aktivitate/",
+    "https://arhivs.cvk.lv/lv/8-saeimas-velesanu-rezultati/",
+    "https://arhivs.cvk.lv/lv/8-saeimas-kandidatu-statistika/",
+    "https://www.vestnesis.lv/ta/id/63464",
+    "https://arhivs.cvk.lv/lv/9-saeimas-velesanas/",
+    "https://arhivs.cvk.lv/lv/9-saeimas-velesanu-aktivitate/",
+    "https://arhivs.cvk.lv/lv/9-saeimas-velesanu-rezultati/",
+    "https://arhivs.cvk.lv/lv/9-saeimas-kandidatu-statistika/",
+    "https://likumi.lv/ta/id/137698",
+    "https://www.vestnesis.lv/ta/id/146624",
     "https://arhivs.cvk.lv/faili/gada-apkopojumi/cvk-publiskais-gada-parskats-2010.pdf",
     "https://arhivs.cvk.lv/lv/10-saeimas-velesanu-rezultati/",
     "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-saraksti/",
@@ -33,6 +44,70 @@
   ],
   "retrieved_on": "2026-12-21",
   "elections": {
+    "lv:election:parliament:2002": {
+      "election_date": "2002-10-05",
+      "list_vote_target": "list",
+      "term_id": "lv:parliament:8",
+      "turnout_denominator": 1398156,
+      "turnout_basis": "all_registered",
+      "voters": 997754,
+      "turnout_percent": 71.36,
+      "valid_ballots": 990249,
+      "valid_envelopes": 995085,
+      "electoral_districts": 5,
+      "candidates": 1019,
+      "seats": 100,
+      "districts": {
+        "1": { "name": "Rīga", "allocated_seats": 28, "turnout_denominator": 397745, "voters": 286762, "valid_envelopes": 285759, "valid_ballots": 284626, "candidates": 519},
+        "2": { "name": "Vidzeme", "allocated_seats": 26, "turnout_denominator": 357566, "voters": 266901, "valid_envelopes": 266309, "valid_ballots": 265240, "candidates": 484},
+        "3": { "name": "Latgale", "allocated_seats": 17, "valid_envelopes": 158044, "valid_ballots": 156835, "candidates": 328},
+        "4": { "name": "Kurzeme", "allocated_seats": 14, "turnout_denominator": 191828, "voters": 137058, "valid_envelopes": 136746, "valid_ballots": 136089, "candidates": 272},
+        "5": { "name": "Zemgale", "allocated_seats": 15, "valid_envelopes": 148227, "valid_ballots": 147459, "candidates": 294}
+      },
+      "flags": [
+        {
+          "field": "turnout_percent",
+          "checked_on": "2026-12-21",
+          "comment": "The CVK overview gives 71.51% nationally and 25.44% abroad. The detailed turnout table gives 71.36% and 23.18%, consistent with its counts; the CVK's 2011 briefing also gives 71.36%. The 2006 final notice's retrospective 71.9% is not used.",
+          "source": "https://arhivs.cvk.lv/lv/8-saeimas-velesanas/"
+        },
+        {
+          "field": "districts",
+          "checked_on": "2026-12-21",
+          "comment": "The turnout table assigns Latgale 148,570 voters, fewer than its 158,044 valid envelopes. The Latgale and Zemgale turnout rows appear transposed; voters and electorates for both are omitted rather than reassigned.",
+          "source": "https://arhivs.cvk.lv/lv/8-saeimas-velesanu-aktivitate/"
+        }
+      ]
+    },
+    "lv:election:parliament:2006": {
+      "election_date": "2006-10-07",
+      "list_vote_target": "list",
+      "term_id": "lv:parliament:9",
+      "turnout_denominator": 1490636,
+      "turnout_basis": "all_registered",
+      "voters": 908979,
+      "turnout_percent": 60.98,
+      "valid_ballots": 901665,
+      "valid_envelopes": 907460,
+      "electoral_districts": 5,
+      "candidates": 1024,
+      "seats": 100,
+      "districts": {
+        "1": { "name": "Rīga", "allocated_seats": 29, "valid_envelopes": 274634, "valid_ballots": 272958, "candidates": 535},
+        "2": { "name": "Vidzeme", "allocated_seats": 26, "voters": 247977, "valid_envelopes": 247755, "valid_ballots": 246403, "candidates": 487},
+        "3": { "name": "Latgale", "allocated_seats": 16, "voters": 133809, "valid_envelopes": 133591, "valid_ballots": 132524, "candidates": 326},
+        "4": { "name": "Kurzeme", "allocated_seats": 14, "voters": 120762, "valid_envelopes": 120573, "valid_ballots": 119762, "candidates": 295},
+        "5": { "name": "Zemgale", "allocated_seats": 15, "voters": 131071, "valid_envelopes": 130907, "valid_ballots": 130018, "candidates": 311}
+      },
+      "flags": [
+        {
+          "field": "districts",
+          "checked_on": "2026-12-21",
+          "comment": "The turnout archive uses 7 June electorates and covers domestic polling stations only (901,173 voters at 953 stations). District polling-day electorates and the final Rīga voter count including votes abroad are not verified and are omitted.",
+          "source": "https://arhivs.cvk.lv/lv/9-saeimas-velesanu-aktivitate/"
+        }
+      ]
+    },
     "lv:election:parliament:2010": {
       "election_date": "2010-10-02",
       "list_vote_target": "list",

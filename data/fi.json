@@ -1,6 +1,9 @@
 {
   "country_code": "fi",
   "sources": [
+    "https://otos.stat.fi/handle/123456789/17130",
+    "https://otos.stat.fi/handle/123456789/17121",
+    "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1969/391",
     "https://otos.stat.fi/handle/123456789/17136",
     "https://otos.stat.fi/handle/123456789/17137",
     "https://otos.stat.fi/handle/123456789/17132",
@@ -24,6 +27,34 @@
   ],
   "retrieved_on": "2026-12-21",
   "elections": {
+    "fi:election:parliament:1983": {
+      "election_date": "1983-03-20",
+      "term_id": "fi:parliament:1983",
+      "list_vote_target": "candidate",
+      "turnout_denominator": 3951932,
+      "turnout_basis": "all_registered",
+      "voters": 2992970,
+      "turnout_percent": 75.7,
+      "valid_ballots": 2979694,
+      "invalid_ballots": 13276,
+      "electoral_districts": 15,
+      "candidates": 1331,
+      "seats": 200,
+      "flags": [
+        {
+          "field": "turnout_denominator",
+          "comment": "The preliminary bulletin reports 3,956,713 eligible voters. The final report and StatFin 13sv both give 3,951,932; use the final worldwide total.",
+          "source": "https://otos.stat.fi/handle/123456789/17121",
+          "checked_on": "2026-12-21"
+        },
+        {
+          "field": "turnout_percent",
+          "comment": "The preliminary bulletin reports 75.3% worldwide using only valid ballots. StatFin 13sv reports 75.7% worldwide using all ballots; the final report’s 81.0% is for residents only.",
+          "source": "https://otos.stat.fi/handle/123456789/17121",
+          "checked_on": "2026-12-21"
+        }
+      ]
+    },
     "fi:election:parliament:1987": {
       "election_date": "1987-03-15",
       "term_id": "fi:parliament:1987",

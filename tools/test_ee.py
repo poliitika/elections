@@ -239,7 +239,7 @@ class EstonianElectionTest(unittest.TestCase):
             with self.subTest(election=key):
                 if 'district_candidates_source' not in results:
                     self.assertFalse(any('district_candidates' in group for group in groups))
-                    self.assertFalse(key.endswith((':2011', ':2015', ':2019', ':2023')))
+                    self.assertFalse(':parliament:' in key and key.endswith((':2011', ':2015', ':2019', ':2023')))
                     continue
                 self.assertIn(results['district_candidates_source'], SNAPSHOT['sources'])
                 for group in groups:

@@ -14,7 +14,7 @@ All nine elections have a `results.source` and three groups to consider:
 - `other_lists` (when present): election-time lists without a verified registration ID. `kind` distinguishes an electoral alliance (`alliance`), a party (`party`) and the 1992 source's combined `party_or_association` category. Do not assign an alliance's votes to its members.
 - `independents`: combined votes and seats for independent candidates.
 
-Sum all three groups to reproduce national results. The absence of an ID does not imply zero votes.
+Sum `votes`, `seats` and `candidates` across all three groups to reproduce national totals. `results.candidates_source` cites the final candidate counts. These count candidacies, not party members or distinct people across elections. The absence of an ID does not imply zero votes.
 
 Use the election's `name` for display, not the current register name. The same legal entity can run under different names. `seats` counts mandates won at the election, not later parliamentary membership. For a party's vote share, divide `votes` by `valid_ballots`.
 

@@ -52,6 +52,13 @@ Do not infer a legal ID from a later party's name or political succession. For 1
 
 Include zero-seat parties. Never treat independent candidates as a party. Check totals against valid ballots and seats; flag disputed figures with `field: "results"` and identify the party and value in the comment. Omit an incomplete breakdown rather than inventing a residual party.
 
+## Candidate totals by list
+
+Cite the final counts in `results.candidates_source` and `sources`. Use the same groups as votes and seats. Count an alliance once, not once per member party.
+
+- 1992–2007: [Valimised Eestis 1992–2015](https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=37), *Osalejad*, PDF pages 37, 44, 50, 56 and 62 respectively. Use final counts, not nominations. Take independent totals from the [participation table](https://www.valimised.ee/en/archive/riigikogu-parliament-elections/riigikogu-elections).
+- [2011](https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/riigikogu-valimised-2011), [2015](https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/riigikogu-valimised-2015), [2019](https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/riigikogu-valimised-2019) and [2023](https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/riigikogu-valimised-2023): use the *Kokku* column in the candidate breakdown by party, including *Üksikkandidaadid*. For 2023, [the election tree](https://rk2023.valimised.ee/resources/candidates/election-tree.json) confirms 10 independents, not the 12 in the multi-year participation table.
+
 ## Proposing a change
 
 Open an issue or commit a fix on a branch and open a pull request. Include the ID, disputed value, official source and date checked. For unresolved questions add a `flags` entry with `checked_on`, a nonblank English `comment`, an HTTPS `source` and optionally the affected `field`. If resolved, remove only that flag and retain supporting sources in `sources`. Do not change `retrieved_on` for a note-only edit. Run the [checks](../README.md#checks) and explain any methodology changes. Do not include personal data in submissions.

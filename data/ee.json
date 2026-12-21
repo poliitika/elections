@@ -47,7 +47,13 @@
     "https://www.valimised.ee/et/vabariigi-valimiskomisjon-jaotas-riigikogu-valimiste-mandaadid",
     "https://rk2023.valimised.ee/resources/candidates/election-tree.json",
     "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=19",
-    "https://www.riigikogu.ee/wpcms/wp-content/uploads/2015/01/Teemaleht_1_2015.pdf#page=2"
+    "https://www.riigikogu.ee/wpcms/wp-content/uploads/2015/01/Teemaleht_1_2015.pdf#page=2",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=50",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=56",
+    "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/riigikogu-valimised-2011",
+    "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/riigikogu-valimised-2015",
+    "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/riigikogu-valimised-2019",
+    "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/riigikogu-valimised-2023"
   ],
   "retrieved_on": "2026-12-21",
   "elections": {
@@ -133,109 +139,128 @@
             "name": "VL Isamaa",
             "kind": "alliance",
             "votes": 100828,
-            "seats": 29
+            "seats": 29,
+            "candidates": 101
           },
           {
             "name": "VL Kindel Kodu",
             "kind": "alliance",
             "votes": 62329,
-            "seats": 17
+            "seats": 17,
+            "candidates": 73
           },
           {
             "name": "VL Rahvarinne",
             "kind": "alliance",
             "votes": 56124,
-            "seats": 15
+            "seats": 15,
+            "candidates": 103
           },
           {
             "name": "VL Mõõdukad",
             "kind": "alliance",
             "votes": 44577,
-            "seats": 12
+            "seats": 12,
+            "candidates": 49
           },
           {
             "name": "Eesti Rahvusliku Sõltumatuse Partei",
             "kind": "party_or_association",
             "votes": 40260,
-            "seats": 10
+            "seats": 10,
+            "candidates": 97
           },
           {
             "name": "VL Sõltumatud Kuningriiklased",
             "kind": "alliance",
             "votes": 32638,
-            "seats": 8
+            "seats": 8,
+            "candidates": 30
           },
           {
             "name": "VL Eesti Kodanik",
             "kind": "alliance",
             "votes": 31553,
-            "seats": 8
+            "seats": 8,
+            "candidates": 26
           },
           {
             "name": "VL Rohelised",
             "kind": "alliance",
             "votes": 12009,
-            "seats": 1
+            "seats": 1,
+            "candidates": 14
           },
           {
             "name": "Eesti Ettevõtjate Erakond",
             "kind": "party_or_association",
             "votes": 10946,
-            "seats": 1
+            "seats": 1,
+            "candidates": 14
           },
           {
             "name": "Eesti Pensionäride Liit",
             "kind": "party_or_association",
             "votes": 17011,
-            "seats": 0
+            "seats": 0,
+            "candidates": 14
           },
           {
             "name": "Põllumeeste Kogu",
             "kind": "party_or_association",
             "votes": 13356,
-            "seats": 0
+            "seats": 0,
+            "candidates": 25
           },
           {
             "name": "Vasakvõimalus",
             "kind": "party_or_association",
             "votes": 7374,
-            "seats": 0
+            "seats": 0,
+            "candidates": 14
           },
           {
             "name": "Õigusvastaselt Represseeritute Rahvuslik Erakond",
             "kind": "party_or_association",
             "votes": 4263,
-            "seats": 0
+            "seats": 0,
+            "candidates": 24
           },
           {
             "name": "Eesti Invaühingute Liit",
             "kind": "party_or_association",
             "votes": 2262,
-            "seats": 0
+            "seats": 0,
+            "candidates": 5
           },
           {
             "name": "Halastus",
             "kind": "party_or_association",
             "votes": 1852,
-            "seats": 0
+            "seats": 0,
+            "candidates": 2
           },
           {
             "name": "VL Demokraadid",
             "kind": "alliance",
             "votes": 744,
-            "seats": 0
+            "seats": 0,
+            "candidates": 9
           },
           {
             "name": "Loodusseaduse Partei",
             "kind": "party_or_association",
             "votes": 368,
-            "seats": 0
+            "seats": 0,
+            "candidates": 3
           }
         ],
         "independents": {
           "votes": 19753,
-          "seats": 0
-        }
+          "seats": 0,
+          "candidates": 25
+        },
+        "candidates_source": "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=37"
       },
       "flags": [
         {
@@ -322,103 +347,121 @@
             "name": "VL Koonderakond ja Maarahva Ühendus",
             "kind": "alliance",
             "votes": 174248,
-            "seats": 41
+            "seats": 41,
+            "candidates": 161
           },
           {
             "name": "Eesti Reformierakond",
             "kind": "party",
             "votes": 87531,
-            "seats": 19
+            "seats": 19,
+            "candidates": 103
           },
           {
             "name": "Keskerakond",
             "kind": "party",
             "votes": 76634,
-            "seats": 16
+            "seats": 16,
+            "candidates": 114
           },
           {
             "name": "VL Isamaa ja ERSP Liit",
             "kind": "alliance",
             "votes": 42493,
-            "seats": 8
+            "seats": 8,
+            "candidates": 109
           },
           {
             "name": "VL Mõõdukad",
             "kind": "alliance",
             "votes": 32381,
-            "seats": 6
+            "seats": 6,
+            "candidates": 101
           },
           {
             "name": "VL Meie Kodu On Eestimaa",
             "kind": "alliance",
             "votes": 31763,
-            "seats": 6
+            "seats": 6,
+            "candidates": 73
           },
           {
             "name": "Parempoolsed",
             "kind": "party",
             "votes": 27053,
-            "seats": 5
+            "seats": 5,
+            "candidates": 101
           },
           {
             "name": "VL Parem Eesti/Eesti Kodanik",
             "kind": "alliance",
             "votes": 19529,
-            "seats": 0
+            "seats": 0,
+            "candidates": 67
           },
           {
             "name": "Tuleviku Eesti Erakond",
             "kind": "party",
             "votes": 13907,
-            "seats": 0
+            "seats": 0,
+            "candidates": 102
           },
           {
             "name": "VL Õiglus",
             "kind": "alliance",
             "votes": 12248,
-            "seats": 0
+            "seats": 0,
+            "candidates": 105
           },
           {
             "name": "Eesti Talurahva Erakond",
             "kind": "party",
             "votes": 8146,
-            "seats": 0
+            "seats": 0,
+            "candidates": 51
           },
           {
             "name": "VL Neljas Jõud",
             "kind": "alliance",
             "votes": 4377,
-            "seats": 0
+            "seats": 0,
+            "candidates": 27
           },
           {
             "name": "Eesti Rahvuslaste Keskliit",
             "kind": "party",
             "votes": 3477,
-            "seats": 0
+            "seats": 0,
+            "candidates": 52
           },
           {
             "name": "Metsaerakond",
             "kind": "party",
             "votes": 3239,
-            "seats": 0
+            "seats": 0,
+            "candidates": 31
           },
           {
             "name": "Eesti Sinine Erakond",
             "kind": "party",
             "votes": 1913,
-            "seats": 0
+            "seats": 0,
+            "candidates": 29
           },
           {
             "name": "Eesti Demokraatlik Liit",
             "kind": "party",
             "votes": 316,
-            "seats": 0
+            "seats": 0,
+            "candidates": 18
           }
         ],
         "independents": {
           "votes": 1444,
-          "seats": 0
-        }
+          "seats": 0,
+          "candidates": 12
+        },
+        "candidates_source": "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=44"
       },
       "flags": [
         {
@@ -510,68 +553,82 @@
           "ee:reg:80053370": {
             "name": "Eesti Keskerakond",
             "votes": 113378,
-            "seats": 28
+            "seats": 28,
+            "candidates": 242
           },
           "ee:reg:80039766": {
             "name": "Isamaaliit",
             "votes": 77917,
-            "seats": 18
+            "seats": 18,
+            "candidates": 178
           },
           "ee:reg:80043147": {
             "name": "Eesti Reformierakond",
             "votes": 77088,
-            "seats": 18
+            "seats": 18,
+            "candidates": 212
           },
           "ee:reg:80052459": {
             "name": "Mõõdukad",
             "votes": 73630,
-            "seats": 17
+            "seats": 17,
+            "candidates": 303
           },
           "ee:reg:80053772": {
             "name": "Eesti Koonderakond",
             "votes": 36692,
-            "seats": 7
+            "seats": 7,
+            "candidates": 216
           },
           "ee:reg:80040344": {
             "name": "Eesti Maarahva Erakond",
             "votes": 35204,
-            "seats": 7
+            "seats": 7,
+            "candidates": 167
           },
           "ee:reg:80022725": {
             "name": "Eestimaa Ühendatud Rahvapartei",
             "votes": 29682,
-            "seats": 6
+            "seats": 6,
+            "candidates": 172
           },
           "ee:reg:80060832": {
             "name": "Eesti Kristlik Rahvapartei",
             "votes": 11745,
-            "seats": 0
+            "seats": 0,
+            "candidates": 65
           },
           "ee:reg:80057600": {
             "name": "Vene Erakond Eestis",
             "votes": 9825,
-            "seats": 0
+            "seats": 0,
+            "candidates": 148
           },
           "ee:reg:80053499": {
             "name": "Eesti Sinine Erakond",
             "votes": 7745,
-            "seats": 0
+            "seats": 0,
+            "candidates": 62
           },
           "ee:reg:80051862": {
             "name": "Põllumeeste Kogu",
             "votes": 2421,
-            "seats": 0
+            "seats": 0,
+            "candidates": 36
           },
           "ee:reg:80010691": {
             "name": "Arengupartei",
             "votes": 1854,
-            "seats": 0
+            "seats": 0,
+            "candidates": 65
           }
         },
         "independents": {
           "votes": 7058,
-          "seats": 0
-        }
+          "seats": 0,
+          "candidates": 19
+        },
+        "candidates_source": "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=50"
       }
     },
     "ee:election:parliament:2003": {
@@ -654,63 +711,76 @@
           "ee:reg:80053370": {
             "name": "Eesti Keskerakond",
             "votes": 125709,
-            "seats": 28
+            "seats": 28,
+            "candidates": 125
           },
           "ee:reg:80131035": {
             "name": "Ühendus Vabariigi Eest - Res Publica",
             "votes": 121856,
-            "seats": 28
+            "seats": 28,
+            "candidates": 125
           },
           "ee:reg:80043147": {
             "name": "Eesti Reformierakond",
             "votes": 87551,
-            "seats": 19
+            "seats": 19,
+            "candidates": 125
           },
           "ee:reg:80040344": {
             "name": "Eestimaa Rahvaliit",
             "votes": 64463,
-            "seats": 13
+            "seats": 13,
+            "candidates": 125
           },
           "ee:reg:80039766": {
             "name": "Erakond Isamaaliit",
             "votes": 36169,
-            "seats": 7
+            "seats": 7,
+            "candidates": 125
           },
           "ee:reg:80052459": {
             "name": "Rahvaerakond Mõõdukad",
             "votes": 34837,
-            "seats": 6
+            "seats": 6,
+            "candidates": 125
           },
           "ee:reg:80022725": {
             "name": "Eestimaa Ühendatud Rahvapartei",
             "votes": 11113,
-            "seats": 0
+            "seats": 0,
+            "candidates": 106
           },
           "ee:reg:80060832": {
             "name": "Eesti Kristlik Rahvapartei",
             "votes": 5275,
-            "seats": 0
+            "seats": 0,
+            "candidates": 30
           },
           "ee:reg:80051885": {
             "name": "Eesti Iseseisvuspartei",
             "votes": 2705,
-            "seats": 0
+            "seats": 0,
+            "candidates": 37
           },
           "ee:reg:80060022": {
             "name": "Eesti Sotsiaaldemokraatlik Tööpartei",
             "votes": 2059,
-            "seats": 0
+            "seats": 0,
+            "candidates": 12
           },
           "ee:reg:80057600": {
             "name": "Vene Erakond Eestis",
             "votes": 990,
-            "seats": 0
+            "seats": 0,
+            "candidates": 12
           }
         },
         "independents": {
           "votes": 2161,
-          "seats": 0
-        }
+          "seats": 0,
+          "candidates": 16
+        },
+        "candidates_source": "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=56"
       }
     },
     "ee:election:parliament:2007": {
@@ -793,63 +863,76 @@
           "ee:reg:80043147": {
             "name": "Eesti Reformierakond",
             "votes": 153044,
-            "seats": 31
+            "seats": 31,
+            "candidates": 125
           },
           "ee:reg:80053370": {
             "name": "Eesti Keskerakond",
             "votes": 143518,
-            "seats": 29
+            "seats": 29,
+            "candidates": 125
           },
           "ee:reg:80243584": {
             "name": "Erakond Isamaa ja Res Publica Liit",
             "votes": 98347,
-            "seats": 19
+            "seats": 19,
+            "candidates": 125
           },
           "ee:reg:80052459": {
             "name": "Sotsiaaldemokraatlik Erakond",
             "votes": 58363,
-            "seats": 10
+            "seats": 10,
+            "candidates": 125
           },
           "ee:reg:80223139": {
             "name": "Erakond Eestimaa Rohelised",
             "votes": 39279,
-            "seats": 6
+            "seats": 6,
+            "candidates": 125
           },
           "ee:reg:80040344": {
             "name": "Eestimaa Rahvaliit",
             "votes": 39215,
-            "seats": 6
+            "seats": 6,
+            "candidates": 125
           },
           "ee:reg:80060832": {
             "name": "Erakond Eesti Kristlikud Demokraadid",
             "votes": 9456,
-            "seats": 0
+            "seats": 0,
+            "candidates": 108
           },
           "ee:reg:80022725": {
             "name": "Konstitutsioonierakond",
             "votes": 5464,
-            "seats": 0
+            "seats": 0,
+            "candidates": 53
           },
           "ee:reg:80051885": {
             "name": "Eesti Iseseisvuspartei",
             "votes": 1273,
-            "seats": 0
+            "seats": 0,
+            "candidates": 10
           },
           "ee:reg:80057600": {
             "name": "Vene Erakond Eestis",
             "votes": 1084,
-            "seats": 0
+            "seats": 0,
+            "candidates": 35
           },
           "ee:reg:80060022": {
             "name": "Eesti Vasakpartei",
             "votes": 607,
-            "seats": 0
+            "seats": 0,
+            "candidates": 12
           }
         },
         "independents": {
           "votes": 563,
-          "seats": 0
-        }
+          "seats": 0,
+          "candidates": 7
+        },
+        "candidates_source": "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=62"
       }
     },
     "ee:election:parliament:2011": {
@@ -944,53 +1027,64 @@
           "ee:reg:80043147": {
             "name": "Eesti Reformierakond",
             "votes": 164255,
-            "seats": 33
+            "seats": 33,
+            "candidates": 125
           },
           "ee:reg:80053370": {
             "name": "Eesti Keskerakond",
             "votes": 134124,
-            "seats": 26
+            "seats": 26,
+            "candidates": 125
           },
           "ee:reg:80243584": {
             "name": "Erakond Isamaa ja Res Publica Liit",
             "votes": 118023,
-            "seats": 23
+            "seats": 23,
+            "candidates": 125
           },
           "ee:reg:80052459": {
             "name": "Sotsiaaldemokraatlik Erakond",
             "votes": 98307,
-            "seats": 19
+            "seats": 19,
+            "candidates": 125
           },
           "ee:reg:80223139": {
             "name": "Erakond Eestimaa Rohelised",
             "votes": 21824,
-            "seats": 0
+            "seats": 0,
+            "candidates": 122
           },
           "ee:reg:80040344": {
             "name": "Eestimaa Rahvaliit",
             "votes": 12184,
-            "seats": 0
+            "seats": 0,
+            "candidates": 88
           },
           "ee:reg:80057600": {
             "name": "Vene Erakond Eestis",
             "votes": 5029,
-            "seats": 0
+            "seats": 0,
+            "candidates": 16
           },
           "ee:reg:80060832": {
             "name": "Erakond Eesti Kristlikud Demokraadid",
             "votes": 2934,
-            "seats": 0
+            "seats": 0,
+            "candidates": 15
           },
           "ee:reg:80051885": {
             "name": "Eesti Iseseisvuspartei",
             "votes": 2571,
-            "seats": 0
+            "seats": 0,
+            "candidates": 16
           }
         },
         "independents": {
           "votes": 15882,
-          "seats": 0
-        }
+          "seats": 0,
+          "candidates": 32
+        },
+        "candidates_source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/riigikogu-valimised-2011"
       }
     },
     "ee:election:parliament:2015": {
@@ -1073,58 +1167,70 @@
           "ee:reg:80043147": {
             "name": "Eesti Reformierakond",
             "votes": 158971,
-            "seats": 30
+            "seats": 30,
+            "candidates": 124
           },
           "ee:reg:80053370": {
             "name": "Eesti Keskerakond",
             "votes": 142460,
-            "seats": 27
+            "seats": 27,
+            "candidates": 125
           },
           "ee:reg:80052459": {
             "name": "Sotsiaaldemokraatlik Erakond",
             "votes": 87190,
-            "seats": 15
+            "seats": 15,
+            "candidates": 125
           },
           "ee:reg:80243584": {
             "name": "Erakond Isamaa ja Res Publica Liit",
             "votes": 78697,
-            "seats": 14
+            "seats": 14,
+            "candidates": 125
           },
           "ee:reg:80366548": {
             "name": "Eesti Vabaerakond",
             "votes": 49883,
-            "seats": 8
+            "seats": 8,
+            "candidates": 125
           },
           "ee:reg:80040344": {
             "name": "Eesti Konservatiivne Rahvaerakond",
             "votes": 46772,
-            "seats": 7
+            "seats": 7,
+            "candidates": 125
           },
           "ee:reg:80223139": {
             "name": "Erakond Eestimaa Rohelised",
             "votes": 5193,
-            "seats": 0
+            "seats": 0,
+            "candidates": 40
           },
           "ee:reg:80374223": {
             "name": "Rahva Ühtsuse Erakond",
             "votes": 2289,
-            "seats": 0
+            "seats": 0,
+            "candidates": 35
           },
           "ee:reg:80051885": {
             "name": "Eesti Iseseisvuspartei",
             "votes": 1047,
-            "seats": 0
+            "seats": 0,
+            "candidates": 12
           },
           "ee:reg:80060022": {
             "name": "Eestimaa Ühendatud Vasakpartei",
             "votes": 764,
-            "seats": 0
+            "seats": 0,
+            "candidates": 25
           }
         },
         "independents": {
           "votes": 887,
-          "seats": 0
-        }
+          "seats": 0,
+          "candidates": 11
+        },
+        "candidates_source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/riigikogu-valimised-2015"
       }
     },
     "ee:election:parliament:2019": {
@@ -1207,58 +1313,70 @@
           "ee:reg:80043147": {
             "name": "Eesti Reformierakond",
             "votes": 162363,
-            "seats": 34
+            "seats": 34,
+            "candidates": 125
           },
           "ee:reg:80053370": {
             "name": "Eesti Keskerakond",
             "votes": 129618,
-            "seats": 26
+            "seats": 26,
+            "candidates": 125
           },
           "ee:reg:80040344": {
             "name": "Eesti Konservatiivne Rahvaerakond",
             "votes": 99671,
-            "seats": 19
+            "seats": 19,
+            "candidates": 125
           },
           "ee:reg:80243584": {
             "name": "Isamaa Erakond",
             "votes": 64219,
-            "seats": 12
+            "seats": 12,
+            "candidates": 125
           },
           "ee:reg:80052459": {
             "name": "Sotsiaaldemokraatlik Erakond",
             "votes": 55175,
-            "seats": 10
+            "seats": 10,
+            "candidates": 125
           },
           "ee:reg:80551335": {
             "name": "Erakond Eesti 200",
             "votes": 24448,
-            "seats": 0
+            "seats": 0,
+            "candidates": 125
           },
           "ee:reg:80223139": {
             "name": "Erakond Eestimaa Rohelised",
             "votes": 10227,
-            "seats": 0
+            "seats": 0,
+            "candidates": 125
           },
           "ee:reg:80557923": {
             "name": "Elurikkuse Erakond",
             "votes": 6858,
-            "seats": 0
+            "seats": 0,
+            "candidates": 73
           },
           "ee:reg:80366548": {
             "name": "Eesti Vabaerakond",
             "votes": 6461,
-            "seats": 0
+            "seats": 0,
+            "candidates": 125
           },
           "ee:reg:80060022": {
             "name": "Eestimaa Ühendatud Vasakpartei",
             "votes": 511,
-            "seats": 0
+            "seats": 0,
+            "candidates": 11
           }
         },
         "independents": {
           "votes": 1590,
-          "seats": 0
-        }
+          "seats": 0,
+          "candidates": 15
+        },
+        "candidates_source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/riigikogu-valimised-2019"
       }
     },
     "ee:election:parliament:2023": {
@@ -1353,54 +1471,73 @@
           "ee:reg:80043147": {
             "name": "Eesti Reformierakond",
             "votes": 190632,
-            "seats": 37
+            "seats": 37,
+            "candidates": 125
           },
           "ee:reg:80040344": {
             "name": "Eesti Konservatiivne Rahvaerakond",
             "votes": 97966,
-            "seats": 17
+            "seats": 17,
+            "candidates": 125
           },
           "ee:reg:80053370": {
             "name": "Eesti Keskerakond",
             "votes": 93254,
-            "seats": 16
+            "seats": 16,
+            "candidates": 125
           },
           "ee:reg:80551335": {
             "name": "Erakond Eesti 200",
             "votes": 81329,
-            "seats": 14
+            "seats": 14,
+            "candidates": 125
           },
           "ee:reg:80052459": {
             "name": "Sotsiaaldemokraatlik Erakond",
             "votes": 56584,
-            "seats": 9
+            "seats": 9,
+            "candidates": 125
           },
           "ee:reg:80243584": {
             "name": "ISAMAA Erakond",
             "votes": 50118,
-            "seats": 8
+            "seats": 8,
+            "candidates": 125
           },
           "ee:reg:80060022": {
             "name": "EESTIMAA ÜHENDATUD VASAKPARTEI",
             "votes": 14605,
-            "seats": 0
+            "seats": 0,
+            "candidates": 25
           },
           "ee:reg:80608655": {
             "name": "Erakond Parempoolsed",
             "votes": 14037,
-            "seats": 0
+            "seats": 0,
+            "candidates": 125
           },
           "ee:reg:80223139": {
             "name": "Erakond Eestimaa Rohelised",
             "votes": 5886,
-            "seats": 0
+            "seats": 0,
+            "candidates": 58
           }
         },
         "independents": {
           "votes": 5888,
-          "seats": 0
+          "seats": 0,
+          "candidates": 10
+        },
+        "candidates_source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/riigikogu-valimised-2023"
+      },
+      "flags": [
+        {
+          "field": "results",
+          "checked_on": "2026-12-21",
+          "comment": "The multi-year participation table lists 12 independents. The 2023 summary and the candidate tree both report 10. Only 10 plus the 958 party candidates matches the final total of 968.",
+          "source": "https://www.valimised.ee/en/archive/riigikogu-parliament-elections/riigikogu-elections"
         }
-      }
+      ]
     }
   }
 }

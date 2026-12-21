@@ -55,6 +55,7 @@
             ],
             "properties": {
               "source": {"$ref": "#/$defs/source"},
+              "candidates_source": {"$ref": "#/$defs/source"},
               "parties": {
                 "type": "object",
                 "propertyNames": {"pattern": "^[a-z]{2}:reg:[a-zA-Z0-9][a-zA-Z0-9.-]*$"},
@@ -73,7 +74,8 @@
                     "name": {"type": "string", "pattern": "\\S"},
                     "kind": {"enum": ["alliance", "party", "party_or_association"]},
                     "votes": {"type": "integer", "minimum": 0},
-                    "seats": {"type": "integer", "minimum": 0}
+                    "seats": {"type": "integer", "minimum": 0},
+                    "candidates": {"type": "integer", "minimum": 0}
                   }
                 }
               },
@@ -83,7 +85,8 @@
                 "required": ["votes", "seats"],
                 "properties": {
                   "votes": {"type": "integer", "minimum": 0},
-                  "seats": {"type": "integer", "minimum": 0}
+                  "seats": {"type": "integer", "minimum": 0},
+                  "candidates": {"type": "integer", "minimum": 0}
                 }
               }
             }
@@ -116,7 +119,8 @@
       "properties": {
         "name": {"type": "string", "pattern": "\\S", "description": "Election-time list label."},
         "votes": {"type": "integer", "minimum": 0},
-        "seats": {"type": "integer", "minimum": 0}
+        "seats": {"type": "integer", "minimum": 0},
+        "candidates": {"type": "integer", "minimum": 0}
       }
     },
     "source": {"type": "string", "format": "uri", "pattern": "^https://[^/\\s]+"}

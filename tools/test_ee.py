@@ -53,6 +53,10 @@ class EstonianElectionTest(unittest.TestCase):
                 self.assertEqual((len(lists), sum(r.get('kind') == 'alliance' for r in lists),
                                   sum(r['seats'] > 0 for r in lists)), counts)
                 totals = [*lists, results['independents']]
+                self.assertIn(results['candidates_source'], SNAPSHOT['sources'])
+                self.assertEqual(sum(r['candidates'] for r in totals), row['candidates'])
+                for result in totals:
+                    self.assertLessEqual(result['seats'], result['candidates'])
                 self.assertEqual(sum(r['votes'] for r in totals), row['valid_ballots'])
                 self.assertEqual(sum(r['seats'] for r in totals), row['seats'])
 

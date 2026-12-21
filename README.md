@@ -65,6 +65,12 @@ For all Riigikogu elections except 1999, each group also has `district_candidate
 
 All 14 parliamentary elections include allocations and district `valid_ballots`. For 1995 we use the parliamentary totals; the archive's district quotas differ by 16 votes (see `flags`). District `candidates` counts are available for all Riigikogu elections except 1999 and all five single-constituency European elections. Missing counts are unknown, not zero.
 
+## Advance voting
+
+`advance_voting.total` covers 22 Estonian elections. The archive gives no statistics for the 1992 Riigikogu election and does not yet list the 2025 municipal election in this series. For municipal elections in 1993 and 1996 and the 1995 Riigikogu election, only the total is available.
+
+`at_residence` and `outside_residence` classify paper voting by area of residence, not voting at home. The 2024 European election also has 495 paper voters with `residence_unspecified`. The total already includes `electronic` where reported. Do not add `internet_voting` figures: in 2024 the advance table counts 153,269 electronic votes, while 153,848 people voted online and 153,268 online votes were valid.
+
 ## Internet voting
 
 Municipal internet voting starts in 2005. These are national totals, not results for individual councils. In 2025, 270,818 ballots entered the count; three were invalid, leaving 270,815 valid. For 2013 and 2021 the intermediate figures are omitted because the published columns do not reconcile under one definition. Check the flags before using those years.

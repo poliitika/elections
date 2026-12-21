@@ -181,6 +181,29 @@ class EstonianElectionTest(unittest.TestCase):
         self.assertEqual(row['seats'] + 1, 7)
         self.assertTrue(set(seat['sources']).issubset(SNAPSHOT['sources']))
 
+    def test_advance_voting(self):
+        missing = {'ee:election:parliament:1992', 'ee:election:municipal:2025'}
+        self.assertEqual({k for k, r in ELECTIONS.items() if 'advance_voting' not in r}, missing)
+        for key in ELECTIONS.keys() - missing:
+            with self.subTest(election=key):
+                row = ELECTIONS[key]
+                advance = row['advance_voting']
+                self.assertIn(advance['source'], SNAPSHOT['sources'])
+                self.assertLessEqual(advance['total'], row['voters'])
+                if key.endswith((':1993', ':1995', ':1996')):
+                    self.assertEqual(set(advance), {'source', 'total'})
+                    continue
+                paper = advance['at_residence'] + advance['outside_residence']
+                if key == 'ee:election:european-parliament:2024':
+                    self.assertEqual((advance['residence_unspecified'], advance['electronic']), (495, 153269))
+                    paper += advance['residence_unspecified']
+                else:
+                    self.assertNotIn('residence_unspecified', advance)
+                self.assertEqual('electronic' in advance, 'internet_voting' in row)
+                self.assertEqual(paper + advance.get('electronic', 0), advance['total'])
+                if 'electronic' in advance and advance['electronic'] != row['internet_voting']['voters']:
+                    self.assertTrue(any(f.get('field') == 'advance_voting' for f in row['flags']))
+
     def test_municipal_internet_voting(self):
         expected = {2005: 9287, 2009: 104313, 2013: 133662, 2017: 185871, 2021: 273620, 2025: 270815}
         for row in MUNICIPAL.values():

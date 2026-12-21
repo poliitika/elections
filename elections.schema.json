@@ -144,6 +144,21 @@
               "sources": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/source"}}
             }
           },
+          "advance_voting": {
+            "description": "Published advance voting breakdown. The electronic component is specific to this table, not an additional count of internet votes.",
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["source", "total"],
+            "dependentRequired": {"at_residence": ["outside_residence"], "outside_residence": ["at_residence"], "residence_unspecified": ["at_residence"]},
+            "properties": {
+              "source": {"$ref": "#/$defs/source"},
+              "total": {"type": "integer", "minimum": 0},
+              "at_residence": {"type": "integer", "minimum": 0},
+              "outside_residence": {"type": "integer", "minimum": 0},
+              "residence_unspecified": {"type": "integer", "minimum": 0},
+              "electronic": {"type": "integer", "minimum": 0}
+            }
+          },
           "internet_voting": {
             "type": "object",
             "additionalProperties": false,
@@ -254,7 +269,7 @@
               "additionalProperties": false,
               "required": ["checked_on", "comment", "source"],
               "properties": {
-                "field": {"enum": ["election_date", "term_id", "turnout_denominator", "turnout_basis", "voters", "turnout_percent", "valid_ballots", "invalid_ballots", "valid_envelopes", "electoral_districts", "voting_districts", "polling_places_abroad", "candidates", "seats", "mandates_by_type", "districts", "results", "internet_voting", "additional_seat", "list_vote_target", "municipal", "mixed_member"]},
+                "field": {"enum": ["election_date", "term_id", "turnout_denominator", "turnout_basis", "voters", "turnout_percent", "valid_ballots", "invalid_ballots", "valid_envelopes", "electoral_districts", "voting_districts", "polling_places_abroad", "candidates", "seats", "mandates_by_type", "districts", "results", "advance_voting", "internet_voting", "additional_seat", "list_vote_target", "municipal", "mixed_member"]},
                 "checked_on": {"type": "string", "format": "date"},
                 "comment": {"type": "string", "pattern": "\\S"},
                 "source": {"$ref": "#/$defs/source"}

@@ -1588,7 +1588,11 @@
           "comment": "The archive quota numerators for districts 8, 9 and 10 are 41,861, 41,331 and 55,450. We use 41,862, 41,333 and 55,463 from parliamentary table 1.4.2, which reconcile to 540,699 valid ballots nationwide. The reason for the 16-vote difference is unknown. The legacy overview also reports 545,825 participants and 5,142 invalid ballots, unlike national statistics.",
           "source": "https://www.vvk.ee/varasemad/r95/htl_start.stm"
         }
-      ]
+      ],
+      "advance_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/toimunud-riigikogu-valimised",
+        "total": 125101
+      }
     },
     "ee:election:parliament:1999": {
       "election_date": "1999-03-07",
@@ -1944,7 +1948,13 @@
           "comment": "The district results have 1,884 entries. Eesti Maarahva Erakond has 166 rather than 167 in the final national table. All district vote totals reconcile. We omit district candidate counts rather than assign the difference to a district.",
           "source": "https://www.vvk.ee/varasemad/r99/htl_start.stm"
         }
-      ]
+      ],
+      "advance_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/toimunud-riigikogu-valimised",
+        "total": 71455,
+        "at_residence": 63150,
+        "outside_residence": 8305
+      }
     },
     "ee:election:parliament:2003": {
       "election_date": "2003-03-02",
@@ -2466,6 +2476,12 @@
         "candidates_source": "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=56",
         "district_votes_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=20",
         "district_candidates_source": "https://www.vvk.ee/varasemad/r03/tulemus/eesti_tulemus.html"
+      },
+      "advance_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/toimunud-riigikogu-valimised",
+        "total": 125389,
+        "at_residence": 105688,
+        "outside_residence": 19701
       }
     },
     "ee:election:parliament:2007": {
@@ -3008,6 +3024,13 @@
         "counted_ballots": 30243,
         "valid_ballots": 30243,
         "repeat_votes": 789
+      },
+      "advance_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/toimunud-riigikogu-valimised",
+        "total": 171518,
+        "at_residence": 103144,
+        "outside_residence": 38099,
+        "electronic": 30275
       }
     },
     "ee:election:parliament:2011": {
@@ -3481,6 +3504,13 @@
         "valid_ballots": 140764,
         "repeat_votes": 4384,
         "invalid_in_cancelled": 1
+      },
+      "advance_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/toimunud-riigikogu-valimised",
+        "total": 250043,
+        "at_residence": 83099,
+        "outside_residence": 26098,
+        "electronic": 140846
       }
     },
     "ee:election:parliament:2015": {
@@ -3987,6 +4017,12 @@
           "checked_on": "2026-12-21",
           "comment": "The preliminary district counts on page 2 sum to 874 candidates. The final district results give 872, matching the final list totals. We use the final results.",
           "source": "https://www.riigikogu.ee/wpcms/wp-content/uploads/2015/01/Teemaleht_1_2015.pdf#page=2"
+        },
+        {
+          "field": "advance_voting",
+          "checked_on": "2026-12-21",
+          "source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/toimunud-riigikogu-valimised",
+          "comment": "The advance voting table reports 176,328 electronic votes, not the 176,491 voters in the internet voting statistics. The advance total uses the table's own count. Do not add these figures or substitute one for the other."
         }
       ],
       "internet_voting": {
@@ -3997,6 +4033,13 @@
         "valid_ballots": 176328,
         "repeat_votes": 4593,
         "invalid_ballots": 1
+      },
+      "advance_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/toimunud-riigikogu-valimised",
+        "total": 296014,
+        "at_residence": 71352,
+        "outside_residence": 48334,
+        "electronic": 176328
       }
     },
     "ee:election:parliament:2019": {
@@ -4504,6 +4547,13 @@
         "counted_ballots": 247041,
         "valid_ballots": 247041,
         "repeat_votes": 6340
+      },
+      "advance_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/toimunud-riigikogu-valimised",
+        "total": 346409,
+        "at_residence": 59089,
+        "outside_residence": 40088,
+        "electronic": 247232
       }
     },
     "ee:election:parliament:2023": {
@@ -4975,6 +5025,12 @@
           "checked_on": "2026-12-21",
           "comment": "The multi-year participation table lists 12 independents. The 2023 summary and the candidate tree both report 10. Only 10 plus the 958 party candidates matches the final total of 968.",
           "source": "https://www.valimised.ee/en/archive/riigikogu-parliament-elections/riigikogu-elections"
+        },
+        {
+          "field": "advance_voting",
+          "checked_on": "2026-12-21",
+          "source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/toimunud-riigikogu-valimised",
+          "comment": "The advance voting table reports 312,181 electronic votes, not the 313,514 voters in the internet voting statistics. The advance total uses the table's own count. Do not add these figures or substitute one for the other."
         }
       ],
       "internet_voting": {
@@ -4985,6 +5041,13 @@
         "valid_ballots": 312181,
         "repeat_votes": 10787,
         "invalid_ballots": 1
+      },
+      "advance_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/riigikogu-valimised/toimunud-riigikogu-valimised",
+        "total": 453863,
+        "at_residence": 128769,
+        "outside_residence": 12913,
+        "electronic": 312181
       }
     },
     "ee:election:european-parliament:2004": {
@@ -5080,6 +5143,12 @@
           "seats": 0,
           "candidates": 4
         }
+      },
+      "advance_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/euroopa-parlamendi-valimised/toimunud-euroopa-parlamendi-valimised",
+        "total": 69015,
+        "at_residence": 51145,
+        "outside_residence": 17870
       }
     },
     "ee:election:european-parliament:2009": {
@@ -5201,6 +5270,13 @@
         "repeat_votes": 910,
         "cancelled_ballots": 55,
         "counted_ballots": 58614
+      },
+      "advance_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/euroopa-parlamendi-valimised/toimunud-euroopa-parlamendi-valimised",
+        "total": 129276,
+        "at_residence": 55814,
+        "outside_residence": 14793,
+        "electronic": 58669
       }
     },
     "ee:election:european-parliament:2014": {
@@ -5301,6 +5377,13 @@
         "repeat_votes": 2019,
         "cancelled_ballots": 46,
         "counted_ballots": 103105
+      },
+      "advance_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/euroopa-parlamendi-valimised/toimunud-euroopa-parlamendi-valimised",
+        "total": 174311,
+        "at_residence": 45543,
+        "outside_residence": 25617,
+        "electronic": 103151
       }
     },
     "ee:election:european-parliament:2019": {
@@ -5418,6 +5501,13 @@
           "https://www.legislation.gov.uk/eudn/2018/937/adopted",
           "https://www.europarl.europa.eu/news/en/press-room/20200130IPR71407/redistribution-of-seats-in-the-european-parliament-after-brexit"
         ]
+      },
+      "advance_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/euroopa-parlamendi-valimised/toimunud-euroopa-parlamendi-valimised",
+        "total": 224030,
+        "at_residence": 38299,
+        "outside_residence": 30210,
+        "electronic": 155521
       }
     },
     "ee:election:european-parliament:2024": {
@@ -5530,8 +5620,22 @@
           "checked_on": "2026-12-21",
           "source": "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika",
           "comment": "The online statistics report 153,848 voters, 578 cancellations, 153,269 counted ballots and 2 invalid ballots. Subtraction gives 153,270 after cancellations and 153,267 after removing invalid ballots from the reported count. Both the detailed national result and the list totals give 153,268 valid online votes. The conflicting intermediate counts are omitted."
+        },
+        {
+          "field": "advance_voting",
+          "checked_on": "2026-12-21",
+          "source": "https://www.valimised.ee/et/valimiste-arhiiv/euroopa-parlamendi-valimised/toimunud-euroopa-parlamendi-valimised",
+          "comment": "The advance voting table reports 153,269 electronic votes, not the 153,848 voters in the internet voting statistics. The advance total uses the table's own count. Do not add these figures or substitute one for the other."
         }
-      ]
+      ],
+      "advance_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/euroopa-parlamendi-valimised/toimunud-euroopa-parlamendi-valimised",
+        "total": 254887,
+        "at_residence": 47341,
+        "outside_residence": 53782,
+        "residence_unspecified": 495,
+        "electronic": 153269
+      }
     },
     "ee:election:municipal:1993": {
       "election_date": "1993-10-17",
@@ -5564,7 +5668,11 @@
           "source": "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=90",
           "comment": "The summary lists 254 municipalities for the election cycle, but the report describes 253 of 255 voting on 17 October. The summary count is not polling-day coverage; the exact scope of later voting in each total is unclear."
         }
-      ]
+      ],
+      "advance_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
+        "total": 80987
+      }
     },
     "ee:election:municipal:1996": {
       "election_date": "1996-10-20",
@@ -5591,7 +5699,11 @@
           "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
           "comment": "The web archive gives 457007 valid and 4616 invalid ballots, 30 short of turnout. The consolidated report (PDF pp. 99 and 104) gives 456882 and 4771, reconciling to 461653 voters."
         }
-      ]
+      ],
+      "advance_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
+        "total": 127460
+      }
     },
     "ee:election:municipal:1999": {
       "election_date": "1999-10-17",
@@ -5618,7 +5730,13 @@
           "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
           "comment": "The web archive reports 524453 voters. The consolidated report (PDF pp. 99 and 107) records 524442, equal to valid plus invalid ballots."
         }
-      ]
+      ],
+      "advance_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
+        "total": 95449,
+        "at_residence": 87909,
+        "outside_residence": 7540
+      }
     },
     "ee:election:municipal:2002": {
       "election_date": "2002-10-20",
@@ -5637,6 +5755,12 @@
         "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
         "municipalities": 241,
         "independent_candidates": 121
+      },
+      "advance_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
+        "total": 105637,
+        "at_residence": 96872,
+        "outside_residence": 8765
       }
     },
     "ee:election:municipal:2005": {
@@ -5666,7 +5790,22 @@
         "repeat_votes": 364,
         "cancelled_ballots": 30,
         "counted_ballots": 9287
-      }
+      },
+      "advance_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
+        "total": 148490,
+        "at_residence": 120012,
+        "outside_residence": 19191,
+        "electronic": 9287
+      },
+      "flags": [
+        {
+          "field": "advance_voting",
+          "checked_on": "2026-12-21",
+          "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
+          "comment": "The advance voting table reports 9,287 electronic votes, not the 9,317 voters in the internet voting statistics. The advance total uses the table's own count. Do not add these figures or substitute one for the other."
+        }
+      ]
     },
     "ee:election:municipal:2009": {
       "election_date": "2009-10-18",
@@ -5695,7 +5834,22 @@
         "repeat_votes": 2373,
         "cancelled_ballots": 100,
         "counted_ballots": 104313
-      }
+      },
+      "advance_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
+        "total": 236528,
+        "at_residence": 107005,
+        "outside_residence": 25210,
+        "electronic": 104313
+      },
+      "flags": [
+        {
+          "field": "advance_voting",
+          "checked_on": "2026-12-21",
+          "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
+          "comment": "The advance voting table reports 104,313 electronic votes, not the 104,413 voters in the internet voting statistics. The advance total uses the table's own count. Do not add these figures or substitute one for the other."
+        }
+      ]
     },
     "ee:election:municipal:2013": {
       "election_date": "2013-10-20",
@@ -5736,6 +5890,13 @@
         "voters": 133808,
         "valid_ballots": 133662,
         "repeat_votes": 3045
+      },
+      "advance_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
+        "total": 265208,
+        "at_residence": 90543,
+        "outside_residence": 40857,
+        "electronic": 133808
       }
     },
     "ee:election:municipal:2017": {
@@ -5823,6 +5984,13 @@
         "repeat_votes": 4527,
         "cancelled_ballots": 163,
         "counted_ballots": 185871
+      },
+      "advance_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
+        "total": 306922,
+        "at_residence": 72668,
+        "outside_residence": 48220,
+        "electronic": 186034
       }
     },
     "ee:election:municipal:2021": {
@@ -6802,6 +6970,12 @@
           "checked_on": "2026-12-21",
           "source": "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika",
           "comment": "The online table gives 275587 voters, 1966 cancellations, 273620 counted and one invalid. The detailed result and group sum both give 273620 valid. The scope of the counted column differs from the subtraction result of 273621; intermediate figures are omitted."
+        },
+        {
+          "field": "advance_voting",
+          "checked_on": "2026-12-21",
+          "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
+          "comment": "The advance voting table reports 273,620 electronic votes, not the 275,587 voters in the internet voting statistics. The advance total uses the table's own count. Do not add these figures or substitute one for the other."
         }
       ],
       "internet_voting": {
@@ -6809,6 +6983,13 @@
         "voters": 275587,
         "valid_ballots": 273620,
         "repeat_votes": 23598
+      },
+      "advance_voting": {
+        "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
+        "total": 423443,
+        "at_residence": 86062,
+        "outside_residence": 63761,
+        "electronic": 273620
       }
     },
     "ee:election:municipal:2025": {

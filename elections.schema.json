@@ -120,8 +120,11 @@
                   "type": "object",
                   "additionalProperties": false,
                   "required": ["name", "seats", "candidates", "party_candidates", "alliance_candidates", "independent_candidates", "district_candidates"],
+                  "dependentRequired": {"turnout_denominator": ["voters"], "voters": ["turnout_denominator"]},
                   "properties": {
                     "name": {"type": "string", "pattern": "\\S"},
+                    "turnout_denominator": {"type": "integer", "minimum": 1},
+                    "voters": {"type": "integer", "minimum": 0},
                     "seats": {"type": "integer", "minimum": 1},
                     "candidates": {"type": "integer", "minimum": 1},
                     "party_candidates": {"type": "integer", "minimum": 0},

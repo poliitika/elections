@@ -97,7 +97,8 @@ class EstonianElectionTest(unittest.TestCase):
                 self.assertEqual(sum(council[k] for k in groups), council['candidates'])
                 self.assertEqual(sum(council['district_candidates'].values()), council['candidates'])
                 self.assertGreaterEqual(council['candidates'], council['seats'])
-            for k in groups + ('seats', 'candidates'):
+                self.assertLessEqual(council['voters'], council['turnout_denominator'])
+            for k in groups + ('seats', 'candidates', 'turnout_denominator', 'voters'):
                 self.assertEqual(sum(c[k] for c in councils.values()), local[k] if k in groups else row[k])
             sizes = {k: len(v['district_candidates']) for k, v in councils.items()}
             self.assertEqual(sum(sizes.values()), row['electoral_districts'])

@@ -147,7 +147,9 @@
     "https://www.riigiteataja.ee/akt/120052025003",
     "https://www.vvk.ee/varasemad/rk2011/election_result.html",
     "https://rk2015.vvk.ee/detailed.html",
-    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=38"
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=38",
+    "https://opendata.valimised.ee/api/KOV_2021/POSTELECTION_PARTICIPATION_INFO.xml",
+    "https://opendata.valimised.ee/api/KOV_2025/POSTELECTION_PARTICIPATION_INFO.xml"
   ],
   "retrieved_on": "2026-12-21",
   "elections": {
@@ -6014,11 +6016,14 @@
         "alliance_candidates": 3660,
         "council_sources": [
           "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/kohaliku-omavalitsuse-volikogu-valimised-2021",
-          "https://kov2021.valimised.ee/resources/candidates/election-tree.json"
+          "https://kov2021.valimised.ee/resources/candidates/election-tree.json",
+          "https://opendata.valimised.ee/api/KOV_2021/POSTELECTION_PARTICIPATION_INFO.xml"
         ],
         "councils": {
           "0130": {
             "name": "Alutaguse vald",
+            "turnout_denominator": 3953,
+            "voters": 2401,
             "seats": 15,
             "candidates": 81,
             "party_candidates": 38,
@@ -6030,6 +6035,8 @@
           },
           "0141": {
             "name": "Anija vald",
+            "turnout_denominator": 4957,
+            "voters": 2512,
             "seats": 19,
             "candidates": 73,
             "party_candidates": 54,
@@ -6041,6 +6048,8 @@
           },
           "0142": {
             "name": "Antsla vald",
+            "turnout_denominator": 3723,
+            "voters": 2244,
             "seats": 17,
             "candidates": 66,
             "party_candidates": 17,
@@ -6052,6 +6061,8 @@
           },
           "0171": {
             "name": "Elva vald",
+            "turnout_denominator": 11819,
+            "voters": 6792,
             "seats": 29,
             "candidates": 159,
             "party_candidates": 125,
@@ -6063,6 +6074,8 @@
           },
           "0184": {
             "name": "Haapsalu linn",
+            "turnout_denominator": 10688,
+            "voters": 6004,
             "seats": 25,
             "candidates": 110,
             "party_candidates": 65,
@@ -6074,6 +6087,8 @@
           },
           "0191": {
             "name": "Haljala vald",
+            "turnout_denominator": 3677,
+            "voters": 2312,
             "seats": 17,
             "candidates": 136,
             "party_candidates": 49,
@@ -6085,6 +6100,8 @@
           },
           "0198": {
             "name": "Harku vald",
+            "turnout_denominator": 11975,
+            "voters": 7370,
             "seats": 21,
             "candidates": 110,
             "party_candidates": 94,
@@ -6096,6 +6113,8 @@
           },
           "0205": {
             "name": "Hiiumaa vald",
+            "turnout_denominator": 8407,
+            "voters": 4953,
             "seats": 23,
             "candidates": 112,
             "party_candidates": 92,
@@ -6107,6 +6126,8 @@
           },
           "0214": {
             "name": "Häädemeeste vald",
+            "turnout_denominator": 4119,
+            "voters": 2597,
             "seats": 19,
             "candidates": 93,
             "party_candidates": 15,
@@ -6118,6 +6139,8 @@
           },
           "0245": {
             "name": "Jõelähtme vald",
+            "turnout_denominator": 5282,
+            "voters": 2938,
             "seats": 17,
             "candidates": 67,
             "party_candidates": 66,
@@ -6129,6 +6152,8 @@
           },
           "0247": {
             "name": "Jõgeva vald",
+            "turnout_denominator": 11084,
+            "voters": 6535,
             "seats": 27,
             "candidates": 182,
             "party_candidates": 137,
@@ -6140,6 +6165,8 @@
           },
           "0251": {
             "name": "Jõhvi vald",
+            "turnout_denominator": 9261,
+            "voters": 5057,
             "seats": 21,
             "candidates": 152,
             "party_candidates": 62,
@@ -6151,6 +6178,8 @@
           },
           "0255": {
             "name": "Järva vald",
+            "turnout_denominator": 7137,
+            "voters": 4034,
             "seats": 21,
             "candidates": 123,
             "party_candidates": 105,
@@ -6162,6 +6191,8 @@
           },
           "0272": {
             "name": "Kadrina vald",
+            "turnout_denominator": 3871,
+            "voters": 2227,
             "seats": 19,
             "candidates": 93,
             "party_candidates": 11,
@@ -6173,6 +6204,8 @@
           },
           "0283": {
             "name": "Kambja vald",
+            "turnout_denominator": 9401,
+            "voters": 5579,
             "seats": 21,
             "candidates": 94,
             "party_candidates": 53,
@@ -6184,6 +6217,8 @@
           },
           "0284": {
             "name": "Kanepi vald",
+            "turnout_denominator": 4000,
+            "voters": 2474,
             "seats": 17,
             "candidates": 63,
             "party_candidates": 63,
@@ -6195,6 +6230,8 @@
           },
           "0291": {
             "name": "Kastre vald",
+            "turnout_denominator": 4525,
+            "voters": 2125,
             "seats": 17,
             "candidates": 44,
             "party_candidates": 6,
@@ -6206,6 +6243,8 @@
           },
           "0293": {
             "name": "Kehtna vald",
+            "turnout_denominator": 4446,
+            "voters": 2331,
             "seats": 21,
             "candidates": 69,
             "party_candidates": 16,
@@ -6217,6 +6256,8 @@
           },
           "0296": {
             "name": "Keila linn",
+            "turnout_denominator": 7497,
+            "voters": 4287,
             "seats": 21,
             "candidates": 96,
             "party_candidates": 81,
@@ -6228,6 +6269,8 @@
           },
           "0303": {
             "name": "Kihnu vald",
+            "turnout_denominator": 621,
+            "voters": 456,
             "seats": 9,
             "candidates": 27,
             "party_candidates": 0,
@@ -6239,6 +6282,8 @@
           },
           "0305": {
             "name": "Kiili vald",
+            "turnout_denominator": 4438,
+            "voters": 2842,
             "seats": 17,
             "candidates": 51,
             "party_candidates": 11,
@@ -6250,6 +6295,8 @@
           },
           "0317": {
             "name": "Kohila vald",
+            "turnout_denominator": 5797,
+            "voters": 3133,
             "seats": 21,
             "candidates": 84,
             "party_candidates": 59,
@@ -6261,6 +6308,8 @@
           },
           "0321": {
             "name": "Kohtla-Järve linn",
+            "turnout_denominator": 26976,
+            "voters": 10493,
             "seats": 25,
             "candidates": 174,
             "party_candidates": 128,
@@ -6272,6 +6321,8 @@
           },
           "0338": {
             "name": "Kose vald",
+            "turnout_denominator": 5692,
+            "voters": 3624,
             "seats": 19,
             "candidates": 135,
             "party_candidates": 24,
@@ -6283,6 +6334,8 @@
           },
           "0353": {
             "name": "Kuusalu vald",
+            "turnout_denominator": 5175,
+            "voters": 3096,
             "seats": 19,
             "candidates": 119,
             "party_candidates": 41,
@@ -6294,6 +6347,8 @@
           },
           "0424": {
             "name": "Loksa linn",
+            "turnout_denominator": 2131,
+            "voters": 896,
             "seats": 15,
             "candidates": 43,
             "party_candidates": 33,
@@ -6305,6 +6360,8 @@
           },
           "0430": {
             "name": "Lääneranna vald",
+            "turnout_denominator": 4492,
+            "voters": 2725,
             "seats": 21,
             "candidates": 90,
             "party_candidates": 44,
@@ -6316,6 +6373,8 @@
           },
           "0431": {
             "name": "Lääne-Harju vald",
+            "turnout_denominator": 10396,
+            "voters": 5544,
             "seats": 21,
             "candidates": 80,
             "party_candidates": 38,
@@ -6327,6 +6386,8 @@
           },
           "0432": {
             "name": "Luunja vald",
+            "turnout_denominator": 4098,
+            "voters": 2181,
             "seats": 17,
             "candidates": 82,
             "party_candidates": 9,
@@ -6338,6 +6399,8 @@
           },
           "0441": {
             "name": "Lääne-Nigula vald",
+            "turnout_denominator": 5871,
+            "voters": 3597,
             "seats": 25,
             "candidates": 127,
             "party_candidates": 79,
@@ -6349,6 +6412,8 @@
           },
           "0442": {
             "name": "Lüganuse vald",
+            "turnout_denominator": 7009,
+            "voters": 3962,
             "seats": 19,
             "candidates": 120,
             "party_candidates": 57,
@@ -6360,6 +6425,8 @@
           },
           "0446": {
             "name": "Maardu linn",
+            "turnout_denominator": 12621,
+            "voters": 6082,
             "seats": 21,
             "candidates": 111,
             "party_candidates": 75,
@@ -6371,6 +6438,8 @@
           },
           "0478": {
             "name": "Muhu vald",
+            "turnout_denominator": 1789,
+            "voters": 1093,
             "seats": 15,
             "candidates": 31,
             "party_candidates": 31,
@@ -6382,6 +6451,8 @@
           },
           "0480": {
             "name": "Mulgi vald",
+            "turnout_denominator": 6270,
+            "voters": 3855,
             "seats": 21,
             "candidates": 123,
             "party_candidates": 102,
@@ -6393,6 +6464,8 @@
           },
           "0486": {
             "name": "Mustvee vald",
+            "turnout_denominator": 4601,
+            "voters": 3001,
             "seats": 21,
             "candidates": 130,
             "party_candidates": 86,
@@ -6404,6 +6477,8 @@
           },
           "0502": {
             "name": "Märjamaa vald",
+            "turnout_denominator": 6190,
+            "voters": 3105,
             "seats": 21,
             "candidates": 67,
             "party_candidates": 19,
@@ -6415,6 +6490,8 @@
           },
           "0511": {
             "name": "Narva linn",
+            "turnout_denominator": 44781,
+            "voters": 20865,
             "seats": 17,
             "candidates": 255,
             "party_candidates": 140,
@@ -6426,6 +6503,8 @@
           },
           "0514": {
             "name": "Narva-Jõesuu linn",
+            "turnout_denominator": 3971,
+            "voters": 2495,
             "seats": 31,
             "candidates": 79,
             "party_candidates": 31,
@@ -6437,6 +6516,8 @@
           },
           "0528": {
             "name": "Nõo vald",
+            "turnout_denominator": 3423,
+            "voters": 2278,
             "seats": 15,
             "candidates": 99,
             "party_candidates": 6,
@@ -6448,6 +6529,8 @@
           },
           "0557": {
             "name": "Otepää vald",
+            "turnout_denominator": 5446,
+            "voters": 3547,
             "seats": 17,
             "candidates": 91,
             "party_candidates": 50,
@@ -6459,6 +6542,8 @@
           },
           "0567": {
             "name": "Paide linn",
+            "turnout_denominator": 8415,
+            "voters": 4896,
             "seats": 23,
             "candidates": 146,
             "party_candidates": 85,
@@ -6470,6 +6555,8 @@
           },
           "0586": {
             "name": "Peipsiääre vald",
+            "turnout_denominator": 4617,
+            "voters": 2676,
             "seats": 21,
             "candidates": 151,
             "party_candidates": 12,
@@ -6484,6 +6571,8 @@
           },
           "0615": {
             "name": "Põhja-Sakala vald",
+            "turnout_denominator": 6574,
+            "voters": 3858,
             "seats": 21,
             "candidates": 135,
             "party_candidates": 72,
@@ -6495,6 +6584,8 @@
           },
           "0618": {
             "name": "Põltsamaa vald",
+            "turnout_denominator": 7902,
+            "voters": 4446,
             "seats": 21,
             "candidates": 116,
             "party_candidates": 63,
@@ -6506,6 +6597,8 @@
           },
           "0622": {
             "name": "Põlva vald",
+            "turnout_denominator": 11272,
+            "voters": 6486,
             "seats": 27,
             "candidates": 136,
             "party_candidates": 113,
@@ -6517,6 +6610,8 @@
           },
           "0624": {
             "name": "Pärnu linn",
+            "turnout_denominator": 41100,
+            "voters": 21263,
             "seats": 39,
             "candidates": 267,
             "party_candidates": 240,
@@ -6528,6 +6623,8 @@
           },
           "0638": {
             "name": "Põhja-Pärnumaa vald",
+            "turnout_denominator": 6711,
+            "voters": 3433,
             "seats": 21,
             "candidates": 81,
             "party_candidates": 8,
@@ -6539,6 +6636,8 @@
           },
           "0651": {
             "name": "Raasiku vald",
+            "turnout_denominator": 3965,
+            "voters": 2480,
             "seats": 17,
             "candidates": 59,
             "party_candidates": 7,
@@ -6550,6 +6649,8 @@
           },
           "0653": {
             "name": "Rae vald",
+            "turnout_denominator": 14836,
+            "voters": 8538,
             "seats": 25,
             "candidates": 107,
             "party_candidates": 106,
@@ -6561,6 +6662,8 @@
           },
           "0661": {
             "name": "Rakvere vald",
+            "turnout_denominator": 4550,
+            "voters": 2159,
             "seats": 19,
             "candidates": 61,
             "party_candidates": 31,
@@ -6572,6 +6675,8 @@
           },
           "0663": {
             "name": "Rakvere linn",
+            "turnout_denominator": 11932,
+            "voters": 6810,
             "seats": 21,
             "candidates": 204,
             "party_candidates": 147,
@@ -6583,6 +6688,8 @@
           },
           "0668": {
             "name": "Rapla vald",
+            "turnout_denominator": 10555,
+            "voters": 5612,
             "seats": 27,
             "candidates": 99,
             "party_candidates": 59,
@@ -6594,6 +6701,8 @@
           },
           "0689": {
             "name": "Ruhnu vald",
+            "turnout_denominator": 168,
+            "voters": 130,
             "seats": 7,
             "candidates": 19,
             "party_candidates": 0,
@@ -6605,6 +6714,8 @@
           },
           "0698": {
             "name": "Rõuge vald",
+            "turnout_denominator": 4486,
+            "voters": 2812,
             "seats": 19,
             "candidates": 123,
             "party_candidates": 25,
@@ -6616,6 +6727,8 @@
           },
           "0708": {
             "name": "Räpina vald",
+            "turnout_denominator": 5320,
+            "voters": 3212,
             "seats": 21,
             "candidates": 120,
             "party_candidates": 87,
@@ -6627,6 +6740,8 @@
           },
           "0712": {
             "name": "Saarde vald",
+            "turnout_denominator": 3804,
+            "voters": 2244,
             "seats": 15,
             "candidates": 74,
             "party_candidates": 17,
@@ -6638,6 +6753,8 @@
           },
           "0714": {
             "name": "Saaremaa vald",
+            "turnout_denominator": 26173,
+            "voters": 14414,
             "seats": 31,
             "candidates": 264,
             "party_candidates": 208,
@@ -6649,6 +6766,8 @@
           },
           "0719": {
             "name": "Saku vald",
+            "turnout_denominator": 8216,
+            "voters": 5024,
             "seats": 21,
             "candidates": 114,
             "party_candidates": 42,
@@ -6660,6 +6779,8 @@
           },
           "0725": {
             "name": "Saue vald",
+            "turnout_denominator": 18256,
+            "voters": 10871,
             "seats": 27,
             "candidates": 132,
             "party_candidates": 90,
@@ -6671,6 +6792,8 @@
           },
           "0732": {
             "name": "Setomaa vald",
+            "turnout_denominator": 2753,
+            "voters": 1749,
             "seats": 15,
             "candidates": 67,
             "party_candidates": 26,
@@ -6682,6 +6805,8 @@
           },
           "0735": {
             "name": "Sillamäe linn",
+            "turnout_denominator": 10296,
+            "voters": 4539,
             "seats": 21,
             "candidates": 73,
             "party_candidates": 70,
@@ -6693,6 +6818,8 @@
           },
           "0784": {
             "name": "Tallinn",
+            "turnout_denominator": 353360,
+            "voters": 192645,
             "seats": 79,
             "candidates": 1182,
             "party_candidates": 1132,
@@ -6711,6 +6838,8 @@
           },
           "0792": {
             "name": "Tapa vald",
+            "turnout_denominator": 8641,
+            "voters": 4036,
             "seats": 21,
             "candidates": 167,
             "party_candidates": 101,
@@ -6722,6 +6851,8 @@
           },
           "0793": {
             "name": "Tartu linn",
+            "turnout_denominator": 74309,
+            "voters": 40481,
             "seats": 49,
             "candidates": 382,
             "party_candidates": 381,
@@ -6733,6 +6864,8 @@
           },
           "0796": {
             "name": "Tartu vald",
+            "turnout_denominator": 9146,
+            "voters": 4926,
             "seats": 25,
             "candidates": 126,
             "party_candidates": 19,
@@ -6744,6 +6877,8 @@
           },
           "0803": {
             "name": "Toila vald",
+            "turnout_denominator": 3833,
+            "voters": 2205,
             "seats": 17,
             "candidates": 93,
             "party_candidates": 12,
@@ -6755,6 +6890,8 @@
           },
           "0809": {
             "name": "Tori vald",
+            "turnout_denominator": 9669,
+            "voters": 4788,
             "seats": 23,
             "candidates": 108,
             "party_candidates": 52,
@@ -6766,6 +6903,8 @@
           },
           "0824": {
             "name": "Tõrva vald",
+            "turnout_denominator": 5057,
+            "voters": 3495,
             "seats": 21,
             "candidates": 117,
             "party_candidates": 93,
@@ -6777,6 +6916,8 @@
           },
           "0834": {
             "name": "Türi vald",
+            "turnout_denominator": 8960,
+            "voters": 4982,
             "seats": 23,
             "candidates": 169,
             "party_candidates": 44,
@@ -6788,6 +6929,8 @@
           },
           "0855": {
             "name": "Valga vald",
+            "turnout_denominator": 12792,
+            "voters": 6458,
             "seats": 25,
             "candidates": 90,
             "party_candidates": 63,
@@ -6799,6 +6942,8 @@
           },
           "0890": {
             "name": "Viimsi vald",
+            "turnout_denominator": 16131,
+            "voters": 10098,
             "seats": 21,
             "candidates": 144,
             "party_candidates": 104,
@@ -6810,6 +6955,8 @@
           },
           "0897": {
             "name": "Viljandi linn",
+            "turnout_denominator": 13578,
+            "voters": 7280,
             "seats": 27,
             "candidates": 169,
             "party_candidates": 140,
@@ -6821,6 +6968,8 @@
           },
           "0899": {
             "name": "Viljandi vald",
+            "turnout_denominator": 11295,
+            "voters": 5872,
             "seats": 27,
             "candidates": 149,
             "party_candidates": 148,
@@ -6832,6 +6981,8 @@
           },
           "0901": {
             "name": "Vinni vald",
+            "turnout_denominator": 5595,
+            "voters": 3077,
             "seats": 17,
             "candidates": 90,
             "party_candidates": 49,
@@ -6843,6 +6994,8 @@
           },
           "0903": {
             "name": "Viru-Nigula vald",
+            "turnout_denominator": 4746,
+            "voters": 2573,
             "seats": 21,
             "candidates": 117,
             "party_candidates": 21,
@@ -6854,6 +7007,8 @@
           },
           "0907": {
             "name": "Vormsi vald",
+            "turnout_denominator": 404,
+            "voters": 334,
             "seats": 7,
             "candidates": 32,
             "party_candidates": 7,
@@ -6865,6 +7020,8 @@
           },
           "0917": {
             "name": "Võru vald",
+            "turnout_denominator": 8821,
+            "voters": 4868,
             "seats": 21,
             "candidates": 98,
             "party_candidates": 59,
@@ -6876,6 +7033,8 @@
           },
           "0919": {
             "name": "Võru linn",
+            "turnout_denominator": 9485,
+            "voters": 5458,
             "seats": 21,
             "candidates": 121,
             "party_candidates": 120,
@@ -6887,6 +7046,8 @@
           },
           "0928": {
             "name": "Väike-Maarja vald",
+            "turnout_denominator": 4713,
+            "voters": 2489,
             "seats": 19,
             "candidates": 82,
             "party_candidates": 57,
@@ -7013,11 +7174,14 @@
         "alliance_candidates": 3345,
         "council_sources": [
           "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/kohaliku-omavalitsuse-volikogu-valimised-2025",
-          "https://kov2025.valimised.ee/resources/candidates/election-tree.json"
+          "https://kov2025.valimised.ee/resources/candidates/election-tree.json",
+          "https://opendata.valimised.ee/api/KOV_2025/POSTELECTION_PARTICIPATION_INFO.xml"
         ],
         "councils": {
           "0130": {
             "name": "Alutaguse vald",
+            "turnout_denominator": 3590,
+            "voters": 2156,
             "seats": 15,
             "candidates": 73,
             "party_candidates": 27,
@@ -7029,6 +7193,8 @@
           },
           "0141": {
             "name": "Anija vald",
+            "turnout_denominator": 4705,
+            "voters": 2613,
             "seats": 19,
             "candidates": 73,
             "party_candidates": 33,
@@ -7040,6 +7206,8 @@
           },
           "0145": {
             "name": "Antsla vald",
+            "turnout_denominator": 3498,
+            "voters": 2195,
             "seats": 17,
             "candidates": 63,
             "party_candidates": 30,
@@ -7051,6 +7219,8 @@
           },
           "0171": {
             "name": "Elva vald",
+            "turnout_denominator": 11449,
+            "voters": 6772,
             "seats": 25,
             "candidates": 152,
             "party_candidates": 124,
@@ -7062,6 +7232,8 @@
           },
           "0184": {
             "name": "Haapsalu linn",
+            "turnout_denominator": 10004,
+            "voters": 6434,
             "seats": 25,
             "candidates": 118,
             "party_candidates": 58,
@@ -7073,6 +7245,8 @@
           },
           "0191": {
             "name": "Haljala vald",
+            "turnout_denominator": 3563,
+            "voters": 2309,
             "seats": 17,
             "candidates": 149,
             "party_candidates": 47,
@@ -7084,6 +7258,8 @@
           },
           "0198": {
             "name": "Harku vald",
+            "turnout_denominator": 13698,
+            "voters": 8613,
             "seats": 21,
             "candidates": 115,
             "party_candidates": 80,
@@ -7095,6 +7271,8 @@
           },
           "0205": {
             "name": "Hiiumaa vald",
+            "turnout_denominator": 8636,
+            "voters": 5477,
             "seats": 23,
             "candidates": 102,
             "party_candidates": 83,
@@ -7106,6 +7284,8 @@
           },
           "0214": {
             "name": "Häädemeeste vald",
+            "turnout_denominator": 4131,
+            "voters": 2593,
             "seats": 19,
             "candidates": 92,
             "party_candidates": 38,
@@ -7117,6 +7297,8 @@
           },
           "0245": {
             "name": "Jõelähtme vald",
+            "turnout_denominator": 5788,
+            "voters": 3531,
             "seats": 19,
             "candidates": 84,
             "party_candidates": 84,
@@ -7128,6 +7310,8 @@
           },
           "0247": {
             "name": "Jõgeva vald",
+            "turnout_denominator": 10316,
+            "voters": 6386,
             "seats": 27,
             "candidates": 171,
             "party_candidates": 101,
@@ -7139,6 +7323,8 @@
           },
           "0250": {
             "name": "Jõhvi vald (ühinevad Jõhvi vald ja Toila vald)",
+            "turnout_denominator": 10611,
+            "voters": 6454,
             "seats": 21,
             "candidates": 174,
             "party_candidates": 79,
@@ -7150,6 +7336,8 @@
           },
           "0255": {
             "name": "Järva vald",
+            "turnout_denominator": 6812,
+            "voters": 3802,
             "seats": 21,
             "candidates": 102,
             "party_candidates": 88,
@@ -7161,6 +7349,8 @@
           },
           "0272": {
             "name": "Kadrina vald",
+            "turnout_denominator": 3814,
+            "voters": 2364,
             "seats": 19,
             "candidates": 85,
             "party_candidates": 20,
@@ -7172,6 +7362,8 @@
           },
           "0283": {
             "name": "Kambja vald",
+            "turnout_denominator": 10607,
+            "voters": 6637,
             "seats": 21,
             "candidates": 133,
             "party_candidates": 70,
@@ -7183,6 +7375,8 @@
           },
           "0284": {
             "name": "Kanepi vald",
+            "turnout_denominator": 3897,
+            "voters": 2461,
             "seats": 17,
             "candidates": 69,
             "party_candidates": 69,
@@ -7194,6 +7388,8 @@
           },
           "0291": {
             "name": "Kastre vald",
+            "turnout_denominator": 5053,
+            "voters": 2838,
             "seats": 17,
             "candidates": 47,
             "party_candidates": 15,
@@ -7205,6 +7401,8 @@
           },
           "0293": {
             "name": "Kehtna vald",
+            "turnout_denominator": 4312,
+            "voters": 2368,
             "seats": 21,
             "candidates": 74,
             "party_candidates": 32,
@@ -7216,6 +7414,8 @@
           },
           "0296": {
             "name": "Keila linn",
+            "turnout_denominator": 7408,
+            "voters": 4612,
             "seats": 21,
             "candidates": 112,
             "party_candidates": 71,
@@ -7227,6 +7427,8 @@
           },
           "0303": {
             "name": "Kihnu vald",
+            "turnout_denominator": 611,
+            "voters": 479,
             "seats": 9,
             "candidates": 32,
             "party_candidates": 10,
@@ -7238,6 +7440,8 @@
           },
           "0305": {
             "name": "Kiili vald",
+            "turnout_denominator": 5377,
+            "voters": 3494,
             "seats": 17,
             "candidates": 51,
             "party_candidates": 21,
@@ -7249,6 +7453,8 @@
           },
           "0317": {
             "name": "Kohila vald",
+            "turnout_denominator": 6083,
+            "voters": 3630,
             "seats": 21,
             "candidates": 112,
             "party_candidates": 61,
@@ -7260,6 +7466,8 @@
           },
           "0321": {
             "name": "Kohtla-Järve linn",
+            "turnout_denominator": 19034,
+            "voters": 8826,
             "seats": 25,
             "candidates": 151,
             "party_candidates": 104,
@@ -7271,6 +7479,8 @@
           },
           "0338": {
             "name": "Kose vald",
+            "turnout_denominator": 5872,
+            "voters": 3714,
             "seats": 21,
             "candidates": 106,
             "party_candidates": 44,
@@ -7282,6 +7492,8 @@
           },
           "0353": {
             "name": "Kuusalu vald",
+            "turnout_denominator": 5178,
+            "voters": 3183,
             "seats": 19,
             "candidates": 117,
             "party_candidates": 63,
@@ -7293,6 +7505,8 @@
           },
           "0424": {
             "name": "Loksa linn",
+            "turnout_denominator": 1584,
+            "voters": 826,
             "seats": 15,
             "candidates": 47,
             "party_candidates": 32,
@@ -7304,6 +7518,8 @@
           },
           "0430": {
             "name": "Lääneranna vald",
+            "turnout_denominator": 4327,
+            "voters": 2880,
             "seats": 17,
             "candidates": 88,
             "party_candidates": 34,
@@ -7315,6 +7531,8 @@
           },
           "0431": {
             "name": "Lääne-Harju vald",
+            "turnout_denominator": 9812,
+            "voters": 5331,
             "seats": 21,
             "candidates": 75,
             "party_candidates": 24,
@@ -7326,6 +7544,8 @@
           },
           "0432": {
             "name": "Luunja vald",
+            "turnout_denominator": 4642,
+            "voters": 2747,
             "seats": 17,
             "candidates": 108,
             "party_candidates": 30,
@@ -7337,6 +7557,8 @@
           },
           "0441": {
             "name": "Lääne-Nigula vald",
+            "turnout_denominator": 5766,
+            "voters": 3540,
             "seats": 25,
             "candidates": 100,
             "party_candidates": 72,
@@ -7348,6 +7570,8 @@
           },
           "0442": {
             "name": "Lüganuse vald",
+            "turnout_denominator": 5820,
+            "voters": 3571,
             "seats": 19,
             "candidates": 113,
             "party_candidates": 56,
@@ -7359,6 +7583,8 @@
           },
           "0446": {
             "name": "Maardu linn",
+            "turnout_denominator": 10169,
+            "voters": 5783,
             "seats": 21,
             "candidates": 123,
             "party_candidates": 90,
@@ -7370,6 +7596,8 @@
           },
           "0478": {
             "name": "Muhu vald",
+            "turnout_denominator": 1891,
+            "voters": 1264,
             "seats": 15,
             "candidates": 35,
             "party_candidates": 13,
@@ -7381,6 +7609,8 @@
           },
           "0480": {
             "name": "Mulgi vald",
+            "turnout_denominator": 5930,
+            "voters": 3689,
             "seats": 21,
             "candidates": 134,
             "party_candidates": 74,
@@ -7392,6 +7622,8 @@
           },
           "0486": {
             "name": "Mustvee vald",
+            "turnout_denominator": 4251,
+            "voters": 2662,
             "seats": 17,
             "candidates": 92,
             "party_candidates": 43,
@@ -7403,6 +7635,8 @@
           },
           "0502": {
             "name": "Märjamaa vald",
+            "turnout_denominator": 6068,
+            "voters": 3491,
             "seats": 21,
             "candidates": 98,
             "party_candidates": 55,
@@ -7414,6 +7648,8 @@
           },
           "0511": {
             "name": "Narva linn",
+            "turnout_denominator": 27160,
+            "voters": 14074,
             "seats": 31,
             "candidates": 209,
             "party_candidates": 74,
@@ -7425,6 +7661,8 @@
           },
           "0515": {
             "name": "Narva-Jõesuu linn",
+            "turnout_denominator": 3153,
+            "voters": 1980,
             "seats": 15,
             "candidates": 63,
             "party_candidates": 31,
@@ -7436,6 +7674,8 @@
           },
           "0528": {
             "name": "Nõo vald",
+            "turnout_denominator": 3636,
+            "voters": 2377,
             "seats": 15,
             "candidates": 81,
             "party_candidates": 30,
@@ -7447,6 +7687,8 @@
           },
           "0557": {
             "name": "Otepää vald",
+            "turnout_denominator": 5172,
+            "voters": 3331,
             "seats": 17,
             "candidates": 76,
             "party_candidates": 55,
@@ -7458,6 +7700,8 @@
           },
           "0567": {
             "name": "Paide linn",
+            "turnout_denominator": 7980,
+            "voters": 4608,
             "seats": 23,
             "candidates": 118,
             "party_candidates": 106,
@@ -7469,6 +7713,8 @@
           },
           "0586": {
             "name": "Peipsiääre vald",
+            "turnout_denominator": 4332,
+            "voters": 2628,
             "seats": 21,
             "candidates": 131,
             "party_candidates": 44,
@@ -7480,6 +7726,8 @@
           },
           "0615": {
             "name": "Põhja-Sakala vald",
+            "turnout_denominator": 6175,
+            "voters": 3641,
             "seats": 19,
             "candidates": 127,
             "party_candidates": 42,
@@ -7491,6 +7739,8 @@
           },
           "0618": {
             "name": "Põltsamaa vald",
+            "turnout_denominator": 7420,
+            "voters": 4562,
             "seats": 21,
             "candidates": 151,
             "party_candidates": 84,
@@ -7502,6 +7752,8 @@
           },
           "0622": {
             "name": "Põlva vald",
+            "turnout_denominator": 10832,
+            "voters": 6499,
             "seats": 27,
             "candidates": 145,
             "party_candidates": 82,
@@ -7513,6 +7765,8 @@
           },
           "0624": {
             "name": "Pärnu linn",
+            "turnout_denominator": 39532,
+            "voters": 21637,
             "seats": 39,
             "candidates": 245,
             "party_candidates": 188,
@@ -7524,6 +7778,8 @@
           },
           "0637": {
             "name": "Põhja-Pärnumaa vald",
+            "turnout_denominator": 6358,
+            "voters": 3484,
             "seats": 21,
             "candidates": 105,
             "party_candidates": 28,
@@ -7535,6 +7791,8 @@
           },
           "0651": {
             "name": "Raasiku vald",
+            "turnout_denominator": 4145,
+            "voters": 2554,
             "seats": 17,
             "candidates": 53,
             "party_candidates": 4,
@@ -7546,6 +7804,8 @@
           },
           "0653": {
             "name": "Rae vald",
+            "turnout_denominator": 16586,
+            "voters": 10603,
             "seats": 25,
             "candidates": 126,
             "party_candidates": 126,
@@ -7557,6 +7817,8 @@
           },
           "0661": {
             "name": "Rakvere vald",
+            "turnout_denominator": 4508,
+            "voters": 2165,
             "seats": 19,
             "candidates": 58,
             "party_candidates": 27,
@@ -7568,6 +7830,8 @@
           },
           "0663": {
             "name": "Rakvere linn",
+            "turnout_denominator": 11206,
+            "voters": 6264,
             "seats": 21,
             "candidates": 143,
             "party_candidates": 139,
@@ -7579,6 +7843,8 @@
           },
           "0668": {
             "name": "Rapla vald",
+            "turnout_denominator": 10501,
+            "voters": 5770,
             "seats": 27,
             "candidates": 108,
             "party_candidates": 68,
@@ -7590,6 +7856,8 @@
           },
           "0689": {
             "name": "Ruhnu vald",
+            "turnout_denominator": 161,
+            "voters": 128,
             "seats": 7,
             "candidates": 20,
             "party_candidates": 0,
@@ -7601,6 +7869,8 @@
           },
           "0698": {
             "name": "Rõuge vald",
+            "turnout_denominator": 4277,
+            "voters": 2750,
             "seats": 19,
             "candidates": 106,
             "party_candidates": 71,
@@ -7612,6 +7882,8 @@
           },
           "0708": {
             "name": "Räpina vald",
+            "turnout_denominator": 4918,
+            "voters": 3010,
             "seats": 21,
             "candidates": 117,
             "party_candidates": 91,
@@ -7623,6 +7895,8 @@
           },
           "0712": {
             "name": "Saarde vald",
+            "turnout_denominator": 3522,
+            "voters": 2146,
             "seats": 15,
             "candidates": 65,
             "party_candidates": 27,
@@ -7634,6 +7908,8 @@
           },
           "0714": {
             "name": "Saaremaa vald",
+            "turnout_denominator": 26370,
+            "voters": 14655,
             "seats": 31,
             "candidates": 249,
             "party_candidates": 179,
@@ -7645,6 +7921,8 @@
           },
           "0719": {
             "name": "Saku vald",
+            "turnout_denominator": 9082,
+            "voters": 5761,
             "seats": 21,
             "candidates": 100,
             "party_candidates": 35,
@@ -7656,6 +7934,8 @@
           },
           "0725": {
             "name": "Saue vald",
+            "turnout_denominator": 19364,
+            "voters": 12115,
             "seats": 27,
             "candidates": 132,
             "party_candidates": 88,
@@ -7667,6 +7947,8 @@
           },
           "0732": {
             "name": "Setomaa vald",
+            "turnout_denominator": 2618,
+            "voters": 1667,
             "seats": 15,
             "candidates": 67,
             "party_candidates": 23,
@@ -7678,6 +7960,8 @@
           },
           "0736": {
             "name": "Sillamäe linn",
+            "turnout_denominator": 5571,
+            "voters": 2887,
             "seats": 21,
             "candidates": 64,
             "party_candidates": 51,
@@ -7689,6 +7973,8 @@
           },
           "0784": {
             "name": "Tallinn",
+            "turnout_denominator": 324716,
+            "voters": 196596,
             "seats": 79,
             "candidates": 1121,
             "party_candidates": 1093,
@@ -7707,6 +7993,8 @@
           },
           "0792": {
             "name": "Tapa vald",
+            "turnout_denominator": 7769,
+            "voters": 4093,
             "seats": 21,
             "candidates": 157,
             "party_candidates": 88,
@@ -7718,6 +8006,8 @@
           },
           "0793": {
             "name": "Tartu linn",
+            "turnout_denominator": 73776,
+            "voters": 43814,
             "seats": 49,
             "candidates": 391,
             "party_candidates": 363,
@@ -7729,6 +8019,8 @@
           },
           "0796": {
             "name": "Tartu vald",
+            "turnout_denominator": 10425,
+            "voters": 5870,
             "seats": 25,
             "candidates": 108,
             "party_candidates": 37,
@@ -7740,6 +8032,8 @@
           },
           "0806": {
             "name": "Tori vald",
+            "turnout_denominator": 9826,
+            "voters": 5184,
             "seats": 23,
             "candidates": 97,
             "party_candidates": 52,
@@ -7751,6 +8045,8 @@
           },
           "0824": {
             "name": "Tõrva vald",
+            "turnout_denominator": 4807,
+            "voters": 3335,
             "seats": 21,
             "candidates": 120,
             "party_candidates": 73,
@@ -7762,6 +8058,8 @@
           },
           "0834": {
             "name": "Türi vald",
+            "turnout_denominator": 8500,
+            "voters": 4507,
             "seats": 23,
             "candidates": 117,
             "party_candidates": 63,
@@ -7773,6 +8071,8 @@
           },
           "0857": {
             "name": "Valga vald",
+            "turnout_denominator": 11825,
+            "voters": 6040,
             "seats": 25,
             "candidates": 123,
             "party_candidates": 98,
@@ -7784,6 +8084,8 @@
           },
           "0890": {
             "name": "Viimsi vald",
+            "turnout_denominator": 17047,
+            "voters": 11194,
             "seats": 21,
             "candidates": 142,
             "party_candidates": 105,
@@ -7795,6 +8097,8 @@
           },
           "0897": {
             "name": "Viljandi linn",
+            "turnout_denominator": 13074,
+            "voters": 7319,
             "seats": 27,
             "candidates": 143,
             "party_candidates": 114,
@@ -7806,6 +8110,8 @@
           },
           "0899": {
             "name": "Viljandi vald",
+            "turnout_denominator": 11009,
+            "voters": 5903,
             "seats": 27,
             "candidates": 158,
             "party_candidates": 130,
@@ -7817,6 +8123,8 @@
           },
           "0901": {
             "name": "Vinni vald",
+            "turnout_denominator": 5414,
+            "voters": 3202,
             "seats": 17,
             "candidates": 103,
             "party_candidates": 48,
@@ -7828,6 +8136,8 @@
           },
           "0903": {
             "name": "Viru-Nigula vald",
+            "turnout_denominator": 4264,
+            "voters": 2513,
             "seats": 19,
             "candidates": 114,
             "party_candidates": 64,
@@ -7839,6 +8149,8 @@
           },
           "0907": {
             "name": "Vormsi vald",
+            "turnout_denominator": 428,
+            "voters": 342,
             "seats": 7,
             "candidates": 16,
             "party_candidates": 12,
@@ -7850,6 +8162,8 @@
           },
           "0917": {
             "name": "Võru vald",
+            "turnout_denominator": 8689,
+            "voters": 5172,
             "seats": 21,
             "candidates": 125,
             "party_candidates": 90,
@@ -7861,6 +8175,8 @@
           },
           "0919": {
             "name": "Võru linn",
+            "turnout_denominator": 8926,
+            "voters": 5379,
             "seats": 21,
             "candidates": 117,
             "party_candidates": 116,
@@ -7872,6 +8188,8 @@
           },
           "0928": {
             "name": "Väike-Maarja vald",
+            "turnout_denominator": 4448,
+            "voters": 2633,
             "seats": 17,
             "candidates": 84,
             "party_candidates": 40,

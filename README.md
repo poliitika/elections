@@ -28,6 +28,8 @@ For the 2019 European Parliament election, `seats` counts the six seats at the o
 
 For 2021 and 2025, `municipal.councils` maps the election authority's four-character codes to the council size and counts by nomination type and local district. Keep leading zeros. Use the election ID, council code and district number together. For example, `ee:election:municipal:2025` → `municipal.councils["0784"]` gives Tallinn's 79 seats and 1,121 candidacies, with 140 in `district_candidates["1"]`. The district and nomination breakdowns count the same candidacies.
 
+For local turnout divide `voters` by `turnout_denominator` within the same council. In Tallinn in 2025, 196,596 of 324,716 registered voters participated (60.5%). For a combined rate, sum each count before dividing rather than averaging council percentages.
+
 Do not join on the municipality name: the 2021 Jõhvi (`0251`) and Toila (`0803`) councils have a single 2025 election entry (`0250`). Use the election-time source label, not a current directory name.
 
 `municipal.results` covers 2017, 2021 and 2025. Sum votes and candidacies across `parties` (by registry ID), `alliances` (all local alliances combined) and `independents`. Only 2017 has verified national seat counts by group. Missing seats are unknown, not zero. These totals do not indicate which lists competed in a particular municipality.

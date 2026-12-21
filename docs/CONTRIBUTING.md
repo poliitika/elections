@@ -52,6 +52,19 @@ Do not infer a legal ID from a later party's name or political succession. For 1
 
 Include zero-seat parties. Never treat independent candidates as a party. Check totals against valid ballots and seats; flag disputed figures with `field: "results"` and identify the party and value in the comment. Omit an incomplete breakdown rather than inventing a residual party.
 
+## Votes by electoral district
+
+Use the *Valimistulemused ringkonniti* tables in the parliamentary statistics below. Cite the first PDF page of the election's table in `results.district_votes_source` and `sources`.
+
+| Elections | PDF pages in election order |
+| --- | --- |
+| 1992, 1995, 1999, 2003 | [VII–IX](https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=16): 16–17, 18–19, 19–20, 20–21 |
+| 2007, 2011 | [XI](https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=55): 55, 57 |
+| 2015, 2019 | [XIII](https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=45): 45, 47 |
+| 2023 | [XIV](https://www.riigikogu.ee/wp-content/uploads/2023/12/XIV-Riigikogu-koosseis.pdf#page=50): 50 |
+
+Match each row to the election-time list and check the national vote total. Read vote counts, not percentages. Keep alliances intact and use the combined independent row. Preserve column positions: the 2007 independent row has blank cells for zero votes, and later tables use dashes. Check every row against `votes` and every column against the district's `valid_ballots`. Never treat an unavailable breakdown as zero.
+
 ## Candidate totals by list
 
 Cite the final counts in `results.candidates_source` and `sources`. Use the same groups as votes and seats. Count an alliance once, not once per member party.

@@ -9,7 +9,7 @@ Use one [release](https://github.com/poliitika/elections/releases) per repositor
 ```sh
 set -eu
 version=v0.1.0
-sha256=2c0359ff54b98d162a48b638d2d3346f0f0978d58bdafaf825912101cce649e1
+sha256=121924615eb9234cb29345898bb3a95091de177a04c67e98438a150ccbb78d5f
 url="https://github.com/poliitika/elections/releases/download/$version/ee.json"
 mkdir -p data
 tmp=$(mktemp data/ee.json.XXXXXX)

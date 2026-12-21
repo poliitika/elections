@@ -21,12 +21,16 @@ Use the election's `name` for display, not the current register name. The same l
 ```js
 const { elections } = require('./data/ee.json');
 const result = elections['ee:election:parliament:2023'].results;
-console.log(result.parties['ee:reg:80043147'].seats); // 37
+const party = result.parties['ee:reg:80043147'];
+console.log(party.seats); // 37
+console.log(party.district_votes['4']); // 42277
 ```
 
 ## Electoral districts
 
 `electoral_districts` is the count. `districts` maps each district number to its name and `allocated_seats` (seats apportioned before voting, not mandates won locally). Use the election ID and district number together. For example, `districts["10"]` included both Tartu city and county in 1992, but only Tartu city in 2023.
+
+Each party, historical list and combined independent result has a `district_votes` map keyed by the same district numbers. A zero means no votes, not necessarily that the list stood there. `results.district_votes_source` links to the parliamentary table.
 
 All nine elections include allocations and district `valid_ballots`. For 1995 we use the parliamentary totals; the archive's district quotas differ by 16 votes (see `flags`). District `candidates` counts are available for 2011 and 2023. Missing counts are unknown, not zero.
 

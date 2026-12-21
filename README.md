@@ -20,7 +20,9 @@ For 2021 and 2025, `municipal.councils` maps the election authority's four-chara
 
 Do not join on the municipality name: the 2021 Jõhvi (`0251`) and Toila (`0803`) councils have a single 2025 election entry (`0250`). Use the election-time source label, not a current directory name.
 
-## Party results
+`municipal.results` covers 2017, 2021 and 2025. Sum votes and candidacies across `parties` (by registry ID), `alliances` (all local alliances combined) and `independents`. Only 2017 has verified national seat counts by group. Missing seats are unknown, not zero. These totals do not indicate which lists competed in a particular municipality.
+
+## Parliamentary party results
 
 Both parliamentary series have a `results.source` and three groups to consider:
 

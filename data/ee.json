@@ -132,7 +132,11 @@
     "https://kov2021.valimised.ee/resources/detailed-voting-result/data.json",
     "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/kohaliku-omavalitsuse-volikogu-valimised-2025",
     "https://kov2025.valimised.ee/resources/candidates/election-tree.json",
-    "https://kov2025.valimised.ee/resources/detailed-voting-result/data.json"
+    "https://kov2025.valimised.ee/resources/detailed-voting-result/data.json",
+    "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/kohaliku-omavalitsuse-volikogu-valimised",
+    "https://kov2017.valimised.ee/valimistulemus.html",
+    "https://kov2021.valimised.ee/resources/election-result/data.json",
+    "https://kov2025.valimised.ee/resources/election-result/data.json"
   ],
   "retrieved_on": "2026-12-21",
   "elections": {
@@ -4360,7 +4364,65 @@
         "municipalities": 79,
         "independent_candidates": 59,
         "party_candidates": 7140,
-        "alliance_candidates": 4605
+        "alliance_candidates": 4605,
+        "results": {
+          "source": "https://kov2017.valimised.ee/valimistulemus.html",
+          "candidates_source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/kohaliku-omavalitsuse-volikogu-valimised",
+          "parties": {
+            "ee:reg:80053370": {
+              "name": "Eesti Keskerakond",
+              "votes": 158952,
+              "candidates": 2387,
+              "seats": 297
+            },
+            "ee:reg:80043147": {
+              "name": "Eesti Reformierakond",
+              "votes": 113538,
+              "candidates": 1505,
+              "seats": 291
+            },
+            "ee:reg:80052459": {
+              "name": "Sotsiaaldemokraatlik Erakond",
+              "votes": 60299,
+              "candidates": 1107,
+              "seats": 151
+            },
+            "ee:reg:80243584": {
+              "name": "Erakond Isamaa ja Res Publica Liit",
+              "votes": 46394,
+              "candidates": 1171,
+              "seats": 152
+            },
+            "ee:reg:80040344": {
+              "name": "Eesti Konservatiivne Rahvaerakond",
+              "votes": 39003,
+              "candidates": 805,
+              "seats": 87
+            },
+            "ee:reg:80223139": {
+              "name": "Erakond Eestimaa Rohelised",
+              "votes": 4669,
+              "candidates": 99,
+              "seats": 0
+            },
+            "ee:reg:80060022": {
+              "name": "Eestimaa Ühendatud Vasakpartei",
+              "votes": 1127,
+              "candidates": 66,
+              "seats": 1
+            }
+          },
+          "alliances": {
+            "votes": 156003,
+            "candidates": 4605,
+            "seats": 747
+          },
+          "independents": {
+            "votes": 2557,
+            "candidates": 59,
+            "seats": 3
+          }
+        }
       }
     },
     "ee:election:municipal:2021": {
@@ -5265,6 +5327,60 @@
             "district_candidates": {
               "1": 82
             }
+          }
+        },
+        "results": {
+          "source": "https://kov2021.valimised.ee/resources/election-result/data.json",
+          "candidates_source": "https://kov2021.valimised.ee/resources/candidates/election-tree.json",
+          "parties": {
+            "ee:reg:80053370": {
+              "name": "Eesti Keskerakond",
+              "votes": 142610,
+              "candidates": 1757
+            },
+            "ee:reg:80043147": {
+              "name": "Eesti Reformierakond",
+              "votes": 101387,
+              "candidates": 1205
+            },
+            "ee:reg:80040344": {
+              "name": "Eesti Konservatiivne Rahvaerakond",
+              "votes": 77339,
+              "candidates": 1368
+            },
+            "ee:reg:80243584": {
+              "name": "ISAMAA Erakond",
+              "votes": 48874,
+              "candidates": 1094
+            },
+            "ee:reg:80551335": {
+              "name": "Erakond Eesti 200",
+              "votes": 35351,
+              "candidates": 346
+            },
+            "ee:reg:80052459": {
+              "name": "Sotsiaaldemokraatlik Erakond",
+              "votes": 29105,
+              "candidates": 395
+            },
+            "ee:reg:80223139": {
+              "name": "Erakond Eestimaa Rohelised",
+              "votes": 6314,
+              "candidates": 151
+            },
+            "ee:reg:80589722": {
+              "name": "Eesti Tulevikuerakond",
+              "votes": 282,
+              "candidates": 6
+            }
+          },
+          "alliances": {
+            "votes": 141867,
+            "candidates": 3660
+          },
+          "independents": {
+            "votes": 1772,
+            "candidates": 43
           }
         }
       },
@@ -6171,6 +6287,75 @@
             "district_candidates": {
               "1": 84
             }
+          }
+        },
+        "results": {
+          "source": "https://kov2025.valimised.ee/resources/election-result/data.json",
+          "candidates_source": "https://kov2025.valimised.ee/resources/candidates/election-tree.json",
+          "parties": {
+            "ee:reg:80053370": {
+              "name": "Eesti Keskerakond",
+              "votes": 124879,
+              "candidates": 1213
+            },
+            "ee:reg:80243584": {
+              "name": "ISAMAA Erakond",
+              "votes": 109799,
+              "candidates": 1603
+            },
+            "ee:reg:80043147": {
+              "name": "Eesti Reformierakond",
+              "votes": 58995,
+              "candidates": 791
+            },
+            "ee:reg:80052459": {
+              "name": "Sotsiaaldemokraatlik Erakond",
+              "votes": 58486,
+              "candidates": 580
+            },
+            "ee:reg:80040344": {
+              "name": "EKRE - Eesti Konservatiivne Rahvaerakond",
+              "votes": 48579,
+              "candidates": 1216
+            },
+            "ee:reg:80608655": {
+              "name": "Erakond Parempoolsed",
+              "votes": 27686,
+              "candidates": 347
+            },
+            "ee:reg:80551335": {
+              "name": "Erakond Eesti 200",
+              "votes": 9824,
+              "candidates": 184
+            },
+            "ee:reg:80626222": {
+              "name": "KOOS organisatsioon osutab suveräänsusele",
+              "votes": 4462,
+              "candidates": 69
+            },
+            "ee:reg:80643657": {
+              "name": "Eesti Rahvuslased ja Konservatiivid",
+              "votes": 2493,
+              "candidates": 148
+            },
+            "ee:reg:80223139": {
+              "name": "Erakond Eestimaa Rohelised",
+              "votes": 1228,
+              "candidates": 42
+            },
+            "ee:reg:80589722": {
+              "name": "Vabaerakond Aru Pähe",
+              "votes": 863,
+              "candidates": 61
+            }
+          },
+          "alliances": {
+            "votes": 141148,
+            "candidates": 3345
+          },
+          "independents": {
+            "votes": 3120,
+            "candidates": 66
           }
         }
       }

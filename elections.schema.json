@@ -55,6 +55,27 @@
               "party_candidates": {"type": "integer", "minimum": 0},
               "alliance_candidates": {"type": "integer", "minimum": 0},
               "independent_candidates": {"type": "integer", "minimum": 0},
+              "results": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["source", "candidates_source", "parties", "alliances", "independents"],
+                "properties": {
+                  "source": {"$ref": "#/$defs/source"},
+                  "candidates_source": {"$ref": "#/$defs/source"},
+                  "parties": {
+                    "type": "object",
+                    "propertyNames": {"pattern": "^[a-z]{2}:reg:[a-zA-Z0-9][a-zA-Z0-9.-]*$"},
+                    "additionalProperties": {
+                      "$ref": "#/$defs/municipalGroup",
+                      "required": ["name"],
+                      "properties": {"name": {"type": "string", "pattern": "\\S"}},
+                      "unevaluatedProperties": false
+                    }
+                  },
+                  "alliances": {"$ref": "#/$defs/municipalGroup", "unevaluatedProperties": false},
+                  "independents": {"$ref": "#/$defs/municipalGroup", "unevaluatedProperties": false}
+                }
+              },
               "council_sources": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/source"}},
               "councils": {
                 "type": "object",
@@ -207,6 +228,15 @@
     }
   },
   "$defs": {
+    "municipalGroup": {
+      "type": "object",
+      "required": ["votes", "candidates"],
+      "properties": {
+        "votes": {"type": "integer", "minimum": 0},
+        "candidates": {"type": "integer", "minimum": 0},
+        "seats": {"type": "integer", "minimum": 0}
+      }
+    },
     "districtCounts": {
       "type": "object",
       "description": "Nonnegative counts keyed by district code within this election.",

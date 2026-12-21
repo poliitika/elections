@@ -16,6 +16,8 @@ For `municipal.councils`, use the *Kandidaate kokku* and *Mandaate* table in the
 
 Sum only `electoral_district` nodes by `nr`, excluding Tallinn's overlapping `citywide_lists`. Viimsi's district count is blank in the second 2025 mandate table; its tree has one district. Compare all candidate counts, district counts and seats against the country totals.
 
+For `municipal.results` use the national [2017 vote table](https://kov2017.valimised.ee/valimistulemus.html) and the [2017 archive](https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised) for candidacies and seats. In 2021 and 2025 use `election-result/data.json` (not the party-only summary) and aggregate the candidate tree's district children by type. Match only party labels to legal names in force on polling day. Do not retain local alliance or independent names. No nationwide seat allocation is inferred from national vote shares.
+
 ### European Parliament
 
 Use the [previous elections calendar](https://www.valimised.ee/en/previous-elections) for polling dates and [European election statistics](https://www.valimised.ee/et/valimiste-arhiiv/euroopa-parlamendi-valimised/toimunud-euroopa-parlamendi-valimised) for turnout (one decimal), ballot totals, administrative units and candidate totals. Estonia forms [one electoral district](https://www.valimised.ee/en/estonian-elections-nutshell/ascertaining-results/ascertaining-election-results-european-parliament); `1` is the dataset's sole district key, not a county code. Match each party to the contemporary registration code and preserve the source label.

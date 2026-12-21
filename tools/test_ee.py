@@ -64,6 +64,26 @@ class EstonianElectionTest(unittest.TestCase):
             for flag in row.get('flags', []):
                 self.assertIn(flag['source'], SNAPSHOT['sources'])
 
+    def test_municipal_results(self):
+        for year, party_count in [(2017, 7), (2021, 8), (2025, 11)]:
+            row = MUNICIPAL[f'ee:election:municipal:{year}']
+            local = row['municipal']
+            results = local['results']
+            for field in ('source', 'candidates_source'):
+                self.assertIn(results[field], SNAPSHOT['sources'])
+            parties = list(results['parties'].values())
+            self.assertEqual(len(parties), party_count)
+            self.assertEqual(sum(r['candidates'] for r in parties), local['party_candidates'])
+            self.assertEqual(results['alliances']['candidates'], local['alliance_candidates'])
+            self.assertEqual(results['independents']['candidates'], local['independent_candidates'])
+            groups = parties + [results['alliances'], results['independents']]
+            self.assertEqual(sum(r['votes'] for r in groups), row['valid_ballots'])
+            if year == 2017:
+                self.assertEqual(sum(r['seats'] for r in groups), row['seats'])
+                self.assertTrue(all(r['seats'] <= r['candidates'] for r in groups))
+            else:
+                self.assertFalse(any('seats' in r for r in groups))
+
     def test_council_counts(self):
         for year in (2021, 2025):
             row = MUNICIPAL[f'ee:election:municipal:{year}']
@@ -216,9 +236,10 @@ class EstonianElectionTest(unittest.TestCase):
     def test_party_links(self):
         parties = json.loads(PARTIES.read_text(encoding='utf-8'))['parties']
         for key, row in ELECTIONS.items():
-            if 'results' in row:
+            results = row.get('municipal', row).get('results')
+            if results:
                 with self.subTest(election=key):
-                    for party_id in row['results']['parties']:
+                    for party_id in results['parties']:
                         party = parties[party_id]
                         if 'registered_on' in party:
                             self.assertLessEqual(party['registered_on'], row['election_date'], party_id)

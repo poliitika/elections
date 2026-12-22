@@ -159,10 +159,1358 @@
     "https://www.digar.ee/viewer/et/nlib-digar:378891/327056/page/22",
     "https://www.digar.ee/viewer/et/nlib-digar:378891/327056/page/23",
     "https://www.digar.ee/viewer/et/nlib-digar:378891/327056/page/35",
-    "https://www.digar.ee/viewer/et/nlib-digar:378891/327056/page/41"
+    "https://www.digar.ee/viewer/et/nlib-digar:378891/327056/page/41",
+    "https://www.digar.ee/viewer/et/nlib-digar:378886/327080/page/9",
+    "https://www.digar.ee/viewer/et/nlib-digar:378886/327080/page/19",
+    "https://www.digar.ee/viewer/et/nlib-digar:378886/327080/page/25",
+    "https://www.digar.ee/viewer/et/nlib-digar:378886/327080/page/36",
+    "https://www.digar.ee/viewer/et/nlib-digar:378882/327079/page/9",
+    "https://www.digar.ee/viewer/et/nlib-digar:378882/327079/page/21",
+    "https://www.digar.ee/viewer/et/nlib-digar:378882/327079/page/27",
+    "https://www.digar.ee/viewer/et/nlib-digar:378882/327079/page/38",
+    "https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/i-riigikogu-koosseis/",
+    "https://dea.digar.ee/?a=d&d=paevalehtew19201217.2.19",
+    "https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/6",
+    "https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/7",
+    "https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/10",
+    "https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/13",
+    "https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/14",
+    "https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/59",
+    "https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/62",
+    "https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/65"
   ],
   "retrieved_on": "2026-12-22",
   "elections": {
+    "ee:election:parliament:1920": {
+      "election_date": "1920-11-27",
+      "election_end_date": "1920-11-29",
+      "term_id": "ee:parliament:1",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 653618,
+      "voters": 474527,
+      "turnout_percent": 72.6,
+      "valid_ballots": 471228,
+      "invalid_ballots": 3299,
+      "electoral_districts": 10,
+      "candidate_basis": "unverified",
+      "seats": 100,
+      "districts": {
+        "Virumaa": {
+          "name": "Virumaa",
+          "elected_candidates": 13,
+          "valid_ballots": 61541
+        },
+        "Järvamaa": {
+          "name": "Järvamaa",
+          "elected_candidates": 3,
+          "valid_ballots": 25594
+        },
+        "Tallinna": {
+          "name": "Tallinna",
+          "elected_candidates": 11,
+          "valid_ballots": 48571
+        },
+        "Harjumaa": {
+          "name": "Harjumaa",
+          "elected_candidates": 8,
+          "valid_ballots": 39833
+        },
+        "Läänemaa": {
+          "name": "Läänemaa",
+          "elected_candidates": 7,
+          "valid_ballots": 34456
+        },
+        "Saaremaa": {
+          "name": "Saaremaa",
+          "elected_candidates": 5,
+          "valid_ballots": 27298
+        },
+        "Pärnumaa": {
+          "name": "Pärnumaa",
+          "elected_candidates": 10,
+          "valid_ballots": 44671
+        },
+        "Viljandimaa": {
+          "name": "Viljandimaa",
+          "elected_candidates": 9,
+          "valid_ballots": 44272
+        },
+        "Tartumaa": {
+          "name": "Tartumaa",
+          "elected_candidates": 21,
+          "valid_ballots": 81705
+        },
+        "Võru-Valga-Petserimaa": {
+          "name": "Võru-Valga-Petserimaa",
+          "elected_candidates": 13,
+          "valid_ballots": 63287
+        }
+      },
+      "results": {
+        "source": "https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/59",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Põllumeeste kogud",
+            "kind": "party_or_association",
+            "votes": 97825,
+            "seats": 21,
+            "district_votes": {
+              "Virumaa": 12600,
+              "Järvamaa": 6622,
+              "Tallinna": 3456,
+              "Harjumaa": 8248,
+              "Läänemaa": 9867,
+              "Saaremaa": 6647,
+              "Pärnumaa": 11642,
+              "Viljandimaa": 11939,
+              "Tartumaa": 13857,
+              "Võru-Valga-Petserimaa": 12947
+            }
+          },
+          {
+            "name": "Sotsiaaldem.",
+            "kind": "party_or_association",
+            "votes": 80211,
+            "seats": 18,
+            "district_votes": {
+              "Virumaa": 9078,
+              "Järvamaa": 4301,
+              "Tallinna": 2755,
+              "Harjumaa": 3227,
+              "Läänemaa": 4482,
+              "Saaremaa": 7445,
+              "Pärnumaa": 6166,
+              "Viljandimaa": 8458,
+              "Tartumaa": 19893,
+              "Võru-Valga-Petserimaa": 14406
+            }
+          },
+          {
+            "name": "Tööerakond",
+            "kind": "party_or_association",
+            "votes": 99030,
+            "seats": 22,
+            "district_votes": {
+              "Virumaa": 17854,
+              "Järvamaa": 6666,
+              "Tallinna": 7808,
+              "Harjumaa": 11289,
+              "Läänemaa": 8884,
+              "Saaremaa": 7619,
+              "Pärnumaa": 8094,
+              "Viljandimaa": 7154,
+              "Tartumaa": 4886,
+              "Võru-Valga-Petserimaa": 18776
+            }
+          },
+          {
+            "name": "Tallinna ametiühisuste keskühisus",
+            "kind": "party_or_association",
+            "votes": 24849,
+            "seats": 5,
+            "district_votes": {
+              "Virumaa": 0,
+              "Järvamaa": 458,
+              "Tallinna": 14278,
+              "Harjumaa": 4520,
+              "Läänemaa": 0,
+              "Saaremaa": 0,
+              "Pärnumaa": 2117,
+              "Viljandimaa": 1641,
+              "Tartumaa": 1835,
+              "Võru-Valga-Petserimaa": 0
+            }
+          },
+          {
+            "name": "Rahvaerakond",
+            "kind": "party_or_association",
+            "votes": 48972,
+            "seats": 10,
+            "district_votes": {
+              "Virumaa": 5401,
+              "Järvamaa": 2415,
+              "Tallinna": 3104,
+              "Harjumaa": 4166,
+              "Läänemaa": 1467,
+              "Saaremaa": 853,
+              "Pärnumaa": 3435,
+              "Viljandimaa": 3394,
+              "Tartumaa": 17448,
+              "Võru-Valga-Petserimaa": 7289
+            }
+          },
+          {
+            "name": "Kristlik rahvaerak.",
+            "kind": "party_or_association",
+            "votes": 35420,
+            "seats": 7,
+            "district_votes": {
+              "Virumaa": 4273,
+              "Järvamaa": 1646,
+              "Tallinna": 6178,
+              "Harjumaa": 4890,
+              "Läänemaa": 4984,
+              "Saaremaa": 2330,
+              "Pärnumaa": 2599,
+              "Viljandimaa": 2642,
+              "Tartumaa": 3242,
+              "Võru-Valga-Petserimaa": 2636
+            }
+          },
+          {
+            "name": "Iseseisv. sotsial.",
+            "kind": "party_or_association",
+            "votes": 50119,
+            "seats": 11,
+            "district_votes": {
+              "Virumaa": 6079,
+              "Järvamaa": 2249,
+              "Tallinna": 2341,
+              "Harjumaa": 2533,
+              "Läänemaa": 3704,
+              "Saaremaa": 1590,
+              "Pärnumaa": 8809,
+              "Viljandimaa": 7843,
+              "Tartumaa": 12041,
+              "Võru-Valga-Petserimaa": 2930
+            }
+          },
+          {
+            "name": "Wene rahwusline liit Eestis",
+            "kind": "party_or_association",
+            "votes": 4744,
+            "seats": 1,
+            "district_votes": {
+              "Virumaa": 0,
+              "Järvamaa": 0,
+              "Tallinna": 0,
+              "Harjumaa": 0,
+              "Läänemaa": 0,
+              "Saaremaa": 0,
+              "Pärnumaa": 0,
+              "Viljandimaa": 0,
+              "Tartumaa": 2235,
+              "Võru-Valga-Petserimaa": 2509
+            }
+          },
+          {
+            "name": "Wene rahwusline liit (Wirumaa)",
+            "kind": "party_or_association",
+            "votes": 3876,
+            "seats": 0,
+            "district_votes": {
+              "Virumaa": 3876,
+              "Järvamaa": 0,
+              "Tallinna": 0,
+              "Harjumaa": 0,
+              "Läänemaa": 0,
+              "Saaremaa": 0,
+              "Pärnumaa": 0,
+              "Viljandimaa": 0,
+              "Tartumaa": 0,
+              "Võru-Valga-Petserimaa": 0
+            }
+          },
+          {
+            "name": "Saksa-Balti erak.",
+            "kind": "party_or_association",
+            "votes": 18444,
+            "seats": 4,
+            "district_votes": {
+              "Virumaa": 1677,
+              "Järvamaa": 1074,
+              "Tallinna": 5361,
+              "Harjumaa": 834,
+              "Läänemaa": 881,
+              "Saaremaa": 497,
+              "Pärnumaa": 1809,
+              "Viljandimaa": 1201,
+              "Tartumaa": 3573,
+              "Võru-Valga-Petserimaa": 1537
+            }
+          },
+          {
+            "name": "Majandusrühm",
+            "kind": "party_or_association",
+            "votes": 4948,
+            "seats": 1,
+            "district_votes": {
+              "Virumaa": 535,
+              "Järvamaa": 163,
+              "Tallinna": 2397,
+              "Harjumaa": 0,
+              "Läänemaa": 187,
+              "Saaremaa": 317,
+              "Pärnumaa": 0,
+              "Viljandimaa": 0,
+              "Tartumaa": 1092,
+              "Võru-Valga-Petserimaa": 257
+            }
+          },
+          {
+            "name": "E. V. Peipsi-äärsed kodanikud",
+            "kind": "party_or_association",
+            "votes": 1344,
+            "seats": 0,
+            "district_votes": {
+              "Virumaa": 0,
+              "Järvamaa": 0,
+              "Tallinna": 0,
+              "Harjumaa": 0,
+              "Läänemaa": 0,
+              "Saaremaa": 0,
+              "Pärnumaa": 0,
+              "Viljandimaa": 0,
+              "Tartumaa": 1344,
+              "Võru-Valga-Petserimaa": 0
+            }
+          },
+          {
+            "name": "„Meie Matsi mehed“",
+            "kind": "party_or_association",
+            "votes": 614,
+            "seats": 0,
+            "district_votes": {
+              "Virumaa": 0,
+              "Järvamaa": 0,
+              "Tallinna": 614,
+              "Harjumaa": 0,
+              "Läänemaa": 0,
+              "Saaremaa": 0,
+              "Pärnumaa": 0,
+              "Viljandimaa": 0,
+              "Tartumaa": 0,
+              "Võru-Valga-Petserimaa": 0
+            }
+          },
+          {
+            "name": "E. V. võit.-sõjavägi",
+            "kind": "party_or_association",
+            "votes": 221,
+            "seats": 0,
+            "district_votes": {
+              "Virumaa": 0,
+              "Järvamaa": 0,
+              "Tallinna": 95,
+              "Harjumaa": 126,
+              "Läänemaa": 0,
+              "Saaremaa": 0,
+              "Pärnumaa": 0,
+              "Viljandimaa": 0,
+              "Tartumaa": 0,
+              "Võru-Valga-Petserimaa": 0
+            }
+          },
+          {
+            "name": "Juudi vähemusrahv.",
+            "kind": "party_or_association",
+            "votes": 211,
+            "seats": 0,
+            "district_votes": {
+              "Virumaa": 0,
+              "Järvamaa": 0,
+              "Tallinna": 0,
+              "Harjumaa": 0,
+              "Läänemaa": 0,
+              "Saaremaa": 0,
+              "Pärnumaa": 0,
+              "Viljandimaa": 0,
+              "Tartumaa": 211,
+              "Võru-Valga-Petserimaa": 0
+            }
+          },
+          {
+            "name": "Juudi rahv. vähem.",
+            "kind": "party_or_association",
+            "votes": 184,
+            "seats": 0,
+            "district_votes": {
+              "Virumaa": 0,
+              "Järvamaa": 0,
+              "Tallinna": 184,
+              "Harjumaa": 0,
+              "Läänemaa": 0,
+              "Saaremaa": 0,
+              "Pärnumaa": 0,
+              "Viljandimaa": 0,
+              "Tartumaa": 0,
+              "Võru-Valga-Petserimaa": 0
+            }
+          },
+          {
+            "name": "Kristlik rühm",
+            "kind": "party_or_association",
+            "votes": 168,
+            "seats": 0,
+            "district_votes": {
+              "Virumaa": 168,
+              "Järvamaa": 0,
+              "Tallinna": 0,
+              "Harjumaa": 0,
+              "Läänemaa": 0,
+              "Saaremaa": 0,
+              "Pärnumaa": 0,
+              "Viljandimaa": 0,
+              "Tartumaa": 0,
+              "Võru-Valga-Petserimaa": 0
+            }
+          },
+          {
+            "name": "Kuikatsi val. elav. hääleõig. kodan.",
+            "kind": "party_or_association",
+            "votes": 48,
+            "seats": 0,
+            "district_votes": {
+              "Virumaa": 0,
+              "Järvamaa": 0,
+              "Tallinna": 0,
+              "Harjumaa": 0,
+              "Läänemaa": 0,
+              "Saaremaa": 0,
+              "Pärnumaa": 0,
+              "Viljandimaa": 0,
+              "Tartumaa": 48,
+              "Võru-Valga-Petserimaa": 0
+            }
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "district_votes": {
+            "Virumaa": 0,
+            "Järvamaa": 0,
+            "Tallinna": 0,
+            "Harjumaa": 0,
+            "Läänemaa": 0,
+            "Saaremaa": 0,
+            "Pärnumaa": 0,
+            "Viljandimaa": 0,
+            "Tartumaa": 0,
+            "Võru-Valga-Petserimaa": 0
+          }
+        },
+        "district_votes_source": "https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/59"
+      },
+      "flags": [
+        {
+          "field": "candidate_basis",
+          "checked_on": "2026-12-22",
+          "source": "https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/59",
+          "comment": "A complete count of candidate entries or distinct candidates has not been verified."
+        },
+        {
+          "field": "invalid_ballots",
+          "checked_on": "2026-12-22",
+          "source": "https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/59",
+          "comment": "Calculated as the difference between the Riigikogu history’s 474,527 participants and the statistical report’s 471,228 valid list votes."
+        }
+      ]
+    },
+    "ee:election:parliament:1923": {
+      "election_date": "1923-05-05",
+      "election_end_date": "1923-05-07",
+      "term_id": "ee:parliament:2",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 702542,
+      "voters": 477284,
+      "turnout_percent": 67.9,
+      "valid_ballots": 460085,
+      "invalid_ballots": 17199,
+      "electoral_districts": 10,
+      "candidate_basis": "unverified",
+      "seats": 100,
+      "districts": {
+        "Virumaa": {
+          "name": "Virumaa",
+          "elected_candidates": 14,
+          "valid_ballots": 55923
+        },
+        "Järvamaa": {
+          "name": "Järvamaa",
+          "elected_candidates": 4,
+          "valid_ballots": 24676
+        },
+        "Tallinna": {
+          "name": "Tallinna",
+          "elected_candidates": 12,
+          "valid_ballots": 48926
+        },
+        "Harjumaa": {
+          "name": "Harjumaa",
+          "elected_candidates": 8,
+          "valid_ballots": 39387
+        },
+        "Läänemaa": {
+          "name": "Läänemaa",
+          "elected_candidates": 5,
+          "valid_ballots": 30553
+        },
+        "Saaremaa": {
+          "name": "Saaremaa",
+          "elected_candidates": 3,
+          "valid_ballots": 25505
+        },
+        "Pärnumaa": {
+          "name": "Pärnumaa",
+          "elected_candidates": 9,
+          "valid_ballots": 43024
+        },
+        "Viljandimaa": {
+          "name": "Viljandimaa",
+          "elected_candidates": 8,
+          "valid_ballots": 37498
+        },
+        "Tartumaa": {
+          "name": "Tartumaa",
+          "elected_candidates": 21,
+          "valid_ballots": 80459
+        },
+        "Võru-Valga-Petserimaa": {
+          "name": "Võru-Valga-Petserimaa",
+          "elected_candidates": 16,
+          "valid_ballots": 74134
+        }
+      },
+      "results": {
+        "source": "https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/62",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Põllumeeste kogud",
+            "kind": "party_or_association",
+            "votes": 99226,
+            "seats": 23
+          },
+          {
+            "name": "Eesti sotsiaaldemokraadine tööliste partei",
+            "kind": "party_or_association",
+            "votes": 64297,
+            "seats": 15
+          },
+          {
+            "name": "Tööerakond",
+            "kind": "party_or_association",
+            "votes": 51674,
+            "seats": 12
+          },
+          {
+            "name": "Töörahva ühine väerind",
+            "kind": "party_or_association",
+            "votes": 43711,
+            "seats": 10
+          },
+          {
+            "name": "Eesti rahvaerakond",
+            "kind": "party_or_association",
+            "votes": 34646,
+            "seats": 8
+          },
+          {
+            "name": "Kristlik rahvaerakond",
+            "kind": "party_or_association",
+            "votes": 33700,
+            "seats": 8
+          },
+          {
+            "name": "Iseseisev sotsialistlik töölispartei",
+            "kind": "party_or_association",
+            "votes": 21704,
+            "seats": 5
+          },
+          {
+            "name": "Rahvuslik-vabameelne partei",
+            "kind": "party_or_association",
+            "votes": 20670,
+            "seats": 4
+          },
+          {
+            "name": "Vene ühendatud",
+            "kind": "party_or_association",
+            "votes": 18829,
+            "seats": 4
+          },
+          {
+            "name": "Asunikud, riigirentnikud ja väikepõllupidajad",
+            "kind": "party_or_association",
+            "votes": 17266,
+            "seats": 4
+          },
+          {
+            "name": "Saksa-Balti erakond",
+            "kind": "party_or_association",
+            "votes": 15950,
+            "seats": 3
+          },
+          {
+            "name": "Majaomanikkude seltside liit",
+            "kind": "party_or_association",
+            "votes": 9967,
+            "seats": 2
+          },
+          {
+            "name": "Üürnik",
+            "kind": "party_or_association",
+            "votes": 6130,
+            "seats": 1
+          },
+          {
+            "name": "Eesti demobiliseeritud sõjaväelaste liit",
+            "kind": "party_or_association",
+            "votes": 5670,
+            "seats": 1
+          },
+          {
+            "name": "Töörahva liit",
+            "kind": "party_or_association",
+            "votes": 3996,
+            "seats": 0
+          },
+          {
+            "name": "Rootsi liit",
+            "kind": "party_or_association",
+            "votes": 3600,
+            "seats": 0
+          },
+          {
+            "name": "Saaremaa väikemaa-põllupidajad",
+            "kind": "party_or_association",
+            "votes": 2496,
+            "seats": 0
+          },
+          {
+            "name": "Majandusrühm",
+            "kind": "party_or_association",
+            "votes": 2214,
+            "seats": 0
+          },
+          {
+            "name": "Setu-Ingeri",
+            "kind": "party_or_association",
+            "votes": 1514,
+            "seats": 0
+          },
+          {
+            "name": "Väikekohapidajad, asunikud, maa- ja linnatöölised",
+            "kind": "party_or_association",
+            "votes": 832,
+            "seats": 0
+          },
+          {
+            "name": "Setu väikemaapidajad",
+            "kind": "party_or_association",
+            "votes": 639,
+            "seats": 0
+          },
+          {
+            "name": "Maarahva partei (Võru-Valga-Petseri)",
+            "kind": "party_or_association",
+            "votes": 481,
+            "seats": 0
+          },
+          {
+            "name": "Asunikud ja riigirentnikud (Saaremaa)",
+            "kind": "party_or_association",
+            "votes": 475,
+            "seats": 0
+          },
+          {
+            "name": "Maarahva partei (Harjumaa)",
+            "kind": "party_or_association",
+            "votes": 175,
+            "seats": 0
+          },
+          {
+            "name": "Isamaalaste partei (Virumaa)",
+            "kind": "party_or_association",
+            "votes": 175,
+            "seats": 0
+          },
+          {
+            "name": "Maarahva partei (Tallinn)",
+            "kind": "party_or_association",
+            "votes": 48,
+            "seats": 0
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "candidate_basis",
+          "checked_on": "2026-12-22",
+          "source": "https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/62",
+          "comment": "A complete count of candidate entries or distinct candidates has not been verified."
+        },
+        {
+          "field": "turnout_percent",
+          "checked_on": "2026-12-22",
+          "source": "https://www.digar.ee/viewer/et/nlib-digar:378891/327056/page/10",
+          "comment": "Use the later statistical series’s 702,542 electors and 67.9%. The 1923 report prints 67.8%, with a civilian electorate and a separate count of electors whose sex was unrecorded in table 1."
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-22",
+          "source": "https://www.digar.ee/viewer/et/nlib-digar:378886/327080/page/36",
+          "comment": "The district breakdown in the 1926 report does not reconcile for Vene ühendatud. Its district cells sum to 15,829 against 18,829 nationwide. Use the national group counts and the revised district totals."
+        }
+      ],
+      "voting_districts": 1200
+    },
+    "ee:election:parliament:1926": {
+      "election_date": "1926-05-15",
+      "election_end_date": "1926-05-17",
+      "term_id": "ee:parliament:3",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 715783,
+      "voters": 526901,
+      "turnout_percent": 73.6,
+      "valid_ballots": 523480,
+      "invalid_ballots": 3421,
+      "electoral_districts": 10,
+      "voting_districts": 1287,
+      "candidate_basis": "unverified",
+      "seats": 100,
+      "districts": {
+        "Virumaa": {
+          "name": "Virumaa",
+          "elected_candidates": 13,
+          "valid_ballots": 65711
+        },
+        "Järvamaa": {
+          "name": "Järvamaa",
+          "elected_candidates": 4,
+          "valid_ballots": 28347
+        },
+        "Tallinna": {
+          "name": "Tallinna",
+          "elected_candidates": 15,
+          "valid_ballots": 68373
+        },
+        "Harjumaa": {
+          "name": "Harjumaa",
+          "elected_candidates": 8,
+          "valid_ballots": 44937
+        },
+        "Läänemaa": {
+          "name": "Läänemaa",
+          "elected_candidates": 6,
+          "valid_ballots": 34008
+        },
+        "Saaremaa": {
+          "name": "Saaremaa",
+          "elected_candidates": 5,
+          "valid_ballots": 27168
+        },
+        "Pärnumaa": {
+          "name": "Pärnumaa",
+          "elected_candidates": 8,
+          "valid_ballots": 45763
+        },
+        "Viljandimaa": {
+          "name": "Viljandimaa",
+          "elected_candidates": 7,
+          "valid_ballots": 40713
+        },
+        "Tartumaa": {
+          "name": "Tartumaa",
+          "elected_candidates": 20,
+          "valid_ballots": 87725
+        },
+        "Võru-Valga-Petserimaa": {
+          "name": "Võru-Valga-Petserimaa",
+          "elected_candidates": 14,
+          "valid_ballots": 80735
+        }
+      },
+      "results": {
+        "source": "https://www.digar.ee/viewer/et/nlib-digar:378886/327080/page/19",
+        "district_votes_source": "https://www.digar.ee/viewer/et/nlib-digar:378886/327080/page/36",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Eesti sotsialistlik tööliste partei",
+            "kind": "party",
+            "votes": 119914,
+            "seats": 24,
+            "district_votes": {
+              "Virumaa": 9274,
+              "Järvamaa": 5449,
+              "Tallinna": 9389,
+              "Harjumaa": 3219,
+              "Läänemaa": 3798,
+              "Saaremaa": 10407,
+              "Pärnumaa": 11652,
+              "Viljandimaa": 14033,
+              "Tartumaa": 25002,
+              "Võru-Valga-Petserimaa": 27691
+            }
+          },
+          {
+            "name": "Põllumeeste kogud",
+            "kind": "party",
+            "votes": 111960,
+            "seats": 23,
+            "district_votes": {
+              "Virumaa": 11386,
+              "Järvamaa": 8624,
+              "Tallinna": 6076,
+              "Harjumaa": 10687,
+              "Läänemaa": 9825,
+              "Saaremaa": 8355,
+              "Pärnumaa": 11400,
+              "Viljandimaa": 10586,
+              "Tartumaa": 14783,
+              "Võru-Valga-Petserimaa": 20238
+            }
+          },
+          {
+            "name": "Asunikkude, riigirentnikkude ja väikepõllupidajate koondus",
+            "kind": "party",
+            "votes": 70702,
+            "seats": 14,
+            "district_votes": {
+              "Virumaa": 12492,
+              "Järvamaa": 4898,
+              "Tallinna": 1771,
+              "Harjumaa": 9738,
+              "Läänemaa": 7539,
+              "Saaremaa": 3672,
+              "Pärnumaa": 6042,
+              "Viljandimaa": 5201,
+              "Tartumaa": 9341,
+              "Võru-Valga-Petserimaa": 10008
+            }
+          },
+          {
+            "name": "Tööerakond",
+            "kind": "party",
+            "votes": 64648,
+            "seats": 13,
+            "district_votes": {
+              "Virumaa": 9957,
+              "Järvamaa": 3278,
+              "Tallinna": 13508,
+              "Harjumaa": 8392,
+              "Läänemaa": 4768,
+              "Saaremaa": 2089,
+              "Pärnumaa": 8045,
+              "Viljandimaa": 4501,
+              "Tartumaa": 4941,
+              "Võru-Valga-Petserimaa": 5169
+            }
+          },
+          {
+            "name": "Eesti rahvaerakond",
+            "kind": "party",
+            "votes": 38824,
+            "seats": 8,
+            "district_votes": {
+              "Virumaa": 3364,
+              "Järvamaa": 1155,
+              "Tallinna": 2706,
+              "Harjumaa": 2066,
+              "Läänemaa": 2648,
+              "Saaremaa": 392,
+              "Pärnumaa": 1741,
+              "Viljandimaa": 1784,
+              "Tartumaa": 16470,
+              "Võru-Valga-Petserimaa": 6498
+            }
+          },
+          {
+            "name": "Eesti tööliste partei",
+            "kind": "party",
+            "votes": 30339,
+            "seats": 6,
+            "district_votes": {
+              "Virumaa": 4176,
+              "Järvamaa": 1273,
+              "Tallinna": 12740,
+              "Harjumaa": 3137,
+              "Läänemaa": 886,
+              "Saaremaa": 0,
+              "Pärnumaa": 2225,
+              "Viljandimaa": 1073,
+              "Tartumaa": 2996,
+              "Võru-Valga-Petserimaa": 1833
+            }
+          },
+          {
+            "name": "Kristlik rahvaerakond",
+            "kind": "party",
+            "votes": 28133,
+            "seats": 5,
+            "district_votes": {
+              "Virumaa": 3723,
+              "Järvamaa": 1686,
+              "Tallinna": 5496,
+              "Harjumaa": 4437,
+              "Läänemaa": 3506,
+              "Saaremaa": 1377,
+              "Pärnumaa": 1559,
+              "Viljandimaa": 1951,
+              "Tartumaa": 2661,
+              "Võru-Valga-Petserimaa": 1737
+            }
+          },
+          {
+            "name": "Vene rahva ühendatud",
+            "kind": "party_or_association",
+            "votes": 17474,
+            "seats": 3,
+            "district_votes": {
+              "Virumaa": 6373,
+              "Järvamaa": 62,
+              "Tallinna": 1414,
+              "Harjumaa": 184,
+              "Läänemaa": 69,
+              "Saaremaa": 63,
+              "Pärnumaa": 0,
+              "Viljandimaa": 87,
+              "Tartumaa": 4209,
+              "Võru-Valga-Petserimaa": 5013
+            }
+          },
+          {
+            "name": "Saksa-Balti erakond",
+            "kind": "party",
+            "votes": 13278,
+            "seats": 2,
+            "district_votes": {
+              "Virumaa": 937,
+              "Järvamaa": 450,
+              "Tallinna": 4924,
+              "Harjumaa": 597,
+              "Läänemaa": 501,
+              "Saaremaa": 472,
+              "Pärnumaa": 1264,
+              "Viljandimaa": 519,
+              "Tartumaa": 2823,
+              "Võru-Valga-Petserimaa": 791
+            }
+          },
+          {
+            "name": "Üleriikline majaomanikkude seltside liit ja teised eraomanduse pooldajad",
+            "kind": "party_or_association",
+            "votes": 12355,
+            "seats": 2,
+            "district_votes": {
+              "Virumaa": 1167,
+              "Järvamaa": 653,
+              "Tallinna": 4580,
+              "Harjumaa": 465,
+              "Läänemaa": 0,
+              "Saaremaa": 229,
+              "Pärnumaa": 1096,
+              "Viljandimaa": 722,
+              "Tartumaa": 2704,
+              "Võru-Valga-Petserimaa": 739
+            }
+          },
+          {
+            "name": "Eesti üürnikkude liit",
+            "kind": "party_or_association",
+            "votes": 6692,
+            "seats": 0,
+            "district_votes": {
+              "Virumaa": 867,
+              "Järvamaa": 104,
+              "Tallinna": 3750,
+              "Harjumaa": 138,
+              "Läänemaa": 71,
+              "Saaremaa": 0,
+              "Pärnumaa": 295,
+              "Viljandimaa": 0,
+              "Tartumaa": 1148,
+              "Võru-Valga-Petserimaa": 319
+            }
+          },
+          {
+            "name": "Rahvuslik-vabameelne erakond",
+            "kind": "party",
+            "votes": 4854,
+            "seats": 0,
+            "district_votes": {
+              "Virumaa": 781,
+              "Järvamaa": 313,
+              "Tallinna": 1176,
+              "Harjumaa": 1391,
+              "Läänemaa": 111,
+              "Saaremaa": 0,
+              "Pärnumaa": 256,
+              "Viljandimaa": 106,
+              "Tartumaa": 222,
+              "Võru-Valga-Petserimaa": 498
+            }
+          },
+          {
+            "name": "Töörahva liit",
+            "kind": "party_or_association",
+            "votes": 3704,
+            "seats": 0,
+            "district_votes": {
+              "Virumaa": 611,
+              "Järvamaa": 402,
+              "Tallinna": 843,
+              "Harjumaa": 486,
+              "Läänemaa": 286,
+              "Saaremaa": 112,
+              "Pärnumaa": 188,
+              "Viljandimaa": 150,
+              "Tartumaa": 425,
+              "Võru-Valga-Petserimaa": 201
+            }
+          },
+          {
+            "name": "Maarahva liit",
+            "kind": "party_or_association",
+            "votes": 603,
+            "seats": 0,
+            "district_votes": {
+              "Virumaa": 603,
+              "Järvamaa": 0,
+              "Tallinna": 0,
+              "Harjumaa": 0,
+              "Läänemaa": 0,
+              "Saaremaa": 0,
+              "Pärnumaa": 0,
+              "Viljandimaa": 0,
+              "Tartumaa": 0,
+              "Võru-Valga-Petserimaa": 0
+            }
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "district_votes": {
+            "Virumaa": 0,
+            "Järvamaa": 0,
+            "Tallinna": 0,
+            "Harjumaa": 0,
+            "Läänemaa": 0,
+            "Saaremaa": 0,
+            "Pärnumaa": 0,
+            "Viljandimaa": 0,
+            "Tartumaa": 0,
+            "Võru-Valga-Petserimaa": 0
+          }
+        }
+      },
+      "flags": [
+        {
+          "field": "candidate_basis",
+          "checked_on": "2026-12-22",
+          "source": "https://www.digar.ee/viewer/et/nlib-digar:378886/327080/page/19",
+          "comment": "The report gives the groups that stood and the seats they won. A complete count of candidate entries or distinct candidates has not been verified."
+        }
+      ]
+    },
+    "ee:election:parliament:1929": {
+      "election_date": "1929-05-11",
+      "election_end_date": "1929-05-13",
+      "term_id": "ee:parliament:4",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 733250,
+      "voters": 508106,
+      "turnout_percent": 69.3,
+      "valid_ballots": 504996,
+      "invalid_ballots": 3110,
+      "electoral_districts": 10,
+      "voting_districts": 1352,
+      "candidate_basis": "unverified",
+      "seats": 100,
+      "districts": {
+        "Virumaa": {
+          "name": "Virumaa",
+          "elected_candidates": 14,
+          "valid_ballots": 63928
+        },
+        "Järvamaa": {
+          "name": "Järvamaa",
+          "elected_candidates": 4,
+          "valid_ballots": 27784
+        },
+        "Tallinna": {
+          "name": "Tallinna",
+          "elected_candidates": 16,
+          "valid_ballots": 62759
+        },
+        "Harjumaa": {
+          "name": "Harjumaa",
+          "elected_candidates": 8,
+          "valid_ballots": 42776
+        },
+        "Läänemaa": {
+          "name": "Läänemaa",
+          "elected_candidates": 7,
+          "valid_ballots": 32610
+        },
+        "Saaremaa": {
+          "name": "Saaremaa",
+          "elected_candidates": 3,
+          "valid_ballots": 24290
+        },
+        "Pärnumaa": {
+          "name": "Pärnumaa",
+          "elected_candidates": 8,
+          "valid_ballots": 45353
+        },
+        "Viljandimaa": {
+          "name": "Viljandimaa",
+          "elected_candidates": 6,
+          "valid_ballots": 36637
+        },
+        "Tartumaa": {
+          "name": "Tartumaa",
+          "elected_candidates": 20,
+          "valid_ballots": 86849
+        },
+        "Võru-Valga-Petserimaa": {
+          "name": "Võru-Valga-Petserimaa",
+          "elected_candidates": 14,
+          "valid_ballots": 82010
+        }
+      },
+      "results": {
+        "source": "https://www.digar.ee/viewer/et/nlib-digar:378882/327079/page/21",
+        "district_votes_source": "https://www.digar.ee/viewer/et/nlib-digar:378882/327079/page/38",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Eesti sotsialistlik tööliste partei",
+            "kind": "party",
+            "votes": 121024,
+            "seats": 25,
+            "district_votes": {
+              "Virumaa": 11013,
+              "Järvamaa": 4839,
+              "Tallinna": 12037,
+              "Harjumaa": 4304,
+              "Läänemaa": 4014,
+              "Saaremaa": 8780,
+              "Pärnumaa": 11772,
+              "Viljandimaa": 9227,
+              "Tartumaa": 29695,
+              "Võru-Valga-Petserimaa": 25343
+            }
+          },
+          {
+            "name": "Põllumeeste kogud",
+            "kind": "party",
+            "votes": 116715,
+            "seats": 24,
+            "district_votes": {
+              "Virumaa": 13637,
+              "Järvamaa": 9221,
+              "Tallinna": 2873,
+              "Harjumaa": 10410,
+              "Läänemaa": 11896,
+              "Saaremaa": 7729,
+              "Pärnumaa": 12133,
+              "Viljandimaa": 10606,
+              "Tartumaa": 15362,
+              "Võru-Valga-Petserimaa": 22848
+            }
+          },
+          {
+            "name": "Asunikkude, riigirentnikkude ja väikepõllupidajate koondus",
+            "kind": "party",
+            "votes": 69069,
+            "seats": 14,
+            "district_votes": {
+              "Virumaa": 12657,
+              "Järvamaa": 5785,
+              "Tallinna": 1243,
+              "Harjumaa": 9640,
+              "Läänemaa": 6713,
+              "Saaremaa": 2963,
+              "Pärnumaa": 5057,
+              "Viljandimaa": 5975,
+              "Tartumaa": 9154,
+              "Võru-Valga-Petserimaa": 9882
+            }
+          },
+          {
+            "name": "Tööerakond",
+            "kind": "party",
+            "votes": 51527,
+            "seats": 10,
+            "district_votes": {
+              "Virumaa": 7452,
+              "Järvamaa": 2741,
+              "Tallinna": 11324,
+              "Harjumaa": 8099,
+              "Läänemaa": 3844,
+              "Saaremaa": 1280,
+              "Pärnumaa": 6204,
+              "Viljandimaa": 3659,
+              "Tartumaa": 3347,
+              "Võru-Valga-Petserimaa": 3577
+            }
+          },
+          {
+            "name": "Rahvaerakond",
+            "kind": "party",
+            "votes": 45033,
+            "seats": 9,
+            "district_votes": {
+              "Virumaa": 3336,
+              "Järvamaa": 1379,
+              "Tallinna": 7057,
+              "Harjumaa": 2023,
+              "Läänemaa": 1844,
+              "Saaremaa": 1177,
+              "Pärnumaa": 3628,
+              "Viljandimaa": 1853,
+              "Tartumaa": 15724,
+              "Võru-Valga-Petserimaa": 7012
+            }
+          },
+          {
+            "name": "Eesti tööliste partei, linna- ja maa töörahva, popside, asunikkude, rentnikkude ja kõigi kehvikute ühing",
+            "kind": "party",
+            "votes": 31094,
+            "seats": 6,
+            "district_votes": {
+              "Virumaa": 6027,
+              "Järvamaa": 1289,
+              "Tallinna": 10406,
+              "Harjumaa": 2720,
+              "Läänemaa": 0,
+              "Saaremaa": 533,
+              "Pärnumaa": 2400,
+              "Viljandimaa": 2147,
+              "Tartumaa": 3377,
+              "Võru-Valga-Petserimaa": 2195
+            }
+          },
+          {
+            "name": "Kristlik rahvaerakond",
+            "kind": "party",
+            "votes": 20863,
+            "seats": 4,
+            "district_votes": {
+              "Virumaa": 2951,
+              "Järvamaa": 939,
+              "Tallinna": 4473,
+              "Harjumaa": 2823,
+              "Läänemaa": 1751,
+              "Saaremaa": 1108,
+              "Pärnumaa": 1267,
+              "Viljandimaa": 1334,
+              "Tartumaa": 2456,
+              "Võru-Valga-Petserimaa": 1761
+            }
+          },
+          {
+            "name": "Saksa-Rootsi valimisblokk",
+            "kind": "alliance",
+            "votes": 16235,
+            "seats": 3,
+            "district_votes": {
+              "Virumaa": 1063,
+              "Järvamaa": 420,
+              "Tallinna": 5587,
+              "Harjumaa": 1146,
+              "Läänemaa": 1669,
+              "Saaremaa": 603,
+              "Pärnumaa": 1310,
+              "Viljandimaa": 539,
+              "Tartumaa": 2810,
+              "Võru-Valga-Petserimaa": 1088
+            }
+          },
+          {
+            "name": "Majaomanikud, kaupmehed, töösturid ja teised eraomandust pooldajad",
+            "kind": "party_or_association",
+            "votes": 14627,
+            "seats": 3,
+            "district_votes": {
+              "Virumaa": 1832,
+              "Järvamaa": 715,
+              "Tallinna": 5074,
+              "Harjumaa": 908,
+              "Läänemaa": 425,
+              "Saaremaa": 0,
+              "Pärnumaa": 1125,
+              "Viljandimaa": 1032,
+              "Tartumaa": 2585,
+              "Võru-Valga-Petserimaa": 931
+            }
+          },
+          {
+            "name": "Vene rahvuslik liit",
+            "kind": "party_or_association",
+            "votes": 12797,
+            "seats": 2,
+            "district_votes": {
+              "Virumaa": 2905,
+              "Järvamaa": 0,
+              "Tallinna": 1207,
+              "Harjumaa": 217,
+              "Läänemaa": 60,
+              "Saaremaa": 0,
+              "Pärnumaa": 0,
+              "Viljandimaa": 60,
+              "Tartumaa": 1474,
+              "Võru-Valga-Petserimaa": 6874
+            }
+          },
+          {
+            "name": "Töölised, üürnikud, kalamehed ja väikemaapidajad",
+            "kind": "party_or_association",
+            "votes": 6012,
+            "seats": 0,
+            "district_votes": {
+              "Virumaa": 1055,
+              "Järvamaa": 456,
+              "Tallinna": 1478,
+              "Harjumaa": 486,
+              "Läänemaa": 394,
+              "Saaremaa": 117,
+              "Pärnumaa": 457,
+              "Viljandimaa": 205,
+              "Tartumaa": 865,
+              "Võru-Valga-Petserimaa": 499
+            }
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "district_votes": {
+            "Virumaa": 0,
+            "Järvamaa": 0,
+            "Tallinna": 0,
+            "Harjumaa": 0,
+            "Läänemaa": 0,
+            "Saaremaa": 0,
+            "Pärnumaa": 0,
+            "Viljandimaa": 0,
+            "Tartumaa": 0,
+            "Võru-Valga-Petserimaa": 0
+          }
+        }
+      },
+      "flags": [
+        {
+          "field": "candidate_basis",
+          "checked_on": "2026-12-22",
+          "source": "https://www.digar.ee/viewer/et/nlib-digar:378882/327079/page/21",
+          "comment": "The report gives the groups that stood and the seats they won. A complete count of candidate entries or distinct candidates has not been verified."
+        }
+      ]
+    },
     "ee:election:parliament:1932": {
       "election_date": "1932-05-21",
       "election_end_date": "1932-05-23",

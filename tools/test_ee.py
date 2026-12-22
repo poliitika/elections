@@ -16,35 +16,65 @@ TERMS = ROOT.parent / 'parliaments/data/ee.json'
 
 class EstonianElectionTest(unittest.TestCase):
     def test_prewar_results(self):
-        self.assertEqual(list(PREWAR), ['ee:election:parliament:1932'])
-        row = PREWAR['ee:election:parliament:1932']
-        self.assertEqual((row['election_date'], row['election_end_date']), ('1932-05-21', '1932-05-23'))
-        self.assertEqual((row['turnout_denominator'], row['voters'], row['valid_ballots'], row['invalid_ballots']),
-                         (747528, 503900, 500512, 3388))
-        self.assertEqual(row['valid_ballots'] + row['invalid_ballots'], row['voters'])
-        self.assertEqual(round(100 * row['voters'] / row['turnout_denominator'], 1), row['turnout_percent'])
-        self.assertEqual(row['list_vote_target'], 'list')
-        self.assertEqual(row['candidate_basis'], 'list_entries')
-        self.assertEqual((row['electoral_districts'], row['voting_districts'], row['seats']), (10, 1371, 100))
-        districts = row['districts']
-        self.assertEqual(len(districts), row['electoral_districts'])
-        results = row['results']
-        lists = results['other_lists']
-        self.assertEqual(len(lists), 9)
-        self.assertEqual(sum(r['seats'] > 0 for r in lists), 6)
-        groups = [*lists, results['independents']]
-        self.assertEqual(sum(r['seats'] for r in groups), row['seats'])
-        self.assertEqual(sum(d['elected_candidates'] for d in districts.values()), row['seats'])
-        for field in ('source', 'candidates_source', 'district_votes_source', 'district_candidates_source'):
-            self.assertIn(results[field], SNAPSHOT['sources'])
-        for total, breakdown, district_total in (('votes', 'district_votes', 'valid_ballots'),
-                                                  ('candidates', 'district_candidates', 'candidates')):
-            self.assertEqual(sum(g[total] for g in groups), row[district_total])
-            for group in groups:
-                self.assertEqual(group[breakdown].keys(), districts.keys())
-                self.assertEqual(sum(group[breakdown].values()), group[total])
-            for name, district in districts.items():
-                self.assertEqual(sum(g[breakdown][name] for g in groups), district[district_total], name)
+        expected = {
+            # Polling period, eligible voters, participants, ballots, voting districts and groups.
+            1920: ('11-27', '11-29', 653618, 474527, 471228, 3299, None, 18, 10),
+            1923: ('05-05', '05-07', 702542, 477284, 460085, 17199, 1200, 26, 14),
+            1926: ('05-15', '05-17', 715783, 526901, 523480, 3421, 1287, 14, 10),
+            1929: ('05-11', '05-13', 733250, 508106, 504996, 3110, 1352, 11, 10),
+            1932: ('05-21', '05-23', 747528, 503900, 500512, 3388, 1371, 9, 6),
+        }
+        self.assertEqual(PREWAR.keys(), {f'ee:election:parliament:{year}' for year in expected})
+        for year, (first, last, registered, voters, valid, invalid, stations, lists, winners) in expected.items():
+            with self.subTest(year=year):
+                row = PREWAR[f'ee:election:parliament:{year}']
+                self.assertEqual(row['election_date'], f'{year}-{first}')
+                self.assertEqual(row['election_end_date'], f'{year}-{last}')
+                self.assertEqual((row['turnout_denominator'], row['voters'], row['valid_ballots'],
+                                  row['invalid_ballots'], row.get('voting_districts')),
+                                 (registered, voters, valid, invalid, stations))
+                self.assertEqual(valid + invalid, voters)
+                self.assertEqual(round(100 * voters / registered, 1), row['turnout_percent'])
+                self.assertEqual(row['list_vote_target'], 'list')
+                self.assertEqual(row['turnout_basis'], 'all_registered')
+                self.assertEqual((row['electoral_districts'], row['seats']), (10, 100))
+                districts = row['districts']
+                self.assertEqual(len(districts), row['electoral_districts'])
+                results = row['results']
+                self.assertEqual(len(results['other_lists']), lists)
+                groups = [*results['other_lists'], results['independents']]
+                self.assertEqual(sum(g['seats'] > 0 for g in groups), winners)
+                self.assertEqual(sum(g['seats'] for g in groups), row['seats'])
+                self.assertEqual(sum(d['elected_candidates'] for d in districts.values()), row['seats'])
+                self.assertEqual(sum(d['valid_ballots'] for d in districts.values()), valid)
+                self.assertEqual(sum(g['votes'] for g in groups), valid)
+                self.assertIn(results['source'], SNAPSHOT['sources'])
+                if year == 1923:
+                    self.assertNotIn('district_votes_source', results)
+                    self.assertFalse(any('district_votes' in g for g in groups))
+                    self.assertTrue(any(f.get('field') == 'results' for f in row['flags']))
+                else:
+                    self.assertIn(results['district_votes_source'], SNAPSHOT['sources'])
+                    for group in groups:
+                        self.assertEqual(group['district_votes'].keys(), districts.keys())
+                        self.assertEqual(sum(group['district_votes'].values()), group['votes'])
+                    for name, district in districts.items():
+                        self.assertEqual(sum(g['district_votes'][name] for g in groups), district['valid_ballots'], name)
+                if year < 1932:
+                    self.assertEqual(row['candidate_basis'], 'unverified')
+                    self.assertNotIn('candidates', row)
+                    self.assertTrue(any(f.get('field') == 'candidate_basis' for f in row['flags']))
+                    continue
+                self.assertEqual(row['candidate_basis'], 'list_entries')
+                self.assertEqual(row['candidates'], 1890)
+                self.assertEqual(sum(g['candidates'] for g in groups), row['candidates'])
+                self.assertIn(results['candidates_source'], SNAPSHOT['sources'])
+                self.assertIn(results['district_candidates_source'], SNAPSHOT['sources'])
+                for group in groups:
+                    self.assertEqual(group['district_candidates'].keys(), districts.keys())
+                    self.assertEqual(sum(group['district_candidates'].values()), group['candidates'])
+                for name, district in districts.items():
+                    self.assertEqual(sum(g['district_candidates'][name] for g in groups), district['candidates'], name)
 
     def test_totals(self):
         for key, row in MODERN.items():

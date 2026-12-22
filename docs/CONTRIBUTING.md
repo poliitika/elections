@@ -4,7 +4,18 @@
 
 Match the election series as well as the year. For the modern series, use the election authority's published national totals and aggregate tables. The historical section identifies the tables used for prewar counts.
 
-### 1932 Riigikogu
+### Prewar Riigikogu
+
+The State Central Bureau of Statistics grouped affiliated district lists for national seat allocation. Its tables supply the group labels and votes, in `results.other_lists`, and the number of candidates returned from each constituency, in `districts.elected_candidates`. Each election used ten constituencies. Voters chose a list and could mark a candidate preference. The reports tabulate list votes and preferences separately.
+
+| Election | National turnout and ballots | Lists, votes and seats |
+| --- | --- | --- |
+| 27–29 November 1920 | The official history gives 653,618 eligible voters and 474,527 participants. Subtract the 471,228 valid list votes to obtain 3,299 invalid ballots. [Riigikogu history](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/i-riigikogu-koosseis/) | The comparison in the 1923 report gives 18 groups, including the two separate Russian entries. [1923 report, table 5](https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/59) · [Päevaleht, 17 December 1920](https://dea.digar.ee/?a=d&d=paevalehtew19201217.2.19) |
+| 5–7 May 1923 | Table 1 adds 5,914 participants whose sex was unrecorded to 471,370 in the sex breakdown. The later series gives 702,542 electors and 67.9% turnout. [1923 report, table 1](https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/14) · [1932 report p. 8](https://www.digar.ee/viewer/et/nlib-digar:378891/327056/page/10) | Use the 25 May allocation for all 26 groups and the 1926 comparison for revised constituency totals. The printed cells for `Vene ühendatud` sum to 15,829, against 18,829 nationwide. The record leaves the group-by-district breakdown absent. [1923 report pp. 74–75](https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/62) · [1926 report, table 4](https://www.digar.ee/viewer/et/nlib-digar:378886/327080/page/36) |
+| 15–17 May 1926 | 715,783 electors and 526,901 participants include the armed forces. [1926 report p. 7](https://www.digar.ee/viewer/et/nlib-digar:378886/327080/page/9) · [Table 1](https://www.digar.ee/viewer/et/nlib-digar:378886/327080/page/25) | Take seats returned by district from the 1926 report. Its ten counts sum to 100. The comparison printed in 1929 sums to 104 for 1926. [1926 report p. 20](https://www.digar.ee/viewer/et/nlib-digar:378886/327080/page/19) · [Table 4](https://www.digar.ee/viewer/et/nlib-digar:378886/327080/page/36) |
+| 11–13 May 1929 | 733,250 electors and 508,106 participants include the armed forces. [1929 report p. 7](https://www.digar.ee/viewer/et/nlib-digar:378882/327079/page/9) · [Table 1](https://www.digar.ee/viewer/et/nlib-digar:378882/327079/page/27) | Take the 11 groups from the allocation table and use the 1929 columns of the district comparison. [1929 report p. 22](https://www.digar.ee/viewer/et/nlib-digar:378882/327079/page/21) · [Table 4](https://www.digar.ee/viewer/et/nlib-digar:378882/327079/page/38) |
+
+#### 1932 Riigikogu
 
 The State Central Bureau of Statistics report records voting on 21–23 May in ten constituencies. Printed p. 8 gives 747,528 eligible voters including the armed forces. Table 1 gives 503,900 voters, 500,512 valid ballots, 3,388 invalid ballots and 1,371 voting districts including 36 military districts. The civilian-only figures are 737,930 eligible voters and 495,313 voters. [Report p. 5](https://www.digar.ee/viewer/et/nlib-digar:378891/327056/page/7) · [Report p. 8](https://www.digar.ee/viewer/et/nlib-digar:378891/327056/page/10) · [Table 1](https://www.digar.ee/viewer/et/nlib-digar:378891/327056/page/22)
 

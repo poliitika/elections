@@ -128,11 +128,29 @@ The party-results page and the archive’s 4 December 2013 *Voting Result by Par
 
 #### January 1934 local elections
 
-The local elections took place on 7–8 January for rural councils and 14–15 January for city and borough councils. The November order establishes both dates. Under the amendments, committees tabulated ballot squares and candidate votes separately. [Local election order, art. 671](https://dea.digar.ee/?a=d&d=AKriigiteataja19331115.2.5) · [Urban rules, art. 669](https://dea.digar.ee/?a=is&oid=AKriigiteataja19331115&type=staticpdf#page=4) · [Rural rules, art. 670](https://dea.digar.ee/?a=is&oid=AKriigiteataja19331115&type=staticpdf#page=11)
+The local elections took place on 7–8 January for rural councils and 14–15 January for city and borough councils. In the urban poll, voters submitted a square cut from the printed ballot sheet. They could enter choices in a write-in square (*valge ruut* or *vaba ruut*). Committees counted those squares separately from invalid submissions and tabulated weighted candidate votes separately from ballot squares. [Local election order, art. 671](https://dea.digar.ee/?a=d&d=AKriigiteataja19331115.2.5) · [Urban rules, art. 669, §§ 28–29, 38, 40 and 42, PDF pp. 4–5](https://dea.digar.ee/?a=is&oid=AKriigiteataja19331115&type=staticpdf#page=4) · [Borough act, art. 100, § 1](https://dea.digar.ee/?a=d&d=AKriigiteataja19261209.2.3) · [Rural rules, art. 670](https://dea.digar.ee/?a=is&oid=AKriigiteataja19331115&type=staticpdf#page=11)
 
 The local Kuressaare return gives 2,998 eligible voters, 2,356 participants, 2,337 valid ballots, 19 invalid ballots and 15 council seats. The counts give 78.59% turnout. The first newspaper report prints 75.25%. A later notice reports the ministry's approval of the return. In March the ministry annulled three Kuressaare mandates, leaving 12 councillors. Keep the 15 January seats with the election and the March decision in its own date context. [Meie Maa, 16 January, p. 1](https://dea.digar.ee/?a=is&oid=meiemaaew19340116&type=staticpdf#page=1) · [Rahva Hääl, 31 January, p. 1](https://dea.digar.ee/?a=is&oid=rahvahaalingalt19340131&type=staticpdf#page=1) · [March decision, art. 202](https://dea.digar.ee/?a=is&oid=AKriigiteataja19340322&type=staticpdf#page=31) · [Saaremaa Teataja, 29 March, p. 4](https://dea.digar.ee/?a=is&oid=saaremaateataja19340329&type=staticpdf#page=4)
 
-Saare County's rural subtotal covers 17 municipalities while Ruhnu's materials were outstanding. It gives 31,665 eligible voters, 18,681 participants, 1,344 candidates and 384 seats to elect. The printed ballot categories fail to reconcile. The nationwide final counts for the two January rounds remain unverified. [Saare County administration return in Rahva Hääl, 17 February, p. 3](https://dea.digar.ee/?a=is&oid=rahvahaalingalt19340217&type=staticpdf#page=3)
+Contemporary newspapers report these counts for four other cities in the 14–15 January poll.
+
+| City | Eligible | Participants | Invalid submissions | Press report |
+| --- | ---: | ---: | ---: | --- |
+| Haapsalu | 3,140 | 2,444 | 52 | [Päevaleht, 17 January, p. 3, Haapsalu item](https://dea.digar.ee/?a=is&oid=paevalehtew19340117&type=staticpdf#page=3) |
+| Paldiski | 595 | 508 | 7 | [Päevaleht, 17 January, p. 3, Paldiski item](https://dea.digar.ee/?a=is&oid=paevalehtew19340117&type=staticpdf#page=3) |
+| Petseri | 2,850 | 2,551 | 18 | [Päevaleht, 17 January, p. 3, Petseri item](https://dea.digar.ee/?a=is&oid=paevalehtew19340117&type=staticpdf#page=3) · [Postimees, 17 January, p. 1, Petseri item](https://dea.digar.ee/?a=is&oid=postimeesew19340117&type=staticpdf#page=1) |
+| Tõrva | 1,666 | 1,448 | 68 | [Päevaleht, 18 January, p. 6, Tõrva item](https://dea.digar.ee/?a=is&oid=paevalehtew19340118&type=staticpdf#page=6) |
+| **Four-city subtotal** | **8,251** | **6,951** | **145** | |
+
+Turnout across these four cities was 84.24%. Subtracting the 145 reported invalid submissions from 6,951 participants leaves 6,806. This residual needs confirmation from the committee returns.
+
+The preliminary Tartu report gives 30,539 submissions, including 493 spoiled, and counts 3,928 voters who used write-in squares. Its implied valid total is 30,046. [Postimees, 17 January, p. 1, left column, “Tartu”](https://dea.digar.ee/?a=is&oid=postimeesew19340117&type=staticpdf#page=1)
+
+For Elva borough, both papers give 1,227 eligible voters and 1,049 participants (85.49%). [Päevaleht, 17 January, p. 4, Elva item](https://dea.digar.ee/?a=is&oid=paevalehtew19340117&type=staticpdf#page=4) · [Postimees, 17 January, p. 3, Elva item](https://dea.digar.ee/?a=is&oid=postimeesew19340117&type=staticpdf#page=3)
+
+Saare County's rural subtotal covers 17 municipalities while Ruhnu's materials were outstanding. It gives 31,665 eligible voters, 18,681 participants, 1,344 candidates and 384 seats to elect. The printed ballot categories fail to reconcile. [Saare County administration return in Rahva Hääl, 17 February, p. 3](https://dea.digar.ee/?a=is&oid=rahvahaalingalt19340217&type=staticpdf#page=3)
+
+The National Archives lists two ministry files on the 1934 city elections without naming the municipalities covered. The Tartu file lists precinct protocols, the Kärdla file explicitly covers the 14–15 January borough election, and the Pärnu County file covers both rural and borough elections. These listings have no public scans. Nationwide final counts for both January rounds, including counts of councils returned without a poll, remain unverified. [Ministry files ERA.40.1.459](https://ais.ra.ee/et/description-unit/view?id=110250329109) and [ERA.40.1.460](https://ais.ra.ee/et/description-unit/view?id=110250329112) · [Tartu ERA.3021.1.243](https://ais.ra.ee/et/description-unit/view?id=110700957373) · [Kärdla ERA.4310.1.51](https://ais.ra.ee/et/description-unit/view?id=110100510473) · [Pärnu County ERA.1097.1.1176](https://ais.ra.ee/et/description-unit/view?id=110100568834)
 
 #### October 1939 city council elections
 

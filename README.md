@@ -78,7 +78,7 @@ All 14 parliamentary elections include district seats and `valid_ballots`. For 1
 
 ## Advance voting
 
-`advance_voting.total` covers 23 Estonian elections. The archive gives no statistics for the 1992 Riigikogu election. Only the total is available for municipal elections in 1993 and 1996 and the 1995 Riigikogu election. For the 2025 municipal election the derived total of 433,233 adds 162,415 advance paper voters and 270,818 electronic ballots that entered the count. The paper split by residence is unavailable. [Advance-voting sources](docs/CONTRIBUTING.md#advance-voting)
+`advance_voting.total` covers 23 Estonian elections. Advance polling took place for the 1992 Riigikogu election, and its nationwide total remains unverified. Only the total is available for municipal elections in 1993 and 1996 and the 1995 Riigikogu election. For the 2025 municipal election the derived total of 433,233 adds 162,415 advance paper voters and 270,818 electronic ballots that entered the count. The paper split by residence is unavailable. [Advance-voting sources](docs/CONTRIBUTING.md#advance-voting)
 
 `at_residence` and `outside_residence` classify paper voting by area of residence, not voting at home. The 2024 European election also has 495 paper voters with `residence_unspecified`. The total already includes `electronic` where reported. In 2024, the advance total of 254,887 includes the 153,269 electronic ballots that entered the count. [European Parliament advance-voting table](https://www.valimised.ee/et/valimiste-arhiiv/euroopa-parlamendi-valimised/toimunud-euroopa-parlamendi-valimised)
 

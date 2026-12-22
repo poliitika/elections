@@ -148,3 +148,7 @@ Read `internet_votes` by exact election-time list name in *E-hääletamise tulem
 ## Proposing a change
 
 Open an issue or commit a fix on a branch and open a pull request. Include the ID, disputed value, official source and date checked. For unresolved questions add a `flags` entry with `checked_on`, a nonblank English `comment`, an HTTPS `source` and optionally the affected `field`. If resolved, remove only that flag and retain supporting sources in `sources`. Do not change `retrieved_on` for a note-only edit. Run the [checks](../README.md#checks) and explain any methodology changes. Do not include personal data in submissions.
+
+## Licensing
+
+By contributing, you agree to license your original work under [MITNC-1.0](../LICENSE). For third-party material, verify redistribution rights, cite the source and preserve its license and required notices.

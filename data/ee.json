@@ -128,9 +128,12 @@
     "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=107",
     "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=115",
     "https://kov2013.vvk.ee/party-results.html",
+    "https://www.valimised.ee/en/archive/statistics-about-internet-voting-estonia",
+    "https://www.valimised.ee/sites/default/files/uploads/eh/KPMG_VVK_e-haaletamise_auditi_lopparuanne_2013.pdf#page=5",
     "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/kohaliku-omavalitsuse-volikogu-valimised-2021",
     "https://kov2021.valimised.ee/resources/candidates/election-tree.json",
     "https://kov2021.valimised.ee/resources/detailed-voting-result/data.json",
+    "https://www.valimised.ee/sites/default/files/2022-02/2021%20kohaliku%20omavalitsuse%20valimine%20e-h%C3%A4%C3%A4letamise%20auditi%20l%C3%B5pparuanne.asice",
     "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/kohaliku-omavalitsuse-volikogu-valimised-2025",
     "https://kov2025.valimised.ee/resources/candidates/election-tree.json",
     "https://kov2025.valimised.ee/resources/detailed-voting-result/data.json",
@@ -8179,9 +8182,9 @@
         },
         {
           "field": "internet_voting",
-          "checked_on": "2026-12-21",
-          "source": "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika",
-          "comment": "The online group totals and the counted column both give 133662. The table also lists one invalid ballot, but subtracting it after 146 cancellations would give 133661. The published group sum is retained; intermediate figures are omitted pending clarification."
+          "checked_on": "2026-12-22",
+          "source": "https://www.valimised.ee/en/archive/statistics-about-internet-voting-estonia",
+          "comment": "The English statistics identify the 146 reported cancellations as paper-ballot overrides. Both the counted column and the online group totals give 133662. The counting stage of the separately reported invalid ballot remains unverified, so the intermediate fields are omitted."
         },
         {
           "field": "home_voting",
@@ -9439,20 +9442,23 @@
         },
         {
           "field": "internet_voting",
-          "checked_on": "2026-12-21",
-          "source": "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika",
-          "comment": "The online table gives 275587 voters, 1966 cancellations, 273620 counted and one invalid. The detailed result and group sum both give 273620 valid. The scope of the counted column differs from the subtraction result of 273621; intermediate figures are omitted."
+          "checked_on": "2026-12-22",
+          "source": "https://www.valimised.ee/sites/default/files/2022-02/2021%20kohaliku%20omavalitsuse%20valimine%20e-h%C3%A4%C3%A4letamise%20auditi%20l%C3%B5pparuanne.asice",
+          "comment": "The statistics list 1966 paper overrides and one invalid ballot separately. The final audit (PDF pp. 6–7) confirms the invalid ballot was excluded before counting, bringing the pre-count exclusions to 1967. The detailed result and online group sum both give 273620 valid out of 273620 counted."
         },
         {
           "field": "advance_voting",
-          "checked_on": "2026-12-21",
+          "checked_on": "2026-12-22",
           "source": "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu",
-          "comment": "The advance voting table reports 273,620 electronic votes, not the 275,587 voters in the internet voting statistics. The advance total uses the table's own count. Do not add these figures or substitute one for the other."
+          "comment": "The advance voting table includes 273620 counted electronic ballots after the pre-count exclusions. The internet voting statistics report 275587 distinct online voters before those exclusions."
         }
       ],
       "internet_voting": {
-        "source": "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika",
+        "source": "https://www.valimised.ee/sites/default/files/2022-02/2021%20kohaliku%20omavalitsuse%20valimine%20e-h%C3%A4%C3%A4letamise%20auditi%20l%C3%B5pparuanne.asice",
         "voters": 275587,
+        "cancelled_ballots": 1967,
+        "invalid_in_cancelled": 1,
+        "counted_ballots": 273620,
         "valid_ballots": 273620,
         "repeat_votes": 23598
       },

@@ -370,11 +370,17 @@ class EstonianElectionTest(unittest.TestCase):
             self.assertLessEqual(online['voters'], row['voters'])
             if year in (2013, 2021, 2025):
                 self.assertTrue(any(f.get('field') == 'internet_voting' for f in row['flags']))
-            if year in (2013, 2021):
-                self.assertNotIn('counted_ballots', online)
+            if year == 2013:
+                for field in ('cancelled_ballots', 'counted_ballots', 'invalid_ballots', 'invalid_in_cancelled'):
+                    self.assertNotIn(field, online)
                 continue
             self.assertEqual(online['voters'] - online['cancelled_ballots'], online['counted_ballots'])
             self.assertEqual(online['counted_ballots'] - online.get('invalid_ballots', 0), online['valid_ballots'])
+            if year == 2021:
+                self.assertEqual(online['invalid_in_cancelled'], 1)
+                self.assertEqual(online['cancelled_ballots'] - online['invalid_in_cancelled'], 1966)
+                self.assertNotIn('invalid_ballots', online)
+                self.assertEqual(row['advance_voting']['electronic'], online['counted_ballots'])
 
     def test_internet_voting(self):
         national = {2007: 30243, 2011: 140764, 2015: 176328, 2019: 247041, 2023: 312181}

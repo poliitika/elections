@@ -331,7 +331,7 @@ class EstonianElectionTest(unittest.TestCase):
         self.assertIn('home_voting', {f['field'] for f in row['flags']})
 
     def test_advance_voting(self):
-        missing = {'ee:election:parliament:1992', 'ee:election:municipal:2025'}
+        missing = {'ee:election:parliament:1992'}
         self.assertEqual({k for k, r in MODERN.items() if 'advance_voting' not in r}, missing)
         for key in MODERN.keys() - missing:
             with self.subTest(election=key):
@@ -341,6 +341,8 @@ class EstonianElectionTest(unittest.TestCase):
                 self.assertLessEqual(advance['total'], row['voters'])
                 if key.endswith((':1993', ':1995', ':1996')):
                     self.assertEqual(set(advance), {'source', 'total'})
+                    continue
+                if key == 'ee:election:municipal:2025':
                     continue
                 paper = advance['at_residence'] + advance['outside_residence']
                 if key == 'ee:election:european-parliament:2024':
@@ -355,6 +357,18 @@ class EstonianElectionTest(unittest.TestCase):
                 self.assertEqual(paper + advance.get('electronic', 0), advance['total'])
                 if 'electronic' in advance and advance['electronic'] != row['internet_voting']['voters']:
                     self.assertTrue(any(f.get('field') == 'advance_voting' for f in row['flags']))
+
+    def test_2025_municipal_advance_voting(self):
+        row = MUNICIPAL['ee:election:municipal:2025']
+        advance = row['advance_voting']
+        online = row['internet_voting']
+        self.assertEqual(set(advance), {'source', 'total', 'electronic'})
+        self.assertEqual(advance['electronic'], 270818)
+        self.assertEqual(advance['total'], 162415 + advance['electronic'])
+        self.assertEqual(advance['electronic'], online['counted_ballots'])
+        self.assertEqual(advance['electronic'], online['valid_ballots'] + online['invalid_ballots'])
+        self.assertEqual(advance['total'] + online['cancelled_ballots'], 434621)
+        self.assertTrue(any(flag.get('field') == 'advance_voting' for flag in row['flags']))
 
     def test_municipal_internet_voting(self):
         expected = {2005: 9287, 2009: 104313, 2013: 133662, 2017: 185871, 2021: 273620, 2025: 270815}

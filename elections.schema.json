@@ -213,7 +213,7 @@
             }
           },
           "advance_voting": {
-            "description": "Published advance voting breakdown. The electronic component is specific to this table, not an additional count of internet votes.",
+            "description": "Advance voting total and available breakdown. A total may be derived from documented official channel counts. The total includes the electronic component where reported.",
             "type": "object",
             "additionalProperties": false,
             "required": ["source", "total"],

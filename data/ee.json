@@ -154,6 +154,9 @@
     "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=38",
     "https://opendata.valimised.ee/api/KOV_2021/POSTELECTION_PARTICIPATION_INFO.xml",
     "https://opendata.valimised.ee/api/KOV_2025/POSTELECTION_PARTICIPATION_INFO.xml",
+    "https://opendata.valimised.ee/api/KOV_2025/PAPER_VOTERS_PARTICIPATION_INFO.xml",
+    "https://opendata.valimised.ee/api/KOV_2025/ONLINE_VOTERS_PARTICIPATION_INFO.xml",
+    "https://opendata.valimised.ee/api/KOV_2025/PARTICIPATION_INFO.xml",
     "https://www.riigikogu.ee/wp-content/uploads/2023/12/XIV-Riigikogu-koosseis.pdf#page=44",
     "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=35",
     "https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=52",
@@ -10591,6 +10594,11 @@
           }
         }
       },
+      "advance_voting": {
+        "source": "https://www.valimised.ee/et/tapsustatud-andmetel-osales-kohalikel-valimistel-592-valijatest",
+        "total": 433233,
+        "electronic": 270818
+      },
       "internet_voting": {
         "source": "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika",
         "voters": 272206,
@@ -10606,6 +10614,12 @@
           "checked_on": "2026-12-21",
           "source": "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika",
           "comment": "The online summary labels 270815 as counted and also lists three invalid ballots. The participation notice gives 270818 entering the count, consistent with voters minus cancellations. We use 270818 before invalid ballots and the detailed result of 270815 valid."
+        },
+        {
+          "field": "advance_voting",
+          "checked_on": "2026-12-22",
+          "source": "https://opendata.valimised.ee/api/KOV_2025/PARTICIPATION_INFO.xml",
+          "comment": "The derived total for 13–18 October adds 162415 advance paper voters and 270818 electronic ballots that entered the count. The combined advance checkpoint reports 434621 before 1388 online cancellations. Three counted electronic ballots were invalid, leaving 270815 valid. The paper split by residence is unavailable."
         }
       ],
       "home_voting": {

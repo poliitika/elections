@@ -165,6 +165,10 @@ The *Valimistel osalemine* table records 14,784 candidacies and 2,951 elected ca
 
 The party-results page and the archive’s 4 December 2013 *Voting Result by Parties* XML give 625,334 votes overall. The statistical volume’s *Hääletamistulemus* table gives 625,336 valid ballots. Tallinn differs by one (218,505 in the party report and 218,506 in the statistical volume), as does Valga county (14,804 and 14,805). The other 15 geographic totals agree. The party report has six party rows and gives no separate vote totals for local alliances and independents. The group assignments of the two votes remain unverified. Keep `municipal.results` omitted until the final group votes can be reconciled. [Party results](https://kov2013.vvk.ee/party-results.html) · [Official XML catalogue](https://www.valimised.ee/et/valimiste-arhiiv/valimiste-avaandmed) · [Statistical volume, PDF p. 115](https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=115)
 
+#### November 1923 rural council elections
+
+The [rural council survey](EE-1923-rural.md) covers 358 municipalities in ten counties. It reports 430,695 eligible voters, 184,142 participants and 6,441 seats. These counts give 42.75% turnout. The survey prints 42.54% and gives no numerical row for Petserimaa. The ordinary rural poll was set for 4–5 November and the separate county council poll for 9–10 December.
+
 #### 1926–1927 city and borough elections
 
 The [local returns for five cities and three boroughs](EE-1926-1927-urban.md) include polls in December 1926 and January 1927. Tallinn reported 50,373 valid and 328 invalid votes. The two Tartu accounts differ by 108 participants. Mustla's original result was annulled and the outcome of the proposed rerun remains unverified.

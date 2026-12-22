@@ -164,6 +164,7 @@
     "https://www.digar.ee/viewer/et/nlib-digar:378886/327080/page/19",
     "https://www.digar.ee/viewer/et/nlib-digar:378886/327080/page/25",
     "https://www.digar.ee/viewer/et/nlib-digar:378886/327080/page/36",
+    "https://dea.digar.ee/?a=is&oid=wabamaa19260317&type=staticpdf#page=3",
     "https://www.digar.ee/viewer/et/nlib-digar:378882/327079/page/9",
     "https://www.digar.ee/viewer/et/nlib-digar:378882/327079/page/21",
     "https://www.digar.ee/viewer/et/nlib-digar:378882/327079/page/27",
@@ -173,6 +174,9 @@
     "https://dea.digar.ee/?a=is&oid=esmaspaev19290422&type=staticpdf#page=2",
     "https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/i-riigikogu-koosseis/",
     "https://dea.digar.ee/?a=d&d=paevalehtew19201217.2.19",
+    "https://dea.digar.ee/?a=is&oid=kajaparnu19201103&type=staticpdf#page=1",
+    "https://dea.digar.ee/?a=is&oid=meiemaaew19201106&type=staticpdf#page=1",
+    "https://dea.digar.ee/?a=is&oid=saaremaa19201106&type=staticpdf#page=1",
     "https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/6",
     "https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/7",
     "https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/10",
@@ -180,6 +184,7 @@
     "https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/14",
     "https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/59",
     "https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/62",
+    "https://dea.digar.ee/?a=is&oid=kaja19230411-1&type=staticpdf#page=3",
     "https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/65"
   ],
   "retrieved_on": "2026-12-22",
@@ -196,7 +201,8 @@
       "valid_ballots": 471228,
       "invalid_ballots": 3299,
       "electoral_districts": 10,
-      "candidate_basis": "unverified",
+      "candidates": 1655,
+      "candidate_basis": "list_entries",
       "seats": 100,
       "districts": {
         "Virumaa": {
@@ -252,6 +258,7 @@
       },
       "results": {
         "source": "https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/59",
+        "candidates_source": "https://dea.digar.ee/?a=is&oid=kajaparnu19201103&type=staticpdf#page=1",
         "parties": {},
         "other_lists": [
           {
@@ -599,12 +606,6 @@
       },
       "flags": [
         {
-          "field": "candidate_basis",
-          "checked_on": "2026-12-22",
-          "source": "https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/59",
-          "comment": "A complete count of candidate entries or distinct candidates has not been verified."
-        },
-        {
           "field": "invalid_ballots",
           "checked_on": "2026-12-22",
           "source": "https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/59",
@@ -848,8 +849,8 @@
         {
           "field": "candidate_basis",
           "checked_on": "2026-12-22",
-          "source": "https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/62",
-          "comment": "A complete count of candidate entries or distinct candidates has not been verified."
+          "source": "https://dea.digar.ee/?a=is&oid=kaja19230411-1&type=staticpdf#page=3",
+          "comment": "The April review describes changes to submitted lists. It reports 138 remaining lists, while its constituency counts sum to 148. Neither the final entry count nor the number of distinct candidates has been verified."
         },
         {
           "field": "turnout_percent",
@@ -1212,8 +1213,8 @@
         {
           "field": "candidate_basis",
           "checked_on": "2026-12-22",
-          "source": "https://www.digar.ee/viewer/et/nlib-digar:378886/327080/page/19",
-          "comment": "The report gives the groups that stood and the seats they won. A complete count of candidate entries or distinct candidates has not been verified."
+          "source": "https://dea.digar.ee/?a=is&oid=wabamaa19260317&type=staticpdf#page=3",
+          "comment": "The March submission report gives 2,348 entries and 2,331 after three list rejections, with further deletions still pending. The final count of entries and the number of distinct candidates have not been verified."
         }
       ]
     },

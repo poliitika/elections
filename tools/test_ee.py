@@ -24,6 +24,7 @@ class EstonianElectionTest(unittest.TestCase):
             1929: ('05-11', '05-13', 733250, 508106, 504996, 3110, 1352, 11, 10),
             1932: ('05-21', '05-23', 747528, 503900, 500512, 3388, 1371, 9, 6),
         }
+        candidate_entries = {1920: 1655, 1929: 2258, 1932: 1890}
         self.assertEqual(PREWAR.keys(), {f'ee:election:parliament:{year}' for year in expected})
         for year, (first, last, registered, voters, valid, invalid, stations, lists, winners) in expected.items():
             with self.subTest(year=year):
@@ -60,15 +61,15 @@ class EstonianElectionTest(unittest.TestCase):
                         self.assertEqual(sum(group['district_votes'].values()), group['votes'])
                     for name, district in districts.items():
                         self.assertEqual(sum(g['district_votes'][name] for g in groups), district['valid_ballots'], name)
-                if year < 1929:
+                if year not in candidate_entries:
                     self.assertEqual(row['candidate_basis'], 'unverified')
                     self.assertNotIn('candidates', row)
                     self.assertTrue(any(f.get('field') == 'candidate_basis' for f in row['flags']))
                     continue
                 self.assertEqual(row['candidate_basis'], 'list_entries')
-                self.assertEqual(row['candidates'], {1929: 2258, 1932: 1890}[year])
+                self.assertEqual(row['candidates'], candidate_entries[year])
                 self.assertIn(results['candidates_source'], SNAPSHOT['sources'])
-                if year == 1929:
+                if year != 1932:
                     self.assertFalse(any('candidates' in g or 'district_candidates' in g for g in groups))
                     self.assertFalse(any('candidates' in d for d in districts.values()))
                     continue

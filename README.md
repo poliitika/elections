@@ -2,7 +2,7 @@
 
 [Production setup and examples: PHP · Node.js · Python](docs/USAGE.md)
 
-National and electoral district totals by country, without individual candidate records. [Estonia, 1992–2025](data/ee.json) · [JSON Schema](elections.schema.json) · [Sources and corrections](docs/CONTRIBUTING.md)
+National and electoral district totals by country. [Estonia](data/ee.json) · [JSON Schema](elections.schema.json) · [Sources and corrections](docs/CONTRIBUTING.md)
 
 [Finland, 1979–2023](data/fi.json) · [Eduskunta sources](docs/FI.md). The national turnout rate includes citizens resident abroad. Advance totals start in 2011. Constituency results start in 2015, when the number of constituencies changed from 15 to 13.
 
@@ -10,14 +10,14 @@ National and electoral district totals by country, without individual candidate 
 
 [Lithuania, 2012–2024](data/lt.json) · [Seimas sources and ballot definitions](docs/LT.md). Turnout and ballot counts refer to the nationwide list vote. `mixed_member` separates list and single-member contests, including runoffs and reruns. Do not sum the two tiers’ candidate counts. Check `candidate_basis`: registered candidates need not all have stood on polling day. In 2012 only 139 of 141 seats were filled in October; two districts voted again in March 2013.
 
-Each `data/<country_code>.json` contains an `elections` map. Use the full ID: Estonia held two different elections in both 2009 and 2019. `election_date` is the main polling day, not the start of the term. Parliamentary `term_id` values link to [parliaments](https://github.com/poliitika/parliaments/tree/main/data).
+Each `data/<country_code>.json` contains an `elections` map. Use the full ID, which distinguishes elections held in the same year. `election_date` is the first regular polling day. `election_end_date`, where present, is the last day of the same poll. Parliamentary `term_id` values link to [parliaments](https://github.com/poliitika/parliaments/tree/main/data).
 
 ## Estonia
 
 The following coverage and counting rules apply to Estonia only.
 
 - `ee:election:municipal:<year>`: ten regular municipal council elections, 1993–2025. `municipal.municipalities` counts councils in the published summary. `seats` counts mandates across these councils, not necessarily filled seats. `municipal.independent_candidates` is available throughout; separate `party_candidates` and `alliance_candidates` begin in 2005. These count nominations, not memberships. A local district number alone does not identify a constituency nationally.
-- `ee:election:parliament:<year>`: nine Riigikogu elections, 1992–2023. `term_id` links to the resulting term in [parliaments](https://github.com/poliitika/parliaments/blob/main/data/ee.json).
+- `ee:election:parliament:<year>` covers the 1932 election and nine elections from 1992 to 2023. In 1932 the district keys are the report's district names, and `elected_candidates` gives the number returned from each district. The 1,890 list entries include repeat appearances. [1932 sources and counting rules](docs/CONTRIBUTING.md#1932-riigikogu)
 - `ee:election:european-parliament:<year>`: five European Parliament elections, 2004–2024. No national `term_id`. Estonia is one constituency, represented by `districts["1"]`. The national results already describe that constituency, so the per-list district maps are omitted.
 
 For the 2019 European Parliament election, `seats` counts the six seats at the opening of the term. The seventh seat took effect on 2020-02-01 after the UK's withdrawal. `additional_seat` records its date, party ID and evidence. Count it once from that date, not as a second election or as a seventh initial seat.
@@ -57,7 +57,7 @@ console.log(party.district_candidates['4']); // 18
 
 ## Electoral districts
 
-`electoral_districts` counts constituencies that elect representatives. `voting_districts` counts administrative voting districts, and `polling_places_abroad` counts places to vote abroad, not countries. For example, in 2023 these were 12, 405 and 40 respectively. Do not add these counts together. `districts` maps each district number to its name and `allocated_seats` (seats apportioned before voting, not mandates won locally). Use the election ID and district number together. For example, `districts["10"]` included both Tartu city and county in 1992, but only Tartu city in 2023.
+`electoral_districts` counts constituencies that elect representatives. `voting_districts` counts administrative voting districts, and `polling_places_abroad` counts places to vote abroad, not countries. For example, in 2023 these were 12, 405 and 40 respectively. Do not add these counts together. `districts` maps each district key to its name. `allocated_seats`, when present, gives the seats apportioned before voting. Use the election ID and district key together. For example, `districts["10"]` included both Tartu city and county in 1992, but only Tartu city in 2023.
 
 For all 106 Riigikogu district records, `turnout_denominator` is the published electorate for turnout and `turnout_percent` is rounded to one decimal place. The denominators sum to the national basis. Exact district `voters` are available for 2023. Do not recover missing counts by multiplying rounded percentages by electorates.
 
@@ -93,7 +93,8 @@ From 2007 for the Riigikogu and 2009 for the European Parliament, each group's `
 
 `voters` counts participants, including invalid ballots. `turnout_denominator` is the published base for `turnout_percent`, **not necessarily the full electoral roll**. Check `turnout_basis` before comparing years:
 
-- Parliamentary elections through 2019: `excluding_nonvoting_residents_abroad` excludes permanent residents abroad who did not vote.
+- Parliamentary elections from 1992 through 2019 use `excluding_nonvoting_residents_abroad` and exclude permanent residents abroad who did not vote.
+- In 1932, `all_registered` includes the armed forces in the national electorate and voter count.
 - Parliamentary elections from 2023 and municipal elections: `all_registered` includes everyone on the relevant voter lists. For municipal elections these are local rolls. Eligibility rules change over time; identical bases do not imply identical electorates.
 
 The published Riigikogu rates of 63.7% in 2019 and 63.5% in 2023 are not directly comparable. We retain the official figures rather than substituting estimates. The 1995 record also has a `flags` entry explaining conflicting participation counts.

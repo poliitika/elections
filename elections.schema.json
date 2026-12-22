@@ -43,7 +43,8 @@
           }
         },
         "properties": {
-          "election_date": {"type": "string", "format": "date"},
+          "election_date": {"type": "string", "format": "date", "description": "First regular polling day."},
+          "election_end_date": {"type": "string", "format": "date", "description": "Last regular polling day when voting runs over multiple days."},
           "list_vote_target": {"enum": ["candidate", "list"], "description": "What the voter selects when supporting a list. Does not apply to independents."},
           "term_id": {"type": "string", "pattern": "^[a-z]{2}:parliament:[1-9][0-9]*$"},
           "turnout_denominator": {"type": "integer", "minimum": 1},
@@ -57,7 +58,7 @@
           "voting_districts": {"type": "integer", "minimum": 1, "description": "Administrative voting districts, not electoral constituencies."},
           "polling_places_abroad": {"type": "integer", "minimum": 0},
           "candidates": {"type": "integer", "minimum": 1},
-          "candidate_basis": {"enum": ["registered", "stood"], "description": "Scope of the election-wide candidate count, when known. Registration does not guarantee participation."},
+          "candidate_basis": {"enum": ["registered", "stood", "list_entries"], "description": "Scope of candidate counts, when known. List entries count each placement, including repeat appearances."},
           "seats": {"type": "integer", "minimum": 1},
           "mixed_member": {
             "description": "One nationwide list ballot and single-member districts. Top-level turnout and ballot counts refer to the indicated ballot on election_date. Candidate counts can overlap between tiers.",
@@ -244,12 +245,13 @@
             "additionalProperties": {
               "type": "object",
               "additionalProperties": false,
-              "required": ["name", "allocated_seats"],
+              "required": ["name"],
+              "anyOf": [{"required": ["allocated_seats"]}, {"required": ["elected_candidates"]}],
               "dependentRequired": {"turnout_percent": ["turnout_denominator"]},
               "properties": {
                 "name": {"type": "string", "pattern": "\\S"},
                 "allocated_seats": {"type": "integer", "minimum": 1, "description": "Seats apportioned before voting."},
-                "elected_candidates": {"type": "integer", "minimum": 0, "description": "All candidates elected who stood here, including compensation mandates."},
+                "elected_candidates": {"type": "integer", "minimum": 0, "description": "Number of elected candidates returned from this district, including seats assigned nationally."},
                 "turnout_denominator": {"type": "integer", "minimum": 1},
                 "turnout_percent": {"type": "number", "minimum": 0, "maximum": 100},
                 "voters": {"type": "integer", "minimum": 0},

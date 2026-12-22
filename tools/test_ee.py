@@ -7,14 +7,47 @@ ROOT = Path(__file__).resolve().parents[1]
 SNAPSHOT = json.loads((ROOT / 'data/ee.json').read_text(encoding='utf-8'))
 ELECTIONS = SNAPSHOT['elections']
 MUNICIPAL = {k: v for k, v in ELECTIONS.items() if ':election:municipal:' in k}
-PARLIAMENTARY = {k: v for k, v in ELECTIONS.items() if k not in MUNICIPAL}
+PREWAR = {k: v for k, v in ELECTIONS.items() if v['election_date'] < '1940-01-01'}
+MODERN = {k: v for k, v in ELECTIONS.items() if k not in PREWAR}
+PARLIAMENTARY = {k: v for k, v in MODERN.items() if k not in MUNICIPAL}
 PARTIES = ROOT.parent / 'parties/data/ee.json'
 TERMS = ROOT.parent / 'parliaments/data/ee.json'
 
 
 class EstonianElectionTest(unittest.TestCase):
+    def test_prewar_results(self):
+        self.assertEqual(list(PREWAR), ['ee:election:parliament:1932'])
+        row = PREWAR['ee:election:parliament:1932']
+        self.assertEqual((row['election_date'], row['election_end_date']), ('1932-05-21', '1932-05-23'))
+        self.assertEqual((row['turnout_denominator'], row['voters'], row['valid_ballots'], row['invalid_ballots']),
+                         (747528, 503900, 500512, 3388))
+        self.assertEqual(row['valid_ballots'] + row['invalid_ballots'], row['voters'])
+        self.assertEqual(round(100 * row['voters'] / row['turnout_denominator'], 1), row['turnout_percent'])
+        self.assertEqual(row['list_vote_target'], 'list')
+        self.assertEqual(row['candidate_basis'], 'list_entries')
+        self.assertEqual((row['electoral_districts'], row['voting_districts'], row['seats']), (10, 1371, 100))
+        districts = row['districts']
+        self.assertEqual(len(districts), row['electoral_districts'])
+        results = row['results']
+        lists = results['other_lists']
+        self.assertEqual(len(lists), 9)
+        self.assertEqual(sum(r['seats'] > 0 for r in lists), 6)
+        groups = [*lists, results['independents']]
+        self.assertEqual(sum(r['seats'] for r in groups), row['seats'])
+        self.assertEqual(sum(d['elected_candidates'] for d in districts.values()), row['seats'])
+        for field in ('source', 'candidates_source', 'district_votes_source', 'district_candidates_source'):
+            self.assertIn(results[field], SNAPSHOT['sources'])
+        for total, breakdown, district_total in (('votes', 'district_votes', 'valid_ballots'),
+                                                  ('candidates', 'district_candidates', 'candidates')):
+            self.assertEqual(sum(g[total] for g in groups), row[district_total])
+            for group in groups:
+                self.assertEqual(group[breakdown].keys(), districts.keys())
+                self.assertEqual(sum(group[breakdown].values()), group[total])
+            for name, district in districts.items():
+                self.assertEqual(sum(g[breakdown][name] for g in groups), district[district_total], name)
+
     def test_totals(self):
-        for key, row in ELECTIONS.items():
+        for key, row in MODERN.items():
             with self.subTest(election=key):
                 year = row['election_date'][:4]
                 closed = key == 'ee:election:european-parliament:2009'
@@ -197,7 +230,7 @@ class EstonianElectionTest(unittest.TestCase):
         self.assertTrue(set(seat['sources']).issubset(SNAPSHOT['sources']))
 
     def test_home_and_overseas_voting(self):
-        for key, row in ELECTIONS.items():
+        for key, row in MODERN.items():
             with self.subTest(election=key):
                 self.assertEqual('home_voting' in row, int(key[-4:]) >= 1999)
                 if 'home_voting' in row:
@@ -217,8 +250,8 @@ class EstonianElectionTest(unittest.TestCase):
 
     def test_advance_voting(self):
         missing = {'ee:election:parliament:1992', 'ee:election:municipal:2025'}
-        self.assertEqual({k for k, r in ELECTIONS.items() if 'advance_voting' not in r}, missing)
-        for key in ELECTIONS.keys() - missing:
+        self.assertEqual({k for k, r in MODERN.items() if 'advance_voting' not in r}, missing)
+        for key in MODERN.keys() - missing:
             with self.subTest(election=key):
                 row = ELECTIONS[key]
                 advance = row['advance_voting']

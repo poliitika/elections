@@ -2,7 +2,15 @@
 
 ## Estonia
 
-Use the election authority's published national totals. Do not fetch candidate rosters. Match the election series as well as the year.
+Match the election series as well as the year. For the modern series, use the election authority's published national totals and aggregate tables. The historical section identifies the tables used for prewar counts.
+
+### 1932 Riigikogu
+
+The State Central Bureau of Statistics report records voting on 21–23 May in ten constituencies. Printed p. 8 gives 747,528 eligible voters including the armed forces. Table 1 gives 503,900 voters, 500,512 valid ballots, 3,388 invalid ballots and 1,371 voting districts including 36 military districts. The civilian-only figures are 737,930 eligible voters and 495,313 voters. [Report p. 5](https://www.digar.ee/viewer/et/nlib-digar:378891/327056/page/7) · [Report p. 8](https://www.digar.ee/viewer/et/nlib-digar:378891/327056/page/10) · [Table 1](https://www.digar.ee/viewer/et/nlib-digar:378891/327056/page/22)
+
+Use the nine groups' national votes from table 2 and their seats and district votes from table 4. Each group can combine several district lists. Voters selected a list and could underline a preferred candidate. Table 5 counts preferences separately and its Valga–Võru–Petseri valid-vote sum differs by one from table 4. The table 4 group and district sums reconcile with the national totals, so use them throughout. `elected_candidates` comes from the bottom row of table 4. [Table 2](https://www.digar.ee/viewer/et/nlib-digar:378891/327056/page/23) · [Tables 5 and 6](https://www.digar.ee/viewer/et/nlib-digar:378891/327056/page/35) · [Table 4](https://www.digar.ee/viewer/et/nlib-digar:378891/327056/page/41)
+
+Count each occupied candidate position in table 6, printed pp. 45–50, once per list. Count a wrapped name as one position and skip dashes. The 1,890 entries include people appearing on more than one list. The label `candidate_basis: list_entries` applies to the national, group and district counts. [Table 6](https://www.digar.ee/viewer/et/nlib-digar:378891/327056/page/35)
 
 For `list_vote_target`, check the [Riigikogu system](https://www.valimised.ee/en/estonian-elections-nutshell/ascertaining-results/ascertaining-election-results-riigikogu-elections) and [historical rules](https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=27), PDF pp. 27–34. For European elections, [PDF pp. 116–118](https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=116) document the open lists in 2004, closed lists in 2009 and return to candidate votes in 2014. See the 2019 detailed table headings and current European rules below for 2019 and 2024. The value describes the ballot, not the method of distributing seats.
 

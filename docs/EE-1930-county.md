@@ -4,7 +4,7 @@ The order of 19 September 1929 set **2–3 March 1930** for the rural and county
 
 ## Seats
 
-The county association’s *Maaomavalitsus* no. 6, 25 March 1930, “Uute maavolikogude koosseis”, gives current seats by group in the order reproduced below. Parenthesised figures refer to the prior election and are excluded from the sums. Each county total and the overall total are calculated from the published current allocations. The archive links identify the corresponding Interior Ministry result files. Their underlying protocols remain unverified.
+The county association’s *Maaomavalitsus* no. 6, 25 March 1930, “Uute maavolikogude koosseis”, gives current seats by group in the order reproduced below. Parenthesised figures refer to the prior election and are excluded from the sums. The [1927 comparison](EE-1927-county.md#later-polls-and-the-1930-comparison) shows why the parentheses alone cannot recover all earlier seats. Each county total and the overall total are calculated from the published current allocations. The archive links identify the corresponding Interior Ministry result files. Their underlying protocols remain unverified.
 
 | County | Current seats by group | Seat sum | *Maaomavalitsus* printed page | Ministry archive file |
 |---|---|---:|---|---|

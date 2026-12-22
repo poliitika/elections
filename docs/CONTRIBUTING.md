@@ -167,11 +167,15 @@ The party-results page and the archive’s 4 December 2013 *Voting Result by Par
 
 #### 1926–1927 city and borough elections
 
-The [local returns for five cities and two boroughs](EE-1926-1927-urban.md) cover polls in December 1926 and January 1927. Tallinn reported 50,373 valid and 328 invalid votes. The two Tartu accounts differ by 108 participants. Mustla's original result was annulled and the outcome of the proposed rerun remains unverified.
+The [local returns for five cities and three boroughs](EE-1926-1927-urban.md) include polls in December 1926 and January 1927. Tallinn reported 50,373 valid and 328 invalid votes. The two Tartu accounts differ by 108 participants. Mustla's original result was annulled and the outcome of the proposed rerun remains unverified.
 
 #### February 1927 rural council elections
 
-The [rural council surveys](EE-1927-rural.md) cover seven counties. The ordinary poll took place on 20–21 February. Valgamaa includes the Sangaste rerun on 8–9 May, and the Petserimaa table also covers both months. The county council elections were scheduled separately for March.
+The [rural council surveys](EE-1927-rural.md) cover all eleven counties. The Võrumaa rural subtotal excludes the boroughs of Antsla and Võõpsu. The ordinary poll took place on 20–21 February. Valgamaa includes the Sangaste rerun on 8–9 May, and the Petserimaa table also covers both months. The county council elections were scheduled separately for March.
+
+#### March 1927 county council elections
+
+The [eight-county return](EE-1927-county.md) gives 192,603 participants and 138 elected members. Harju, Järva and Lääne required fresh polls. The August Harju figure falls outside the March subtotal.
 
 #### 1929–1930 city and borough elections
 

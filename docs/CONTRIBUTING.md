@@ -167,7 +167,9 @@ The party-results page and the archive’s 4 December 2013 *Voting Result by Par
 
 #### November 1923 rural council elections
 
-The [rural council survey](EE-1923-rural.md) covers 358 municipalities in ten counties. It reports 430,695 eligible voters, 184,142 participants and 6,441 seats. These counts give 42.75% turnout. The survey prints 42.54% and gives no numerical row for Petserimaa. The ordinary rural poll was set for 4–5 November and the separate county council poll for 9–10 December.
+The [rural council survey](EE-1923-rural.md) covers 358 municipalities in ten counties. It reports 430,695 eligible voters, 184,142 participants and 6,441 seats. These counts give 42.75% turnout. The survey prints 42.54% and gives no numerical row for Petserimaa. Newspapers reported about 35% turnout in Petserimaa separately.
+
+The ordinary rural poll was set for 4–5 November. Auvere-Joala’s poll was scheduled for 25–26 November and Orajõe’s replacement poll for 17–18 February 1924. Whether either poll took place as scheduled remains unverified.
 
 #### December 1923 city and borough elections
 

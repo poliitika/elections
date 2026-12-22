@@ -4,7 +4,9 @@ Sources checked on 22 December 2026.
 
 The ordinary rural council election order set polling for **4–5 November 1923** under the 1921 rural council election law, *Wallanõukogude walimisseadus* (RT 1921 no. 26). A separate order on the same page set **9–10 December 1923** for county councils under the county council election law (RT 1920 nos. 147/148). Rural results appeared in the press on 6 November. [Riigi Teataja, 28 August 1923, PDF p. 7](https://dea.digar.ee/?a=is&oid=AKriigiteataja19230828&type=staticpdf#page=7) · [Riigi Teataja, 15 April 1921, PDF p. 1](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210415&type=staticpdf#page=1) · [Postimees, 6 November 1923, PDF p. 5](https://dea.digar.ee/?a=is&oid=postimeesew19231106&type=staticpdf#page=5)
 
-The 19 October gazette refers back to the August rural order and mentions 26 November. The scope of that provision remains unverified. The 1921 law sets out the use of voting slips and envelopes, rules for rejecting papers, and procedures for challenges, annulment and repeat polling. [Riigi Teataja, 19 October 1923, PDF p. 1](https://dea.digar.ee/?a=is&oid=AKriigiteataja19231019&type=staticpdf#page=1) · [1921 rural law, PDF p. 4](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210415&type=staticpdf#page=4) · [PDF p. 6, §§ 70–74](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210415&type=staticpdf#page=6)
+The 19 October provision set **25–26 November 1923** for the rural council election in the newly formed **Auvere-Joala municipality, Virumaa**. Postimees also identifies the municipality and dates. Polling and returns for Auvere-Joala remain unverified. [Riigi Teataja, 19 October 1923, PDF p. 1](https://dea.digar.ee/?a=is&oid=AKriigiteataja19231019&type=staticpdf#page=1) · [Postimees, 22 October 1923, PDF p. 4](https://dea.digar.ee/?a=is&oid=postimeesew19231022&type=staticpdf#page=4)
+
+The 1921 law sets out the use of voting slips and envelopes, rules for rejecting papers, and procedures for challenges, annulment and repeat polling. [1921 rural law, PDF p. 4](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210415&type=staticpdf#page=4) · [PDF p. 6, §§ 70–74](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210415&type=staticpdf#page=6)
 
 ## County surveys
 
@@ -26,6 +28,12 @@ The 19 October gazette refers back to the August rural order and mentions 26 Nov
 
 Calculated turnout divides participation by the reported electorate. The largest differences from the printed rates are in Saaremaa, Tartumaa and the subtotal. Järvamaa and Pärnumaa also differ at the printed precision. The earlier Pärnumaa table gives the same 44,278 eligible and 22,733 participating. [Maaomavalitsus 1924 no. 8, PDF p. 14](https://www.digar.ee/arhiiv/et/download/135760#page=14) · [Maaomavalitsus, earlier Pärnumaa table, PDF p. 20](https://www.digar.ee/arhiiv/et/download/135749#page=20)
 
+## Petserimaa
+
+The National Archives catalogue dates the Petserimaa rural council election file to **4–5 November 1923**. Two 7 December press accounts identify those polling dates and report turnout of **about 35%**. The file has no public scan link in the catalogue. The county electorate, participation count, physical ballot counts and seat total remain unverified. [National Archives, ERA.40.1.472](https://ais.ra.ee/et/description-unit/view?id=110250329216) · [Postimees, 7 December 1923, PDF p. 5](https://dea.digar.ee/?a=is&oid=postimeesew19231207&type=staticpdf#page=5) · [Wõru Teataja, 7 December 1923, PDF p. 2](https://dea.digar.ee/?a=is&oid=woruteataja19231207&type=staticpdf#page=2)
+
+Vaba Maa reported **16 candidate lists in Petseri rural municipality** and **27 in Irboska**. These figures count lists put forward for the rural councils. [Vaba Maa, 6 November 1923, PDF p. 6](https://dea.digar.ee/?a=is&oid=wabamaa19231106&type=staticpdf#page=6)
+
 ## Local returns
 
 Ahja and Kuremaa are examples from the detailed Tartumaa returns. Both are part of the Tartumaa figures above. [Maaomavalitsus 1924 no. 8, PDF p. 12](https://www.digar.ee/arhiiv/et/download/135760#page=12) · [Tartumaa subtotal, PDF p. 14](https://www.digar.ee/arhiiv/et/download/135760#page=14)
@@ -35,4 +43,6 @@ Ahja and Kuremaa are examples from the detailed Tartumaa returns. Both are part 
 | Ahja | 2,072 | 705 | 34.02% | 34.03% |
 | Kuremaa | 1,144 | 548 | 47.90% | 47.90% |
 
-The Pärnu edition of *Postimees* reported in January that Orajõe’s **4–5 November** poll was annulled and discussed a new election. A replacement poll date and result remain unverified. [Postimees, Pärnu edition, 8 January 1924, PDF p. 1](https://dea.digar.ee/?a=is&oid=postimeesparnuva19240108&type=staticpdf#page=1)
+The Pärnu edition of *Postimees* reported that Orajõe’s **4–5 November** poll was annulled. Its 15 January issue published **17–18 February 1924** as the dates set for the replacement election, and *Pärnumaa Teataja* reported the same schedule on 13 February. The 3 April issue of *Pärnumaa Teataja* refers to a council meeting and decision. Actual replacement polling, the result and formal confirmation of the council remain unverified. [Postimees, Pärnu edition, 8 January 1924, PDF p. 1](https://dea.digar.ee/?a=is&oid=postimeesparnuva19240108&type=staticpdf#page=1) · [15 January 1924, PDF p. 1](https://dea.digar.ee/?a=is&oid=postimeesparnuva19240115&type=staticpdf#page=1) · [Pärnumaa Teataja, 13 February 1924, PDF p. 4](https://dea.digar.ee/?a=is&oid=parnumaateataja19240213&type=staticpdf#page=4) · [3 April 1924, PDF p. 4](https://dea.digar.ee/?a=is&oid=parnumaateataja19240403&type=staticpdf#page=4)
+
+The National Archives lists an Orajõe election file dated **5 November 1923–1 March 1924**, a council file dated **18 February–18 March 1924**, and a **1924–1926** minutes volume. The catalogue entries provide no public scan links. [National Archives, ERA.1097.1.385](https://ais.ra.ee/et/description-unit/view?id=110100541125) · [ERA.1097.1.522](https://ais.ra.ee/et/description-unit/view?id=110100541362) · [ERA.3672.2.3](https://ais.ra.ee/et/description-unit/view?id=110702210352)

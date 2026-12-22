@@ -173,6 +173,10 @@ The [1921 city and borough returns](EE-1921-urban.md) cover staggered polls. In 
 
 The [county council returns](EE-1921-county.md) cover part of the 27–28 February poll. Published election notices give the seats filled in Järva, Pärnu, Saare, Viljandi and Võru. Valga’s notice scheduled voting for 24–25 April and specified 15 seats. The outcome in Valga and the national totals remain unverified.
 
+#### June 1921 rural council elections
+
+The [rural council reports](EE-1921-rural.md) cover the ordinary 19–20 June poll, local results and September repeat polls in Virumaa. Petserimaa postponed its June elections. The August 1922 schedule followed the division of four rural municipalities into eleven.
+
 #### November 1923 rural council elections
 
 The [rural council survey](EE-1923-rural.md) covers 358 municipalities in ten counties. It reports 430,695 eligible voters, 184,142 participants and 6,441 seats. These counts give 42.75% turnout. The survey prints 42.54% and gives no numerical row for Petserimaa. Newspapers reported about 35% turnout in Petserimaa separately.

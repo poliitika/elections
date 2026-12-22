@@ -89,6 +89,23 @@ Use the electoral rolls in force at each poll. The registration and residence ru
 
 **Online ballots.** Use KOV rows in the [internet voting statistics](https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika) and the published group sums through 2021. These are not always the same measure as the advance-voting column. The 2013 and 2021 group totals do not support subtracting the separately listed invalid ballot again. Check the 2025 [participation notice](https://www.valimised.ee/et/tapsustatud-andmetel-osales-kohalikel-valimistel-592-valijatest) against `status.eVoters` and `status.eVotes` in the detailed result: 270,818 before removing invalid ballots and 270,815 after.
 
+#### 2013 municipal group coverage
+
+The *Valimistel osalemine* table records 14,784 candidacies and 2,951 elected candidates for the 20 October 2013 election across 215 municipalities. Its party labels are the names in use at the election. [Statistical volume, PDF pp. 114–115](https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=115) · [Estonian party registry snapshot](https://github.com/poliitika/parties/blob/main/data/ee.json)
+
+| Group | Registry code | Candidacies | Seats |
+| --- | --- | ---: | ---: |
+| Eesti Keskerakond | 80053370 | 2,833 | 428 |
+| Eesti Konservatiivne Rahvaerakond | 80040344 | 206 | 7 |
+| Eesti Reformierakond | 80043147 | 2,377 | 399 |
+| Eestimaa Ühendatud Vasakpartei | 80060022 | 2 | 0 |
+| Erakond Isamaa ja Res Publica Liit | 80243584 | 2,216 | 445 |
+| Sotsiaaldemokraatlik Erakond | 80052459 | 1,759 | 344 |
+| Local electoral alliances | | 5,290 | 1,322 |
+| Independents | | 101 | 6 |
+
+The party-results page and the archive’s 4 December 2013 *Voting Result by Parties* XML give 625,334 votes overall. The statistical volume’s *Hääletamistulemus* table gives 625,336 valid ballots. Tallinn differs by one (218,505 in the party report and 218,506 in the statistical volume), as does Valga county (14,804 and 14,805). The other 15 geographic totals agree. The party report has six party rows and gives no separate vote totals for local alliances and independents. The group assignments of the two votes remain unverified. Keep `municipal.results` omitted until the final group votes can be reconciled. [Party results](https://kov2013.vvk.ee/party-results.html) · [Official XML catalogue](https://www.valimised.ee/et/valimiste-arhiiv/valimiste-avaandmed) · [Statistical volume, PDF p. 115](https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=115)
+
 #### 1939 Otepää city council
 
 Polling took place on 15–16 October 1939 in the city of Otepää, which formed one electoral constituency. The rural municipality of Otepää held its own council election. The 29 September notice covers nominations. The 20 October post-poll account records 20 candidates who stood and 12 councillors elected. [Otepää Teataja, 29 September, p. 2](https://dea.digar.ee/?a=is&oid=otepaateatajaew19390929&type=staticpdf#page=2) · [13 October, p. 1](https://dea.digar.ee/?a=is&oid=otepaateatajaew19391013&type=staticpdf#page=1) · [20 October, p. 2, left column](https://dea.digar.ee/?a=is&oid=otepaateatajaew19391020&type=staticpdf#page=2) · [Eesti Linnad, March 1940, printed p. 147](https://www.digar.ee/arhiiv/et/download/136841#page=4)

@@ -168,6 +168,9 @@
     "https://www.digar.ee/viewer/et/nlib-digar:378882/327079/page/21",
     "https://www.digar.ee/viewer/et/nlib-digar:378882/327079/page/27",
     "https://www.digar.ee/viewer/et/nlib-digar:378882/327079/page/38",
+    "https://dea.digar.ee/?a=is&oid=wabamaa19290419&type=staticpdf#page=5",
+    "https://dea.digar.ee/?a=is&oid=pohjakodu19290420&type=staticpdf#page=1",
+    "https://dea.digar.ee/?a=is&oid=esmaspaev19290422&type=staticpdf#page=2",
     "https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/i-riigikogu-koosseis/",
     "https://dea.digar.ee/?a=d&d=paevalehtew19201217.2.19",
     "https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/6",
@@ -1227,7 +1230,8 @@
       "invalid_ballots": 3110,
       "electoral_districts": 10,
       "voting_districts": 1352,
-      "candidate_basis": "unverified",
+      "candidates": 2258,
+      "candidate_basis": "list_entries",
       "seats": 100,
       "districts": {
         "Virumaa": {
@@ -1283,6 +1287,7 @@
       },
       "results": {
         "source": "https://www.digar.ee/viewer/et/nlib-digar:378882/327079/page/21",
+        "candidates_source": "https://dea.digar.ee/?a=is&oid=wabamaa19290419&type=staticpdf#page=5",
         "district_votes_source": "https://www.digar.ee/viewer/et/nlib-digar:378882/327079/page/38",
         "parties": {},
         "other_lists": [
@@ -1501,15 +1506,7 @@
             "Võru-Valga-Petserimaa": 0
           }
         }
-      },
-      "flags": [
-        {
-          "field": "candidate_basis",
-          "checked_on": "2026-12-22",
-          "source": "https://www.digar.ee/viewer/et/nlib-digar:378882/327079/page/21",
-          "comment": "The report gives the groups that stood and the seats they won. A complete count of candidate entries or distinct candidates has not been verified."
-        }
-      ]
+      }
     },
     "ee:election:parliament:1932": {
       "election_date": "1932-05-21",

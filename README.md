@@ -17,7 +17,7 @@ Each `data/<country_code>.json` contains an `elections` map. Use the full ID, wh
 The following coverage and counting rules apply to Estonia only.
 
 - `ee:election:municipal:<year>`: ten regular municipal council elections, 1993–2025. `municipal.municipalities` counts councils in the published summary. `seats` counts mandates across these councils, not necessarily filled seats. `municipal.independent_candidates` is available throughout; separate `party_candidates` and `alliance_candidates` begin in 2005. These count nominations, not memberships. A local district number alone does not identify a constituency nationally.
-- `ee:election:parliament:<year>` covers five elections from 1920 to 1932 and nine from 1992 to 2023. The prewar records use district names as keys and report the number of people returned from each district under `elected_candidates`. The 1932 report provides 1,890 list entries, including repeat appearances. Earlier records mark the candidate count as unverified. [Prewar sources and counting rules](docs/CONTRIBUTING.md#prewar-riigikogu)
+- `ee:election:parliament:<year>` covers five elections from 1920 to 1932 and nine from 1992 to 2023. The prewar records use district names as keys and report the number of people returned from each district under `elected_candidates`. The national candidate counts for 1929 (2,258) and 1932 (1,890) are list entries, including repeat appearances. Candidate counts for 1920–1926 remain unverified. [Prewar sources and counting rules](docs/CONTRIBUTING.md#prewar-riigikogu)
 - `ee:election:european-parliament:<year>`: five European Parliament elections, 2004–2024. No national `term_id`. Estonia is one constituency, represented by `districts["1"]`. The national results already describe that constituency, so the per-list district maps are omitted.
 
 For the 2019 European Parliament election, `seats` counts the six seats at the opening of the term. The seventh seat took effect on 2020-02-01 after the UK's withdrawal. `additional_seat` records its date, party ID and evidence. Count it once from that date, not as a second election or as a seventh initial seat.
@@ -42,7 +42,7 @@ Both parliamentary series have a `results.source` and three groups to consider:
 - `other_lists` (when present): election-time lists without a verified registration ID. `kind` distinguishes an electoral alliance (`alliance`), a party (`party`) and the 1992 source's combined `party_or_association` category. Do not assign an alliance's votes to its members.
 - `independents`: combined votes and seats for independent candidates.
 
-Sum `votes`, `seats` and `candidates` across all three groups to reproduce national totals. `results.candidates_source` cites the final candidate counts. These count candidacies, not party members or distinct people across elections. The absence of an ID does not imply zero votes.
+Sum `votes` and `seats` across all three groups to reproduce national totals. Sum `candidates` when the group counts are available. `results.candidates_source` cites the candidate counts. These count candidacies, not party members or distinct people across elections. The absence of an ID does not imply zero votes.
 
 Use the election's `name` for display, not the current register name. The same legal entity can run under different names. `seats` counts mandates won at the election, not later parliamentary membership. For a party's vote share, divide `votes` by `valid_ballots`.
 
@@ -65,9 +65,9 @@ For all 106 Riigikogu district records, `turnout_denominator` is the published e
 
 For the Riigikogu, each party, historical list and combined independent result has a `district_votes` map keyed by the same district numbers. A zero means no votes, not necessarily that the list stood there. `results.district_votes_source` links to the parliamentary table.
 
-For all Riigikogu elections except 1999, each group also has `district_candidates`, cited in `results.district_candidates_source`. All 1,195 counts reconcile both by district and by group. In 1999 the detailed returns show 1,884 candidates against 1,885 in the final summary. We retain the official summary and omit that district breakdown. A zero here means the group had no candidates in that district. Never infer that from zero votes alone.
+For 1932 and the modern Riigikogu elections except 1999, each group also has `district_candidates`, cited in `results.district_candidates_source`. In 1999 the detailed returns show 1,884 candidates against 1,885 in the final summary. We retain the official summary and omit that district breakdown. A zero here means the group had no candidates in that district. Never infer that from zero votes alone.
 
-All 14 parliamentary elections include allocations and district `valid_ballots`. For 1995 we use the parliamentary totals; the archive's district quotas differ by 16 votes (see `flags`). District `candidates` counts are available for all Riigikogu elections except 1999 and all five single-constituency European elections. Missing counts are unknown, not zero.
+All 14 parliamentary elections include district seats and `valid_ballots`. For 1995 we use the parliamentary totals; the archive's district quotas differ by 16 votes (see `flags`). District `candidates` counts are available for 1932, the modern Riigikogu elections except 1999, and all five single-constituency European elections. Missing counts are unknown, not zero.
 
 ## Home voting and voting abroad
 

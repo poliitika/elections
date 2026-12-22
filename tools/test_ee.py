@@ -60,15 +60,19 @@ class EstonianElectionTest(unittest.TestCase):
                         self.assertEqual(sum(group['district_votes'].values()), group['votes'])
                     for name, district in districts.items():
                         self.assertEqual(sum(g['district_votes'][name] for g in groups), district['valid_ballots'], name)
-                if year < 1932:
+                if year < 1929:
                     self.assertEqual(row['candidate_basis'], 'unverified')
                     self.assertNotIn('candidates', row)
                     self.assertTrue(any(f.get('field') == 'candidate_basis' for f in row['flags']))
                     continue
                 self.assertEqual(row['candidate_basis'], 'list_entries')
-                self.assertEqual(row['candidates'], 1890)
-                self.assertEqual(sum(g['candidates'] for g in groups), row['candidates'])
+                self.assertEqual(row['candidates'], {1929: 2258, 1932: 1890}[year])
                 self.assertIn(results['candidates_source'], SNAPSHOT['sources'])
+                if year == 1929:
+                    self.assertFalse(any('candidates' in g or 'district_candidates' in g for g in groups))
+                    self.assertFalse(any('candidates' in d for d in districts.values()))
+                    continue
+                self.assertEqual(sum(g['candidates'] for g in groups), row['candidates'])
                 self.assertIn(results['district_candidates_source'], SNAPSHOT['sources'])
                 for group in groups:
                     self.assertEqual(group['district_candidates'].keys(), districts.keys())

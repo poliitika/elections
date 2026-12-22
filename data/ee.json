@@ -79,6 +79,7 @@
     "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=123",
     "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=127",
     "https://ep2024.valimised.ee/resources/detailed-voting-result/main-et.html",
+    "https://www.valimised.ee/sites/default/files/2024-08/Aruanne%20EP2024%20e-valimiste%20audit_0.pdf#page=5",
     "https://results.elections.europa.eu/en/national-results/estonia/2019-2024/constitutive-session/",
     "https://results.elections.europa.eu/en/national-results/estonia/2019-2024/outgoing-parliament/",
     "https://www.legislation.gov.uk/eudn/2018/937/adopted",
@@ -7877,23 +7878,27 @@
         }
       },
       "internet_voting": {
-        "source": "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika",
+        "source": "https://www.valimised.ee/sites/default/files/2024-08/Aruanne%20EP2024%20e-valimiste%20audit_0.pdf#page=5",
         "voters": 153848,
+        "cancelled_ballots": 579,
+        "invalid_in_cancelled": 1,
+        "counted_ballots": 153269,
         "valid_ballots": 153268,
+        "invalid_ballots": 1,
         "repeat_votes": 3627
       },
       "flags": [
         {
           "field": "internet_voting",
-          "checked_on": "2026-12-21",
+          "checked_on": "2026-12-22",
           "source": "https://www.valimised.ee/et/valimiste-arhiiv/elektroonilise-haaletamise-statistika",
-          "comment": "The online statistics report 153,848 voters, 578 cancellations, 153,269 counted ballots and 2 invalid ballots. Subtraction gives 153,270 after cancellations and 153,267 after removing invalid ballots from the reported count. Both the detailed national result and the list totals give 153,268 valid online votes. The conflicting intermediate counts are omitted."
+          "comment": "The online statistics list 578 cancellations and two invalid ballots. The final audit identifies the 578 as paper overrides and places one invalid ballot before counting and one within the count. From 153,848 online voters, 579 ballots were excluded before counting. Of the 153,269 ballots that entered the count, one was invalid, leaving 153,268 valid online votes."
         },
         {
           "field": "advance_voting",
-          "checked_on": "2026-12-21",
+          "checked_on": "2026-12-22",
           "source": "https://www.valimised.ee/et/valimiste-arhiiv/euroopa-parlamendi-valimised/toimunud-euroopa-parlamendi-valimised",
-          "comment": "The advance voting table reports 153,269 electronic votes, not the 153,848 voters in the internet voting statistics. The advance total uses the table's own count. Do not add these figures or substitute one for the other."
+          "comment": "The advance table includes 153,269 electronic ballots in its total of 254,887. This is the count after the audit's 579 pre-count exclusions from 153,848 online voters and before one further invalid ballot was identified during counting."
         }
       ],
       "advance_voting": {

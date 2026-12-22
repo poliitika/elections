@@ -344,7 +344,10 @@ class EstonianElectionTest(unittest.TestCase):
                     continue
                 paper = advance['at_residence'] + advance['outside_residence']
                 if key == 'ee:election:european-parliament:2024':
-                    self.assertEqual((advance['residence_unspecified'], advance['electronic']), (495, 153269))
+                    self.assertEqual((advance['at_residence'], advance['outside_residence'],
+                                      advance['residence_unspecified'], advance['electronic'], advance['total']),
+                                     (47341, 53782, 495, 153269, 254887))
+                    self.assertEqual(advance['electronic'], row['internet_voting']['counted_ballots'])
                     paper += advance['residence_unspecified']
                 else:
                     self.assertNotIn('residence_unspecified', advance)
@@ -388,13 +391,16 @@ class EstonianElectionTest(unittest.TestCase):
                 online = row['internet_voting']
                 self.assertIn(online['source'], SNAPSHOT['sources'])
                 self.assertLessEqual(online['voters'], row['voters'])
+                self.assertEqual(online['counted_ballots'] + online['cancelled_ballots'], online['voters'])
+                self.assertEqual(online['valid_ballots'] + online.get('invalid_ballots', 0), online['counted_ballots'])
+                self.assertLessEqual(online.get('invalid_in_cancelled', 0), online['cancelled_ballots'])
                 if key == 'ee:election:european-parliament:2024':
                     self.assertTrue(any(f.get('field') == 'internet_voting' for f in row['flags']))
-                    self.assertNotIn('counted_ballots', online)
-                else:
-                    self.assertEqual(online['counted_ballots'] + online['cancelled_ballots'], online['voters'])
-                    self.assertEqual(online['valid_ballots'] + online.get('invalid_ballots', 0), online['counted_ballots'])
-                    self.assertLessEqual(online.get('invalid_in_cancelled', 0), online['cancelled_ballots'])
+                    self.assertEqual((online['voters'], online['repeat_votes'], online['counted_ballots']),
+                                     (153848, 3627, 153269))
+                    self.assertEqual(online['invalid_in_cancelled'], 1)
+                    self.assertEqual(online['invalid_ballots'], 1)
+                    self.assertEqual(online['cancelled_ballots'] - online['invalid_in_cancelled'], 578)
                 if year == 2011:
                     self.assertEqual(online['invalid_in_cancelled'], 1)
                     self.assertNotIn('invalid_ballots', online)

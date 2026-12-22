@@ -165,6 +165,10 @@ The *Valimistel osalemine* table records 14,784 candidacies and 2,951 elected ca
 
 The party-results page and the archive’s 4 December 2013 *Voting Result by Parties* XML give 625,334 votes overall. The statistical volume’s *Hääletamistulemus* table gives 625,336 valid ballots. Tallinn differs by one (218,505 in the party report and 218,506 in the statistical volume), as does Valga county (14,804 and 14,805). The other 15 geographic totals agree. The party report has six party rows and gives no separate vote totals for local alliances and independents. The group assignments of the two votes remain unverified. Keep `municipal.results` omitted until the final group votes can be reconciled. [Party results](https://kov2013.vvk.ee/party-results.html) · [Official XML catalogue](https://www.valimised.ee/et/valimiste-arhiiv/valimiste-avaandmed) · [Statistical volume, PDF p. 115](https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=115)
 
+#### 1926–1927 city and borough elections
+
+The [local returns for five cities and two boroughs](EE-1926-1927-urban.md) cover polls in December 1926 and January 1927. Tallinn reported 50,373 valid and 328 invalid votes. The two Tartu accounts differ by 108 participants. Mustla's original result was annulled and the outcome of the proposed rerun remains unverified.
+
 #### 1929–1930 city and borough elections
 
 The [city and borough returns](EE-1929-1930-urban.md) cover a staggered election cycle. Tartu, Pärnu and Valga reported results in December 1929. Tallinn voted on 18–19 January 1930. Antsla held a new poll on 22–23 February after its January result was annulled. Keep the two Antsla polls separate. Voters chose one list and could underline one candidate on it. The ranked ballot squares used in 1934 came later.

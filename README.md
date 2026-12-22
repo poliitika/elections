@@ -64,7 +64,7 @@ For all 106 Riigikogu district records, `turnout_denominator` is the published e
 
 `elected_candidates` counts people elected who stood in that district, including recipients of nationwide compensation mandates. In 2023, district 1 had 10 allocated seats but 13 successful candidates. Both measures separately sum to 101. National `mandates_by_type` instead describes **how** those 101 seats were won: `personal`, `district` or `compensation`. Do not add these measures together.
 
-For the Riigikogu, each party, historical list and combined independent result has a `district_votes` map keyed by the same district numbers. A zero means no votes, not necessarily that the list stood there. `results.district_votes_source` links to the parliamentary table.
+For the Riigikogu, each party, historical group and combined independent result has a `district_votes` map using the keys in `districts`. A zero records no valid votes and leaves ballot presence unknown. `results.district_votes_source` links to the source table. For 1923, the 26 group rows use the historical columns of the 1926 comparison, with the reconstructed Vene ühendatud count for Tartumaa documented in `flags`. [1923 constituency sources](docs/CONTRIBUTING.md#1923-constituency-votes)
 
 For 1932 and the modern Riigikogu elections except 1999, each group also has `district_candidates`, cited in `results.district_candidates_source`. In 1999 the detailed returns show 1,884 candidates against 1,885 in the final summary. We retain the official summary and omit that district breakdown. A zero here means the group had no candidates in that district. Never infer that from zero votes alone.
 

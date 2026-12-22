@@ -97,21 +97,18 @@ class EstonianElectionTest(unittest.TestCase):
                 self.assertEqual(sum(d['valid_ballots'] for d in districts.values()), valid)
                 self.assertEqual(sum(g['votes'] for g in groups), valid)
                 self.assertIn(results['source'], SNAPSHOT['sources'])
-                if year == 1923:
-                    self.assertNotIn('district_votes_source', results)
-                    self.assertFalse(any('district_votes' in g for g in groups))
-                    self.assertTrue(any(f.get('field') == 'results' for f in row['flags']))
-                else:
-                    self.assertIn(results['district_votes_source'], SNAPSHOT['sources'])
-                    for group in groups:
-                        self.assertEqual(group['district_votes'].keys(), districts.keys())
-                        self.assertEqual(sum(group['district_votes'].values()), group['votes'])
-                    for name, district in districts.items():
-                        self.assertEqual(sum(g['district_votes'][name] for g in groups), district['valid_ballots'], name)
+                self.assertIn(results['district_votes_source'], SNAPSHOT['sources'])
+                for group in groups:
+                    self.assertEqual(group['district_votes'].keys(), districts.keys())
+                    self.assertEqual(sum(group['district_votes'].values()), group['votes'])
+                for name, district in districts.items():
+                    self.assertEqual(sum(g['district_votes'][name] for g in groups), district['valid_ballots'], name)
                 if year not in candidate_entries:
                     self.assertEqual(row['candidate_basis'], 'unverified')
                     self.assertNotIn('candidates', row)
                     self.assertTrue(any(f.get('field') == 'candidate_basis' for f in row['flags']))
+                    self.assertFalse(any('candidates' in g or 'district_candidates' in g for g in groups))
+                    self.assertFalse(any('candidates' in d for d in districts.values()))
                     continue
                 self.assertEqual(row['candidate_basis'], 'list_entries')
                 self.assertEqual(row['candidates'], candidate_entries[year])
@@ -127,6 +124,30 @@ class EstonianElectionTest(unittest.TestCase):
                     self.assertEqual(sum(group['district_candidates'].values()), group['candidates'])
                 for name, district in districts.items():
                     self.assertEqual(sum(g['district_candidates'][name] for g in groups), district['candidates'], name)
+
+    def test_1923_district_vote_sources_and_discrepancies(self):
+        row = PREWAR['ee:election:parliament:1923']
+        results = row['results']
+        comparison = 'https://www.digar.ee/viewer/et/nlib-digar:378886/327080/page/36'
+        meeksi = 'https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/57'
+        self.assertEqual(results['district_votes_source'], comparison)
+        self.assertEqual({flag['source'] for flag in row['flags'] if flag.get('field') == 'results'},
+                         {comparison, meeksi})
+        self.assertIn(meeksi, SNAPSHOT['sources'])
+        groups = {group['name']: group['district_votes'] for group in results['other_lists']}
+        self.assertEqual(len(groups), 26)
+        self.assertEqual(sum(votes == 0 for districts in groups.values() for votes in districts.values()), 115)
+        # The historical column takes the independently documented 10 Meeksi votes into account.
+        for group, tartu, voru in (
+                ('Vene ühendatud', 4042, 6838),
+                ('Majandusrühm', 277, 320),
+                ('Maarahva partei (Võru-Valga-Petseri)', 0, 481)):
+            self.assertEqual((groups[group]['Tartumaa'], groups[group]['Võru-Valga-Petserimaa']), (tartu, voru))
+        # These groups each polled 175 nationally and have different names and districts.
+        self.assertEqual(groups['Maarahva partei (Harjumaa)']['Harjumaa'], 175)
+        self.assertEqual(groups['Isamaalaste partei (Virumaa)']['Virumaa'], 175)
+        self.assertEqual(results['independents'],
+                         {'votes': 0, 'seats': 0, 'district_votes': dict.fromkeys(row['districts'], 0)})
 
     def test_totals(self):
         for key, row in MODERN.items():

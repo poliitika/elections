@@ -171,7 +171,7 @@ The [city and borough returns](EE-1929-1930-urban.md) cover a staggered election
 
 #### March 1930 rural and county council elections
 
-The [rural council election rules and Valgamaa figures](EE-1930-rural.md) cover the joint poll on 2–3 March. Voters used one envelope for white rural council slips and blue county council slips. An envelope could contain just one colour. Keep attendance and the two slip counts separate.
+The [rural election note](EE-1930-rural.md) covers attendance in six Valgamaa municipalities and rural council results in Paatsalu, Taebla and Are. At the joint poll on 2–3 March, voters used one envelope for white rural council slips and blue county council slips. An envelope could contain just one colour. Keep attendance and the two slip counts separate.
 
 #### January 1934 local elections
 

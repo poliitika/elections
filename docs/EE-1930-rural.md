@@ -19,6 +19,14 @@ The press roundup reports electorate and attendance at the joint poll. The last 
 
 Sooru’s printed attendance exceeds its electorate. The dash marks a rate unavailable in the verified transcription. Leebiku’s printed counts imply 80.42%, which would round to 80% at the precision of the reported 79%. Both discrepancies remain unresolved. Keeni’s exact quotient is just below 81.5%, consistent with the reported 81%. [Postimees, 5 March 1930, p. 6](https://dea.digar.ee/?a=is&oid=postimeesew19300305&type=staticpdf#page=6)
 
-For the **county council** election in Valgamaa, *Lõuna-Eesti* reported more than 17,800 electors and more than 13,500 voters. *Postimees* printed 17,800 electors in its county summary. Those county figures and the municipal attendance observations give no tally of rural slips. Rural submissions, valid and invalid slips, seats and county-wide or national rural totals remain unverified. [Lõuna-Eesti, 6 March 1930, p. 2](https://dea.digar.ee/?a=is&oid=lounaeesti19300306&type=staticpdf#page=2) · [Postimees, 5 March 1930, p. 6](https://dea.digar.ee/?a=is&oid=postimeesew19300305&type=staticpdf#page=6)
+For the **county council** election in Valgamaa, *Lõuna-Eesti* reported more than 17,800 electors and more than 13,500 voters. *Postimees* printed 17,800 electors in its county summary. Those county figures and the municipal attendance observations give no tally of rural slips. Rural submissions, valid and invalid slips, and seats remain unverified for the Valgamaa municipalities above. County-wide and national rural totals also remain unverified. [Lõuna-Eesti, 6 March 1930, p. 2](https://dea.digar.ee/?a=is&oid=lounaeesti19300306&type=staticpdf#page=2) · [Postimees, 5 March 1930, p. 6](https://dea.digar.ee/?a=is&oid=postimeesew19300305&type=staticpdf#page=6)
 
 The National Archives catalogues election records for [Keeni, ERA.4742.1.172](https://ais.ra.ee/et/description-unit/view?id=110701274352) and [Järva, ERA.2424.1.775](https://ais.ra.ee/et/description-unit/view?id=110100591713). The underlying protocols remain unverified.
+
+## Rural council results in Läänemaa and Pärnumaa
+
+- **Paatsalu, Läänemaa.** The two lists received 418 and 336 votes and won 11 and 8 seats. The published figures sum to 754 list votes and 19 seats. The report separately gives 59% attendance at the joint poll. [Lääne Elu, 15 March 1930, p. 3, Paatsalu item](https://dea.digar.ee/?a=is&oid=laaneeluew19300315&type=staticpdf#page=3)
+- **Taebla, Läänemaa.** The printed total of 597 rural list votes matches the sum of the four reported tallies, 141, 168, 242 and 46. [Lääne Elu, 15 March 1930, p. 3, Taebla item](https://dea.digar.ee/?a=is&oid=laaneeluew19300315&type=staticpdf#page=3)
+- **Are, Pärnumaa.** Three lists competed. The report gives 12 seats combined for the two farmers’ lists and 3 for the workers’ list, for a calculated total of 15 seats. [Pärnu Päevaleht, 5 March 1930, p. 4, Are item](https://dea.digar.ee/?a=is&oid=parnupaevaleht19300305&type=staticpdf#page=4)
+
+The three press items give no raw white-slip or invalid-slip counts. Final canvass status is unverified.

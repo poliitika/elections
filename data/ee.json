@@ -185,6 +185,9 @@
     "https://dea.digar.ee/?a=is&oid=esmaspaev19290422&type=staticpdf#page=2",
     "https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/i-riigikogu-koosseis/",
     "https://dea.digar.ee/?a=d&d=paevalehtew19201217.2.19",
+    "https://dea.digar.ee/?a=is&oid=paevalehtew19201217&type=staticpdf#page=4",
+    "https://dea.digar.ee/?a=is&oid=AKriigiteataja19200730&type=staticpdf#page=7",
+    "https://ais.ra.ee/et/description-unit/view?id=110700493594",
     "https://dea.digar.ee/?a=is&oid=kajaparnu19201103&type=staticpdf#page=1",
     "https://dea.digar.ee/?a=is&oid=meiemaaew19201106&type=staticpdf#page=1",
     "https://dea.digar.ee/?a=is&oid=saaremaa19201106&type=staticpdf#page=1",
@@ -728,7 +731,7 @@
           "field": "invalid_ballots",
           "checked_on": "2026-12-22",
           "source": "https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/59",
-          "comment": "Calculated as the difference between the Riigikogu history’s 474,527 participants and the statistical report’s 471,228 valid list votes."
+          "comment": "Inferred as the Riigikogu history’s 474,527 participants minus the 471,228 valid list votes from the 16 December 1920 review and the 1923 district comparison. A direct national invalid-paper count remains unverified. Sections 70–77 distinguish attendance, unopened envelopes and invalid papers. The consolidated returns are catalogued as ERA.80.1.142a."
         }
       ]
     },

@@ -77,9 +77,24 @@ The decree effective on 20 March postponed both polls until the nationwide state
 
 The 12–14 December election covered the 80-seat first chamber. Thirty single-member constituencies held a poll. In 50 constituencies the sole candidate was returned under §§ 43 and 74. The second chamber was selected under separate rules. The February referendum authorized convening the assembly and has its own return. [Election act](https://dea.digar.ee/?a=d&d=AKriigiteataja19361007.2.3) · [Polling notice](https://dea.digar.ee/?a=d&d=AKriigiteataja19361104.2.8) · [Riigikogu history](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/rahvuskogu/) · [Referendum return](https://dea.digar.ee/?a=d&d=AKriigiteataja19360312.2.3)
 
-The Riigikantselei retrospective records 114 submissions and one rejection. At the election, 50 constituencies had one candidate each, 27 had two and three had three, giving 113 candidates who stood. The electoral committee's declaration dated 11 January 1937 gives the elected member for each constituency. [Government retrospective, printed pp. 4–5](https://www.digar.ee/viewer/et/nlib-digar:265151/191425/page/24) · [Riigi Teataja Lisa no. 6, declaration pp. 209–210](https://www.digar.ee/viewer/et/nlib-digar:376277/323502/page/1)
+The Riigikantselei retrospective records 114 submissions and one rejection. In the 30 constituencies that polled, 27 had two candidates each and three had three, giving 63 candidates. The 50 sole candidates bring the total who stood to 113. [Government retrospective, printed p. 4](https://www.digar.ee/viewer/et/nlib-digar:265151/191425/page/24)
 
-The late-December consolidation gives 270,540 eligible voters and 156,490 participants in the 30 polling constituencies, equivalent to 57.84% turnout. The 150,167 valid and 6,323 invalid ballots sum to the participation count. The official declaration publishes the elected composition. The signed final electorate and ballot figures still require comparison with the consolidated tables and committee minutes. [Revalsche Zeitung, 29 December, p. 1](https://dea.digar.ee/?a=d&d=revalschezeitung19361229.2.2) · [Maa Hääl, 30 December, p. 5](https://dea.digar.ee/?a=d&d=maahaal19361230.2.19) · [Consolidated tables](https://ais.ra.ee/et/description-unit/view?id=110701096103) · [Committee minutes](https://ais.ra.ee/et/description-unit/view?id=110701095619)
+The early Tartu report for constituencies 44–46 counts submitted votes (*abgegebene Stimmen*). The report for constituency 65 gives a participant count (*hääletamas käis*). A dash marks a count absent from the cited return. [Deutsche Zeitung, 15 December 1936, p. 1, lower left](https://dea.digar.ee/?a=is&oid=deutschezeitung19361215&type=staticpdf#page=1) · [Virumaa Teataja, 16 December 1936, p. 5, right-hand results columns](https://dea.digar.ee/?a=is&oid=virumaavana19361216&type=staticpdf#page=5)
+
+| Constituency | Eligible | Participants | Submitted votes | Valid papers | Invalid papers |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 44 (Tartu) | — | — | 3,774 | — | 634 |
+| 45 (Tartu) | — | — | 4,834 | — | 597 |
+| 46 (Tartu) | — | — | 3,771 | — | 503 |
+| 65 | 10,908 | 7,380 | — | 6,652 | 728 |
+
+The three Tartu rows sum to 12,379 submitted votes and 1,734 invalid papers. The printed city line gives 12,376 submitted and 1,734 invalid, a difference of three submitted votes. [Deutsche Zeitung, 15 December, p. 1](https://dea.digar.ee/?a=is&oid=deutschezeitung19361215&type=staticpdf#page=1)
+
+The late-December consolidation covers the 30 polling constituencies. It gives 270,540 eligible voters and 156,490 participants (57.84%). The 150,167 valid and 6,323 invalid papers sum to the participation count. The constituency breakdown of this consolidation remains unverified. [Revalsche Zeitung, 29 December, p. 1](https://dea.digar.ee/?a=is&oid=revalschezeitung19361229.2.2&type=logicalsectionpdf#page=1) · [Maa Hääl, 30 December, p. 5](https://dea.digar.ee/?a=is&oid=maahaal19361230.2.19&type=logicalsectionpdf#page=1)
+
+The electoral committee confirmed the result on 11 January 1937. Its declaration lists the elected members and gives no electorate or ballot totals. The signed January figures and any changes to the December counts remain unverified. [Uus Eesti, 12 January 1937, p. 3](https://dea.digar.ee/?a=d&d=uuseesti19370112.2.53) · [Riigi Teataja Lisa no. 6, 19 January 1937, printed pp. 209–210](https://www.digar.ee/viewer/et/nlib-digar:376277/323502/page/1)
+
+The National Archives catalogues the results summary tables, central committee minutes, constituency committee protocols and electorate data. The four entries lack public scan links. [Summary tables, ERA.77.2.265](https://ais.ra.ee/et/description-unit/view?id=110701096103) · [Central committee minutes, ERA.77.2.4a](https://ais.ra.ee/et/description-unit/view?id=110701095619) · [Constituency protocols, ERA.77.2.5](https://ais.ra.ee/et/description-unit/view?id=110701095622) · [Electorate data, ERA.77.2.25](https://ais.ra.ee/et/description-unit/view?id=110701095690)
 
 #### 1938 Riigivolikogu
 

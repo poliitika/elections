@@ -169,6 +169,10 @@ The party-results page and the archive’s 4 December 2013 *Voting Result by Par
 
 The [1921 city and borough returns](EE-1921-urban.md) cover staggered polls. In Tallinn, *Päevaleht* reported 48,482 votes cast, including 420 invalid and 48,062 valid. In Tartu, the February 1921 reports give 63.6% turnout. The [December 1923 comparison](EE-1923-urban.md) gives 66% for the earlier election and 54% for December 1923.
 
+#### February 1921 county council elections
+
+The [county council returns](EE-1921-county.md) cover part of the 27–28 February poll. Published election notices give the seats filled in Järva, Pärnu, Saare, Viljandi and Võru. Valga’s notice scheduled voting for 24–25 April and specified 15 seats. The outcome in Valga and the national totals remain unverified.
+
 #### November 1923 rural council elections
 
 The [rural council survey](EE-1923-rural.md) covers 358 municipalities in ten counties. It reports 430,695 eligible voters, 184,142 participants and 6,441 seats. These counts give 42.75% turnout. The survey prints 42.54% and gives no numerical row for Petserimaa. Newspapers reported about 35% turnout in Petserimaa separately.

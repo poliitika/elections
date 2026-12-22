@@ -169,6 +169,10 @@ The party-results page and the archive’s 4 December 2013 *Voting Result by Par
 
 The [city and borough returns](EE-1929-1930-urban.md) cover a staggered election cycle. Tartu, Pärnu and Valga reported results in December 1929. Tallinn voted on 18–19 January 1930. Antsla held a new poll on 22–23 February after its January result was annulled. Keep the two Antsla polls separate. Voters chose one list and could underline one candidate on it. The ranked ballot squares used in 1934 came later.
 
+#### March 1930 rural and county council elections
+
+The [rural council election rules and Valgamaa figures](EE-1930-rural.md) cover the joint poll on 2–3 March. Voters used one envelope for white rural council slips and blue county council slips. An envelope could contain just one colour. Keep attendance and the two slip counts separate.
+
 #### January 1934 local elections
 
 The local elections took place on 7–8 January for rural councils and 14–15 January for city and borough councils. In the urban poll, voters submitted a square cut from the printed ballot sheet. They could enter choices in a write-in square (*valge ruut* or *vaba ruut*). Committees counted those squares separately from invalid submissions and tabulated weighted candidate votes separately from ballot squares. [Local election order, art. 671](https://dea.digar.ee/?a=d&d=AKriigiteataja19331115.2.5) · [Urban rules, art. 669, §§ 28–29, 38, 40 and 42, PDF pp. 4–5](https://dea.digar.ee/?a=is&oid=AKriigiteataja19331115&type=staticpdf#page=4) · [Borough act, art. 100, § 1](https://dea.digar.ee/?a=d&d=AKriigiteataja19261209.2.3) · [Rural rules, art. 670](https://dea.digar.ee/?a=is&oid=AKriigiteataja19331115&type=staticpdf#page=11) · [Additional city and borough returns](EE-1934-urban.md)

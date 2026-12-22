@@ -1,4 +1,4 @@
-# Parliamentary and municipal elections
+# Parliamentary, assembly and municipal elections
 
 [Production setup and examples: PHP · Node.js · Python](docs/USAGE.md)
 
@@ -10,19 +10,20 @@ National and electoral district totals by country. [Estonia](data/ee.json) · [J
 
 [Lithuania, 2012–2024](data/lt.json) · [Seimas sources and ballot definitions](docs/LT.md). Turnout and ballot counts refer to the nationwide list vote. `mixed_member` separates list and single-member contests, including runoffs and reruns. Do not sum the two tiers’ candidate counts. Check `candidate_basis`: registered candidates need not all have stood on polling day. In 2012 only 139 of 141 seats were filled in October; two districts voted again in March 2013.
 
-Each `data/<country_code>.json` contains an `elections` map. Use the full ID, which distinguishes elections held in the same year. `election_date` is the first regular polling day. `election_end_date`, where present, is the last day of the same poll. Parliamentary `term_id` values link to [parliaments](https://github.com/poliitika/parliaments/tree/main/data).
+Each `data/<country_code>.json` contains an `elections` map. Use the full ID, which distinguishes elections held in the same year. `election_date` is the first regular polling day. `election_end_date`, where present, is the last day of the same poll. In the corresponding [parliamentary snapshot](https://github.com/poliitika/parliaments/tree/main/data), `term_id` points to `terms` and `assembly_id` points to `assemblies`.
 
 ## Estonia
 
 The following coverage and counting rules apply to Estonia only.
 
+- `ee:election:assembly:1919` covers the 5–7 April Asutav Kogu election in one nationwide constituency. It links to `ee:assembly:asutav-kogu`, which opened on 23 April. The approved returns give votes and seats for all ten lists. The turnout figures include the armed forces, and reported participation exceeds classified ballot papers by 396. The final candidate count is unverified. [Constituent Assembly sources and counting rules](docs/CONTRIBUTING.md#1919-constituent-assembly)
 - `ee:election:municipal:<year>`: ten regular municipal council elections, 1993–2025. `municipal.municipalities` counts councils in the published summary. `seats` counts mandates across these councils, not necessarily filled seats. `municipal.independent_candidates` is available throughout; separate `party_candidates` and `alliance_candidates` begin in 2005. These count nominations, not memberships. A local district number alone does not identify a constituency nationally.
 - `ee:election:parliament:<year>` covers five elections from 1920 to 1932 and nine from 1992 to 2023. The prewar records use district names as keys and report the number of people returned from each district under `elected_candidates`. The national candidate counts for 1920 (1,655), 1929 (2,258) and 1932 (1,890) are list entries, including repeat appearances. Candidate counts for 1923 and 1926 remain unverified. [Prewar sources and counting rules](docs/CONTRIBUTING.md#prewar-riigikogu)
 - `ee:election:european-parliament:<year>`: five European Parliament elections, 2004–2024. No national `term_id`. Estonia is one constituency, represented by `districts["1"]`. The national results already describe that constituency, so the per-list district maps are omitted.
 
 For the 2019 European Parliament election, `seats` counts the six seats at the opening of the term. The seventh seat took effect on 2020-02-01 after the UK's withdrawal. `additional_seat` records its date, party ID and evidence. Count it once from that date, not as a second election or as a seventh initial seat.
 
-`list_vote_target` records what a voter selected on the ballot. In the 2009 European election voters chose a `list` or an independent, so candidates on party lists had no individual vote count, not even zero. In the other Estonian elections here voters selected a `candidate`. This does not describe the ranking rules for compensation seats.
+`list_vote_target` records what a voter selected on the ballot. In 1919 voters selected a list. Prewar Riigikogu voters selected a list and could mark a candidate preference. In the 2009 European election voters chose a list or an independent, so candidates on party lists have no individual vote count. In the other Estonian elections here voters selected a candidate.
 
 ## Municipal councils
 
@@ -34,12 +35,12 @@ Do not join on the municipality name: the 2021 Jõhvi (`0251`) and Toila (`0803`
 
 `municipal.results` covers 2017, 2021 and 2025. Sum votes and candidacies across `parties` (by registry ID), `alliances` (all local alliances combined) and `independents`. Only 2017 has verified national seat counts by group. Missing seats are unknown, not zero. These totals do not indicate which lists competed in a particular municipality.
 
-## Parliamentary party results
+## Parliamentary and assembly results
 
-Both parliamentary series have a `results.source` and three groups to consider:
+Parliamentary and assembly results use `results.source` and three groups.
 
-- `parties`: results keyed by [registration ID](https://github.com/poliitika/parties/blob/main/data/ee.json) from 1999 onward. Empty in 1992 and 1995 because the election tables predate the verified registry entries.
-- `other_lists` (when present): election-time lists without a verified registration ID. `kind` distinguishes an electoral alliance (`alliance`), a party (`party`) and the 1992 source's combined `party_or_association` category. Do not assign an alliance's votes to its members.
+- `parties` contains results keyed by registration ID from 1999 onward. Earlier records use election-time list names. [Party register data](https://github.com/poliitika/parties/blob/main/data/ee.json)
+- `other_lists` contains election-time lists without a verified registration ID. The `kind` can be `alliance`, `party` or `party_or_association`. The latter covers the historical groups and the combined category in the 1992 source. Keep alliance votes with the list that received them.
 - `independents`: combined votes and seats for independent candidates.
 
 Sum `votes` and `seats` across all three groups to reproduce national totals. Sum `candidates` when the group counts are available. `results.candidates_source` cites the candidate counts. These count candidacies, not party members or distinct people across elections. The absence of an ID does not imply zero votes.
@@ -94,6 +95,7 @@ From 2007 for the Riigikogu and 2009 for the European Parliament, each group's `
 `voters` counts participants, including invalid ballots. `turnout_denominator` is the published base for `turnout_percent`, **not necessarily the full electoral roll**. Check `turnout_basis` before comparing years:
 
 - Parliamentary elections from 1992 through 2019 use `excluding_nonvoting_residents_abroad` and exclude permanent residents abroad who did not vote.
+- The 1919 Asutav Kogu electorate includes the armed forces. The national turnout uses the credentials report's participant count, which is 396 higher than the sum of valid list votes and invalid papers.
 - From 1923 through 1932, `all_registered` includes the armed forces in the national electorate and voter count.
 - Parliamentary elections from 2023 and municipal elections: `all_registered` includes everyone on the relevant voter lists. For municipal elections these are local rolls. Eligibility rules change over time; identical bases do not imply identical electorates.
 
@@ -101,7 +103,7 @@ The published Riigikogu rates of 63.7% in 2019 and 63.5% in 2023 are not directl
 
 ## Checks
 
-Run `python3 -B -m unittest discover -s tools` from this repository. Check out `parties` and `parliaments` alongside this repository to verify legal entity IDs, `term_id` links and election dates. Each link test is skipped if its corresponding repository is absent. Use the [shared validator](https://github.com/poliitika/.github#dataset-checks) for the schema, source links and flags.
+With `jsonschema` installed, run `python3 -B -m unittest discover -s tools` from this repository. Check out `parties` and `parliaments` alongside this repository to verify legal entity IDs, `term_id` links and election dates. Each link test is skipped if its corresponding repository is absent. The shared validator checks schema and flags. The shared timeline checks `assembly_id` links and polling dates against assembly openings. [Dataset checks](https://github.com/poliitika/.github#dataset-checks)
 
 ## License
 

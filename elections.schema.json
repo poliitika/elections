@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Parliamentary and municipal election totals",
+  "title": "Parliamentary, assembly and municipal election totals",
   "type": "object",
   "additionalProperties": false,
   "required": ["country_code", "sources", "retrieved_on", "elections"],
@@ -11,14 +11,18 @@
     "elections": {
       "type": "object",
       "minProperties": 1,
-      "propertyNames": {"pattern": "^[a-z]{2}:election:(parliament|european-parliament|municipal):[a-z0-9-]+$"},
+      "propertyNames": {"pattern": "^[a-z]{2}:election:(parliament|assembly|european-parliament|municipal):[a-z0-9-]+$"},
       "allOf": [{
         "patternProperties": {
-          ":election:parliament:": {"required": ["term_id"], "properties": {"additional_seat": false, "municipal": false}},
-          ":election:european-parliament:": {"properties": {"term_id": false, "mandates_by_type": false, "municipal": false}},
+          ":election:parliament:": {"required": ["term_id"], "properties": {"assembly_id": false, "additional_seat": false, "municipal": false}},
+          ":election:assembly:": {
+            "required": ["assembly_id"],
+            "properties": {"term_id": false, "additional_seat": false, "mandates_by_type": false, "municipal": false, "mixed_member": false}
+          },
+          ":election:european-parliament:": {"properties": {"term_id": false, "assembly_id": false, "mandates_by_type": false, "municipal": false}},
           ":election:municipal:": {
             "required": ["municipal"],
-            "properties": {"term_id": false, "additional_seat": false, "mandates_by_type": false, "results": false, "districts": false}
+            "properties": {"term_id": false, "assembly_id": false, "additional_seat": false, "mandates_by_type": false, "results": false, "districts": false}
           }
         }
       }],
@@ -58,6 +62,7 @@
           "election_end_date": {"type": "string", "format": "date", "description": "Last regular polling day when voting runs over multiple days."},
           "list_vote_target": {"enum": ["candidate", "list"], "description": "What the voter selects when supporting a list. Does not apply to independents."},
           "term_id": {"type": "string", "pattern": "^[a-z]{2}:parliament:[1-9][0-9]*$"},
+          "assembly_id": {"type": "string", "pattern": "^[a-z]{2}:assembly:[a-z0-9]+(?:-[a-z0-9]+)*$"},
           "turnout_denominator": {"type": "integer", "minimum": 1},
           "turnout_basis": {"enum": ["excluding_nonvoting_residents_abroad", "all_registered", "unverified"], "description": "Use unverified only for a published turnout rate without a verified denominator. Explain the issue in flags."},
           "voters": {"type": "integer", "minimum": 0},
@@ -335,7 +340,7 @@
               "additionalProperties": false,
               "required": ["checked_on", "comment", "source"],
               "properties": {
-                "field": {"enum": ["election_date", "election_end_date", "term_id", "turnout_denominator", "turnout_basis", "voters", "turnout_percent", "valid_ballots", "invalid_ballots", "valid_envelopes", "electoral_districts", "voting_districts", "polling_places_abroad", "candidates", "candidate_basis", "seats", "mandates_by_type", "districts", "results", "home_voting", "voting_abroad", "advance_voting", "internet_voting", "additional_seat", "list_vote_target", "municipal", "mixed_member"]},
+                "field": {"enum": ["election_date", "election_end_date", "term_id", "assembly_id", "turnout_denominator", "turnout_basis", "voters", "turnout_percent", "valid_ballots", "invalid_ballots", "valid_envelopes", "electoral_districts", "voting_districts", "polling_places_abroad", "candidates", "candidate_basis", "seats", "mandates_by_type", "districts", "results", "home_voting", "voting_abroad", "advance_voting", "internet_voting", "additional_seat", "list_vote_target", "municipal", "mixed_member"]},
                 "checked_on": {"type": "string", "format": "date"},
                 "comment": {"type": "string", "pattern": "\\S"},
                 "source": {"$ref": "#/$defs/source"}

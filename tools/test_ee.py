@@ -2,19 +2,66 @@ import json
 import unittest
 from pathlib import Path
 
+from jsonschema import Draft202012Validator
+
 
 ROOT = Path(__file__).resolve().parents[1]
 SNAPSHOT = json.loads((ROOT / 'data/ee.json').read_text(encoding='utf-8'))
 ELECTIONS = SNAPSHOT['elections']
 MUNICIPAL = {k: v for k, v in ELECTIONS.items() if ':election:municipal:' in k}
-PREWAR = {k: v for k, v in ELECTIONS.items() if v['election_date'] < '1940-01-01'}
-MODERN = {k: v for k, v in ELECTIONS.items() if k not in PREWAR}
+PREWAR = {k: v for k, v in ELECTIONS.items()
+          if k.startswith('ee:election:parliament:') and v['election_date'] < '1940-01-01'}
+MODERN = {k: v for k, v in ELECTIONS.items() if v['election_date'] >= '1940-01-01'}
 PARLIAMENTARY = {k: v for k, v in MODERN.items() if k not in MUNICIPAL}
 PARTIES = ROOT.parent / 'parties/data/ee.json'
 TERMS = ROOT.parent / 'parliaments/data/ee.json'
+ASSEMBLY_ELECTION = 'ee:election:assembly:1919'
 
 
 class EstonianElectionTest(unittest.TestCase):
+    def test_constituent_assembly_results(self):
+        row = ELECTIONS[ASSEMBLY_ELECTION]
+        self.assertEqual((row['election_date'], row['election_end_date']), ('1919-04-05', '1919-04-07'))
+        self.assertEqual(row['assembly_id'], 'ee:assembly:asutav-kogu')
+        self.assertEqual((row['electoral_districts'], row['list_vote_target'], row['seats']), (1, 'list', 120))
+        self.assertEqual(row['turnout_basis'], 'all_registered')
+        # Protocol 14 of 21 May, col. 491 preserves independent totals for participation and ballot papers.
+        self.assertEqual((row['turnout_denominator'], row['voters'], row['valid_ballots'], row['invalid_ballots']),
+                         (612125, 462567, 458772, 3399))
+        self.assertEqual(round(100 * row['voters'] / row['turnout_denominator'], 1), row['turnout_percent'])
+        self.assertEqual(row['candidate_basis'], 'unverified')
+        self.assertNotIn('candidates', row)
+        results = row['results']
+        self.assertEqual(results['source'], 'https://www.digar.ee/viewer/et/nlib-digar:9946/22885/page/4')
+        self.assertIn(results['source'], SNAPSHOT['sources'])
+        self.assertEqual(results['parties'], {})
+        self.assertEqual(results['independents'], {'votes': 0, 'seats': 0})
+        groups = results['other_lists']
+        self.assertEqual(len({group['name'] for group in groups}), 10)
+        self.assertEqual([(group['votes'], group['seats']) for group in groups],
+                         [(1095, 0), (152436, 41), (115039, 30), (11477, 3), (30043, 8),
+                          (20179, 5), (95343, 25), (26555, 7), (5807, 1), (798, 0)])
+        self.assertEqual(sum(group['votes'] for group in groups), row['valid_ballots'])
+        self.assertEqual(sum(group['seats'] for group in groups), row['seats'])
+
+    def test_assembly_election_schema(self):
+        schema = json.loads((ROOT / 'elections.schema.json').read_text(encoding='utf-8'))
+        validator = Draft202012Validator(schema)
+        row = ELECTIONS[ASSEMBLY_ELECTION]
+        self.assertTrue(validator.is_valid({**SNAPSHOT, 'elections': {ASSEMBLY_ELECTION: row}}))
+        without_link = {field: value for field, value in row.items() if field != 'assembly_id'}
+        for label, change in (
+                ('missing link', without_link),
+                ('parliamentary link', {**row, 'assembly_id': 'ee:parliament:1'}),
+                ('both links', {**row, 'term_id': 'ee:parliament:1'})):
+            with self.subTest(case=label):
+                self.assertFalse(validator.is_valid({**SNAPSHOT, 'elections': {ASSEMBLY_ELECTION: change}}))
+        for key in ('ee:election:parliament:1920', 'ee:election:european-parliament:2004',
+                    'ee:election:municipal:1993'):
+            with self.subTest(election=key):
+                change = {**ELECTIONS[key], 'assembly_id': row['assembly_id']}
+                self.assertFalse(validator.is_valid({**SNAPSHOT, 'elections': {key: change}}))
+
     def test_prewar_results(self):
         expected = {
             # Polling period, eligible voters, participants, ballots, voting districts and groups.

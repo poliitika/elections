@@ -25,6 +25,9 @@ class CountryTest(unittest.TestCase):
                     elif key == 'lv:election:parliament:1998':
                         self.assertEqual(row['voters'] - row['valid_ballots'] - row['invalid_ballots'], 3803)
                         self.assertIn('invalid_ballots', {f['field'] for f in row['flags']})
+                    elif key == 'ee:election:assembly:1919':
+                        self.assertEqual(row['voters'] - row['valid_ballots'] - row['invalid_ballots'], 396)
+                        self.assertIn('voters', {f['field'] for f in row['flags']})
                     else:
                         self.assertEqual(row['valid_ballots'] + row['invalid_ballots'], row['voters'])
                     if ':election:parliament:' in key:

@@ -185,10 +185,115 @@
     "https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/59",
     "https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/62",
     "https://dea.digar.ee/?a=is&oid=kaja19230411-1&type=staticpdf#page=3",
-    "https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/65"
+    "https://www.digar.ee/viewer/et/nlib-digar:378888/327057/page/65",
+    "https://www.digar.ee/viewer/et/nlib-digar:9946/22885/page/4",
+    "https://www.digar.ee/viewer/et/nlib-digar:9946/22885/page/5",
+    "https://dea.digar.ee/?a=d&d=AKriigiteataja19190215.2.11",
+    "https://dea.digar.ee/?a=is&oid=AKriigiteataja19190430&type=staticpdf#page=13",
+    "https://dea.digar.ee/?a=d&d=sakalaew19190326.2.9",
+    "https://github.com/poliitika/candidacies/blob/main/README.md#1919-constituent-assembly-sources"
   ],
   "retrieved_on": "2026-12-22",
   "elections": {
+    "ee:election:assembly:1919": {
+      "election_date": "1919-04-05",
+      "election_end_date": "1919-04-07",
+      "assembly_id": "ee:assembly:asutav-kogu",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 612125,
+      "voters": 462567,
+      "turnout_percent": 75.6,
+      "valid_ballots": 458772,
+      "invalid_ballots": 3399,
+      "electoral_districts": 1,
+      "candidate_basis": "unverified",
+      "seats": 120,
+      "results": {
+        "source": "https://www.digar.ee/viewer/et/nlib-digar:9946/22885/page/4",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Hiiu saare elanikkude partei",
+            "kind": "party_or_association",
+            "votes": 1095,
+            "seats": 0
+          },
+          {
+            "name": "Eesti Sotsialdemokratline Tööliste Partei",
+            "kind": "party_or_association",
+            "votes": 152436,
+            "seats": 41
+          },
+          {
+            "name": "Eesti Tööerakond",
+            "kind": "party_or_association",
+            "votes": 115039,
+            "seats": 30
+          },
+          {
+            "name": "Saksa Erakond Eestimaal",
+            "kind": "party_or_association",
+            "votes": 11477,
+            "seats": 3
+          },
+          {
+            "name": "Eesti Maarahwa Liit",
+            "kind": "party_or_association",
+            "votes": 30043,
+            "seats": 8
+          },
+          {
+            "name": "Kristlik Rahwaerakond",
+            "kind": "party_or_association",
+            "votes": 20179,
+            "seats": 5
+          },
+          {
+            "name": "Eesti Rahwaerakond",
+            "kind": "party_or_association",
+            "votes": 95343,
+            "seats": 25
+          },
+          {
+            "name": "Eesti Sotsialistide Rewolutsionäride Partei",
+            "kind": "party_or_association",
+            "votes": 26555,
+            "seats": 7
+          },
+          {
+            "name": "Wene Kodanikkude Kogu",
+            "kind": "party_or_association",
+            "votes": 5807,
+            "seats": 1
+          },
+          {
+            "name": "Üle Eestimaaline Meremeeste Liit",
+            "kind": "party_or_association",
+            "votes": 798,
+            "seats": 0
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "voters",
+          "checked_on": "2026-12-22",
+          "comment": "The credentials report gives 462,567 participants, 458,772 valid list votes and 3,399 invalid papers. The 396 difference between participation and classified papers remains unexplained.",
+          "source": "https://www.digar.ee/viewer/et/nlib-digar:9946/22885/page/4"
+        },
+        {
+          "field": "candidate_basis",
+          "checked_on": "2026-12-22",
+          "comment": "Contemporary reports give 607 list positions. The final candidate count remains unverified against the complete official ballots.",
+          "source": "https://github.com/poliitika/candidacies/blob/main/README.md#1919-constituent-assembly-sources"
+        }
+      ]
+    },
     "ee:election:parliament:1920": {
       "election_date": "1920-11-27",
       "election_end_date": "1920-11-29",

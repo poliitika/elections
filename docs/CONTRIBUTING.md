@@ -169,6 +169,14 @@ The party-results page and the archive’s 4 December 2013 *Voting Result by Par
 
 The [rural council survey](EE-1923-rural.md) covers 358 municipalities in ten counties. It reports 430,695 eligible voters, 184,142 participants and 6,441 seats. These counts give 42.75% turnout. The survey prints 42.54% and gives no numerical row for Petserimaa. The ordinary rural poll was set for 4–5 November and the separate county council poll for 9–10 December.
 
+#### December 1923 city and borough elections
+
+The [urban election survey](EE-1923-urban.md) gives partial returns for four cities and five boroughs. In 1924 the Supreme Court reversed the annulment of Tallinn’s December poll and upheld the annulment of Petseri’s. The final Tallinn list totals after review and any replacement poll in Petseri remain unverified.
+
+#### December 1923 county council elections
+
+The [eleven-county return](EE-1923-county.md) reports 217,064 participants, 163 lists and 182 seats. The county electorates sum to 476,763, ten above the printed total. Pärnu’s official notice covers both the ordinary 9–10 December poll and the 23–24 December poll in Karksi.
+
 #### 1926–1927 city and borough elections
 
 The [local returns for five cities and three boroughs](EE-1926-1927-urban.md) include polls in December 1926 and January 1927. Tallinn reported 50,373 valid and 328 invalid votes. The two Tartu accounts differ by 108 participants. Mustla's original result was annulled and the outcome of the proposed rerun remains unverified.

@@ -5,6 +5,8 @@
     "https://www.valimised.ee/en/archive/riigikogu-parliament-elections/riigikogu-elections",
     "https://www.valimised.ee/et/riigikogu-valimistest-muutub-valimisaktiivsuse-arvestamise-metoodika",
     "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=51",
+    "https://dea.digar.ee/?a=is&oid=eestisonumid19950315&type=staticpdf#page=1",
+    "https://dea.digar.ee/?a=is&oid=eestisonumid19950311&type=staticpdf#page=2",
     "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=37",
     "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=40",
     "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=44",
@@ -158,6 +160,8 @@
     "https://opendata.valimised.ee/api/KOV_2025/ONLINE_VOTERS_PARTICIPATION_INFO.xml",
     "https://opendata.valimised.ee/api/KOV_2025/PARTICIPATION_INFO.xml",
     "https://www.riigikogu.ee/wp-content/uploads/2023/12/XIV-Riigikogu-koosseis.pdf#page=44",
+    "https://www.valimised.ee/et/tanasest-saab-haaletada-valisesindustes",
+    "https://vm.ee/sites/default/files/documents/2023-01/Esinduste%20ajatabel%2010.01.2023_0.pdf#page=1",
     "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=35",
     "https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=52",
     "https://rk2023.valimised.ee/resources/detailed-voting-result/data.json",
@@ -3503,21 +3507,21 @@
       "flags": [
         {
           "field": "voters",
-          "checked_on": "2026-12-17",
-          "comment": "The parliamentary statistical volume reports 545,770 voters, 31 fewer than the election archive. We retain 545,801 because the archive lists 540,699 valid and 5,102 invalid ballots. The reason for the difference is unknown.",
-          "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=51"
+          "checked_on": "2026-12-22",
+          "comment": "The 9 March 1995 evening series gives 545,770 participants, with 540,699 valid and 5,071 invalid ballots in the 11 March table. The current archive gives 545,801 participants, with the same valid total and 5,102 invalid ballots. The 31 additional participants match the increase of 31 invalid ballots. The reason for the adjustment remains unverified.",
+          "source": "https://dea.digar.ee/?a=is&oid=eestisonumid19950311&type=staticpdf#page=2"
         },
         {
           "field": "districts",
-          "checked_on": "2026-12-21",
-          "comment": "The archive quota numerators for districts 8, 9 and 10 are 41,861, 41,331 and 55,450. We use 41,862, 41,333 and 55,463 from parliamentary table 1.4.2, which reconcile to 540,699 valid ballots nationwide. The reason for the 16-vote difference is unknown. The legacy overview also reports 545,825 participants and 5,142 invalid ballots, unlike national statistics.",
+          "checked_on": "2026-12-22",
+          "comment": "The 11 March 1995 turnout table gives 41,862, 41,333 and 55,463 valid votes in districts 8–10 after subtracting invalid ballots, as in parliamentary table 1.4.2. The undated legacy quotas give 41,861, 41,331 and 55,450. Their nationwide sum is 540,683, also the difference between the legacy overview's 545,825 participants and 5,142 invalid ballots. The overview separately displays 540,699 valid votes. The cause of the 16-vote discrepancy remains unverified.",
           "source": "https://www.vvk.ee/varasemad/r95/htl_start.stm"
         },
         {
           "field": "turnout_denominator",
-          "checked_on": "2026-12-21",
+          "checked_on": "2026-12-22",
           "source": "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=35",
-          "comment": "The commission report gives 791,988 eligible voters. The parliamentary district table sums to 791,957, matching the current election archive."
+          "comment": "The 9 March 1995 evening series and the current election archive give 791,957 eligible voters, matching the parliamentary district total. The commission compendium gives 791,988, an electorate difference of 31. Any link to the participation difference remains unverified."
         }
       ],
       "advance_voting": {
@@ -6706,9 +6710,9 @@
       "flags": [
         {
           "field": "polling_places_abroad",
-          "checked_on": "2026-12-21",
-          "source": "https://www.riigikogu.ee/wp-content/uploads/2023/12/XIV-Riigikogu-koosseis.pdf#page=44",
-          "comment": "The election archive lists 38 polling places abroad. The parliamentary comparison lists 40. The reason for the difference is unconfirmed."
+          "checked_on": "2026-12-22",
+          "source": "https://www.valimised.ee/et/tanasest-saab-haaletada-valisesindustes",
+          "comment": "The election archive lists 38 polling places abroad. The State Electoral Office's opening notice on 16 February 2019 announced 40 in-person polling points in 35 countries, matching the parliamentary comparison's count of 40. The archive's counting rule remains unverified."
         }
       ],
       "voting_abroad": {
@@ -7236,9 +7240,9 @@
         },
         {
           "field": "polling_places_abroad",
-          "checked_on": "2026-12-21",
-          "source": "https://www.riigikogu.ee/wp-content/uploads/2023/12/XIV-Riigikogu-koosseis.pdf#page=44",
-          "comment": "The election archive lists 40 polling places abroad. The parliamentary comparison lists 41. The reason for the difference is unconfirmed."
+          "checked_on": "2026-12-22",
+          "source": "https://vm.ee/sites/default/files/documents/2023-01/Esinduste%20ajatabel%2010.01.2023_0.pdf#page=1",
+          "comment": "The election archive lists 40 polling places abroad. The Foreign Ministry's 10 January 2023 schedule planned 41 sites in 38 countries, matching the parliamentary comparison. It lists 38 embassy sites, two consulates-general and the honorary consulate in Toronto. The archive's counting rule remains unverified."
         },
         {
           "field": "advance_voting",

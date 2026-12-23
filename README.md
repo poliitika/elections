@@ -58,7 +58,7 @@ console.log(party.district_candidates['4']); // 18
 
 ## Electoral districts
 
-`electoral_districts` counts constituencies that elect representatives. `voting_districts` counts administrative voting districts, and `polling_places_abroad` counts places to vote abroad, not countries. For example, in 2023 these were 12, 405 and 40 respectively. Do not add these counts together. `districts` maps each district key to its name. `allocated_seats`, when present, gives the seats apportioned before voting. Use the election ID and district key together. For example, `districts["10"]` included both Tartu city and county in 1992, but only Tartu city in 2023.
+`electoral_districts` counts constituencies that elect representatives. `voting_districts` counts administrative voting districts, and `polling_places_abroad` preserves the election archive’s overseas polling indicator. In 2023 these were 12, 405 and 40 respectively. The [overseas schedule](docs/CONTRIBUTING.md#riigikogu) lists 41 venues in 38 countries. The Election Office groups the Toronto session under the Ottawa embassy. Do not add these counts together. `districts` maps each district key to its name. `allocated_seats`, when present, gives the seats apportioned before voting. Use the election ID and district key together. For example, `districts["10"]` included both Tartu city and county in 1992, but only Tartu city in 2023.
 
 For all 106 Riigikogu district records, `turnout_denominator` is the published electorate for turnout and `turnout_percent` is rounded to one decimal place. The denominators sum to the national basis. Exact district `voters` are available for 2023. Do not recover missing counts by multiplying rounded percentages by electorates.
 

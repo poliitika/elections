@@ -1,8 +1,10 @@
-# Tallinn and Narva city council elections in 1917
+# Tallinn, Narva and Tartu city council elections in 1917
 
 Sources checked on 23 December 2026.
 
 Section 2 of Estonia’s 4 March 1919 order refers to § 3 of the Russian Provisional Government’s city election rules of **15 April 1917 Julian (28 April Gregorian)**. The 1919 order also introduced later provisions. The original 1917 text was unavailable for this check. [Riigi Teataja, 7 March 1919, no. 14, art. 33, PDF p. 1](https://dea.digar.ee/?a=is&oid=AKriigiteataja19190307&type=staticpdf#page=1).
+
+A contemporary account in *Postimees* describes list-based voting and eligibility under the 15 April rules for Russian citizens aged at least 20 who met local qualifications. [Postimees, 19 April 1917, PDF p. 3](https://dea.digar.ee/?a=is&oid=postimeesew19170419&type=staticpdf#page=3).
 
 ## Tallinn
 
@@ -18,6 +20,29 @@ The National Library chronology dates the **Narva city council poll** to **6 Aug
 July coverage placed Narva in the Petrograd Governorate and discussed a proposed transfer to the Estonian Governorate. The proposal covered territory outside the city, and the municipal electoral boundaries remain unverified. [Tallinna Teataja, 25 July 1917, PDF p. 3](https://dea.digar.ee/?a=is&oid=tallinnateataja19170725&type=staticpdf#page=3) · [Postimees, 28 July 1917, PDF p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19170728&type=staticpdf#page=2).
 
 *Päevaleht* announced a partial city council election for **Sunday 17 December Julian (30 December Gregorian)** and described **two lists**. The available sources give no confirmation that voting took place and no results. [Päevaleht, 15 December 1917, PDF p. 4](https://dea.digar.ee/?a=is&oid=paevalehtew19171215&type=staticpdf#page=4).
+
+## Tartu
+
+The city council poll took place on **Sunday 20 August Julian (2 September Gregorian) 1917**. The polling instructions set the 20th and describe the use of ballot papers and envelopes. The published list of elected councillors confirms the election date. [Postimees, 15 August 1917, PDF p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19170815&type=staticpdf#page=2) · [Postimees, 24 August 1917, PDF p. 3](https://dea.digar.ee/?a=is&oid=postimeesew19170824&type=staticpdf#page=3).
+
+The final published return gives **24,554 list votes and 60 mandates**. Eight lists were submitted and seven proceeded to the ballot. The published return skips list 3. [Postimees, 12 August 1917, PDF p. 3](https://dea.digar.ee/?a=is&oid=postimeesew19170812&type=staticpdf#page=3) · [Postimees, 24 August 1917, PDF p. 3](https://dea.digar.ee/?a=is&oid=postimeesew19170824&type=staticpdf#page=3) · [Tallinna Teataja, 26 August 1917, PDF p. 3](https://dea.digar.ee/?a=is&oid=tallinnateataja19170826&type=staticpdf#page=3).
+
+| List | Votes | Mandates |
+| --- | ---: | ---: |
+| 1 | 5,701 | 14 |
+| 2 | 11,751 | 29 |
+| 4 | 3,042 | 7 |
+| 5 | 1,601 | 4 |
+| 6 | 577 | 1 |
+| 7 | 473 | 1 |
+| 8 | 1,409 | 4 |
+| **Total** | **24,554** | **60** |
+
+The 22 August interim report estimated about **24,500 votes** while the count in the third city district was unresolved. Its mandate figures were provisional. Exact counts of registered electors, participants, physical ballot papers and invalid papers remain unverified. [Postimees, 22 August 1917, PDF p. 3](https://dea.digar.ee/?a=is&oid=postimeesew19170822&type=staticpdf#page=3).
+
+The new council first met on **11 September Julian (24 September Gregorian)**. Protests at that sitting concerned the choice of council chair. A formal appeal against the municipal result and any change to the published allocation remain unverified. The National Archives catalogues the election committee minutes, and its scan viewer required sign-in. [Postimees, 12 September 1917, PDF p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19170912&type=staticpdf#page=2) · [National Archives, EAA.4692.1.1](https://ais.ra.ee/et/description-unit/view?id=200000077237).
+
+*Päevaleht* later reported that the city council met to choose representatives to the Provisional Provincial Council (Maapäev). That selection followed the popular vote for city councillors. [Päevaleht, 28 September 1917, PDF p. 2](https://dea.digar.ee/?a=is&oid=paevalehtew19170928&type=staticpdf#page=2).
 
 ## Maapäev
 

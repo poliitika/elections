@@ -173,6 +173,8 @@ The [1917 election rules](EE-1917-county.md) provided for separate votes at coun
 
 The [Tallinn returns](EE-1917-urban.md) for 6 August Julian (19 August Gregorian) report 70,050 votes and 101 seats. The vote columns and seat counts cannot yet be matched list by list. The first reported sitting of Narva’s new council on 26 July Julian (8 August Gregorian) predates the 19 August Gregorian poll listed in the National Library chronology. Narva’s polling date remains unresolved.
 
+Tartu voted on 20 August Julian (2 September Gregorian). The [published results](EE-1917-urban.md#tartu) give 24,554 list votes and 60 seats across seven lists. A later report describes a separate council sitting to choose Tartu’s Maapäev representatives.
+
 #### County councils in 1918–1920
 
 The [county council records](EE-1918-1920-county.md) document resumed sittings in Viljandi and Pärnu in November 1918. Twelve councillors attended the Pärnu sitting. The sources leave the council’s full size and any general county election in 1918–1920 unverified. The September 1920 law set out the procedure for the 1921 elections.
@@ -194,6 +196,8 @@ The official rosters record 29 seats in Rakvere, 23 in Võru, 56 in Pärnu and 4
 #### 1921 city and borough elections
 
 The [1921 city and borough returns](EE-1921-urban.md) cover staggered polls. In Tallinn, *Päevaleht* reported 48,482 votes cast, including 420 invalid and 48,062 valid. In Tartu, the February 1921 reports give 63.6% turnout. The [December 1923 comparison](EE-1923-urban.md) gives 66% for the earlier election and 54% for December 1923.
+
+The official rosters for 29–30 January list 45 elected councillors in Narva and 20 in Petseri. The separate Narva-Jõesuu borough roster for 22–23 January lists 37 entries. For Valga’s 12–13 February poll, the official roster lists 40 councillors and the seat counts in *Vaba Maa* sum to 39.
 
 #### February 1921 county council elections
 

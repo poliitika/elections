@@ -60,6 +60,32 @@ The four numbered lists received **9, 10, 8 and 2 mandates**, totaling **29**. T
 
 *Sakala* reports **2,544 envelopes** and an overall figure of **2,575**, which *Postimees* reports as votes. The two figures differ by 31, and the *Sakala* list sum falls 39 short of the overall figure. Participant totals and valid and invalid paper counts remain unverified. The National Archives catalogues Viljandi city election material without a public scan link. [Sakala, 26 July 1917, print p. 3, article PDF p. 2](https://dea.digar.ee/?a=is&oid=sakalaew19170726.2.8&type=logicalsectionpdf#page=2) · [Postimees, 25 July 1917, p. 3](https://dea.digar.ee/?a=d&d=postimeesew19170725.2.45) · [National Archives, EAA.3780.1.539](https://ais.ra.ee/et/description-unit/view?id=200250816295).
 
+## Rakvere
+
+The city poll was announced for **16 July Julian (29 July Gregorian) 1917**. The notice of 14 July records five submitted lists. The 1 August report on the elected council's first sitting establishes that voting had taken place by then. The actual poll date remains unverified. The **30 July Julian (12 August Gregorian)** Viru county council election and the city council's selection of a Maapäev representative were separate proceedings. *Päevaleht* prints the paired dates 30 June and 13 July in its masthead, establishing the calendar convention. [Päevaleht, 11 July 1917, p. 2](https://dea.digar.ee/?a=d&d=paevalehtew19170711.2.8) · [14 July 1917, scan p. 1](https://dea.digar.ee/?a=is&oid=paevalehtew19170714&type=staticpdf#page=1) · [1 August 1917, p. 2](https://dea.digar.ee/?a=d&d=paevalehtew19170801.2.12) · [2 August 1917, scan p. 3](https://dea.digar.ee/?a=is&oid=paevalehtew19170802&type=staticpdf#page=3) · [Tallinna Teataja, 9 August 1917, scan p. 3](https://dea.digar.ee/?a=is&oid=tallinnateataja19170809&type=staticpdf#page=3) · [Päevaleht, 30 June 1917, scan p. 1](https://dea.digar.ee/?a=is&oid=paevalehtew19170630&type=staticpdf#page=1).
+
+Both pre-poll reports give **4,749 civilian electors**. *Päevaleht* reports **3,195 military electors**, implying **7,944** in all. *Revelskoje Slovo* gives **3,105 military electors**, implying **7,854** in all. The military counts differ by 90, and the final roll remains unverified. The elected roster in *Tallinna Teataja* has **4, 4, 11, 6 and 4 entries** in numbered list order, totaling **29 seats**. List vote totals, participation, invalid papers, official confirmation and any appeal outcome remain unverified. [Päevaleht, 11 July 1917, p. 2](https://dea.digar.ee/?a=d&d=paevalehtew19170711.2.8) · [Revelskoje Slovo, 13 July 1917, scan p. 3](https://dea.digar.ee/?a=is&oid=revelskojeslovo19170713&type=staticpdf#page=3) · [Tallinna Teataja, 12 August 1917, scan p. 3](https://dea.digar.ee/?a=is&oid=tallinnateataja19170812&type=staticpdf#page=3).
+
+The National Archives catalogues the city election file **EAA.3584.1.333** without a public scan link. The digitized council minutes **EAA.3584.1.6** require a Saaga login. **EAA.4688.1.3** concerns the Constituent Assembly election. [National Archives, EAA.3584.1.333](https://ais.ra.ee/et/description-unit/view?id=200251215024) · [EAA.3584.1.6](https://ais.ra.ee/et/description-unit/view?id=200251212791) · [Saaga minutes link](https://www.ra.ee/dgs/_purl.php?shc=EAA.3584.1.6) · [EAA.4688.1.3](https://ais.ra.ee/et/description-unit/view?id=200251193812).
+
+## Võru
+
+The city poll took place on **2 July Julian (15 July Gregorian) 1917**. The May notice schedules the poll for 2 July, the 4 July local paper publishes the list tally, and two 15 July reports date the completed poll to the 2nd. The elected city council first sat on **20 July Julian (2 August Gregorian)**, separate from the public poll, the county election and Maapäev proceedings. [Wõru Teataja, 25 May 1917, scan p. 4](https://dea.digar.ee/?a=is&oid=woruteataja19170525&type=staticpdf#page=4) · [4 July 1917, scan p. 3](https://dea.digar.ee/?a=is&oid=woruteataja19170704&type=staticpdf#page=3) · [Tallinna Teataja, 15 July 1917, p. 4](https://dea.digar.ee/?a=d&d=tallinnateataja19170715.2.90) · [Päevaleht, 15 July 1917, p. 2](https://dea.digar.ee/?a=d&d=paevalehtew19170715.2.8) · [Wõru Teataja, 22 July 1917, scan p. 3](https://dea.digar.ee/?a=is&oid=woruteataja19170722&type=staticpdf#page=3).
+
+The rolls contained **2,857 civilian and 1,293 military electors**, totaling **4,150**. **2,087 civilians** and **457 military electors** participated, totaling **2,544**. Participation was **73.05%** on the civilian roll, **35.34%** on the military roll and **61.30%** overall. [Tallinna Teataja, 15 July 1917, p. 4](https://dea.digar.ee/?a=d&d=tallinnateataja19170715.2.90) · [Wõru Teataja, 18 July 1917, scan p. 3](https://dea.digar.ee/?a=is&oid=woruteataja19170718&type=staticpdf#page=3).
+
+| List | Reported votes | Reported mandates |
+| --- | ---: | ---: |
+| 1 | 1,293 | 12 |
+| 2 | 474 | 4 |
+| 3 | 74 | 1 |
+| 4 | 2 | 0 |
+| 5 | 130 | 1 |
+| 6 | 567 | 5 |
+| **Total** | **2,540** | **23** |
+
+The 4 July tally reports the 23 mandates as elected. Its list votes fall **four** short of reported participation. The difference remains unexplained, and a direct invalid-paper count and official certification remain unverified. The archive search located later city-election material. A public scan of the 1917 city return or an appeal decision remains unavailable in the sources checked. [Wõru Teataja, 4 July 1917, scan p. 3](https://dea.digar.ee/?a=is&oid=woruteataja19170704&type=staticpdf#page=3) · [National Archives, Võru city council catalogue search](https://ais.ra.ee/et/description-unit/search?title=V%C3%B5ru+linnavolikogu) · [ERA.40.1.455, 1921 city election](https://ais.ra.ee/et/description-unit/view?id=110250329102).
+
 ## Maapäev
 
 The city polls elected municipal councillors. Urban representatives to the Provisional Provincial Council (Maapäev) were chosen separately after the municipal elections. The account of Narva’s July sittings also reports a separate election to Maapäev without specifying a date. The checked sources leave the dates when Tallinn and Narva chose their representatives unverified. [Wõru Teataja, 8 August 1917, PDF p. 3](https://dea.digar.ee/?a=is&oid=woruteataja19170808&type=staticpdf#page=3) · [National Library chronology](https://meieparlamentjaaeg.nlib.ee/1917-maapaev) · [National Archives, ERA.78.1.47](https://ais.ra.ee/et/description-unit/view?id=110701106992).

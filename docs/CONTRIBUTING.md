@@ -171,11 +171,17 @@ The [1917 election rules](EE-1917-county.md) provided for separate votes at coun
 
 #### City council elections in 1917
 
+[Võru](EE-1917-urban.md#võru) voted on 2 July Julian (15 July Gregorian). Its six lists received 2,540 votes and 23 seats. The list votes fall four short of the reported 2,544 participants. [Rakvere](EE-1917-urban.md#rakvere) announced voting for 16 July Julian (29 July Gregorian). The published roster lists 29 elected councillors. The actual polling date and final electoral roll remain unverified.
+
 [Pärnu](EE-1917-urban.md#pärnu) and [Viljandi](EE-1917-urban.md#viljandi) voted on 23 July Julian (5 August Gregorian). In Pärnu, 6,413 list votes and 49 invalid votes account for all 6,462 reported participants. The final seat allocation remains unverified. In Viljandi, reports agree on the allocation of 29 seats but give 888 and 383 votes for list 2.
 
 The [Tallinn returns](EE-1917-urban.md#tallinn) for 6 August Julian (19 August Gregorian) report 70,050 votes and 101 seats. The vote columns and seat counts cannot yet be matched list by list. The first reported sitting of Narva’s new council on 26 July Julian (8 August Gregorian) predates the 19 August Gregorian poll listed in the National Library chronology. Narva’s polling date remains unresolved.
 
 Tartu voted on 20 August Julian (2 September Gregorian). The [published results](EE-1917-urban.md#tartu) give 24,554 list votes and 60 seats across seven lists. A later report describes a separate council sitting to choose Tartu’s Maapäev representatives.
+
+#### Rural council elections in 1917
+
+The [rural council returns](EE-1917-rural.md) document 21 seats in Lihula and 19 in Audru on 27 August Julian (9 September Gregorian). Laiuse elected 23 councillors on 3 September Julian (16 September Gregorian). These three local polls elected municipal councils. The earlier rural delegate elections formed part of the separate county and Maapäev election process.
 
 #### County councils in 1918–1920
 

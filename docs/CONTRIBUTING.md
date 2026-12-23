@@ -165,6 +165,10 @@ The *Valimistel osalemine* table records 14,784 candidacies and 2,951 elected ca
 
 The party-results page and the archive’s 4 December 2013 *Voting Result by Parties* XML give 625,334 votes overall. The statistical volume’s *Hääletamistulemus* table gives 625,336 valid ballots. Tallinn differs by one (218,505 in the party report and 218,506 in the statistical volume), as does Valga county (14,804 and 14,805). The other 15 geographic totals agree. The party report has six party rows and gives no separate vote totals for local alliances and independents. The group assignments of the two votes remain unverified. Keep `municipal.results` omitted until the final group votes can be reconciled. [Party results](https://kov2013.vvk.ee/party-results.html) · [Official XML catalogue](https://www.valimised.ee/et/valimiste-arhiiv/valimiste-avaandmed) · [Statistical volume, PDF p. 115](https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=115)
 
+#### County council elections in 1917
+
+The [1917 election rules](EE-1917-county.md) provided for separate votes at county electoral meetings to choose county councillors and rural representatives to Maapäev. The Järva report records 41 votes for the county council. The two list counts add to 36, leaving five votes unexplained.
+
 #### County councils in 1918–1920
 
 The [county council records](EE-1918-1920-county.md) document resumed sittings in Viljandi and Pärnu in November 1918. Twelve councillors attended the Pärnu sitting. The sources leave the council’s full size and any general county election in 1918–1920 unverified. The September 1920 law set out the procedure for the 1921 elections.

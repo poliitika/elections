@@ -36,7 +36,7 @@ The table covers ten counties. A dash indicates an unverified or inapplicable fi
 | Pärnu | Official elected roster | — | — | — | — | 17 | — | [Riigi Teataja, 10 May, printed p. 224](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210510&type=staticpdf#page=4) |
 | Saare | Reported list return | 6 | 20,601 | — | — | 15 | — | [Meie Maa, 5 March, p. 1](https://dea.digar.ee/?a=is&oid=meiemaaew19210305&type=staticpdf#page=1) |
 | Saare | Electoral committee roster | — | — | — | — | 15 | — | [Saaremaa, 23 March, p. 4](https://dea.digar.ee/?a=is&oid=saaremaa19210323&type=staticpdf#page=4) |
-| Saare | Later press return | — | — | 20,769 | 163 | — | — | [Kaja, 20 March, p. 3](https://dea.digar.ee/?a=is&oid=kaja19210320-1&type=staticpdf#page=3) |
+| Saare | Reported votes and invalids | — | — | 20,759 | 158 | — | — | [Saaremaa, 5 March 1921, PDF p. 1](https://dea.digar.ee/?a=is&oid=saaremaa19210305&type=staticpdf#page=1) · [Kaja, 20 March 1921, article PDF p. 1](https://dea.digar.ee/?a=is&oid=kaja19210320-1.2.39&type=logicalsectionpdf#page=1) |
 | Saare | 1923 retrospective on the 1921 poll | — | — | 20,759 | — | — | — | [Saaremaa, 12 December 1923, p. 1](https://dea.digar.ee/?a=is&oid=saaremaa19231212&type=staticpdf#page=1) |
 | Tartu | Reported seat allocation | — | — | — | — | 25 | — | [Postimees, 11 March, p. 5](https://dea.digar.ee/?a=is&oid=postimeesew19210311&type=staticpdf#page=5) |
 | Valga | Scheduled poll and seat authorization | — | — | — | — | — | 15 | [Riigi Teataja, 15 March, PDF p. 4](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210315&type=staticpdf#page=4) |
@@ -45,7 +45,7 @@ The table covers ten counties. A dash indicates an unverified or inapplicable fi
 | Viru | Reported final list return | 6 | 31,377 | — | — | 22 | — | [Päevaleht, 6 March, article PDF p. 3](https://dea.digar.ee/?a=is&oid=paevalehtew19210306.2.15&type=logicalsectionpdf#page=3) |
 | Võru | Official elected roster | — | — | — | — | 18 | — | [Riigi Teataja, 22 April, printed p. 180](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210422&type=staticpdf#page=4) |
 
-Järva’s roster assigns **6, 4, 2, 2 and 1 seats** to five groups. The six Viru list figures sum to **31,377 votes and 22 seats**. The Saare sources give three figures for the 1921 election. *Meie Maa* gives **20,601 list votes** across six lists. *Kaja* gives a base of **30,720**, with **20,769 reported votes** and **163 reported invalid**. The December 1923 retrospective prints **20,759** in its Saare vote table for 1921. The source figures remain separate because their counting bases have not been reconciled. [Järva roster, Riigi Teataja, 22 April, PDF p. 4](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210422&type=staticpdf#page=4) · [Viru return, Päevaleht, 6 March, article PDF p. 3](https://dea.digar.ee/?a=is&oid=paevalehtew19210306.2.15&type=logicalsectionpdf#page=3) · [Meie Maa, 5 March, p. 1](https://dea.digar.ee/?a=is&oid=meiemaaew19210305&type=staticpdf#page=1) · [Kaja, 20 March, p. 3](https://dea.digar.ee/?a=is&oid=kaja19210320-1&type=staticpdf#page=3) · [Saaremaa, 12 December 1923, p. 1](https://dea.digar.ee/?a=is&oid=saaremaa19231212&type=staticpdf#page=1)
+Järva’s roster assigns **6, 4, 2, 2 and 1 seats** to five groups. The six Viru list figures sum to **31,377 votes and 22 seats**. [Järva roster, Riigi Teataja, 22 April, PDF p. 4](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210422&type=staticpdf#page=4) · [Viru return, Päevaleht, 6 March, article PDF p. 3](https://dea.digar.ee/?a=is&oid=paevalehtew19210306.2.15&type=logicalsectionpdf#page=3)
 
 ### Harju and Lääne
 
@@ -55,6 +55,39 @@ The official rosters confirm county council polls on **27–28 February 1921** i
 - **Lääne.** The 1 March Haapsalu dispatch covered 73 polling districts, with more returns outstanding. It reported 3,929 votes for the Social Democrats (list 2), 4,386 for cottagers and farmers (list 3), 3,682 for Labour (list 4) and 2,959 for the Christian and Popular list (list 6). The printed subtotal for lists 3 and 4 was 8,068. [Waba Maa, 3 March 1921, PDF p. 7, Haapsalu dispatch](https://dea.digar.ee/?a=is&oid=wabamaa19210303&type=staticpdf#page=7) · [Riigi Teataja, 13 April 1921, printed p. 156, PDF p. 8](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210413&type=staticpdf#page=8)
 
 The preliminary list figures leave the countywide electorate, participation, turnout, final list votes and ballot-paper counts unverified. Harju’s seat allocation by list also remains unverified. The National Archives catalogues list election records for both counties, including Harju’s committee returns. Public scans of those records were not located. [Harju, ERA.40.1.393](https://ais.ra.ee/et/description-unit/view?id=110250328214) · [Harju, TLA.884.1.375](https://ais.ra.ee/et/description-unit/view?id=124019971630) · [Lääne, ERA.40.1.395](https://ais.ra.ee/et/description-unit/view?id=110250328218)
+
+### Saare
+
+The election committee’s roster, dated 21 March 1921 in Kuressaare, confirms polling on **27–28 February 1921**. On 5 March, *Meie Maa* attributed the six list counts to the committee tally. The December 1923 retrospective on the 1921 election repeats the six vote and seat pairs and the reported vote total of 20,759. It records zero seats for list 1. [Saaremaa, 23 March 1921, PDF p. 4](https://dea.digar.ee/?a=is&oid=saaremaa19210323&type=staticpdf#page=4) · [Meie Maa, 23 March 1921, PDF p. 4](https://dea.digar.ee/?a=is&oid=meiemaaew19210323&type=staticpdf#page=4) · [Meie Maa, 5 March 1921, PDF p. 1](https://dea.digar.ee/?a=is&oid=meiemaaew19210305&type=staticpdf#page=1) · [Saaremaa, 12 December 1923, PDF p. 1](https://dea.digar.ee/?a=is&oid=saaremaa19231212&type=staticpdf#page=1)
+
+| List | Votes | Elected seats |
+| --- | ---: | ---: |
+| 1 | 669 | 0 |
+| 2 | 4,604 | 4 |
+| 3 | 4,362 | 3 |
+| 4 | 7,778 | 6 |
+| 5 | 1,735 | 1 |
+| 6 | 1,453 | 1 |
+| Total | 20,601 | 15 |
+
+*Saaremaa* reported 30,720 on the roll, 20,759 votes and 158 invalid. Subtracting 158 from 20,759 gives the six-list total of 20,601. The *Kaja* article image confirms all three reported figures. The searchable text for the issue page gives 20,769 and 163, which would leave 20,606, five above the six-list sum. [Saaremaa, 5 March 1921, PDF p. 1](https://dea.digar.ee/?a=is&oid=saaremaa19210305&type=staticpdf#page=1) · [Kaja, 20 March 1921, article PDF p. 1](https://dea.digar.ee/?a=is&oid=kaja19210320-1.2.39&type=logicalsectionpdf#page=1) · [Kaja, 20 March 1921, issue PDF p. 3](https://dea.digar.ee/?a=is&oid=kaja19210320-1&type=staticpdf#page=3)
+
+The 2 March preliminary report gave 645, 4,104, 3,862, 6,606, 1,439 and 1,229 votes for lists 1–6, a calculated subtotal of 17,885. It referred to preliminary information from 12 municipalities. The same day, *Saaremaa* published a local breakdown. These eight rows are observations from that preliminary table. [Meie Maa, 2 March 1921, PDF p. 1](https://dea.digar.ee/?a=is&oid=meiemaaew19210302&type=staticpdf#page=1) · [Saaremaa, 2 March 1921, PDF p. 1](https://dea.digar.ee/?a=is&oid=saaremaa19210302&type=staticpdf#page=1)
+
+| Local area | List 1 | List 2 | List 3 | List 4 | List 5 | List 6 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Pihtla | 35 | 296 | 402 | 718 | 219 | 34 |
+| Kärla | 4 | 377 | 327 | 447 | 27 | 121 |
+| Pärsamaa | 4 | 447 | 113 | 390 | 46 | 35 |
+| Kaarma | 118 | 89 | 458 | 515 | 80 | 113 |
+| Torgu | 146 | 103 | 320 | 331 | 114 | 269 |
+| Mustjala | 83 | 122 | 421 | 580 | 46 | 120 |
+| Loona | 3 | 320 | 164 | 487 | 63 | 59 |
+| Laimjala | 5 | 282 | 75 | 361 | 143 | 26 |
+
+On 4 March, *Päevaleht* gave 20,601 alongside a roll of 30,732 and reported 7,772 for the Farmers list. The local reports give 30,720 and 7,778, respectively. The causes of those differences remain unverified. [Päevaleht, 4 March 1921, PDF p. 2](https://dea.digar.ee/?a=is&oid=paevalehtew19210304&type=staticpdf#page=2) · [Saaremaa, 5 March 1921, PDF p. 1](https://dea.digar.ee/?a=is&oid=saaremaa19210305&type=staticpdf#page=1) · [Meie Maa, 5 March 1921, PDF p. 1](https://dea.digar.ee/?a=is&oid=meiemaaew19210305&type=staticpdf#page=1)
+
+A complete district reconciliation, a separate count of participants or physical ballot papers, turnout and any recount or boundary change remain unverified. The National Archives catalogues identify a Saare election file and a separate county council file. Public scans of these files were not located. [ERA.40.1.398](https://ais.ra.ee/et/description-unit/view?id=110250328236) · [ERA.40.1.624](https://ais.ra.ee/et/description-unit/view?id=110250329680)
 
 ## Comparison with 1923
 

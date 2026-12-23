@@ -86,6 +86,22 @@ The rolls contained **2,857 civilian and 1,293 military electors**, totaling **4
 
 The 4 July tally reports the 23 mandates as elected. Its list votes fall **four** short of reported participation. The difference remains unexplained, and a direct invalid-paper count and official certification remain unverified. The archive search located later city-election material. A public scan of the 1917 city return or an appeal decision remains unavailable in the sources checked. [Wõru Teataja, 4 July 1917, scan p. 3](https://dea.digar.ee/?a=is&oid=woruteataja19170704&type=staticpdf#page=3) · [National Archives, Võru city council catalogue search](https://ais.ra.ee/et/description-unit/search?title=V%C3%B5ru+linnavolikogu) · [ERA.40.1.455, 1921 city election](https://ais.ra.ee/et/description-unit/view?id=110250329102).
 
+## Paide
+
+The 17 (30) June notice announced the city council election for 18 June (Julian) / 1 July (Gregorian) 1917. The 23 June (6 July) press return confirms the completed poll on that date. It reports 1,229 votes cast, eight papers without a list and 1,221 votes credited to lists. Numbered lists 1, 2 and 3 received 230, 742 and 249 votes respectively. The reported participation rate was about 79%. [Tallinna Teataja, 17 June, article scan p. 1](https://dea.digar.ee/?a=is&oid=tallinnateataja19170617.2.31&type=logicalsectionpdf#page=1) · [Päewaleht, 23 June, poll date, article scan p. 1](https://dea.digar.ee/?a=is&oid=paevalehtew19170623.2.12&type=logicalsectionpdf#page=1) · [Vote figures, article scan p. 3](https://dea.digar.ee/?a=is&oid=paevalehtew19170623.2.12&type=logicalsectionpdf#page=3)
+
+The seat allocations in press order were 12, 4 and 4, for 20 reported seats. The seat sequence is separate from the numbered vote lines above. [Päewaleht, 21 June (4 July), article scan p. 1](https://dea.digar.ee/?a=is&oid=paevalehtew19170621.2.14&type=logicalsectionpdf#page=1) · [Postimees, 22 June (5 July), article scan p. 1](https://dea.digar.ee/?a=is&oid=postimeesew19170622.2.62&type=logicalsectionpdf#page=1)
+
+## Haapsalu
+
+The city council poll took place on 6 August (Julian) / 19 August (Gregorian) 1917. The 8 (21) August report gives 682 votes cast from a stated base of 1,118 voters. The three list counts in printed order were 362, 223 and 65, with 32 invalid papers. The printed seat figures were 11, 7 and 2, for 20 reported seats. The scan gives 6 August where the searchable text reads 5. [Päewaleht, 8 August, article scan p. 2](https://dea.digar.ee/?a=is&oid=paevalehtew19170808.2.6&type=logicalsectionpdf#page=2)
+
+## Kuressaare
+
+The city council poll took place on 23 July (Julian) / 5 August (Gregorian) 1917. The 1 (14) August report gives 844 civilian and 880 military participants. Their sum of 1,724 agrees with the 8 (21) August report, and both accounts put participation at about 60%. The published council composition sums to 35 reported councillors. A complete list-level allocation remains unverified. [Tallinna Teataja, 1 August, article scan p. 1](https://dea.digar.ee/?a=is&oid=tallinnateataja19170801.2.79&type=logicalsectionpdf#page=1) · [Postimees, 8 August, article scan p. 1](https://dea.digar.ee/?a=is&oid=postimeesew19170808.2.85&type=logicalsectionpdf#page=1)
+
+The 1 August report describes a challenge and a repeat election set for 6 August (Julian) / 19 August (Gregorian). Completed repeat polling and the final outcome of the challenge remain unverified. Signed final municipal protocols for the three cities were not located. [Tallinna Teataja, 1 August, article scan p. 1](https://dea.digar.ee/?a=is&oid=tallinnateataja19170801.2.79&type=logicalsectionpdf#page=1)
+
 ## Maapäev
 
 The city polls elected municipal councillors. Urban representatives to the Provisional Provincial Council (Maapäev) were chosen separately after the municipal elections. The account of Narva’s July sittings also reports a separate election to Maapäev without specifying a date. The checked sources leave the dates when Tallinn and Narva chose their representatives unverified. [Wõru Teataja, 8 August 1917, PDF p. 3](https://dea.digar.ee/?a=is&oid=woruteataja19170808&type=staticpdf#page=3) · [National Library chronology](https://meieparlamentjaaeg.nlib.ee/1917-maapaev) · [National Archives, ERA.78.1.47](https://ais.ra.ee/et/description-unit/view?id=110701106992).

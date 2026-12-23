@@ -204,6 +204,8 @@ The [1917 election rules](EE-1917-county.md) provided for separate votes at coun
 
 The [Tallinn returns](EE-1917-urban.md#tallinn) for 6 August Julian (19 August Gregorian) report 70,050 votes and 101 seats. The vote columns and seat counts cannot yet be matched list by list. The first reported sitting of Narva’s new council on 26 July Julian (8 August Gregorian) predates the 19 August Gregorian poll listed in the National Library chronology. Narva’s polling date remains unresolved.
 
+[Paide](EE-1917-urban.md#paide) polled on 18 June / 1 July 1917 and recorded 1,229 votes cast, including eight papers without a list, and 20 reported seats. [Haapsalu](EE-1917-urban.md#haapsalu) polled on 6 / 19 August 1917 and recorded 682 votes cast, including 32 invalid papers, and 20 reported seats. [Kuressaare](EE-1917-urban.md#kuressaare) polled on 23 July / 5 August 1917, with 844 civilian and 880 military participants and a published composition totalling 35 councillors. Completion of its announced 6 / 19 August repeat remains unverified. Dates are Julian / Gregorian.
+
 Tartu voted on 20 August Julian (2 September Gregorian). The [published results](EE-1917-urban.md#tartu) give 24,554 list votes and 60 seats across seven lists. A later report describes a separate council sitting to choose Tartu’s Maapäev representatives.
 
 #### Rural council elections in 1917

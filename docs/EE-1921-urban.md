@@ -8,8 +8,55 @@ Article **311** of *Riigi Teataja* 147/148 was the city council election act and
 
 ## City returns
 
-- **Tallinn.** Päevaleht reported **48,482 votes cast**, **420 invalid**, and **48,062 valid** on 1 March. Kaja separately printed **48,037 votes** and **66.71%** turnout. The scope of Kaja's count remains unresolved. In the first press allocation, Postimees reported **12,684 votes and 27 seats** for the leading list, described as communist, and **4,320 votes and nine seats** for the property owners' list. Päevaleht reported **101 seats**, and Postimees described the new council as having **101 members** in its report on the first sitting on **16 March**. [Päevaleht, 1 March, p. 1](https://dea.digar.ee/?a=is&oid=paevalehtew19210301&type=staticpdf#page=1) · [Kaja, 1 March, p. 1](https://dea.digar.ee/?a=is&oid=kaja19210301-1&type=staticpdf#page=1) · [Postimees, 1 March, p. 1](https://dea.digar.ee/?a=is&oid=postimeesew19210301&type=staticpdf#page=1) · [Postimees, 17 March, p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19210317&type=staticpdf#page=2)
-- **Tartu.** Päevaleht reported **30,367 on the roll**, **19,717 people voting**, and **63.6%** turnout. Dividing its reported participant count by its roll gives **64.93%**. Vaba Maa reported **19,566 votes** and also printed **63.6%**. The valid and invalid ballot totals remain unverified. Vaba Maa's partial list figures include **4,707 votes** for the People's Party and **2,533 votes** for the socialists. Postimees reported **60 seats** for the new council. [Päevaleht, 15 February, p. 1](https://dea.digar.ee/?a=is&oid=paevalehtew19210215&type=staticpdf#page=1) · [Vaba Maa, 15 February, p. 3](https://dea.digar.ee/?a=is&oid=wabamaa19210215&type=staticpdf#page=3) · [Postimees, 15 February, p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19210215&type=staticpdf#page=2)
+### Tallinn
+
+On 1 March, Päevaleht reported **48,482 votes cast**, **420 invalid** and **48,062 valid**. The Postimees list counts add to **48,062**. Tallinna Teataja reports **48,067 votes cast**, which matches its list sum. Kaja reports **48,037 votes cast** and **66.71%** turnout. Its count is **25** below Päevaleht's valid total, and the accounting relationship remains unresolved. [Päevaleht, 1 March, p. 1](https://dea.digar.ee/?a=is&oid=paevalehtew19210301&type=staticpdf#page=1) · [Kaja, 1 March, p. 1](https://dea.digar.ee/?a=is&oid=kaja19210301-1&type=staticpdf#page=1) · [Postimees, 1 March, p. 1](https://dea.digar.ee/?a=is&oid=postimeesew19210301&type=staticpdf#page=1) · [Tallinna Teataja, 1 March, p. 5](https://dea.digar.ee/?a=is&oid=tallinnateataja19210301&type=staticpdf#page=5)
+
+The rows follow Postimees press order. It describes the leading list as communist and row 6 as the property owners' list. The dash marks an unspecified seat count. [Postimees, 1 March, p. 1](https://dea.digar.ee/?a=is&oid=postimeesew19210301&type=staticpdf#page=1)
+
+| Press order | Postimees votes | Tallinna Teataja votes | Postimees seats |
+| ---: | ---: | ---: | ---: |
+| 1 | 12,684 | 12,684 | 27 |
+| 2 | 8,505 | 8,505 | 18 |
+| 3 | 4,948 | 4,948 | 11 |
+| 4 | 4,719 | 4,719 | 10 |
+| 5 | 4,395 | 4,395 | 9 |
+| 6 | 4,320 | 4,320 | 9 |
+| 7 | 2,680 | 2,680 | 6 |
+| 8 | 2,101 | 2,101 | 5 |
+| 9 | 1,913 | 1,913 | 4 |
+| 10 | 576 | 581 | 1 |
+| 11 | 504 | 504 | 1 |
+| 12 | 392 | 392 | 1 |
+| 13 | 325 | 325 | — |
+| **Sum** | **48,062** | **48,067** | **102 across explicit entries** |
+
+The five-vote difference is on row 10. For row 12 the Tallinna Teataja text layer reads **302** in its first table and **392** in the second table on the same page. **392** agrees with Postimees and reconciles the Tallinna Teataja list sum to its printed total. [Tallinna Teataja, 1 March, p. 5](https://dea.digar.ee/?a=is&oid=tallinnateataja19210301&type=staticpdf#page=5) · [Postimees, 1 March, p. 1](https://dea.digar.ee/?a=is&oid=postimeesew19210301&type=staticpdf#page=1)
+
+Postimees prints five seats on the 2,101-vote row, where Kaja prints four. Päevaleht reports **101 seats**, and Postimees describes a **101-member** council in its report on the first sitting on **16 March**. The final allocation by list and the reason for the difference between 102 and 101 remain unverified. [Postimees, 1 March, p. 1](https://dea.digar.ee/?a=is&oid=postimeesew19210301&type=staticpdf#page=1) · [Kaja, 1 March, p. 1](https://dea.digar.ee/?a=is&oid=kaja19210301-1&type=staticpdf#page=1) · [Päevaleht, 1 March, p. 1](https://dea.digar.ee/?a=is&oid=paevalehtew19210301&type=staticpdf#page=1) · [Postimees, 17 March, p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19210317&type=staticpdf#page=2)
+
+### Tartu
+
+Postimees reports **30,267 on the roll**, **20,088 participants**, **344 declared invalid** and **19,744 valid** across five precincts. The scan supports **20,088** in the total row, where the text layer reads **20,068**. The invalid and valid figures add to 20,088, which gives the reported **66.37%** turnout. Postimees reports **60 seats**. [Postimees, 15 February, p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19210215&type=staticpdf#page=2)
+
+Päevaleht and Vaba Maa both print **63.6%**. Päevaleht's **19,717 participants** and **30,367 on the roll** imply **64.93%**. Vaba Maa's narrative gives **19,566 votes**. The **151** difference between the two figures remains unclassified. Postimees' **344** invalid ballots belong to its five-precinct return. [Päevaleht, 15 February, p. 1](https://dea.digar.ee/?a=is&oid=paevalehtew19210215&type=staticpdf#page=1) · [Vaba Maa, 15 February, p. 3](https://dea.digar.ee/?a=is&oid=wabamaa19210215&type=staticpdf#page=3) · [Postimees, 15 February, p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19210215&type=staticpdf#page=2)
+
+| List number | Postimees votes | Vaba Maa votes |
+| ---: | ---: | ---: |
+| 1 | 3,933 | 3,917 |
+| 2 | 2,552 | 2,533 |
+| 3 | 772 | 767 |
+| 4 | 405 | 403 |
+| 5 | 349 | 337 |
+| 6 | 1,910 | 1,907 |
+| 7 | 4,705 | 4,707 |
+| 8 | 2,497 | 2,496 |
+| 9 | 1,945 | 1,937 |
+| 10 | 453 | 477 |
+| 11 | 223 | 233 |
+| **Sum** | **19,744** | **19,714** |
+
+Postimees' five precinct figures for list 1 are **475, 918, 1,123, 780 and 637**. They add to **3,933**, correcting the text layer's **8,933** and reconciling the list sum to the valid total. Vaba Maa credits the People's Party with **4,707 votes** and the socialists with **2,533**. Its list sum is **148** above its narrative figure and **3** below Päevaleht's participant count. These differences remain unresolved. Kaja reports **14 seats** for list 7 and **eight** for list 8. [Postimees, 15 February, p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19210215&type=staticpdf#page=2) · [Vaba Maa, 15 February, p. 3](https://dea.digar.ee/?a=is&oid=wabamaa19210215&type=staticpdf#page=3) · [Päevaleht, 15 February, p. 1](https://dea.digar.ee/?a=is&oid=paevalehtew19210215&type=staticpdf#page=1) · [Kaja, 15 February, p. 1](https://dea.digar.ee/?a=is&oid=kaja19210215-1&type=staticpdf#page=1)
 
 In its [December 1923 coverage](EE-1923-urban.md), Päevaleht gave **66%** as a retrospective figure for the earlier Tartu city poll. Its **22,945 and 54%** refer to the December 1923 poll. Vaba Maa independently reported **22,945 votes** for that later poll. [Päevaleht, 5 December 1923, p. 8](https://dea.digar.ee/?a=is&oid=paevalehtew19231205&type=staticpdf#page=8) · [Vaba Maa, 5 December 1923, scan p. 10](https://dea.digar.ee/?a=is&oid=wabamaa19231205&type=staticpdf#page=10)
 

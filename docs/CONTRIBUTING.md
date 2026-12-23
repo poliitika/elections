@@ -203,6 +203,10 @@ The 22–23 January rosters list 28 elected councillors in Viljandi and 37 in th
 
 Paide and Pärnu voted on 5–6 February, electing 20 and 56 councillors respectively. The Pärnu edition of *Postimees* reported 7,964 submitted votes. Its list counts sum to 7,932. The reports leave the difference of 32 unexplained. For Valga’s 12–13 February poll, the official roster lists 40 councillors and the seat counts in *Vaba Maa* sum to 39. The Kuressaare roster for 19–20 February lists 35 elected councillors and the Võru roster for 26–27 February lists 23.
 
+The [Paldiski roster](EE-1921-urban.md#additional-city-rosters) lists 20 councillors elected on 19–20 February. [Haapsalu](EE-1921-urban.md#haapsalu) held a repeat poll on 23–24 April after the annulment of the 26–27 February election. The April list counts sum to 1,802 votes and the official roster lists 29 elected councillors.
+
+For [Nõmme borough](EE-1921-urban.md#nõmme), *Vaba Maa* reported 40 seats across five lists on 15 February. Their 1,234 votes leave 22 of the reported 1,256 votes unexplained. A later notice announced six lists for 26–27 February. Whether that poll took place remains unverified.
+
 #### February 1921 county council elections
 
 The [county council returns](EE-1921-county.md) cover part of the 27–28 February poll. Official rosters confirm 18 seats in Harju and 15 in Lääne. The 3 March press figures for both counties are partial. Published election notices also give the seats filled in Järva, Pärnu, Saare, Viljandi and Võru.

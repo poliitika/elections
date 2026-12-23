@@ -1,6 +1,6 @@
 # 1921 city and borough council elections
 
-Sources checked 2026-12-22 and 2026-12-23. This note covers eleven completed city polls, four completed borough polls and a borough polling notice. Viljandi voted on **22–23 January**, Narva and Petseri on **29–30 January**, Tartu and Valga on **12–13 February**, and Tallinn on **26–28 February**. The five other city dates appear in the roster table below. [Vaba Maa, 26 January, p. 1](https://dea.digar.ee/?a=is&oid=wabamaa19210126&type=staticpdf#page=1) · [Vaba Maa, 15 February, p. 3](https://dea.digar.ee/?a=is&oid=wabamaa19210215&type=staticpdf#page=3) · [Kaja, 1 March, p. 1](https://dea.digar.ee/?a=is&oid=kaja19210301-1&type=staticpdf#page=1) · [Riigi Teataja, 4 March, p. 96, scan 8](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210304&type=staticpdf#page=8) · [Riigi Teataja, 8 March, p. 103, scan 7](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210308&type=staticpdf#page=7) · [Riigi Teataja, 23 March, p. 127, scan 11](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210323&type=staticpdf#page=11) · [Riigi Teataja, 21 June, p. 292, scan 8](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210621&type=staticpdf#page=8)
+Sources checked 2026-12-22 and 2026-12-23. This note documents elections in thirteen cities, including two separate Haapsalu polls, and evidence from five boroughs. Viljandi voted on **22–23 January**, Narva and Petseri on **29–30 January**, Tartu and Valga on **12–13 February**, and Tallinn on **26–28 February**. The remaining city dates appear below. [Vaba Maa, 26 January, p. 1](https://dea.digar.ee/?a=is&oid=wabamaa19210126&type=staticpdf#page=1) · [Vaba Maa, 15 February, p. 3](https://dea.digar.ee/?a=is&oid=wabamaa19210215&type=staticpdf#page=3) · [Kaja, 1 March, p. 1](https://dea.digar.ee/?a=is&oid=kaja19210301-1&type=staticpdf#page=1) · [Riigi Teataja, 4 March, p. 96, scan 8](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210304&type=staticpdf#page=8) · [Riigi Teataja, 8 March, p. 103, scan 7](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210308&type=staticpdf#page=7) · [Riigi Teataja, 23 March, p. 127, scan 11](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210323&type=staticpdf#page=11) · [Riigi Teataja, 21 June, p. 292, scan 8](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210621&type=staticpdf#page=8)
 
 ## Electoral rules
 
@@ -57,7 +57,40 @@ The city poll took place on **29–30 January**. Before its separate section for
 
 Eligible electors, participants and classified ballot-paper totals remain unverified for Narva, Valga and Petseri. The Narva and Valga press figures measure votes by list.
 
-### Five additional city rosters
+### Haapsalu
+
+The first city poll took place on **26–27 February**. Tallinna Teataja and Päevaleht agree on the list votes below. Their seat allocations each sum to **29**, with a one-seat difference for both lists 4 and 6. The table follows Tallinna Teataja's list numbers. [Vaba Maa, 28 February, p. 1](https://dea.digar.ee/?a=is&oid=wabamaa19210228&type=staticpdf#page=1) · [Päevaleht, 28 February, p. 2](https://dea.digar.ee/?a=is&oid=paevalehtew19210228&type=staticpdf#page=2) · [Tallinna Teataja, 1 March, p. 1](https://dea.digar.ee/?a=is&oid=tallinnateataja19210301&type=staticpdf#page=1)
+
+| February list | Votes in both papers | Tallinna Teataja seats | Päevaleht seats |
+|---|---:|---:|---:|
+| 1 | 153 | 3 | 3 |
+| 2 | 108 | 2 | 2 |
+| 3 | 227 | 4 | 4 |
+| 4 | 443 | 8 | 9 |
+| 5 | 273 | 5 | 5 |
+| 6 | 123 | 3 | 2 |
+| 7 | 221 | 4 | 4 |
+| **Sum** | **1,548** | **29** | **29** |
+
+Vaba Maa gives **224** votes for list 3, making its list sum **1,545**. Tallinna Teataja prints **1,748 votes cast**, **200** above its list sum. The exact roll, participation and ballot classifications remain unverified. Postimees reported that the Ministry of the Interior withheld confirmation of the February election. It cited the **18 March** council minutes and announced new polling for **23–24 April**. Vaba Maa's April coverage described the February election as annulled. Any judicial review of the poll remains unverified. [Vaba Maa, 28 February, p. 1](https://dea.digar.ee/?a=is&oid=wabamaa19210228&type=staticpdf#page=1) · [Tallinna Teataja, 1 March, p. 1](https://dea.digar.ee/?a=is&oid=tallinnateataja19210301&type=staticpdf#page=1) · [Postimees, 22 March, p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19210322&type=staticpdf#page=2) · [Vaba Maa, 26 April, p. 4](https://dea.digar.ee/?a=is&oid=wabamaa19210426&type=staticpdf#page=4) · [National Archives ERA.40.1.444](https://ais.ra.ee/et/description-unit/view?id=110250329060) · [ERA.40.1.445](https://ais.ra.ee/et/description-unit/view?id=110250329066) · [ERA.1356.2.1277](https://ais.ra.ee/et/description-unit/view?id=110100568166)
+
+The repeat poll took place on **23–24 April**, as announced in March and reported on 26 April. The May gazette text layer reads **28 and 24 April** in the heading. The gazette lists **29 elected councillors** and begins with list 2. List 1's zero in the table counts elected entries in that roster. The press reports **44 votes** for list 1. The Tallinna Teataja scan supports **1,842 voters**, while its text layer reads **1,812**. The list votes add to **1,802**, giving gaps of **40** and **10** respectively. The invalid-paper count remains unverified. [Postimees, 22 March, p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19210322&type=staticpdf#page=2) · [Tallinna Teataja, 26 April, p. 2](https://dea.digar.ee/?a=is&oid=tallinnateataja19210426&type=staticpdf#page=2) · [Riigi Teataja, 24 May, p. 244, scan 4](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210524&type=staticpdf#page=4)
+
+| April list | Tallinna Teataja votes | Gazette elected entries |
+|---|---:|---:|
+| 1 | 44 | 0 |
+| 2 | 114 | 2 |
+| 3 | 226 | 5 |
+| 4 | 503 | 8 |
+| 5 | 196 | 3 |
+| 6 | 128 | 2 |
+| 7 | 133 | 2 |
+| 8 | 172 | 3 |
+| 9 | 111 | 1 |
+| 10 | 175 | 3 |
+| **Sum** | **1,802** | **29** |
+
+### Additional city rosters
 
 | City | Poll in 1921 | Elected councillors by list | Total | Riigi Teataja |
 |---|---|---|---:|---|
@@ -65,6 +98,7 @@ Eligible electors, participants and classified ballot-paper totals remain unveri
 | Pärnu | 5–6 February | Lists 1–8 (7, 4, 7, 15, 3, 3, 10, 3) and list 10 (4). The roster skips list 9. | 56 | [4 March, p. 95, scan 7](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210304&type=staticpdf#page=7), [p. 96, scan 8](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210304&type=staticpdf#page=8) |
 | Paide | 5–6 February | Lists 1–4 (3, 3, 5, 2) and 6–8 (1, 3, 3). The roster skips list 5. | 20 | [1 March, p. 88, scan 4](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210301&type=staticpdf#page=4) |
 | Kuressaare | 19–20 February | Lists 1–6 (6, 3, 8, 7, 9, 2). | 35 | [10 May, p. 224, scan 4](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210510&type=staticpdf#page=4) |
+| Paldiski | 19–20 February | Lists 1–4 (4, 3, 12, 1). | 20 | [12 May, p. 228, scan 4](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210512&type=staticpdf#page=4) |
 | Võru | 26–27 February | Lists 1–6 (5, 1, 9, 1, 6, 1). | 23 | [23 March, p. 128, scan 12](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210323&type=staticpdf#page=12) |
 
 - **Rakvere.** The roster marks reserves separately within the lists and ends before the Petseri heading. In Vaba Maa's press order, the ten vote counts were **942, 490, 331, 302, 168, 165, 118, 113, 78 and 63**, with **10, 5, 4, 3, 2, 2, 1, 1, 1 and 0** seats. That order differs from the gazette list numbers. The paper reported **2,796** total votes, **36** invalid and **59.8%** participation. Reading the ninth press entry as **78** gives a list sum of **2,770**. The text-layer reading of **73** gives **2,765**. Both exceed **2,760**, the result of subtracting the reported invalid votes from the printed total, by **10** and **5** respectively. The exact roll and reconciled vote total remain unverified. [Vaba Maa, 1 February, p. 4](https://dea.digar.ee/?a=is&oid=wabamaa19210201&type=staticpdf#page=4)
@@ -73,12 +107,30 @@ Eligible electors, participants and classified ballot-paper totals remain unveri
 
 Reserve counts, city vote totals and participation remain unverified for Paide and Kuressaare.
 
+The Paldiski roster gives the elected councillors. The April press discussion concerns municipal offices elected by the council and later council action. List votes, participants, reserves and any challenge to the February city poll remain unverified. [Postimees, 23 April, p. 6](https://dea.digar.ee/?a=is&oid=postimeesew19210423&type=staticpdf#page=6) · [National Archives ERA.40.1.449](https://ais.ra.ee/et/description-unit/view?id=110250329083) · [Tallinn City Archives TLA.263.1.64](https://ais.ra.ee/et/description-unit/view?id=124020531245)
+
 ## Borough polls
 
 - **Narva-Jõesuu, 22–23 January.** The heading identifies the elected borough councillors. List 5 continues into the right column, and list 6 ends before the Võru heading without a reserve subsection. Article 312 refers to the city election law, which distinguishes elected members from reserves. The published count is **37 elected entries**, with **2, 11, 11, 12 and 1** under lists 1, 3, 4, 5 and 6. The separately authorized 1921 council size, borough votes and participation remain unverified. [Riigi Teataja, 17 September 1920, pp. 1173–1174, scan 5](https://dea.digar.ee/?a=is&oid=AKriigiteataja19200917&type=staticpdf#page=5) and [scan 6](https://dea.digar.ee/?a=is&oid=AKriigiteataja19200917&type=staticpdf#page=6) · [Riigi Teataja, 23 March, p. 128, scan 12](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210323&type=staticpdf#page=12) · [Narva-Jõesuu notice](https://dea.digar.ee/?a=d&d=AKriigiteataja19210323.2.30)
 - **Põltsamaa, 13–14 February.** The joint property owners' and commercial list received **256 votes and 11 seats**. List 2 received **134 votes and five seats**. These are two of the four list results in Postimees. Sakala also printed both allocations. [Postimees, 17 February, p. 3](https://dea.digar.ee/?a=is&oid=postimeesew19210217&type=staticpdf#page=3) · [Sakala, 18 February, p. 2](https://dea.digar.ee/?a=is&oid=sakalaew19210218&type=staticpdf#page=2)
 - **Mõisaküla, 26–27 February.** Vaba Maa reported **472 votes cast** and **75% turnout**. The six printed list counts were **44, 111, 89, 100, 50 and 78**, which sum to 472. The report identifies the first three as the independent, workers' and Labour lists. The exact roll and invalid tally remain unverified. [Vaba Maa, 4 March, p. 4](https://dea.digar.ee/?a=is&oid=wabamaa19210304&type=staticpdf#page=4) · [Tallinna Teataja, 3 March, p. 4](https://dea.digar.ee/?a=is&oid=tallinnateataja19210303&type=staticpdf#page=4)
 - **Tapa, 10 April.** The workers' list received **174 votes and seven seats**, and the tenants' list received **182 votes and eight seats**. [Vaba Maa, 12 April, p. 4](https://dea.digar.ee/?a=is&oid=wabamaa19210412&type=staticpdf#page=4)
-- **Nõmme.** A notice set the borough poll for **26–27 February**. Actual polling and a complete return remain unverified. [Tallinna Teataja, 22 February, p. 5](https://dea.digar.ee/?a=is&oid=tallinnateataja19210222&type=staticpdf#page=5)
+
+### Nõmme
+
+Päevaleht announced a borough council poll for **13–14 February**. Vaba Maa's **15 February** report gives results for five lists and refers to the previous day. The lists received **1,234** votes in total, compared with **1,256** reported votes. The scan supports **2,547** electors on the roll. The paper reports about **50%** participation, and dividing 1,256 by 2,547 gives **49.31%**. The **22-vote** gap between the list sum and the reported total has no verified ballot classification. [Päevaleht, 8 February, p. 2](https://dea.digar.ee/?a=d&d=paevalehtew19210208.1.2) · [Vaba Maa, 15 February, p. 3](https://dea.digar.ee/?a=is&oid=wabamaa19210215&type=staticpdf#page=3)
+
+| List in the 15 February report | Votes | Seats |
+|---|---:|---:|
+| 1 | 437 | 14 |
+| 2 | 97 | 3 |
+| 3 | 95 | 3 |
+| 4 | 157 | 5 |
+| 5 | 448 | 15 |
+| **Sum** | **1,234** | **40** |
+
+The **22 February** Tallinna Teataja item is headed as a Nõmme borough council election notice. It schedules **26–27 February** and mentions **six** lists. The Harju county roster dates that separate council election to **27–28 February**. Päevaleht later describes a **40-member borough council** sitting on **13 March**, the starting date of the archived series of borough council minutes. How the five-list return relates to the six-list notice and the March council remains unresolved. Actual polling or a return tied to **26–27 February**, a reserve roster and the disposition of any borough election challenge remain unverified. The Harju county government's archival file concerns the borough election. The file spans 5 January 1921 to 22 June 1922. [Tallinna Teataja, 22 February, p. 5](https://dea.digar.ee/?a=is&oid=tallinnateataja19210222&type=staticpdf#page=5) · [Riigi Teataja, 22 April, p. 180, scan 4](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210422&type=staticpdf#page=4) · [Päevaleht, 15 March, p. 3](https://dea.digar.ee/?a=d&d=paevalehtew19210315.1.3) · [Tallinn City Archives TLA.184.1.2](https://ais.ra.ee/et/description-unit/view?id=124020031757) · [TLA.184.1.47](https://ais.ra.ee/et/description-unit/view?id=124020031978) · [National Archives ERA.1097.1.215](https://ais.ra.ee/et/description-unit/view?id=110100537119)
+
+## Coverage limits
 
 A nationwide compilation, final ballot and list totals that resolve the press discrepancies, and the reasons for the Narva and Valga seat differences remain unverified.

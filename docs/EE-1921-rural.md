@@ -18,10 +18,35 @@ Puurmani’s report gives a vote total. Participant and physical ballot counts r
 
 ## Postponements and repeats
 
-June reports describe the postponement of Petserimaa’s 1921 rural council elections. A 30 July local notice gives **31 July** in connection with a planned rural council election. The actual polling dates and municipal coverage of the later polls remain unverified. The Petserimaa rural election correspondence catalogue covers **7 May 1920–31 October 1921**, and its digitization link opens a sign-in page. [Wõru Teataja, 23 June 1921, PDF p. 3](https://dea.digar.ee/?a=is&oid=woruteataja19210623&type=staticpdf#page=3) · [Päevaleht, 27 June 1921, PDF p. 3](https://dea.digar.ee/?a=is&oid=paevalehtew19210627&type=staticpdf#page=3) · [Wõru Teataja, 30 July 1921, PDF p. 3](https://dea.digar.ee/?a=is&oid=woruteataja19210730&type=staticpdf#page=3) · [National Archives, ERA.13.1.1](https://ais.ra.ee/et/description-unit/view?id=110701066461)
+June reports describe the postponement of Petserimaa’s 1921 rural council elections. A 30 July local notice gives **31 July** in connection with a planned rural council election. The dates and municipal coverage of any subsequent polling in 1921 remain unverified. The Petserimaa rural election correspondence catalogue covers **7 May 1920–31 October 1921**, and its digitization link opens a sign-in page. [Wõru Teataja, 23 June 1921, PDF p. 3](https://dea.digar.ee/?a=is&oid=woruteataja19210623&type=staticpdf#page=3) · [Päevaleht, 27 June 1921, PDF p. 3](https://dea.digar.ee/?a=is&oid=paevalehtew19210627&type=staticpdf#page=3) · [Wõru Teataja, 30 July 1921, PDF p. 3](https://dea.digar.ee/?a=is&oid=woruteataja19210730&type=staticpdf#page=3) · [National Archives, ERA.13.1.1](https://ais.ra.ee/et/description-unit/view?id=110701066461)
 
 Päevaleht reported that repeat rural polling in Virumaa took place on **18–19 September 1921**, including a case where the first election had been annulled. The report covers individual elections within the county. [Päevaleht, 24 September 1921, PDF p. 7](https://dea.digar.ee/?a=is&oid=paevalehtew19210924&type=staticpdf#page=7)
 
 ## Petserimaa’s 1922 reorganization
 
-May 1922 notices describe the division of four rural municipalities into **11** and set new rural council elections for **12–13 August 1922**. The Pärnu edition of Postimees discussed the Petserimaa elections on 16 August. Polling and results remain unverified municipality by municipality. [Postimees, 24 May 1922, PDF p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19220524&type=staticpdf#page=2) · [Vaba Maa, 25 May 1922, PDF p. 3](https://dea.digar.ee/?a=is&oid=wabamaa19220525&type=staticpdf#page=3) · [Postimees, Pärnu edition, 16 August 1922, PDF p. 1](https://dea.digar.ee/?a=is&oid=postimeesparnuva19220816&type=staticpdf#page=1)
+1922 sources checked on 23 December 2026.
+
+The Interior Minister’s **23 May 1922** order delineated the reorganized rural municipalities. May notices describe the division of four municipalities into **11** and announce rural council elections for **12–13 August**. [Riigi Teataja, 27 May 1922, nos. 68–69, PDF p. 1](https://dea.digar.ee/?a=is&oid=AKriigiteataja19220527&type=staticpdf#page=1) · [PDF p. 2](https://dea.digar.ee/?a=is&oid=AKriigiteataja19220527&type=staticpdf#page=2) · [PDF p. 3](https://dea.digar.ee/?a=is&oid=AKriigiteataja19220527&type=staticpdf#page=3) · [Postimees, 24 May 1922, PDF p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19220524&type=staticpdf#page=2) · [Vaba Maa, 25 May 1922, PDF p. 3](https://dea.digar.ee/?a=is&oid=wabamaa19220525&type=staticpdf#page=3)
+
+The press gave **13–14 August** as the revised schedule by 28 July. The Tartu edition of *Postimees* and *Põhja Kodu* confirm that voting took place on **13–14 August 1922**. The Pärnu edition of *Postimees* also covered the elections. Opening dates by polling station remain unverified. [Waba Maa, 28 July 1922, PDF p. 5](https://dea.digar.ee/?a=is&oid=wabamaa19220728&type=staticpdf#page=5) · [Postimees, 16 August 1922, PDF p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19220816&type=staticpdf#page=2) · [Postimees, Pärnu edition, 16 August 1922, PDF p. 1](https://dea.digar.ee/?a=is&oid=postimeesparnuva19220816&type=staticpdf#page=1) · [Põhja Kodu, 22 August 1922, PDF p. 3](https://dea.digar.ee/?a=is&oid=pohjakodu19220822&type=staticpdf#page=3)
+
+*Päevaleht*, *Kaja* and *Postimees* printed closely matching turnout accounts. The table follows the *Postimees* printing, with the Pankjavitsa reading checked against *Päevaleht*. [Päevaleht, 21 August 1922, PDF p. 1](https://dea.digar.ee/?a=is&oid=paevalehtew19220821&type=staticpdf#page=1) · [Kaja, 22 August 1922, PDF p. 2](https://dea.digar.ee/?a=is&oid=kaja19220822-1&type=staticpdf#page=2) · [Postimees, 25 August 1922, PDF p. 6](https://dea.digar.ee/?a=is&oid=postimeesew19220825&type=staticpdf#page=6)
+
+| Rural municipality | Reported turnout |
+| --- | ---: |
+| Satserinna | Up to 30% |
+| Vilo | About 40% |
+| Külje | 50% |
+| Senno | 48% |
+| Pankjavitsa | 46% |
+| Laura | 50% |
+| Petseri rural municipality | 20% |
+| Irboska | 21% |
+| Obinitsa | 53% |
+| Järvesuu | 68% |
+
+The Obinitsa and Järvesuu paragraph also prints **62%**. The municipality associated with that figure remains unresolved. [Postimees, 25 August 1922, PDF p. 6](https://dea.digar.ee/?a=is&oid=postimeesew19220825&type=staticpdf#page=6)
+
+By 15 September, *Postimees* was reporting on council meetings and elections of rural administrations after the council polls. It discussed a Laura objection and possible repeat polling. The National Archives dates the Laura rural council election complaint file to **23–30 August 1922**. A definitive ruling, completed replacement poll and revised Laura figures remain unverified. [Postimees, 15 September 1922, PDF p. 3](https://dea.digar.ee/?a=is&oid=postimeesew19220915&type=staticpdf#page=3) · [National Archives, ERA.4457.1.913](https://ais.ra.ee/et/description-unit/view?id=110703573143)
+
+The National Archives catalogues a 1922 returns file, **ERA.953.1.22**, without a public scan link. Certified municipal returns, countywide turnout and totals for the electorate, participants, ballot papers and seats remain unverified. The next documented ordinary cycle took place on **4–5 November 1923**. [National Archives, ERA.953.1.22](https://ais.ra.ee/et/description-unit/view?id=110100566524) · [1923 rural council elections](EE-1923-rural.md)

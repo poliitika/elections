@@ -195,7 +195,11 @@ The [county council returns](EE-1921-county.md) cover part of the 27–28 Februa
 
 #### June 1921 rural council elections
 
-The [rural council reports](EE-1921-rural.md) cover the ordinary 19–20 June poll, local results and September repeat polls in Virumaa. Petserimaa postponed its June elections. The August 1922 schedule followed the division of four rural municipalities into eleven.
+The [rural council reports](EE-1921-rural.md) cover the ordinary 19–20 June poll, local results and September repeat polls in Virumaa. Petserimaa postponed its June elections.
+
+#### August 1922 rural council elections in Petserimaa
+
+The May notices announced the division of four rural municipalities into eleven and proposed elections on 12–13 August. [Reports of the completed poll](EE-1921-rural.md#petserimaas-1922-reorganization) give 13–14 August 1922. Newspapers reported turnout for ten municipalities. Countywide turnout remains unknown because the electorate and participant counts are missing.
 
 #### November 1923 rural council elections
 

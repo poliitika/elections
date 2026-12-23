@@ -197,7 +197,9 @@ The official rosters record 29 seats in Rakvere, 23 in Võru, 56 in Pärnu and 4
 
 The [1921 city and borough returns](EE-1921-urban.md) cover staggered polls. In Tallinn, *Päevaleht* reported 48,482 votes cast, including 420 invalid and 48,062 valid. In Tartu, the February 1921 reports give 63.6% turnout. The [December 1923 comparison](EE-1923-urban.md) gives 66% for the earlier election and 54% for December 1923.
 
-The official rosters for 29–30 January list 45 elected councillors in Narva and 20 in Petseri. The separate Narva-Jõesuu borough roster for 22–23 January lists 37 entries. For Valga’s 12–13 February poll, the official roster lists 40 councillors and the seat counts in *Vaba Maa* sum to 39.
+The 22–23 January rosters list 28 elected councillors in Viljandi and 37 in the borough of Narva-Jõesuu. The official rosters for 29–30 January list 45 in Narva, 20 in Petseri and 29 in Rakvere. For Rakvere, *Vaba Maa* reported 2,796 votes, including 36 invalid. Subtracting these leaves 2,760 votes, while the ten list counts in the scan sum to 2,770.
+
+Paide and Pärnu voted on 5–6 February, electing 20 and 56 councillors respectively. The Pärnu edition of *Postimees* reported 7,964 submitted votes. Its list counts sum to 7,932. The reports leave the difference of 32 unexplained. For Valga’s 12–13 February poll, the official roster lists 40 councillors and the seat counts in *Vaba Maa* sum to 39. The Kuressaare roster for 19–20 February lists 35 elected councillors and the Võru roster for 26–27 February lists 23.
 
 #### February 1921 county council elections
 

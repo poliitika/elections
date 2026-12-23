@@ -165,6 +165,10 @@ The *Valimistel osalemine* table records 14,784 candidacies and 2,951 elected ca
 
 The party-results page and the archive’s 4 December 2013 *Voting Result by Parties* XML give 625,334 votes overall. The statistical volume’s *Hääletamistulemus* table gives 625,336 valid ballots. Tallinn differs by one (218,505 in the party report and 218,506 in the statistical volume), as does Valga county (14,804 and 14,805). The other 15 geographic totals agree. The party report has six party rows and gives no separate vote totals for local alliances and independents. The group assignments of the two votes remain unverified. Keep `municipal.results` omitted until the final group votes can be reconciled. [Party results](https://kov2013.vvk.ee/party-results.html) · [Official XML catalogue](https://www.valimised.ee/et/valimiste-arhiiv/valimiste-avaandmed) · [Statistical volume, PDF p. 115](https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=115)
 
+#### May 1919 city elections
+
+The [municipal election reports](EE-1919-urban.md) cover Tartu on 18 May and Tallinn on 25 May, after the April Constituent Assembly election. Tartu’s eight list counts sum to 17,539 valid votes. For Tallinn, *Päevaleht* reported 25,286 votes in May 1919 and gave 29,190 in a 1921 comparison. The reason for the difference remains unverified.
+
 #### 1921 city and borough elections
 
 The [1921 city and borough returns](EE-1921-urban.md) cover staggered polls. In Tallinn, *Päevaleht* reported 48,482 votes cast, including 420 invalid and 48,062 valid. In Tartu, the February 1921 reports give 63.6% turnout. The [December 1923 comparison](EE-1923-urban.md) gives 66% for the earlier election and 54% for December 1923.

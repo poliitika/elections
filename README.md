@@ -84,7 +84,7 @@ All 14 parliamentary elections include district seats and `valid_ballots`. For 1
 
 ## Internet voting
 
-Municipal internet voting starts in 2005 and covers national totals. In 2013, the published 146 cancellations were paper-ballot overrides. The intermediate fields remain omitted because the stage of the single invalid ballot is unverified. In 2021, 1,966 paper-ballot overrides and one invalid ballot were excluded before counting, leaving 273,620 counted and valid ballots. In 2025, 270,818 ballots entered the count. Three were invalid, leaving 270,815 valid. [Municipal sources and counting rules](docs/CONTRIBUTING.md#municipal-councils)
+Municipal internet voting starts in 2005 and covers national totals. In 2013, subtracting 146 cancellations from 133,808 internet voters gives 133,662 counted votes. The footnote on invalid votes applies to 2011. The 2013 figures leave the treatment of one invalid vote and the number of paper overrides unclear. In 2021, 1,966 paper-ballot overrides and one invalid ballot were excluded before counting, leaving 273,620 counted and valid ballots. In 2025, 270,818 ballots entered the count. Three were invalid, leaving 270,815 valid. [Municipal sources and counting rules](docs/CONTRIBUTING.md#municipal-councils)
 
 From 2007 for the Riigikogu and 2009 for the European Parliament, each group's `internet_votes` is the valid online **subset** of its `votes`. For example, in 2023 Eesti Reformierakond received 130,072 of its 190,632 votes online. Subtract, rather than add, to get its 60,560 paper votes.
 

@@ -8529,9 +8529,9 @@
         },
         {
           "field": "internet_voting",
-          "checked_on": "2026-12-22",
+          "checked_on": "2026-12-23",
           "source": "https://www.valimised.ee/en/archive/statistics-about-internet-voting-estonia",
-          "comment": "The English statistics identify the 146 reported cancellations as paper-ballot overrides. Both the counted column and the online group totals give 133662. The counting stage of the separately reported invalid ballot remains unverified, so the intermediate fields are omitted."
+          "comment": "The English table labels the 146 as i-votes cancelled by paper ballot. The Estonian table labels the column as cancellations. 133,808 - 146 = 133,662 counted i-votes. Only the 2011 invalid-vote cell has the asterisk. The 2013 entry of one invalid i-vote is unmarked. Its accounting stage and the paper-only cancellation count remain unverified."
         },
         {
           "field": "home_voting",

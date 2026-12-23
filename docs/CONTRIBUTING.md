@@ -171,7 +171,7 @@ The [1917 election rules](EE-1917-county.md) provided for separate votes at coun
 
 #### City council elections in 1917
 
-The [Tallinn returns](EE-1917-urban.md) for 6 August Julian (19 August Gregorian) report 70,050 votes and 101 seats. The vote columns and seat counts cannot yet be matched list by list. The reported July sittings of Narva’s new council conflict with the August election date in the National Library chronology.
+The [Tallinn returns](EE-1917-urban.md) for 6 August Julian (19 August Gregorian) report 70,050 votes and 101 seats. The vote columns and seat counts cannot yet be matched list by list. The first reported sitting of Narva’s new council on 26 July Julian (8 August Gregorian) predates the 19 August Gregorian poll listed in the National Library chronology. Narva’s polling date remains unresolved.
 
 #### County councils in 1918–1920
 

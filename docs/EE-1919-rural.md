@@ -12,7 +12,17 @@ The September 1920 Petserimaa rules refer to the **11 October 1919** temporary l
 
 In March 1919, *Maaliit* reported proposed rural election dates including **9 March** and **16 March**. Later reports recorded postponements affecting Tartu, Võru, Viljandi and Saare counties. A completed polling schedule for all rural municipalities remains unverified. [Maaliit, 4 March 1919, PDF p. 1](https://dea.digar.ee/?a=is&oid=maaliit19190304&type=staticpdf#page=1) · [16 March 1919, PDF p. 3](https://dea.digar.ee/?a=is&oid=maaliit19190316&type=staticpdf#page=3) · [Postimees, 17 March 1919, PDF p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19190317&type=staticpdf#page=2)
 
-In August, *Postimees* published a revised schedule for **21 September 1919**. A separate local return reports polling on **7 September 1919** in **Kuremaa** and gives **18 council seats**, divided **6 and 12**. The report's figures describe seat allocations. The electorate, attendance, list votes and ballot-paper counts for Kuremaa remain unverified. [Postimees, 7 August 1919, PDF p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19190807&type=staticpdf#page=2) · [12 September 1919, PDF p. 6](https://dea.digar.ee/?a=is&oid=postimeesew19190912&type=staticpdf#page=6)
+The Interior Ministry set **21 September 1919** for rural municipalities whose March elections had yet to take place. *Saaremaa* reported the same revised date for the municipalities covered in that county. [Postimees, 7 August 1919, PDF p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19190807&type=staticpdf#page=2) · [Saaremaa, 13 August 1919, PDF p. 3](https://dea.digar.ee/?a=is&oid=saaremaa19190813&type=staticpdf#page=3)
+
+A notice for **20–21 September** lists a Kaarli polling district. The Pihtla notice gave **22 September**, and an 11 October report discussed postponement of the Pihtla election. Completed polling dates for both cases remain unverified. [Sakala, 17 September 1919, PDF p. 4](https://dea.digar.ee/?a=is&oid=sakalaew19190917&type=staticpdf#page=4) · [Saaremaa, 20 September 1919, PDF p. 3](https://dea.digar.ee/?a=is&oid=saaremaa19190920&type=staticpdf#page=3) · [Meie Maa, 11 October 1919, PDF p. 2](https://dea.digar.ee/?a=is&oid=meiemaaew19191011&type=staticpdf#page=2)
+
+- **Kuremaa, 7 September 1919.** The local return gives **18 council seats**, divided **6 and 12**. The electorate, attendance, list votes and ballot-paper counts remain unverified. [Postimees, 12 September 1919, PDF p. 6](https://dea.digar.ee/?a=is&oid=postimeesew19190912&type=staticpdf#page=6)
+- **Kavastu, Tartumaa, 7 September 1919.** The local report gives **1,500 eligible voters** and **about 350 votes cast**. [Maaliit, 11 September 1919, PDF p. 3](https://dea.digar.ee/?a=is&oid=maaliit19190911&type=staticpdf#page=3)
+- **Kärla, Saaremaa, 21 September 1919.** The local report gives **1,904 listed voters** and **344 participants**, yielding **18.07% turnout**. A separate item on the same page reports **403 votes cast** on 21 September. The municipality for that figure remains unverified. [Meie Maa, 30 September 1919, PDF p. 2](https://dea.digar.ee/?a=is&oid=meiemaaew19190930&type=staticpdf#page=2)
+
+*Waba Maa* independently reports that new rural councils were elected on 21 September in Saaremaa municipalities covered by the revised date. [Waba Maa, 3 October 1919, PDF p. 2](https://dea.digar.ee/?a=is&oid=wabamaa19191003&type=staticpdf#page=2)
+
+Complete council seat allocations and counts of valid and invalid ballot papers for Kavastu and Kärla remain unverified.
 
 ## 1920 catalogue evidence
 

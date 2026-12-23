@@ -169,6 +169,10 @@ The party-results page and the archive’s 4 December 2013 *Voting Result by Par
 
 The [1917 election rules](EE-1917-county.md) provided for separate votes at county electoral meetings to choose county councillors and rural representatives to Maapäev. The Järva report records 41 votes for the county council. The two list counts add to 36, leaving five votes unexplained.
 
+#### City council elections in 1917
+
+The [Tallinn returns](EE-1917-urban.md) for 6 August Julian (19 August Gregorian) report 70,050 votes and 101 seats. The vote columns and seat counts cannot yet be matched list by list. The reported July sittings of Narva’s new council conflict with the August election date in the National Library chronology.
+
 #### County councils in 1918–1920
 
 The [county council records](EE-1918-1920-county.md) document resumed sittings in Viljandi and Pärnu in November 1918. Twelve councillors attended the Pärnu sitting. The sources leave the council’s full size and any general county election in 1918–1920 unverified. The September 1920 law set out the procedure for the 1921 elections.

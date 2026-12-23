@@ -130,6 +130,7 @@
     "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=107",
     "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=115",
     "https://kov2013.vvk.ee/party-results.html",
+    "https://www.valimised.ee/sites/default/files/2022-02/KOV2013_election_result_data.zip",
     "https://www.valimised.ee/en/archive/statistics-about-internet-voting-estonia",
     "https://www.valimised.ee/sites/default/files/uploads/eh/KPMG_VVK_e-haaletamise_auditi_lopparuanne_2013.pdf#page=5",
     "https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/kohaliku-omavalitsuse-volikogu-valimised-2021",
@@ -3844,8 +3845,8 @@
       "flags": [
         {
           "field": "voters",
-          "checked_on": "2026-12-22",
-          "comment": "The 9 March 1995 evening series gives 545,770 participants, with 540,699 valid and 5,071 invalid ballots in the 11 March table. The current archive gives 545,801 participants, with the same valid total and 5,102 invalid ballots. The 31 additional participants match the increase of 31 invalid ballots. The reason for the adjustment remains unverified.",
+          "checked_on": "2026-12-23",
+          "comment": "The 9 March 1995 evening figures give 545,770 participants, 540,699 valid votes and 5,071 invalid ballots. The current archive gives 545,801 participants, the same valid total and 5,102 invalid ballots. The archived district returns count 6,647 participants abroad and the later commission table counts 6,678. Domestic participation matches in all 11 districts. The reason for the change and the location of the additional invalid ballots remain unverified.",
           "source": "https://dea.digar.ee/?a=is&oid=eestisonumid19950311&type=staticpdf#page=2"
         },
         {
@@ -3856,9 +3857,9 @@
         },
         {
           "field": "turnout_denominator",
-          "checked_on": "2026-12-22",
+          "checked_on": "2026-12-23",
           "source": "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=35",
-          "comment": "The 9 March 1995 evening series and the current election archive give 791,957 eligible voters, matching the parliamentary district total. The commission compendium gives 791,988, an electorate difference of 31. Any link to the participation difference remains unverified."
+          "comment": "The 9 March 1995 evening figures and current archive give 791,957 eligible voters, matching the parliamentary district total. The commission compendium gives 791,988. Both series include 785,310 domestic electors. The overseas counts differ by 31 in both the electorate and participation columns (6,647 versus 6,678). The date and reason for the change remain unverified."
         }
       ],
       "advance_voting": {
@@ -8520,9 +8521,9 @@
       "flags": [
         {
           "field": "valid_ballots",
-          "checked_on": "2026-12-21",
+          "checked_on": "2026-12-23",
           "source": "https://kov2013.vvk.ee/party-results.html",
-          "comment": "The party results page shows 625334 votes. The archive and consolidated report (PDF pp. 99 and 115) give 625336 valid ballots, which with 4714 invalid ballots match turnout."
+          "comment": "The party results page and 4 December 2013 group results XML give 625,334 votes. The statistical volume (PDF pp. 99 and 115) gives 625,336 valid ballots, matching 630,050 participants less 4,714 invalid ballots. The group totals fall short by one vote in Tallinn and one in Valga County. The affected groups and the cause remain unverified."
         },
         {
           "field": "internet_voting",

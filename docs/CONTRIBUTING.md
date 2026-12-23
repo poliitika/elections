@@ -181,13 +181,15 @@ The [county council records](EE-1918-1920-county.md) document resumed sittings i
 
 The [rural council records](EE-1919-rural.md) document polling in Kuremaa and Kavastu on 7 September and in Kärla on 21 September. In Kärla, 344 of 1,904 listed voters participated (18.07%). The temporary rules for Petserimaa allowed appointments. The archive catalogue dates a ministry file to 31 March 1920 and gives no polling date.
 
-#### May and June 1919 city elections
+#### 1919 city elections
 
-The [municipal election reports](EE-1919-urban.md) cover nine cities that voted after the April Constituent Assembly election. Four voted on 18 May. The official rosters list 29 elected councillors in Haapsalu, 20 in Paide and 35 in Kuressaare. Tartu’s eight list counts sum to 17,539 valid votes.
+The [municipal election reports](EE-1919-urban.md) give polling dates for eleven cities. Four voted on 18 May. The official rosters list 29 elected councillors in Haapsalu, 20 in Paide and 35 in Kuressaare. Tartu’s eight list counts sum to 17,539 valid votes.
 
-Tallinn, Rakvere, Võru and Pärnu voted on 25 May. For Tallinn, the ten list counts reconciled across three newspapers sum to 25,286, matching the May 1919 total in *Päevaleht*. Its 1921 comparison gives 29,190 votes. The reason for the difference remains unverified.
+Tallinn, Rakvere, Võru, Pärnu and Narva voted on 25 May. For Tallinn, the ten list counts reconciled across three newspapers sum to 25,286, matching the May 1919 total in *Päevaleht*. Its 1921 comparison gives 29,190 votes. The reason for the difference remains unverified.
 
-The official rosters record 29 seats in Rakvere, 23 in Võru and 56 in Pärnu. Viljandi voted on 1 June. Its official roster and *Sakala* agree on the allocation of 28 seats. Press accounts disagree on the vote count for list 1.
+The official rosters record 29 seats in Rakvere, 23 in Võru, 56 in Pärnu and 45 in Narva. Viljandi voted on 1 June. Its official roster and *Sakala* agree on the allocation of 28 seats. Press accounts disagree on the vote count for list 1.
+
+*Vaba Maa* reported 559 votes in Petseri on 28 September and a subsequent challenge to the election. The court’s ruling remains unverified. Reports also refer to a council elected in undivided Valga in 1919. The polling date is unknown. The July 1920 transfer of municipal administration followed the division of the town.
 
 #### 1921 city and borough elections
 

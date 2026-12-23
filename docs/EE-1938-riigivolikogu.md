@@ -17,6 +17,37 @@ A dash marks an unverified figure. For constituency 19, *Tartumaa Teataja* gives
 
 For constituency 23, *Järva Teataja* gives 6,978 participants and *Teataja* gives 6,973. Both report 50 invalid papers and agree on the figures shown for constituency 24, including 24 invalid papers. In constituency 25, the reported valid votes and invalid papers add to the reported participation (6,235 + 12 = 6,247). [Järva Teataja, 28 February 1938, scan p. 2](https://dea.digar.ee/?a=is&oid=jarvateatajaew19380228&type=staticpdf#page=2) · [Teataja, 28 February 1938, scan p. 2](https://dea.digar.ee/?a=is&oid=teatajakaja19380228&type=staticpdf#page=2) · [Pärnumaa Teataja, 1 March 1938, scan p. 2](https://dea.digar.ee/?a=is&oid=parnumaateataja19380301&type=staticpdf#page=2)
 
+## Additional constituency reports
+
+These 19 contested constituencies have preliminary figures published on 28 February and 1 March 1938. Each row gives the source of its reported figures. Dashes mark unverified counts or area labels. The area labels follow the district schedule. [Election act and district schedule, Riigi Teataja, 3 September 1937](https://dea.digar.ee/?a=d&d=AKriigiteataja19370903.2.5)
+
+| Constituency | Area | Eligible electors | Reported participants | Reported valid papers | Reported invalid papers | Source |
+| --- | --- | ---: | ---: | ---: | ---: | --- |
+| 21 | — | 9,399 | 6,482 | — | — | [Pärnumaa Teataja, 1 March, scan p. 2][rv1938-parnu-2] |
+| 26 | — | 9,144 | 6,864 | — | 61 | [Pärnumaa Teataja, 1 March, scan p. 2][rv1938-parnu-2] |
+| 27 | — | 9,442 | 7,100 | — | 69 | [Pärnumaa Teataja, 1 March, scan p. 2][rv1938-parnu-2] |
+| 29 | Petserimaa | — | 7,478 | — | — | [Pärnumaa Teataja, 1 March, scan p. 2][rv1938-parnu-2] |
+| 43 | Tartu | 10,200 | 7,254 | — | — | [Pärnumaa Teataja, 1 March, scan p. 7][rv1938-parnu-7] |
+| 44 | Tartu | 10,261 | 7,285 | — | — | [Pärnumaa Teataja, 1 March, scan p. 7][rv1938-parnu-7] |
+| 45 | Tartu | 9,679 | 7,657 | — | — | [Pärnumaa Teataja, 1 March, scan p. 7][rv1938-parnu-7] |
+| 46 | Tartu | 10,387 | 7,212 | — | — | [Pärnumaa Teataja, 1 March, scan p. 7][rv1938-parnu-7] |
+| 47 | Tartumaa | 8,011 | — | — | — | [Pärnumaa Teataja, 1 March, scan p. 7][rv1938-parnu-7] |
+| 48 | Tartumaa | 9,425 | 6,328 | — | — | [Järva Teataja, 28 February, scan p. 7][rv1938-jarva-7] |
+| 49 | Tartumaa | 9,277 | 5,857 | — | — | [Järva Teataja, 28 February, scan p. 7][rv1938-jarva-7] |
+| 50 | Tartumaa | 8,528 | 5,419 | — | — | [Pärnumaa Teataja, 1 March, scan p. 7][rv1938-parnu-7] |
+| 51 | Tartumaa | — | 4,642 | — | — | [Järva Teataja, 28 February, scan p. 7][rv1938-jarva-7] |
+| 52 | Tartumaa | — | 6,039 | — | — | [Järva Teataja, 28 February, scan p. 7][rv1938-jarva-7] |
+| 53 | Tartumaa | 8,643 | 5,730 | — | — | [Pärnumaa Teataja, 1 March, scan p. 7][rv1938-parnu-7] |
+| 54 | Tartumaa | — | 6,164 | — | — | [Pärnumaa Teataja, 1 March, scan p. 7][rv1938-parnu-7] |
+| 56 | Valga | — | 6,690 | — | — | [Järva Teataja, 28 February, scan p. 7][rv1938-jarva-7] |
+| 57 | Valgamaa | 7,753 | 5,804 | — | — | [Järva Teataja, 28 February, scan p. 7][rv1938-jarva-7] |
+| 58 | Valgamaa | 7,977 | — | — | — | [Tartumaa Teataja, 28 February, scan p. 7][rv1938-tartu-7] |
+
+[rv1938-parnu-2]: https://dea.digar.ee/?a=is&oid=parnumaateataja19380301&type=staticpdf#page=2
+[rv1938-parnu-7]: https://dea.digar.ee/?a=is&oid=parnumaateataja19380301&type=staticpdf#page=7
+[rv1938-jarva-7]: https://dea.digar.ee/?a=is&oid=jarvateatajaew19380228&type=staticpdf#page=7
+[rv1938-tartu-7]: https://dea.digar.ee/?a=is&oid=tartumaateataja19380228&type=staticpdf#page=7
+
 ## Constituencies 65–74
 
 | Constituency | Eligible electors | Reported participants | Reported valid votes |

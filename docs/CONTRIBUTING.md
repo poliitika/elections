@@ -210,6 +210,8 @@ The [Tallinn returns](EE-1917-urban.md#tallinn) for 6 August Julian (19 August G
 
 [Paide](EE-1917-urban.md#paide) polled on 18 June / 1 July 1917 and recorded 1,229 votes cast, including eight papers without a list, and 20 reported seats. [Haapsalu](EE-1917-urban.md#haapsalu) polled on 6 / 19 August 1917 and recorded 682 votes cast, including 32 invalid papers, and 20 reported seats. [Kuressaare](EE-1917-urban.md#kuressaare) polled on 23 July / 5 August 1917, with 844 civilian and 880 military participants and a published composition totalling 35 councillors. Completion of its announced 6 / 19 August repeat remains unverified. Dates are Julian / Gregorian.
 
+[Undivided Valga](EE-1917-urban.md#valga) polled on 16 / 29 July 1917 and recorded 7,779 votes cast, about 80% turnout and 40 seats across five numbered lists. [Paldiski](EE-1917-urban.md#paldiski) has a proposed 20-member council replacing the previous 12-member council and a reported sitting on 4 / 17 August. Its public poll remains unverified. Dates are Julian / Gregorian.
+
 Tartu voted on 20 August Julian (2 September Gregorian). The [published results](EE-1917-urban.md#tartu) give 24,554 list votes and 60 seats across seven lists. A later report describes a separate council sitting to choose Tartu’s Maapäev representatives.
 
 #### Rural council elections in 1917

@@ -102,6 +102,27 @@ The city council poll took place on 23 July (Julian) / 5 August (Gregorian) 1917
 
 The 1 August report describes a challenge and a repeat election set for 6 August (Julian) / 19 August (Gregorian). Completed repeat polling and the final outcome of the challenge remain unverified. Signed final municipal protocols for the three cities were not located. [Tallinna Teataja, 1 August, article scan p. 1](https://dea.digar.ee/?a=is&oid=tallinnateataja19170801.2.79&type=logicalsectionpdf#page=1)
 
+## Valga
+
+The 1917 return covers the undivided city of Valga (Walk), before the 1920 border division between Valga and Valka. The 12 (25) July notice announced the city council poll for 16 July (Julian) / 29 July (Gregorian) 1917. Reports on 19 July (1 August) and 21 July (3 August) confirm polling on that date and give 7,779 votes cast, about 80% turnout and 40 council seats. The 1 (14) August report repeats the seat allocation. [Valka municipality, city history](https://www.valka.lv/lv/vesture) · [Tallinna Teataja, 12 July, notice, article scan p. 1](https://dea.digar.ee/?a=is&oid=tallinnateataja19170712.2.38&type=logicalsectionpdf#page=1) · [Postimees, 19 July, article scan p. 1](https://dea.digar.ee/?a=is&oid=postimeesew19170719.2.32&type=logicalsectionpdf#page=1) · [Tallinna Teataja, 21 July, article scan p. 1](https://dea.digar.ee/?a=is&oid=tallinnateataja19170721.2.47&type=logicalsectionpdf#page=1) · [Postimees, 1 August, article scan p. 1](https://dea.digar.ee/?a=is&oid=postimeesew19170801.2.37&type=logicalsectionpdf#page=1)
+
+| List | Votes | Seats |
+|---|---:|---:|
+| 1 | 2,843 | 15 |
+| 2 | 2,852 | 15 |
+| 3 | 953 | 5 |
+| 4 | 245 | 1 |
+| 5 | 886 | 4 |
+| **Total** | **7,779** | **40** |
+
+The exact electorate, invalid-paper count and signed municipal return remain unverified.
+
+## Paldiski
+
+A 2 August (Julian) / 15 August (Gregorian) 1917 report on Paldiski (Baltiski) describes a proposed 20-member city council in place of the previous 12-member council. The 8 (21) August report describes a city council sitting on 4 (17) August to discuss municipal languages. The public poll, votes cast and mandates awarded remain unverified. [Päewaleht, 2 August, article scan p. 1](https://dea.digar.ee/?a=is&oid=paevalehtew19170802.2.11&type=logicalsectionpdf#page=1) · [Päewaleht, 8 August, article scan p. 5](https://dea.digar.ee/?a=is&oid=paevalehtew19170808.2.5&type=logicalsectionpdf#page=5)
+
+The National Archives catalogues city council election and military correspondence under EAA.3064.1.349, with catalogue dates from 18 April 1917 to 22 February 1918. A public scan of the file was not located. [National Archives inventory, EAA.3064.1.349](https://ais.ra.ee/et/description-unit/view?id=200251221595)
+
 ## Maapäev
 
 The city polls elected municipal councillors. Urban representatives to the Provisional Provincial Council (Maapäev) were chosen separately after the municipal elections. The account of Narva’s July sittings also reports a separate election to Maapäev without specifying a date. The checked sources leave the dates when Tallinn and Narva chose their representatives unverified. [Wõru Teataja, 8 August 1917, PDF p. 3](https://dea.digar.ee/?a=is&oid=woruteataja19170808&type=staticpdf#page=3) · [National Library chronology](https://meieparlamentjaaeg.nlib.ee/1917-maapaev) · [National Archives, ERA.78.1.47](https://ais.ra.ee/et/description-unit/view?id=110701106992).

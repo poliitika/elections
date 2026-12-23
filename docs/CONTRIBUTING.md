@@ -171,7 +171,7 @@ The [rural council records](EE-1919-rural.md) distinguish the March postponement
 
 #### May 1919 city elections
 
-The [municipal election reports](EE-1919-urban.md) cover Tartu on 18 May and Tallinn on 25 May, after the April Constituent Assembly election. Tartu’s eight list counts sum to 17,539 valid votes. For Tallinn, *Päevaleht* reported 25,286 votes in May 1919 and gave 29,190 in a 1921 comparison. The reason for the difference remains unverified.
+The [municipal election reports](EE-1919-urban.md) cover Tartu on 18 May and Tallinn on 25 May, after the April Constituent Assembly election. Tartu’s eight list counts sum to 17,539 valid votes. For Tallinn, the ten list counts reconciled across three newspapers sum to 25,286, matching the May 1919 total in *Päevaleht*. Its 1921 comparison gives 29,190 votes. The reason for the difference remains unverified.
 
 #### 1921 city and borough elections
 

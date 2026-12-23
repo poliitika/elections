@@ -37,7 +37,11 @@ The State Central Bureau of Statistics grouped affiliated district lists for nat
 
 #### 1920 ballot counts
 
-Section 70 of the election act requires precincts to count unopened envelopes and record any difference from attendance marked on the roll. Sections 71–74 govern the classification and recording of invalid papers. Sections 75–77 require separate bundles and district review before valid totals are fixed. The published participation figure has yet to be reconciled with the envelope count. The consolidated results table, ERA.80.1.142a, is the main archival lead. Its catalogue entry has no public scan link. [Election act, §§ 70–77, printed pp. 839–840](https://dea.digar.ee/?a=is&oid=AKriigiteataja19200730&type=staticpdf#page=7) · [Consolidated results table](https://ais.ra.ee/et/description-unit/view?id=110700493594)
+*Waba Maa* and *Tallinna Teataja* also reported 471,228 list votes. The difference of 3,299 between the 474,527 participants and the reviewed list-vote total remains unclassified. [Waba Maa, 16 December 1920, scan p. 8](https://dea.digar.ee/?a=is&oid=wabamaa19201216&type=staticpdf#page=8) · [Waba Maa, 17 December 1920, scan p. 1](https://dea.digar.ee/?a=is&oid=wabamaa19201217&type=staticpdf#page=1) · [Tallinna Teataja, 18 December 1920, scan p. 3](https://dea.digar.ee/?a=is&oid=tallinnateataja19201218&type=staticpdf#page=3)
+
+Section 70 of the election act requires precincts to count unopened envelopes and record any difference from attendance marked on the roll. Sections 71–74 govern the classification and recording of invalid papers. Sections 75–77 require separate bundles and district review before valid totals are fixed. The published participation figure has yet to be reconciled with the envelope count. [Election act, §§ 70–77, printed pp. 839–840](https://dea.digar.ee/?a=is&oid=AKriigiteataja19200730&type=staticpdf#page=7)
+
+The archive catalogues the consolidated results table (ERA.80.1.142a), district election committee protocol copies and related records (ERA.80.1.120, 16 October 1920–15 January 1921), and Tallinn district election committee minutes (ERA.80.1.143, 21 September–9 December 1920). The catalogue entries have no public scan links. [Consolidated results table](https://ais.ra.ee/et/description-unit/view?id=110700493594) · [District protocols](https://ais.ra.ee/et/description-unit/view?id=110700493050) · [Tallinn minutes](https://ais.ra.ee/et/description-unit/view?id=110700493073)
 
 #### 1923 constituency votes
 

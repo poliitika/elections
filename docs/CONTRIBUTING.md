@@ -175,7 +175,7 @@ The [1921 city and borough returns](EE-1921-urban.md) cover staggered polls. In 
 
 #### February 1921 county council elections
 
-The [county council returns](EE-1921-county.md) cover part of the 27–28 February poll. Published election notices give the seats filled in Järva, Pärnu, Saare, Viljandi and Võru. Valga’s notice scheduled voting for 24–25 April and specified 15 seats. The outcome in Valga and the national totals remain unverified.
+The [county council returns](EE-1921-county.md) cover part of the 27–28 February poll. Published election notices give the seats filled in Järva, Pärnu, Saare, Viljandi and Võru. Valga’s notice scheduled voting for 24–25 April and specified 15 seats. Two newspapers reported a Valga council sitting on 13 June. Actual poll dates and results for Valga and Petseri and the national totals remain unverified.
 
 #### June 1921 rural council elections
 

@@ -106,18 +106,66 @@ The Tallinn–Haapsalu lower court dismissed the Lääne challenge. On 1 June th
 
 **Harju county.** Both polls fall outside the eight-county subtotal. Complete certified returns remain unverified. For statistical coverage see the [Eesti Statistika, 1927 index](https://www.digar.ee/arhiiv/et/perioodika?id=2615).
 
-| Poll or decision in 1927 | Press evidence | Dated sources |
-| --- | --- | --- |
-| **20–21 March, annulled** | Maa reported 55,956 eligible county voters before polling in an account that also covered parish elections. The final county council roll remains unknown. Elu’s eleven vote figures sum to **28,772** and seven seat allocations to **18**. | [Teataja, 18 March 1927, p. 4](https://dea.digar.ee/?a=d&d=teatajakaja19270318.1.4), [Maa, 19 March 1927, p. 2](https://dea.digar.ee/?a=d&d=maatln19270319.1.2), [Elu, 26 March 1927, p. 1](https://dea.digar.ee/?a=d&d=eluvoruvalgapetseri19270326.1.1) |
-| March participation | August comparisons give **29,775 March participants**, 1,003 more than Elu’s sum. Valid and invalid totals remain unknown. | [Postimees, 24 August 1927, p. 5](https://dea.digar.ee/?a=d&d=postimeesew19270824.1.5), [Waba Maa, 24 August 1927, p. 3](https://dea.digar.ee/?a=d&d=wabamaa19270824.1.3) |
-| 4 May | The lower court (rahukogu) upheld the Interior Ministry’s protest and annulled the March poll. | [Waba Maa, 5 May 1927, p. 3](https://dea.digar.ee/?a=d&d=wabamaa19270505.1.3), [Päevaleht, 3 June 1927, p. 5](https://dea.digar.ee/?a=is&oid=paevalehtew19270603&type=staticpdf#page=5) |
-| 1 June | The Supreme Court (Riigikohus) left the annulment in force. Harju had to vote again. | [Waba Maa, 4 June 1927, p. 9](https://dea.digar.ee/?a=d&d=wabamaa19270604.1.9), [Oma Maa, 4 June 1927, p. 2](https://dea.digar.ee/?a=d&d=omamaa19270604.1.2) |
-| **21–22 August 1927, rerun** | Postimees announced these dates and reported **23,733 votes** in a partial count on 24 August. Waba Maa reported **27,155 participants** on 27 August. | [Postimees, 7 July 1927, p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19270707&type=staticpdf#page=2), [Postimees, 19 August 1927, p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19270819&type=staticpdf#page=2), [Postimees, 24 August 1927, p. 5](https://dea.digar.ee/?a=d&d=postimeesew19270824.1.5), [Waba Maa, 27 August 1927, p. 4](https://dea.digar.ee/?a=is&oid=wabamaa19270827&type=staticpdf#page=4) |
-| August votes and seats | Two papers reported **26,365 accepted votes** on 6 September. Ühendus gave 26,221 votes without a clear classification. Maa and Ühendus each account for **18 seats** across seven groups. | [Postimees, 6 September 1927, p. 5](https://dea.digar.ee/?a=d&d=postimeesew19270906.1.5), [Waba Maa, 6 September 1927, p. 3](https://dea.digar.ee/?a=d&d=wabamaa19270906.1.3), [Maa, 6 September 1927, p. 1](https://dea.digar.ee/?a=d&d=maatln19270906.1.1), [Ühendus, 11 September 1927, p. 3](https://dea.digar.ee/?a=d&d=uhendus19270911.1.3) |
-| August participation | The text of Waba Maa’s report and Maa agree on **26,624 participants** (13,768 men and 12,856 women), 531 below the early report. Waba Maa gives **57,883 eligible**. Maa’s 26,595 men and 31,283 women sum to **57,878**, five fewer. Calculated turnout rounds to **46.00%** with either denominator. | [Waba Maa, 18 September 1927, p. 4](https://dea.digar.ee/?a=d&d=wabamaa19270918.1.4), [Maa, 20 September 1927, p. 1](https://dea.digar.ee/?a=d&d=maatln19270920.1.1) |
-| August ballot counts | The 18 and 20 September reports give **26,390 accepted votes** (25 above the 6 September figure) and **246 invalid**, totalling **26,636**. The excess of **12** over reported participation remains unexplained. | [Waba Maa, 18 September 1927, p. 4](https://dea.digar.ee/?a=d&d=wabamaa19270918.1.4), [Maa, 20 September 1927, p. 1](https://dea.digar.ee/?a=d&d=maatln19270920.1.1) |
-| 23 September report | The Interior Ministry found no grounds to protest the rerun. Its decision date remains unverified. | [Waba Maa, 23 September 1927, p. 4](https://dea.digar.ee/?a=d&d=wabamaa19270923.1.4) |
+### Harju, 20–21 March 1927 (annulled)
 
-Votes for the seven groups that won seats in August total **23,659 votes** in Maa and **23,709** in Ühendus. For the settlers’ grouping and Labour, Maa gives 5,252 and 5,223 while Ühendus gives 5,292 and 5,233. [Teataja, 9 September 1927, p. 1](https://dea.digar.ee/?a=d&d=teatajakaja19270909.1.1) also gives 5,292 and 5,233. Maa lists another 1,094 votes separately. Neither subtotal covers all lists.
+[Teataja, 18 March 1927, p. 4](https://dea.digar.ee/?a=d&d=teatajakaja19270318.1.4) announced the poll. [Päevaleht, 18 March 1927, p. 4](https://dea.digar.ee/?a=is&oid=paevalehtew19270318&type=staticpdf#page=4) and [Maa, 19 March 1927, p. 2](https://dea.digar.ee/?a=d&d=maatln19270319.1.2) put the electorate at **55,956** before voting. The final roll remains unknown.
+
+The table gives votes / seats for the March poll. A dash marks an unverified or unreported figure. The August column is retrospective.
+
+| Group | [Sakala, 24 March 1927, p. 1](https://dea.digar.ee/?a=is&oid=sakalaew19270324&type=staticpdf#page=1) | [Elu, 26 March 1927, p. 1](https://dea.digar.ee/?a=d&d=eluvoruvalgapetseri19270326.1.1) | [Waba Maa, 24 August 1927, p. 3](https://dea.digar.ee/?a=d&d=wabamaa19270824.1.3) |
+|---|---:|---:|---:|
+| Farmers’ Assemblies | 4,303 / 3 | 4,735 / 3 | 4,690 / 3 |
+| Settlers | 6,686 / 6 | 7,030 / 6 | 7,281 / 5 |
+| Labour | 5,285 / 4 | 5,512 / 4 | 5,674 / 4 |
+| People’s Party | — | 2,241 / 1 | 2,202 / 1 |
+| Socialists | 2,199 / 2 | 2,471 / 2 | — |
+| Farm holders | — | 1,889 / 1 | 1,798 / 1 |
+| Christians | — | 1,885 / 1 | — |
+
+*Sakala*’s four groups sum to 18,473 votes and 15 seats. *Elu*’s seven groups sum to 25,763 votes and 18 seats. Its four further lines (1,031, 975, 704 and 299) bring the eleven-line sum to **28,772**. The March column in [Postimees, 24 August 1927, p. 5](https://dea.digar.ee/?a=d&d=postimeesew19270824.1.5) repeats the seven *Elu* figures.
+
+[Maa, 5 April 1927, p. 1](https://dea.digar.ee/?a=is&oid=maatln19270405&type=staticpdf#page=1) gives **2,171 + 2,647 + 2,463 = 7,281** for the combined Settlers and smallholders list. *Waba Maa*’s August account gives that figure with five seats but also prints **7,284** in another passage. Its Socialist figures are unclear. Both August papers give **29,775** for March, 1,003 above the *Elu* sum. The differing group counts leave the gap unexplained. The March participant count, valid votes and invalid papers remain unverified. *Waba Maa* reports 52.3% participation. Dividing 29,775 by the announced electorate gives 53.21%, so the basis of the reported rate remains uncertain.
+
+The lower court upheld the Interior Ministry’s protest and annulled the election on **4 May** ([Waba Maa, 5 May 1927, p. 3](https://dea.digar.ee/?a=d&d=wabamaa19270505.1.3), [Päevaleht, 3 June 1927, p. 5](https://dea.digar.ee/?a=is&oid=paevalehtew19270603&type=staticpdf#page=5)). The Supreme Court upheld the annulment on **1 June** ([Kaja, 2 June 1927, p. 3](https://dea.digar.ee/?a=d&d=kaja19270602-1.2.19), [Waba Maa, 4 June 1927, p. 9](https://dea.digar.ee/?a=d&d=wabamaa19270604.1.9), [Oma Maa, 4 June 1927, p. 2](https://dea.digar.ee/?a=d&d=omamaa19270604.1.2)). [Sakala, 4 June 1927, p. 4](https://dea.digar.ee/?a=is&oid=sakalaew19270604&type=staticpdf#page=4) discusses a defective list and signatures. The judgment itself has not been verified.
+
+### Harju, 21–22 August 1927 rerun
+
+[Postimees, 7 July 1927, p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19270707&type=staticpdf#page=2) and [Postimees, 19 August 1927, p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19270819&type=staticpdf#page=2) announced the dates. [Dorpater Zeitung, 24 August 1927, p. 3](https://dea.digar.ee/?a=is&oid=dorpaterzeitung19270824&type=staticpdf#page=3) reports the poll. The table follows the same seven groups across publications. The last column sums only those groups.
+
+| Report | Farmers’ Assemblies | Settlers | Labour | People’s Party | Socialists | Farm holders | Christians | Sum |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| [Postimees, 24 August 1927, p. 5](https://dea.digar.ee/?a=d&d=postimeesew19270824.1.5), preliminary | 5,183 | 4,737 | 4,770 | 2,076 | 1,815 | 1,664 | 1,133 | 21,378 |
+| [Postimees, 25 August 1927, p. 5](https://dea.digar.ee/?a=is&oid=postimeesew19270825&type=staticpdf#page=5), incomplete | 5,507 | 5,067 | 4,995 | 2,414 | 1,921 | 1,782 | 1,212 | 22,898 |
+| [Dorpater Zeitung, 29 August 1927, p. 2](https://dea.digar.ee/?a=is&oid=dorpaterzeitung19270829&type=staticpdf#page=2) | 5,472 | 5,278 | 5,194 | 2,489 | 2,031 | 1,806 | 1,225 | 23,495 |
+| [Waba Maa, 6 September 1927, p. 3](https://dea.digar.ee/?a=d&d=wabamaa19270906.1.3) | 5,695 | 5,272 | 5,233 | 2,504 | 2,061 | 1,898 | 1,219 | 23,882 |
+| [Kaja, 6 September 1927, p. 5](https://dea.digar.ee/?a=is&oid=kaja19270906-1&type=staticpdf#page=5) | 5,668 | 5,292 | 5,233 | 2,382 | 2,049 | 1,870 | 1,215 | 23,709 |
+| [Maa, 6 September 1927, p. 1](https://dea.digar.ee/?a=d&d=maatln19270906.1.1) | 5,668 | 5,252 | 5,223 | 2,382 | 2,049 | 1,870 | 1,215 | 23,659 |
+| [Dorpater Zeitung, 7 September 1927, p. 2](https://dea.digar.ee/?a=is&oid=dorpaterzeitung19270907&type=staticpdf#page=2), reported seats | 5 | 4 | 4 | 2 | 1 | 1 | 1 | **18** |
+
+The two twelve-line reports include the seven groups above. Each row follows the order in its source.
+
+| Report | Votes in order | Sum |
+|---|---|---:|
+| *Postimees*, 25 August | 5,507 + 5,067 + 4,995 + 2,414 + 1,921 + 1,782 + 1,212 + 1,062 + 915 + 298 + 78 + 65 | **25,316** |
+| *Waba Maa*, 6 September | 5,272 + 2,504 + 2,061 + 1,097 + 45 + 5,695 + 1,219 + 1,898 + 371 + 46 + 5,233 + 924 | **26,365** |
+
+- **24–25 August.** *Postimees* and *Dorpater Zeitung* both reported a partial 23,733 on 24 August. The latter gave 2,063 for the People’s Party and 1,826 for the Socialists. Returns were still missing on 25 August. *Postimees* projected 4–5, 4, 4, 2, 1, 1, 1 and 1 seats for its first eight lines, giving 18–19 if read together. Four seat entries were blank. [Dorpater Zeitung, 25 August 1927, p. 3](https://dea.digar.ee/?a=is&oid=dorpaterzeitung19270825&type=staticpdf#page=3) also gives 25,316 and the 4–5 range.
+- **27–29 August.** [Waba Maa, 27 August 1927, p. 4](https://dea.digar.ee/?a=is&oid=wabamaa19270827&type=staticpdf#page=4) describes **27,155 voters**. *Dorpater Zeitung* on 29 August calls the same number **valid votes**. These descriptions do not establish how many ballots were valid.
+- **6–11 September.** [Postimees, 6 September 1927, p. 5](https://dea.digar.ee/?a=d&d=postimeesew19270906.1.5) also gives 26,365. [Ühendus, 11 September 1927, p. 3](https://dea.digar.ee/?a=d&d=uhendus19270911.1.3) gives 26,221, or 144 fewer. Its seven groups match *Kaja*’s 23,709. *Maa*’s Settlers and Labour counts are lower by 40 and 10 respectively. [Teataja, 9 September 1927, p. 1](https://dea.digar.ee/?a=d&d=teatajakaja19270909.1.1) supports 5,292 and 5,233. *Maa* and *Ühendus* each report 18 seats across the seven groups and another 1,094 votes outside them. Neither seven-group sum covers every list.
+
+#### Participation and review
+
+[Waba Maa, 18 September 1927, p. 4](https://dea.digar.ee/?a=d&d=wabamaa19270918.1.4) reports **57,883** eligible. Its roll components, also in [Maa, 20 September 1927, p. 1](https://dea.digar.ee/?a=d&d=maatln19270920.1.1), sum to **57,878** (26,595 men and 31,283 women). Both accounts give **26,624 participants** (13,768 men and 12,856 women), 531 fewer than the 27 August report. Either roll gives 46.00% turnout to two decimal places.
+
+| Classification reported in September | Valid | Invalid | Sum | Difference from participants |
+|---|---:|---:|---:|---:|
+| Initial, *Waba Maa*, 18 September | 26,500 | 124 | 26,624 | 0 |
+| After county review, *Waba Maa*, 18 September and *Maa*, 20 September | 26,390 | 246 | 26,636 | **+12** |
+
+The initial 26,500 follows the printed page, where the indexed digits are unreliable. *Waba Maa* reports 122 further invalid votes (124 + 122 = 246), while the valid count fell by 110. The **12-vote excess** remains unexplained. The reviewed valid count is 25 above the 6 September total of 26,365. No breakdown of that difference by group has been verified.
+
+[Waba Maa, 23 September 1927, p. 4](https://dea.digar.ee/?a=d&d=wabamaa19270923.1.4) reports that the Interior Ministry saw no grounds for protest. [Postimees, 23 September 1927, p. 7](https://dea.digar.ee/?a=is&oid=postimeesew19270923&type=staticpdf#page=7) also reports no protest. [Rahva Sõna, 23 September 1927, p. 1](https://dea.digar.ee/?a=is&oid=rahvasona19270923&type=staticpdf#page=1) reports that the Interior Minister decided to confirm the election. [Sakala, 24 September 1927, p. 1](https://dea.digar.ee/?a=is&oid=sakalaew19270924&type=staticpdf#page=1) and [Dorpater Zeitung, 24 September 1927, p. 2](https://dea.digar.ee/?a=is&oid=dorpaterzeitung19270924&type=staticpdf#page=2) corroborate approval. **Confirmation was reported by 23 September.** The date of the signed decision and a certified complete return remain unverified.
+
+### Comparison with 1930
 
 The [1930 county council note](EE-1930-county.md) describes the later return. Its source puts older seat figures in parentheses next to groups elected in 1930. For Pärnu, 2, 6, 6 and 1 agree with the March 1927 Koondus, Farmers’ Assemblies, Socialist and Labour seats. For Tartu, the four parenthetical figures of 4, 7, 9 and 4 agree with the corresponding March seats but account for 24 of 25. The 1927 table also records one Labour seat, and that group is absent from the 1930 Tartu comparison. The parentheses provide evidence for individual groups and leave earlier groups outside the comparison unaccounted for. [Maaomavalitsus, 25 March 1930, printed p. 102](https://www.digar.ee/arhiiv/et/download/135873#page=14) · [Printed p. 103](https://www.digar.ee/arhiiv/et/download/135873#page=15) · [Printed p. 104](https://www.digar.ee/arhiiv/et/download/135873#page=16) · [March 1927 return, printed pp. 146](https://www.digar.ee/arhiiv/et/download/135807#page=14) and [147](https://www.digar.ee/arhiiv/et/download/135807#page=15)

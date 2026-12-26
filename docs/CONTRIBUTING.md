@@ -296,7 +296,9 @@ The May notices announced the division of four rural municipalities into eleven 
 
 #### November 1923 rural council elections
 
-The [rural council survey](EE-1923-rural.md) covers 358 municipalities in ten counties. It reports 430,695 eligible voters, 184,142 participants and 6,441 seats. These counts give 42.75% turnout. The survey prints 42.54% and gives no numerical row for Petserimaa. Newspapers reported about 35% turnout in Petserimaa separately.
+The [rural council survey](EE-1923-rural.md) covers 358 municipalities in ten counties. It reports 430,695 eligible voters, 184,142 participants and 6,441 seats. These counts give 42.75% turnout. The survey prints 42.54% and gives no numerical row for Petserimaa.
+
+Newspapers reported about 35% turnout in [Petserimaa](EE-1923-rural.md#petserimaa). They reported that the county government set aside the election protocols in Petseri rural municipality and Irboska over seat allocation errors. In Senno it reportedly annulled the election and ordered a new poll. The outcome of a protest in Mäe remains unknown.
 
 The [63 Tartumaa municipalities](EE-1923-rural.md#tartumaa-rural-councils) account for 1,118 seats and 31,498 participants among 70,712 eligible voters. The survey prints 43.95% turnout. Dividing the counts gives 44.54%. The press and survey figures differ for several municipalities, including Saadjärve, where *Postimees* reported 561 participants and the survey recorded 661.
 

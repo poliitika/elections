@@ -49,7 +49,13 @@ Neither average explains either printed county rate. These checks compare tables
 
 The National Archives catalogue dates the Petserimaa rural council election file to **4–5 November 1923**. Two 7 December press accounts identify those polling dates and report turnout of **about 35%**. The file has no public scan link in the catalogue. The county electorate, participation count, physical ballot counts and seat total remain unverified. [National Archives, ERA.40.1.472](https://ais.ra.ee/et/description-unit/view?id=110250329216) · [Postimees, 7 December 1923, PDF p. 5](https://dea.digar.ee/?a=is&oid=postimeesew19231207&type=staticpdf#page=5) · [Wõru Teataja, 7 December 1923, PDF p. 2](https://dea.digar.ee/?a=is&oid=woruteataja19231207&type=staticpdf#page=2)
 
-Vaba Maa reported **16 candidate lists in Petseri rural municipality** and **27 in Irboska**. These figures count lists put forward for the rural councils. [Vaba Maa, 6 November 1923, PDF p. 6](https://dea.digar.ee/?a=is&oid=wabamaa19231106&type=staticpdf#page=6)
+[Waba Maa, 6 November 1923, p. 6, col. 1](https://dea.digar.ee/?a=is&oid=wabamaa19231106&type=staticpdf#page=6) reports **154 candidates on 16 lists** in Petseri rural municipality and **97 on 27 lists** in Irboska. Seven Irboska lists had one candidate each and six had two each. These nomination counts establish neither votes nor council size. Municipal turnout and seat allocations remain unverified for both places.
+
+[Postimees, 15 November 1923, p. 2, rightmost column](https://dea.digar.ee/?a=is&oid=postimeesew19231115&type=staticpdf#page=2) reports nine lists and **32% local turnout** in Rootova (spelling uncertain). The underlying counts remain unverified. The roughly 35% estimate above covers rural councils across the county.
+
+[Kaja, 8 December 1923, p. 7, col. 3](https://dea.digar.ee/?a=is&oid=kaja19231208-1&type=staticpdf#page=7) reports that the county government set aside the **Petseri and Irboska election protocols** because officials miscalculated how many seats each list should receive. [Teataja, 11 December 1923, p. 2](https://dea.digar.ee/?a=is&oid=teatajakaja19231211&type=staticpdf#page=2) appears to repeat that account. The reports establish no corrected allocation, final approval, exact decision date or new poll in either municipality.
+
+The December reports describe two other cases. In **Senno**, one polling district reportedly had more ballot papers than voters. The county government reportedly annulled the election and ordered a new poll for the new year. Its date and result remain unverified. In **Mäe**, a protest alleged that the election commission failed to convene on time and requested a new election. The outcome of the protest remains unknown.
 
 ## Local returns
 

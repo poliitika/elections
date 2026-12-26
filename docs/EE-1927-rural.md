@@ -6,7 +6,7 @@ The rural election law distinguished envelopes and slips. Identical duplicate sl
 
 ## County surveys
 
-The *Maaomavalitsus* tables cover the February rural poll, with May polling also recorded for [Valgamaa](#valgamaa-municipal-returns) and Petserimaa. The figures reported for [Kambja’s May repeat](#tartumaa-disputes-and-press-comparisons) also suggest that Tartumaa row 12 covers May. The survey gives no date for that row.
+The *Maaomavalitsus* tables cover the February rural poll, with May polling also recorded for [Valgamaa](#valgamaa-municipal-returns) and [Petserimaa](#petserimaa-municipal-returns). The Petserimaa survey leaves the May municipalities unidentified. The figures reported for [Kambja’s May repeat](#tartumaa-disputes-and-press-comparisons) suggest that Tartumaa row 12 covers May. The survey gives no date for that row.
 
 Calculated turnout uses the attendance and electorate shown and rounds to two decimal places. The Petserimaa, [Pärnumaa](#pärnumaa-municipal-returns), [Saaremaa](#saaremaa-municipal-returns), [Tartumaa](#tartumaa-municipal-returns), [Viljandimaa](#viljandimaa-municipal-returns) and [Virumaa](#virumaa-municipal-returns) list-vote figures sum the published group tallies. For Pärnumaa, the published totals give 28,613 participants and 28,350 votes. The municipal entries give 28,713 participants and 28,370 votes. For [Järvamaa](#järvamaa-municipal-returns), the summary uses the printed 18,544 votes. The individual group entries sum to 18,814. The [Harjumaa](#harjumaa-municipal-returns), [Läänemaa](#läänemaa-municipal-returns) and [Võrumaa](#võrumaa-municipal-returns) rows exclude the boroughs included in the published surveys. Their rural turnout rates are calculated from the remaining rows. For Harjumaa, the published subtotals and footnote give 34,312 rural votes, while the [municipal entries give 34,298](#harjumaa-vote-totals). Dashes mark figures omitted from this transcription. The conflicting electorate counts for Petserimaa leave its turnout rate unresolved.
 
@@ -36,7 +36,7 @@ Attendance exceeds list votes by 233 in the rural municipalities of Läänemaa, 
 
 Petserimaa's table names **20–21 February and 8–9 May**. Its 11 electorate entries sum to **34,666**, 2,000 above the printed **32,666**. Row 5 prints 4,994. The attendance entries sum to the printed 17,907. The table leaves the May municipalities and separate totals for each poll unresolved. [Petserimaa, p. 298](https://www.digar.ee/arhiiv/et/download/135808#page=12) · [p. 299](https://www.digar.ee/arhiiv/et/download/135808#page=13) See the [municipal returns and group totals](#petserimaa-municipal-returns).
 
-[Postimees, 7 March 1927, p. 1](https://dea.digar.ee/?a=is&oid=postimeesew19270307&type=staticpdf#page=1) reports that on **4 March** the Petseri district judge annulled the February elections in **Senno and Irboska**, ordered new elections there and confirmed the result in **Satserinna**. The complaints included an allegation that one person voted for several others. The account does not establish which allegations the judge upheld in each municipality. The National Archives catalogue documents two Senno complaints ([ERA.4457.1.997](https://ais.ra.ee/et/description-unit/view?id=110703573804) and [ERA.4457.1.998](https://ais.ra.ee/et/description-unit/view?id=110703573811)) and one for Satserinna ([ERA.4457.1.999](https://ais.ra.ee/et/description-unit/view?id=110703573832)). Those entries describe the files without giving the rulings. The orders alone do not establish where voting took place on 8–9 May.
+On 4 March the Petseri district judge reportedly ordered new elections in **Senno and Irboska** and confirmed the **Satserinna** election. [Rahva Sõna, 21 May 1927, p. 5](https://dea.digar.ee/?a=is&oid=rahvasona19270521&type=staticpdf#page=5) looks back on an Irboska repeat. The [court and press evidence](#petserimaa-disputes-and-the-irboska-repeat) gives no local polling days or replacement figures. Whether Senno voted again remains unverified.
 
 In Pärnumaa, [Pärnu Päevaleht, 8 March 1927, p. 1](https://dea.digar.ee/?a=is&oid=parnupaevaleht19270308&type=staticpdf#page=1) reported 33 parish council elections approved so far and no annulments yet. That county total leaves the status of individual parishes open. The September survey records two court annulments without naming the municipalities. The [comparison for Jõõpre, Kaelase and Penuja](#pärnumaa-court-notes-and-press-comparisons) leaves the scope and dates of both rulings open. The [municipal table](#pärnumaa-municipal-returns) retains all 42 returns.
 
@@ -83,7 +83,9 @@ The two turnout calculations are **301,479 / 480,559 = 62.74%** from the overvie
 
 **One-list returns.** Pakri recorded 216 attending and 216 votes, Saku 136 and 132, and Viiratsi 86 and 86. Each has one list and 15 seats. [Sakala, 24 February 1927, p. 3](https://dea.digar.ee/?a=is&oid=sakalaew19270224&type=staticpdf#page=3) also reports a single list in Viiratsi. The other 369 numerical rural rows show at least two lists. A single list alone does not establish election without voting.
 
-**Repeats and disputes.** Four councils have evidence of completed repeats. The surveys count [Sangaste’s 8–9 May replacement](#local-returns) once. A May report confirms [Kambja’s 15–16 May repeat](#tartumaa-disputes-and-press-comparisons). Its figures closely match Tartumaa row 12, which counts once. June reports support repeats in [Kooraste and Mõniste](#võrumaa-disputes-and-repeat-elections). The press allocation of 15 seats in Mõniste is supplementary and leaves all survey totals unchanged. The [Petserimaa survey](#petserimaa-municipal-returns) combines February and May without assigning dates to individual rows. The [Pärnumaa court notes](#pärnumaa-court-notes-and-press-comparisons) do not establish a replacement poll.
+**Repeats and disputes.** Four councils have documented repeats. The surveys count [Sangaste’s 8–9 May replacement](#local-returns) once. A May report confirms [Kambja’s 15–16 May repeat](#tartumaa-disputes-and-press-comparisons). Its figures closely match Tartumaa row 12, which counts once. June reports support repeats in [Kooraste and Mõniste](#võrumaa-disputes-and-repeat-elections). The press allocation of 15 seats in Mõniste is supplementary and leaves all survey totals unchanged.
+
+The [retrospective reference to Irboska](#petserimaa-disputes-and-the-irboska-repeat) supplies additional evidence of a repeat, but gives no date or tally. It remains separate from the four cases above. The [Petserimaa survey](#petserimaa-municipal-returns) combines February and May without assigning dates to individual rows. The [Pärnumaa court notes](#pärnumaa-court-notes-and-press-comparisons) do not establish a replacement poll.
 
 In addition to the [earlier Viljandimaa reports](#viljandimaa-earlier-returns-and-disputes), [Sakala, 12 March 1927, p. 5](https://dea.digar.ee/?a=is&oid=sakalaew19270312&type=staticpdf#page=5) reports an annulment in rural Viljandi, a challenge in Kaarli and the overturning of an election committee decision in Kärstna. No replacement return was verified for these cases. Each survey row counts once.
 
@@ -915,7 +917,7 @@ Attendance exceeds the 19,691 listed votes by **619** across the 17 municipaliti
 
 ## Petserimaa municipal returns
 
-*Maaomavalitsus*, 25 October 1927, no. 16, combines the 20–21 February and 8–9 May polls. [Page 298](https://www.digar.ee/arhiiv/et/download/135808#page=12) gives the municipalities in survey order and groups A–B. [Page 299](https://www.digar.ee/arhiiv/et/download/135808#page=13) continues the same rows with groups C–H. The 4 March order for new elections in Senno and Irboska does not date either return. The survey gives no dates by municipality, and the press checked so far does not independently confirm that either municipality voted on 8–9 May or that the results were approved.
+*Maaomavalitsus*, 25 October 1927, no. 16, combines the 20–21 February and 8–9 May polls. [Page 298](https://www.digar.ee/arhiiv/et/download/135808#page=12) gives the municipalities in survey order and groups A–B. [Page 299](https://www.digar.ee/arhiiv/et/download/135808#page=13) continues the same rows with groups C–H. **No source checked identifies a parish that voted on 8–9 May.** The eleven rows count once each. The [February press comparisons](#petserimaa-february-press-comparisons) and the [later reference to Irboska](#petserimaa-disputes-and-the-irboska-repeat) add no returns to the survey totals.
 
 ### Turnout and council size
 
@@ -986,6 +988,46 @@ The row sums exceed the printed totals for C by 1,926 votes and 22 seats and fal
 | 9 | Satserinna |  |  |  |  |  |  | 24 |  | 24 |
 | 10 | Senno | 13 | 1 | 4 | 2 |  |  | 5 |  | 25 |
 | 11 | Vilo | 1 |  | 22 | 2 |  |  |  |  | 25 |
+
+### Petserimaa February press comparisons
+
+Before the ordinary poll, [Kaja, 15 February 1927, p. 3](https://dea.digar.ee/?a=is&oid=kaja19270215-1&type=staticpdf#page=3) and [Oma Maa, 19 February, p. 4](https://dea.digar.ee/?a=is&oid=omamaa19270219&type=staticpdf#page=4) reported list counts. [Sakala, 17 February, p. 2](https://dea.digar.ee/?a=is&oid=sakalaew19270217&type=staticpdf#page=2) discussed candidate lists in terms of competing groups or parties. The accounts may overlap. The dash marks an unclear locality in Kaja.
+
+| Parish | Kaja, 15 February | Sakala, 17 February | Oma Maa, 19 February | October survey lists |
+| --- | ---: | ---: | ---: | ---: |
+| Irboska | 37 | 37 | 37 | 32 |
+| Senno | — | 46 | 46 | 50 |
+| Petseri parish | 21 | 26 | 21 | 21 |
+
+Compared with Oma Maa, the survey lists five fewer entries for Irboska and four more for Senno. The differences cannot date either row or identify a replacement return. Senno’s 46 lists in February and the gap of 46 between attendance and votes in row 10 measure different things.
+
+**Petseri parish.** [Postimees, 25 February 1927, p. 3](https://dea.digar.ee/?a=is&oid=postimeesew19270225&type=staticpdf#page=3) gives an early return. The pairs below show votes/seats in source order. The newspaper describes lists and the survey uses broader groups. A question mark indicates an uncertain vote count and a dash indicates a blank seat entry.
+
+| Source | Eligible | Attending | Printed turnout | Calculated | Votes/seats | Seats listed | Council size |
+| --- | ---: | ---: | ---: | ---: | --- | ---: | ---: |
+| February press | 3,630 | 2,161 | 59.5% | 59.53% | 817/10, 700/9, ?/4, 144/1 | 24 | 25 |
+| October survey, row 7 | 3,642 | 2,166 | 59% | 59.47% | B 141/1, C 1,284/15, F 695/9, G 46/— | 25 | 25 |
+
+Readings of the third press vote count disagree. The Socialist list received 144 votes and one seat. The full press vote sum and the allocation of the remaining seat are unresolved. Row 7 gives 12 more eligible and five more participating. Its groups total 2,166 votes. The differences do not establish a revision, a transfer of votes between lists or another poll.
+
+### Petserimaa disputes and the Irboska repeat
+
+[Postimees, 7 March 1927, p. 1](https://dea.digar.ee/?a=is&oid=postimeesew19270307&type=staticpdf#page=1) reports that on **4 March** the Petseri district judge annulled the February elections in Senno and Irboska, ordered new elections there and confirmed the result in Satserinna. The complaints included an allegation that one person voted for several others. The account does not establish which allegations the judge upheld in each municipality.
+
+**Irboska.** [Rahva Sõna, 21 May 1927, p. 5](https://dea.digar.ee/?a=is&oid=rahvasona19270521&type=staticpdf#page=5) refers to the period after a repeat election for the parish council. The brief reference appears in the account of parliamentary proceedings. It supports a repeat by the time of publication. Neither the sitting on 19 May nor the issue date establishes when residents voted. No dated schedule, postponement, tally or approval of the replacement was verified. The reference leaves open whether the repeat took place on 8–9 May and whether row 1, with 2,509 participants and 25 seats, records its outcome.
+
+**Senno and Satserinna.** No report checked establishes that Senno held the poll ordered in March. Its row 10 records 2,610 participants, 2,564 votes and 25 seats. The March confirmation in Satserinna does not verify the particular figures in row 9, which assigns all 802 votes and 24 seats to G.
+
+[Waba Maa, 7 July 1927, p. 8](https://dea.digar.ee/?a=is&oid=wabamaa19270707&type=staticpdf#page=8) announced an Irboska council meeting for 12 July. [Waba Maa, 16 July, p. 9](https://dea.digar.ee/?a=is&oid=wabamaa19270716&type=staticpdf#page=9) announced a selection involving the Senno council on 24 July. Both notices concern council business. They establish neither that the meetings took place nor that residents elected a council on those dates.
+
+**Archive limits.** The 26 December 2026 check used six saved public AIS descriptions from the National Archives. The dates below describe the files. The check did not include live catalogue access, underlying records or judgments. Several local issues of *Elu* were unavailable or lacked usable page text, so the press comparison is incomplete.
+
+- [ERA.40.1.483](https://ais.ra.ee/et/description-unit/view?id=110250329248), dated 20–21 February, concerns Petseri parish council elections. The description does not identify which returns the file contains.
+- [ERA.4457.1.997](https://ais.ra.ee/et/description-unit/view?id=110703573804) and [ERA.4457.1.998](https://ais.ra.ee/et/description-unit/view?id=110703573811) concern two Senno election complaints. [ERA.4457.1.999](https://ais.ra.ee/et/description-unit/view?id=110703573832) concerns a Satserinna election complaint. All three span 25 February–4 March. The descriptions give no rulings.
+- [ERA.4457.1.1000](https://ais.ra.ee/et/description-unit/view?id=110703573858), dated 26 February–4 March, records a complaint seeking annulment of a council election. The catalogue spells the parish **Ibroska**. The transposed letters and dates suggest Irboska, but the identification remains tentative.
+- [ERA.4457.1.1005](https://ais.ra.ee/et/description-unit/view?id=110703573903), dated 12 April–23 May, concerns a county administration protest against a Satserinna council decision. The description establishes no connection to the election.
+
+**Separate county election.** [Saaremaa, 8 January 1927, p. 1](https://dea.digar.ee/?a=is&oid=saaremaa19270108&type=staticpdf#page=1) announced the 20–21 March county poll separately from the February parish round. [Kaja, 5 April, p. 1](https://dea.digar.ee/?a=is&oid=kaja19270405-1&type=staticpdf#page=1) and [Elu, 6 April, p. 4](https://dea.digar.ee/?a=d&d=eluvoruvalgapetseri19270406.1.4) date the reported approval of the Petseri county result to 31 March. The [county comparison](EE-1927-county.md#petseri) uses *Maaomavalitsus*, 10 May, [p. 146](https://www.digar.ee/arhiiv/et/download/135807#page=14) and [p. 147](https://www.digar.ee/arhiiv/et/download/135807#page=15), with 32,636 eligible, 17,917 attending, 17,394 group votes and 15 seats. These figures and the approval apply only to the county council.
 
 ## Pärnumaa municipal returns
 

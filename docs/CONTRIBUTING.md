@@ -252,7 +252,7 @@ For [Nõmme borough](EE-1921-urban.md#nõmme), *Vaba Maa* reported 40 seats acro
 
 #### February 1921 county council elections
 
-The [county council returns](EE-1921-county.md) cover part of the 27–28 February poll. Official rosters confirm 18 seats in Harju and 15 in Lääne. The 3 March press figures for both counties are partial. Published election notices also give the seats filled in Järva, Pärnu, Saare, Viljandi and Võru.
+The [county council returns](EE-1921-county.md) cover part of the 27–28 February poll. Official rosters confirm 18 seats in Harju and 15 in Lääne. On 5 April, *Tallinna Teataja* reported a final Harju tally of 31,220 votes across seven groups. The [partial Lääne returns](EE-1921-county.md#harju-and-lääne) published on 3 March sum to 21,927 votes. Reports disagree on whether 73 or 74 districts had reported. Published election notices also give the seats filled in Järva, Pärnu, Saare, Viljandi and Võru.
 
 For [Saare](EE-1921-county.md#saare), *Saaremaa* reported 30,720 electors and 20,759 votes, including 158 invalid. The remaining 20,601 votes match the six list counts in *Meie Maa*. The lists won 15 seats in total. The scan of *Kaja* agrees with *Saaremaa*, though its searchable text misreads both the vote total and the invalid count.
 

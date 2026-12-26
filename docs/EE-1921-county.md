@@ -26,12 +26,14 @@ The National Archives dates the Petseri election complaint files ERA.1356.2.893 
 
 ## Aggregate observations
 
-The table covers ten counties. A dash indicates an unverified or inapplicable figure. Separate counts of participants and physical ballot papers remain unverified. The vote columns distinguish the totals attributed to lists from the broader vote figures reported for Saare.
+The table covers ten counties. A dash indicates an unverified or inapplicable figure. Separate counts of participants and physical ballot papers remain unverified. “List votes” sums individual list figures. “Reported votes” gives the totals printed for Harju and Saare. Rows from different sources or stages must be read separately.
 
 | County | Observation | Groups | List votes | Reported votes | Reported invalid | Elected seats | Authorized seats | Source |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| Harju | Final press return by group | 7 | — | 31,220 | — | 18 | — | [Tallinna Teataja, 5 April 1921, p. 3](https://dea.digar.ee/?a=is&oid=tallinnateataja19210405&type=staticpdf#page=3) |
 | Harju | Official elected roster | — | — | — | — | 18 | — | [Riigi Teataja, 22 April 1921, printed p. 180, PDF p. 4](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210422&type=staticpdf#page=4) |
 | Järva | Official elected roster | 5 | — | — | — | 15 | — | [Riigi Teataja, 22 April, printed p. 180](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210422&type=staticpdf#page=4) |
+| Lääne | Partial press return by list | 5 | 21,927 | — | — | — | — | [Päevaleht, 3 March 1921, p. 4](https://dea.digar.ee/?a=is&oid=paevalehtew19210303&type=staticpdf#page=4) |
 | Lääne | Official elected roster | 5 | — | — | — | 15 | — | [Riigi Teataja, 13 April 1921, printed p. 156, PDF p. 8](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210413&type=staticpdf#page=8) |
 | Pärnu | Official elected roster | — | — | — | — | 17 | — | [Riigi Teataja, 10 May, printed p. 224](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210510&type=staticpdf#page=4) |
 | Saare | Reported list return | 6 | 20,601 | — | — | 15 | — | [Meie Maa, 5 March, p. 1](https://dea.digar.ee/?a=is&oid=meiemaaew19210305&type=staticpdf#page=1) |
@@ -49,12 +51,46 @@ Järva’s roster assigns **6, 4, 2, 2 and 1 seats** to five groups. The six Vir
 
 ### Harju and Lääne
 
+Sources checked on 26 December 2026.
+
 The official rosters confirm county council polls on **27–28 February 1921** in both counties. Harju’s roster lists 18 elected councillors. Lääne’s notice is dated 19 March 1921 in Haapsalu and records 15 seats across five lists. Lists 2 through 6 won 3, 3, 2, 5 and 2 seats, respectively. [Riigi Teataja, 22 April 1921, printed p. 180, PDF p. 4](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210422&type=staticpdf#page=4) · [Riigi Teataja, 13 April 1921, printed p. 156, PDF p. 8](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210413&type=staticpdf#page=8)
 
-- **Harju.** The 3 March press report covered 35 local areas, with more returns outstanding. It reported 2,414 votes for the Independent Socialists, 1,790 for list 10, 8,180 for list 11 and 401 for list 12. [Waba Maa, 3 March 1921, PDF p. 7, Harju item](https://dea.digar.ee/?a=is&oid=wabamaa19210303&type=staticpdf#page=7)
-- **Lääne.** The 1 March Haapsalu dispatch covered 73 polling districts, with more returns outstanding. It reported 3,929 votes for the Social Democrats (list 2), 4,386 for cottagers and farmers (list 3), 3,682 for Labour (list 4) and 2,959 for the Christian and Popular list (list 6). The printed subtotal for lists 3 and 4 was 8,068. [Waba Maa, 3 March 1921, PDF p. 7, Haapsalu dispatch](https://dea.digar.ee/?a=is&oid=wabamaa19210303&type=staticpdf#page=7) · [Riigi Teataja, 13 April 1921, printed p. 156, PDF p. 8](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210413&type=staticpdf#page=8)
+**Harju.** The 3 March press report covered 35 local areas, with more returns outstanding. It reported 2,414 votes for the Independent Socialists, 1,790 for list 10, 8,180 for list 11 and 401 for list 12. [Waba Maa, 3 March 1921, PDF p. 7, Harju item](https://dea.digar.ee/?a=is&oid=wabamaa19210303&type=staticpdf#page=7) [Waba Maa, 5 March 1921, p. 6](https://dea.digar.ee/?a=is&oid=wabamaa19210305&type=staticpdf#page=6) gave preliminary figures of 5,549 votes and 4 seats for Labour and 10,485 votes and 7 seats for Farmers.
 
-The preliminary list figures leave the countywide electorate, participation, turnout, final list votes and ballot-paper counts unverified. Harju’s seat allocation by list also remains unverified. The National Archives catalogues list election records for both counties, including Harju’s committee returns. Public scans of those records were not located. [Harju, ERA.40.1.393](https://ais.ra.ee/et/description-unit/view?id=110250328214) · [Harju, TLA.884.1.375](https://ais.ra.ee/et/description-unit/view?id=124019971630) · [Lääne, ERA.40.1.395](https://ais.ra.ee/et/description-unit/view?id=110250328218)
+[Kaja, 5 April 1921, p. 2](https://dea.digar.ee/?a=is&oid=kaja19210405-1&type=staticpdf#page=2) dates the Harju election commission’s review to **2 April** and describes the council list going forward for approval. [Tallinna Teataja, 5 April 1921, p. 3](https://dea.digar.ee/?a=is&oid=tallinnateataja19210405&type=staticpdf#page=3) describes the county return as final. Its seven groups sum to the reported **31,220 votes** and **18 seats**. The table follows the paper’s group order and omits the figures it gives for comparison with the Riigikogu election.
+
+| Harju press group | Votes | Seats |
+| --- | ---: | ---: |
+| Farmers | 10,982 | 7 |
+| Labour | 5,749 | 4 |
+| People’s Party | 4,167 | 2 |
+| Social Democrats | 3,779 | 2 |
+| Independent Socialists | 3,472 | 2 |
+| Communists | 2,490 | 1 |
+| Germans | 581 | 0 |
+
+The 18 seats agree with the official total. The press groups do not establish an official allocation by numbered list. [Päevaleht, 19 April 1921, p. 4](https://dea.digar.ee/?a=is&oid=paevalehtew19210419&type=staticpdf#page=4) reports the new council’s first sitting.
+
+**Lääne.** The **1 March** Haapsalu dispatch in [Waba Maa, 3 March 1921, p. 7](https://dea.digar.ee/?a=is&oid=wabamaa19210303&type=staticpdf#page=7) covered **73 polling districts**. [Kaja, 3 March 1921, p. 1](https://dea.digar.ee/?a=is&oid=kaja19210303-1&type=staticpdf#page=1) reported **74**. Waba Maa and [Päevaleht, 3 March 1921, p. 4](https://dea.digar.ee/?a=is&oid=paevalehtew19210303&type=staticpdf#page=4) both had **20 districts outstanding**. The table uses Päevaleht’s list numbers and partial county votes, with the groups described by Waba Maa.
+
+| Lääne list | Group in Waba Maa | Partial votes |
+| ---: | --- | ---: |
+| 2 | Social Democrats | 3,929 |
+| 3 | Labour and small farmers | 4,386 |
+| 4 | Labour | 3,682 |
+| 5 | Farmers | 6,971 |
+| 6 | Christian People’s Party | 2,959 |
+| | **Partial sum** | **21,927** |
+
+Waba Maa combines lists 3 and 4 at **8,068**. Päevaleht combines lists 3 and 5 at **11,357**. The subtotals overlap on list 3. Both are already included in the partial sum. The [official notice, Riigi Teataja, 13 April 1921, p. 156 (PDF 8)](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210413&type=staticpdf#page=8) describes list 3 as small farmers and Labour and list 6 as the Christian People’s Party.
+
+[Dorpater Nachrichten, 9 March 1921, p. 1](https://dea.digar.ee/?a=is&oid=dorpaternachrichten19210309&type=staticpdf#page=1) gives a preliminary division of **15 seats** among four groups in Lääne (Wiek), with 5 each for Farmers and Labour, 3 for Social Democrats and 2 for Christians. [Meie Maa, 9 March 1921, p. 1](https://dea.digar.ee/?a=is&oid=meiemaaew19210309&type=staticpdf#page=1) distinguishes the joint small farmers and Labour list from Labour alone. The four press groups cannot be matched to the five official lists from the seat totals alone.
+
+[Kaja, 5 April 1921, p. 2](https://dea.digar.ee/?a=is&oid=kaja19210405-1&type=staticpdf#page=2) and [Waba Maa, 7 April 1921, p. 5](https://dea.digar.ee/?a=is&oid=wabamaa19210407&type=staticpdf#page=5) report Lääne’s first council sitting on **2 April**. Neither a commission review nor a first sitting establishes a formal approval date.
+
+The final Lääne vote count remains open. The reported votes do not establish turnout. For both counties the electorate, participation, valid and invalid ballot counts and dates of final administrative or judicial decisions remain unverified.
+
+The National Archives catalogues list election records for both counties, including Harju’s committee returns. Public scans of those records were not located. [Harju, ERA.40.1.393](https://ais.ra.ee/et/description-unit/view?id=110250328214) · [Harju, TLA.884.1.375](https://ais.ra.ee/et/description-unit/view?id=124019971630) · [Lääne, ERA.40.1.395](https://ais.ra.ee/et/description-unit/view?id=110250328218)
 
 ### Saare
 

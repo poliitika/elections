@@ -1,6 +1,6 @@
 # March 1930 county council elections
 
-The order of 19 September 1929 set **2–3 March 1930** for the rural and county council elections. The opening-day report listed eleven counties. The joint poll used one envelope per voter, with white slips for rural councils and blue slips for county councils. Officials recorded envelopes containing slips of only one colour, separated the slips and checked validity in separate protocols. County law distinguished envelopes, invalid papers and votes credited to lists. The [rural council note](EE-1930-rural.md) covers the rural results. Sources checked 22 December 2026. [Riigi Teataja, 27 September 1929, art. 551 point 3, PDF p. 2](https://dea.digar.ee/?a=is&oid=AKriigiteataja19290927&type=staticpdf#page=2) · [Päevaleht, 2 March 1930, article PDF p. 1](https://dea.digar.ee/?a=is&oid=paevalehtew19300302.2.4&type=logicalsectionpdf#page=1) · [Riigi Teataja, 4 October 1929, art. 558, PDF p. 2](https://dea.digar.ee/?a=is&oid=AKriigiteataja19291004&type=staticpdf#page=2) · [County election law, art. 118, §§ 46–51, PDF p. 8](https://dea.digar.ee/?a=is&oid=AKriigiteataja19261230&type=staticpdf#page=8)
+The order of 19 September 1929 set **2–3 March 1930** for the rural and county council elections. The opening-day report listed eleven counties. The joint poll used one envelope per voter, with white slips for rural councils and blue slips for county councils. Officials recorded envelopes containing slips of only one colour, separated the slips and checked validity in separate protocols. County law distinguished envelopes, invalid papers and votes credited to lists. The [rural council note](EE-1930-rural.md) covers the rural results. Sources checked 22 December 2026, with Viljandi and Viru checked on 26 December 2026. [Riigi Teataja, 27 September 1929, art. 551 point 3, PDF p. 2](https://dea.digar.ee/?a=is&oid=AKriigiteataja19290927&type=staticpdf#page=2) · [Päevaleht, 2 March 1930, article PDF p. 1](https://dea.digar.ee/?a=is&oid=paevalehtew19300302.2.4&type=logicalsectionpdf#page=1) · [Riigi Teataja, 4 October 1929, art. 558, PDF p. 2](https://dea.digar.ee/?a=is&oid=AKriigiteataja19291004&type=staticpdf#page=2) · [County election law, art. 118, §§ 46–51, PDF p. 8](https://dea.digar.ee/?a=is&oid=AKriigiteataja19261230&type=staticpdf#page=8)
 
 ## Seats
 
@@ -31,8 +31,56 @@ The county association’s *Maaomavalitsus* no. 6, 25 March 1930, “Uute maavol
 - **Saare.** [Meie Maa, 6 March 1930, PDF 1](https://dea.digar.ee/?a=is&oid=meiemaaew19300306&type=staticpdf#page=1) reports 21,784 votes. Its approximate electorate reads 82,300 in the text layer and 82,800 in fresh OCR. Neither reading is secure. [Meie Maa, 20 March 1930, PDF 3](https://dea.digar.ee/?a=is&oid=meiemaaew19300320&type=staticpdf#page=3) reports 21,844 votes declared valid after review and puts those votes at 67% of the electorate. The comparison figure of 21,145 refers to the previous election. The 60-vote difference between the March reports does not establish an invalid-vote count. Attendance, the total number of blue slips and the certified final return remain unverified.
 - **Tartu.** [Postimees, 14 March 1930, PDF p. 5](https://dea.digar.ee/?a=is&oid=postimeesew19300314&type=staticpdf#page=5) reports 54,252 votes cast out of 79,045. Repeated OCR of the cropped figure gives 54,252 where the PDF text layer gives 64,252. The report does not independently establish the electoral roll or envelope attendance. The valid vote total remains unresolved because the crop reads either 53,051 or 53,081. The five successful lists account for 7 + 7 + 6 + 4 + 1 = 25 seats in the newspaper’s order. Their votes alone cannot establish the valid total.
 - **Valga.** *Postimees* prints 17,800 eligible. *Lõuna-Eesti* reports over 17,800 eligible and over 13,500 attending the county’s joint poll. [Postimees, 5 March, p. 6](https://dea.digar.ee/?a=is&oid=postimeesew19300305&type=staticpdf#page=6) · [Lõuna-Eesti, 6 March, p. 2](https://dea.digar.ee/?a=is&oid=lounaeesti19300306&type=staticpdf#page=2)
-- **Viljandi.** [Sakala, 6 March 1930, PDF p. 5](https://dea.digar.ee/?a=is&oid=sakalaew19300306&type=staticpdf#page=5) provisionally reported 28,710 votes and 66%. After the committee checked the returns, [Oma Maa, 15 March 1930, PDF p. 2](https://dea.digar.ee/?a=is&oid=omamaa19300315&type=staticpdf#page=2) reported 10,221 + 8,098 + 7,087 + 302 + 1,689 + 313 + 825 = 28,535 valid county votes. These are the seven current list counts in newspaper order. The seat table above uses a different order and shows only the four lists that won seats (4 + 6 + 4 + 1 = 15). [Sakala, 15 March 1930, PDF p. 3](https://dea.digar.ee/?a=is&oid=sakalaew19300315&type=staticpdf#page=3) also reports 28,535. The two papers may share the same return. The decrease of 175 from the provisional figure does not identify invalid or missing blue slips.
-- **Viru.** The early report gives 71,936 eligible and 42,692 attending. The 22 March review report gives 71,930 and 43,888, changes of −6 and +1,196. Its printed 61% turnout agrees with 43,888 ÷ 71,930 (61.01%). It reports 183 invalid county votes at the precinct count and 278 after review, an increase of 95. The cause of the attendance difference remains unresolved. [Postimees, 5 March, p. 3](https://dea.digar.ee/?a=is&oid=postimeesew19300305&type=staticpdf#page=3) · [Virumaa Teataja, 22 March, p. 2](https://dea.digar.ee/?a=is&oid=virumaavana19300322&type=staticpdf#page=2)
+- **Viljandi.** The committee accepted [28,535 valid votes](#viljandi) after checking district returns.
+- **Viru.** The [reviewed count](#viru) accounts for 43,888 participants with 43,610 votes and 278 invalid votes.
 - **Võru.** The final return in the 11 March newspaper gives 49,295 eligible and 36,219 attending. Its 35,681 valid votes, 55 invalid votes and 483 described as empty sum to 36,219. The number of physical blue slips in the empty category remains unverified. [Võru Teataja, 11 March, p. 2](https://dea.digar.ee/?a=is&oid=woruteataja19300311&type=staticpdf#page=2)
 
 Attendance, envelopes and white slips measure different things from blue county slips. A nationwide count of blue slips remains unverified.
+
+### Viljandi
+
+Each row gives county votes in the paper’s order, which does not establish ballot list numbers. Seats follow a common order of Farmers, Settlers, Socialists and Labour. Dashes mark unverified figures.
+
+| Report | County votes in press order | Sum | Printed total | Seats |
+|---|---|---:|---:|---|
+| [Kaja, 5 March 1930, p. 1](https://dea.digar.ee/?a=is&oid=kaja19300305-1&type=staticpdf#page=1) | 10,106 · 8,077 · 7,042 · 1,665 · 835 · 288 · 315 | 28,328 | 28,328 | 6 · 5 · 3 · 1 |
+| [Sakala, 6 March 1930, p. 5](https://dea.digar.ee/?a=is&oid=sakalaew19300306&type=staticpdf#page=5) | 10,311 · 8,089 · 7,213 · 1,662 · 839 · 315 · 289 | 28,718 | 28,710 | 6 · 4 · 4 · 1 |
+| [Oma Maa, 15 March 1930, p. 2](https://dea.digar.ee/?a=is&oid=omamaa19300315&type=staticpdf#page=2) | 10,221 · 8,098 · 7,087 · 302 · 1,689 · 313 · 825 | 28,535 | 28,535 | — |
+| [Sakala, 15 March 1930, p. 3](https://dea.digar.ee/?a=is&oid=sakalaew19300315&type=staticpdf#page=3) | 10,221 · 8,098 · 7,087 · 1,681 · 825 · 202 · 312 | 28,426 | 28,535 | — |
+
+Kaja lacked one district. The scan favors 10,106 over the searchable text’s 10,108. Sakala reported about 66% participation on 6 March. Its entries exceed its printed total by 8. On 15 March Sakala’s less certain readings fall 109 short, while Oma Maa’s figures balance.
+
+Sakala dates the committee meeting to Thursday (**13 March** by calendar) and reports **28,535 valid votes**. Oma Maa describes errors in district minutes found during review. The valid total is 207 above Kaja’s partial figure and 175 below Sakala’s initial total. Neither difference establishes a count of invalid papers or the missing district’s contribution.
+
+[Oma Maa, 26 March 1930, p. 3](https://dea.digar.ee/?a=is&oid=omamaa19300326&type=staticpdf#page=3) reports Ministry approval and no protest. [Sakala, 27 March 1930, p. 3](https://dea.digar.ee/?a=is&oid=sakalaew19300327&type=staticpdf#page=3) reports receipt of the Justice and Interior Ministry’s approval notice. The decision date remains unverified.
+
+### Viru
+
+The columns align groups across reports. Postimees puts Labour before the Socialists. Sakala’s six readings give a subtotal.
+
+| Report | Farmers | Settlers | Socialists | Labour | Russian | People’s Party | German | Sum |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| [Postimees, 5 March 1930, p. 3](https://dea.digar.ee/?a=is&oid=postimeesew19300305&type=staticpdf#page=3) | 14,238 | 13,702 | 5,622 | 4,793 | 2,898 | 1,210 | 229 | 42,692 |
+| [Kaja, 5 March 1930, p. 1](https://dea.digar.ee/?a=is&oid=kaja19300305-1&type=staticpdf#page=1) | 14,458 | 13,760 | 5,632 | 4,799 | 2,892 | 1,210 | 229 | 42,980 |
+| [Sakala, 6 March 1930, p. 2](https://dea.digar.ee/?a=is&oid=sakalaew19300306&type=staticpdf#page=2) | 14,133 | 13,700 | 5,617 | 4,790 | 2,892 | 1,209 | — | 42,341 |
+| [Virumaa Teataja, 6 March 1930, p. 3](https://dea.digar.ee/?a=is&oid=virumaavana19300306&type=staticpdf#page=3) | 14,458 | 13,760 | 5,632 | 4,799 | 2,892 | 1,275 | 229 | 43,045 |
+| [Virumaa Teataja, 18 March 1930, p. 3](https://dea.digar.ee/?a=is&oid=virumaavana19300318&type=staticpdf#page=3) | 14,741 | 13,925 | 5,546 | 4,828 | 3,081 | 1,250 | 239 | 43,610 |
+
+**Coverage and registration.** Postimees lacked one district. Its seven entries sum to its reported participation of 42,692. Three OCR passes on the same scan favor **71,930** eligible voters. The searchable text gives **71,936**. A decrease of six in the register remains unverified.
+
+**Seats and review.** Sakala gives the first five groups 8, 8, 3, 3 and 2 seats. Virumaa Teataja reports all districts on 6 March and gives 9, 8, 3, 3, 1, 0 and 0 seats in table order. Both allocations sum to 24. Virumaa Teataja gives the People’s Party 65 more votes than Kaja. On 18 March Virumaa Teataja reports that the committee recalculated votes after district counting errors. The sum rose by 565 from 6 March, with the seat distribution unchanged.
+
+**Participation.** [Virumaa Teataja, 22 March 1930, p. 2](https://dea.digar.ee/?a=is&oid=virumaavana19300322&type=staticpdf#page=2) gives 71,930 eligible and 43,888 participants (reported 61%, calculated 61.01%). Invalid votes rose from 183 in district counts to 278 on final review, a change of 95. The reviewed figures balance at **43,610 + 278 = 43,888**. The later report counts 1,196 more participants than the incomplete return. The evidence does not isolate the missing district’s contribution or explain the whole change.
+
+**Court challenge.** [Sakala, 15 March 1930, p. 2](https://dea.digar.ee/?a=is&oid=sakalaew19300315&type=staticpdf#page=2) and [Virulane, 15 March 1930, p. 2](https://dea.digar.ee/?a=is&oid=virulane19300315&type=staticpdf#page=2) report a request to annul the election over a printing error. [Kaja, 18 March 1930, p. 4](https://dea.digar.ee/?a=is&oid=kaja19300318-1&type=staticpdf#page=4) reports confirmation of the council’s composition without dating the decision. [Kaja, 26 March 1930, p. 3](https://dea.digar.ee/?a=is&oid=kaja19300326-1&type=staticpdf#page=3) reports that the Rakvere–Paide court dismissed the challenge. [Virulane, 27 March 1930, p. 5](https://dea.digar.ee/?a=is&oid=virulane19300327&type=staticpdf#page=5) dates the hearing to **24 March**, while [Virumaa Teataja, 27 March 1930, p. 2](https://dea.digar.ee/?a=is&oid=virumaavana19300327&type=staticpdf#page=2) gives Tuesday **25 March**. Both report no annulment. The exact hearing date remains disputed.
+
+### Institutional comparison for Viljandi and Viru
+
+[Maaomavalitsus no. 6, 25 March 1930, printed p. 103, PDF p. 15](https://www.digar.ee/arhiiv/et/download/135873#page=15) gives the 1930 seats in its own order, alongside a separate 1927 comparison.
+
+| County | 1930 groups in publication order | Seats |
+|---|---|---:|
+| Viljandi | Settlers 4, Farmers 6, Socialists 4, Labour 1 | 15 |
+| Viru | Settlers 8, Farmers 9, Labour 3, Socialists 3, Russian 1 | 24 |
+
+[Kaja, 27 March 1930, p. 7](https://dea.digar.ee/?a=is&oid=kaja19300327-1&type=staticpdf#page=7) reports that the Ministry raised no objection to the March county elections generally. The review and approval reports do not certify the vote breakdowns. No signed court ruling was verified.

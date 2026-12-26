@@ -312,7 +312,9 @@ The ordinary rural poll was set for 4–5 November. Auvere-Joala voted on 25–2
 
 #### December 1923 city and borough elections
 
-The [urban election survey](EE-1923-urban.md) gives partial returns for twelve cities and six boroughs. [Tapa and Türi](EE-1923-urban.md#borough-returns) voted on 8–9 December. The six Tapa entries in *Päevaleht* sum to 799 votes and 17 seats.
+The [urban election survey](EE-1923-urban.md) gives partial returns for thirteen cities and seven boroughs. [Tapa and Türi](EE-1923-urban.md#borough-returns) voted on 8–9 December. The six Tapa entries in *Päevaleht* sum to 799 votes and 17 seats.
+
+Paldiski voted on 8–9 December. Two press accounts each give 20 seats. Narva-Jõesuu announced the same dates, but the exact polling days remain unverified. Its four lists received 565 votes and the council had 17 seats. The difference of 15 between the list total and the reported 580 votes cast remains unexplained.
 
 Mõisaküla, Kilingi-Nõmme, Nõmme near Tallinn and Sindi voted on 15–16 December. *Päevaleht*’s eight Mõisaküla entries sum to 994 votes and 16 seats. The Pärnu edition of *Vaba Maa* reported 997 votes cast and two invalid, leaving a difference of one vote. The press reported 566 participants in Kilingi-Nõmme and 954 in Sindi. In Nõmme near Tallinn, *Dorpater Nachrichten* reported 1,709 votes cast. Its figures reconcile to 1,695 list votes, one empty envelope and 13 invalid papers.
 
@@ -347,6 +349,8 @@ The [city and borough returns](EE-1929-1930-urban.md) cover a staggered election
 #### March 1930 rural and county council elections
 
 The [rural election note](EE-1930-rural.md) covers attendance in six Valgamaa municipalities and rural council results in Paatsalu, Taebla, Are, Laimjala, Torgu and Kaarma-Suurvald. It also covers Naissaare, Küti, Sõmeru, rural Rakvere, Kaarli, Taevere and Roela. The Vesneri count covers one of three polling stations. Sõmeru’s list votes exceed reported attendance by 19. The Väinjärve seat figures are tentative and incomplete. At the joint poll on 2–3 March, voters used one envelope for white rural council slips and blue county council slips. An envelope could contain just one colour. Keep attendance and the two slip counts separate. The [county council returns](EE-1930-county.md) give seat allocations for all eleven counties, totalling 188 seats, and reported vote or attendance figures for all eleven.
+
+The [Viljandi committee](EE-1930-county.md#viljandi) accepted 28,535 valid votes after reviewing district returns. In [Viru](EE-1930-county.md#viru), the reviewed counts of 43,610 votes credited to groups and 278 invalid votes account for all 43,888 participants. The early report omitted one district. Its contribution to the increase of 1,196 participants remains unknown.
 
 #### January 1934 local elections
 

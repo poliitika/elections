@@ -358,9 +358,11 @@ The [Lääne and Saare survey entries](EE-1923-county.md#lääne-and-saare-count
 
 #### 1926–1927 city and borough elections
 
-The [local returns for seventeen cities and five boroughs](EE-1926-1927-urban.md) include polls in December 1926 and January 1927. Tallinn reported 50,373 valid and 328 invalid votes. Valga’s 70.4% refers to the previous election. The two January 1927 accounts yield 66.70% and 66.91%. The two Tartu accounts differ by 108 participants. The Supreme Court reversed the annulment of Mustla’s December election on 1 April 1927. The announced March repeat poll remains unverified.
+The [local returns for eighteen cities and five boroughs](EE-1926-1927-urban.md) cover December 1926 and January 1927. The [official city notices](EE-1926-1927-urban.md#official-city-election-notices) confirm four city polls on 18–19 December, five on 8–9 January and nine on 15–16 January. Tallinn reported 50,373 valid and 328 invalid votes. Valga’s 70.4% refers to the previous election. The two January 1927 accounts yield 66.70% and 66.91%. The two Tartu accounts differ by 108 participants. The Supreme Court reversed the annulment of Mustla’s December election on 1 April 1927. The announced March repeat poll remains unverified.
 
 [Põltsamaa and Tapa](EE-1926-1927-urban.md#põltsamaa-and-tapa-1819-december-1926) each elected 15 councillors on 18–19 December 1926. In Põltsamaa the seven lists total 1,061 votes, four fewer than the reported attendance. Tapa’s tentative sum of 1,157 depends on uncertain digits. The reported annulment in Tapa concerned the council’s choice of city executive.
+
+[Paldiski](EE-1926-1927-urban.md#paldiski-89-january-1927) voted on 8–9 January under the name Baltiski. Postimees reported 489 votes cast. The five lists total 488 votes and 15 seats under the preferred reading. The one-vote difference remains unexplained.
 
 [Narva and Rakvere](EE-1926-1927-urban.md#narva-and-rakvere-1516-january-1927) voted on 15–16 January. Põhja Kodu reported 9,452 votes and 40 seats in Narva. In Rakvere, Päevaleht reported 3,515 valid votes and 30 seats. Review of 17 disputed papers shifted one seat. The reports leave open whether the vote totals already include those papers.
 

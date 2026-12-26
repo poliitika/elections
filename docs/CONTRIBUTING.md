@@ -270,7 +270,9 @@ The [Paldiski roster](EE-1921-urban.md#additional-city-rosters) lists 20 council
 
 #### February and April 1921 county council elections
 
-The [county council returns](EE-1921-county.md) cover all eleven counties, with gaps in the vote counts. Official rosters confirm 18 seats in Harju and 15 in Lääne. On 5 April, *Tallinna Teataja* reported a final Harju tally of 31,220 votes across seven groups. The [partial Lääne returns](EE-1921-county.md#harju-and-lääne) published on 3 March sum to 21,927 votes. Reports disagree on whether 73 or 74 districts had reported. Published election notices also give the seats filled in Pärnu, Saare and Viljandi.
+The [county council returns](EE-1921-county.md) cover all eleven counties, with gaps in the vote counts. The [comparison with December 1923](EE-1921-county.md#comparison-with-1923) combines press reports and official notices for 1921. The ten February elections account for 173 seats and Valga’s April election adds 15, giving 188 in all. The 1923 survey reports 182 seats. Pärnu and Tartu each had two fewer seats, Viru and Võru one fewer each. The sources leave changes in county boundaries between the two elections unresolved.
+
+Official rosters confirm 18 seats in Harju and 15 in Lääne. On 5 April, *Tallinna Teataja* reported a final Harju tally of 31,220 votes across seven groups. The [partial Lääne returns](EE-1921-county.md#harju-and-lääne) published on 3 March sum to 21,927 votes. Reports disagree on whether 73 or 74 districts had reported. Published election notices also give the seats filled in Pärnu, Saare and Viljandi.
 
 The [Järva and Võru](EE-1921-county.md#järva-and-võru) press returns sum to 18,282 votes and 15 seats in Järva and 24,842 votes and 16 seats in Võru. The Interior Ministry approved Järva’s result on 26 March. *Riigi Teataja* records that the transfer of territory to Valga reduced Võru’s council from 18 seats to 16. Võru’s approval date remains unverified.
 

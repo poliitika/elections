@@ -1,5 +1,7 @@
 # Latvia: Saeima elections
 
+For local elections, see [Latvia’s 1931 municipal elections](LV-1931-municipal.md).
+
 ## 6th Saeima, 1995
 
 The [Saeima overview](https://www.saeima.lv/lv/sasaukumi/6-saeima/) dates the election to **30 September and 1 October 1995**. The term data use the first polling day. The 6th Saeima [first sat on 7 November 1995](https://www.saeima.lv/steno/st_95/st0711.html); its term ends at the [7th Saeima's first sitting on 3 November 1998](https://www.saeima.lv/steno/1998/st0311.html).

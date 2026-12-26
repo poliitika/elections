@@ -1,5 +1,7 @@
 # Finland — Eduskunta elections, 1979–2023
 
+See also [Municipal elections, 1930](FI-1930-municipal.md) for the national returns and the Helsinki and Turku polls.
+
 ## Historical elections and terms
 
 - **18–19 March 1979:** [Statistics Finland’s final report](https://otos.stat.fi/handle/123456789/17131), p. 7, gives these dates in Finnish and Swedish, matching [Act 391/1969, §46](https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1969/391) (third Sunday in March and the following Monday). The English summary (p. 11) incorrectly gives 12–13 March. `election_date` is the first regular polling day. Table A (p. 12) gives 2,906,066 voters (2,885,590 domiciled in Finland and 20,476 living abroad) out of 3,858,553 eligible worldwide, or 75.3%; the 81.2% figure covers residents only. Table C (p. 15) and table 2 (p. 74) give 2,894,446 valid and 11,620 invalid ballots. Table C gives 200 seats in 15 constituencies, including Åland; table 4 (p. 78) gives 1,370 candidates. The [preliminary bulletin](https://otos.stat.fi/handle/123456789/17120) (PDF p. 2) gives 3,858,537 in the table and Swedish text (3,858,538 in Finnish) and 74.9% worldwide turnout based on valid ballots only; use the final worldwide figures above. StatFin 13sv and 13sw start in 1983.

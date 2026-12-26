@@ -39,20 +39,64 @@ On **12 January 1931**, the Pärnu magistrate set aside the parish committee’s
 
 ## Valgamaa municipal observations
 
-The press roundup reports electorate and attendance at the joint poll. The last column divides the printed attendance by the printed electorate. Final canvass status is unverified. [Postimees, 5 March 1930, “Walimiste tagajärjed Walgamaal”, p. 6](https://dea.digar.ee/?a=is&oid=postimeesew19300305&type=staticpdf#page=6)
+The two newspapers reported attendance at the **joint poll**. [Postimees, 5 March 1930, PDF p. 6](https://dea.digar.ee/?a=is&oid=postimeesew19300305&type=staticpdf#page=6) gives the first three figures in each row. The calculated rate divides that paper’s attendance by its electorate. [Lõuna-Eesti, 6 March 1930, PDF p. 2](https://dea.digar.ee/?a=is&oid=lounaeesti19300306&type=staticpdf#page=2) supplies the last two columns. The papers may have used common returns. A dash means no figure could be verified in that account.
 
-| Municipality | Printed electorate | Printed attendance | Reported turnout | Calculated turnout |
-| --- | ---: | ---: | ---: | ---: |
-| Sooru | 510 | 675 | — | 132.35% |
-| Patküla | 444 | 426 | 96% | 95.95% |
-| Keeni | 535 | 436 | 81% | 81.50% |
-| Hummuli | 1,050 | 778 | 74% | 74.10% |
-| Leebiku | 383 | 308 | 79% | 80.42% |
-| Taheva (*Tahewa*) | 872 | 662 | 76% | 75.92% |
+| Municipality | Postimees electorate | Attending | Printed rate | Calculated rate | Lõuna-Eesti electorate | Attending |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Sooru | 510 | 675 | — | 132.35% | — | — |
+| Patküla | 444 | 426 | 96% | 95.95% | — | 444 |
+| Keeni | 535 | 436 | 81% | 81.50% | 535 | 436 |
+| Hummuli | 1,050 | 778 | 74% | 74.10% | 1,090 | — |
+| Leebiku | 383 | 308 | 79% | 80.42% | 383 | 308 |
+| Taheva (*Tahewa*) | 872 | 662 | 76% | 75.92% | 872 | 662 |
 
-Sooru’s printed attendance exceeds its electorate. The dash marks a rate unavailable in the verified transcription. Leebiku’s printed counts imply 80.42%, which would round to 80% at the precision of the reported 79%. Both discrepancies remain unresolved. Keeni’s exact quotient is just below 81.5%, consistent with the reported 81%. [Postimees, 5 March 1930, p. 6](https://dea.digar.ee/?a=is&oid=postimeesew19300305&type=staticpdf#page=6)
+- **Sooru.** The damaged scan supports 675 at the start of the line following 510. Attendance would exceed the electorate by 165. No printed rate could be verified. The group figures in *Lõuna-Eesti* do not resolve the discrepancy.
+- **Leebiku.** Both accounts give 308 of 383. The ratio rounds to 80% at the precision of the printed 79%. No correction was verified for either Leebiku or Sooru.
+- **Patküla and Hummuli.** *Lõuna-Eesti* gives 444 attending in Patküla, the number *Postimees* gives as the electorate. The attendance figures differ by 18. Hummuli’s reported electorates differ by 40. Neither difference is an identified correction.
+- **Keeni and Taheva.** Keeni’s exact ratio is just below 81.5%, consistent with the printed 81%. In *Lõuna-Eesti*, Taheva’s 872 ends one column and 662 begins the next.
 
-For the **county council** election in Valgamaa, *Lõuna-Eesti* reported more than 17,800 electors and more than 13,500 voters. *Postimees* printed 17,800 electors in its county summary. Those county figures and the municipal attendance observations give no tally of rural slips. Rural submissions, valid and invalid slips, and seats remain unverified for the Valgamaa municipalities above. County-wide and national rural totals also remain unverified. [Lõuna-Eesti, 6 March 1930, p. 2](https://dea.digar.ee/?a=is&oid=lounaeesti19300306&type=staticpdf#page=2) · [Postimees, 5 March 1930, p. 6](https://dea.digar.ee/?a=is&oid=postimeesew19300305&type=staticpdf#page=6)
+**Early estimates.** [Postimees, 4 March 1930, PDF p. 3](https://dea.digar.ee/?a=is&oid=postimeesew19300304&type=staticpdf#page=3) put Keeni at nearly 90% by Sunday evening. The same report and [Lõuna-Eesti, 4 March 1930, PDF p. 1](https://dea.digar.ee/?a=is&oid=lounaeesti19300304&type=staticpdf#page=1) appear to give 85–90% for Taheva. Both endpoints are tentative. These estimates exceed the later rates and cannot establish cumulative turnout.
+
+### Eight more Valgamaa parishes
+
+The same two accounts give the following joint-poll figures. Each pair lists the electorate first and attendance second. Rates in the table come from the press.
+
+| Municipality | [Postimees, 5 March 1930, PDF p. 6](https://dea.digar.ee/?a=is&oid=postimeesew19300305&type=staticpdf#page=6) | [Lõuna-Eesti, 6 March 1930, PDF p. 2](https://dea.digar.ee/?a=is&oid=lounaeesti19300306&type=staticpdf#page=2) |
+| --- | --- | --- |
+| Kaagjärve | 946 and 628, 67% | 946 and 628 |
+| Jõgeveste | 650 and 518, 80% (scan reading) | — |
+| Lõve | 238 and 229, nearly 100% | 557 and 534 (parish heading uncertain) |
+| Koorküla | 71%, counts unclear | 480 and 351 |
+| Laatre | — | 882 and 760 |
+| Taagepera | — | 1,073 and 769 |
+| Laanemetsa | 75% | 950 eligible |
+| Holdre | 64% | 452 eligible |
+
+Kaagjärve’s counts yield 66.38%, which rounds to 66%. The two readings for Lõve remain unreconciled. Koorküla’s 6 March figures give 73.13% with half-up rounding. For Laanemetsa and Holdre the rates and electorates come from different accounts, leaving attendance unverified.
+
+### Valgamaa parish seats and election review
+
+| Parish | Reported seats by group | Seat check | Source |
+| --- | --- | --- | --- |
+| Laanemetsa | Settlers 9, Farmers’ Assemblies 6 | 9 + 6 = 15 calculated | [Lõuna-Eesti, 11 March 1930, PDF p. 1](https://dea.digar.ee/?a=is&oid=lounaeesti19300311&type=staticpdf#page=1) |
+| Hummuli | Farmers 8, Socialists 6, Settlers 1, house owners 1 | 8 + 6 + 1 + 1 = 16, matching the reported size | [Lõuna-Eesti, 15 March 1930, PDF p. 3](https://dea.digar.ee/?a=is&oid=lounaeesti19300315&type=staticpdf#page=3) |
+
+The allocations refer to the new parish councils. Hummuli’s earlier comparison figures are excluded. The group descriptions do not establish formal list titles or numbers.
+
+The dates below are **publication dates**. The precise court decision dates, judgments and any further appeals remain unverified.
+
+- [Päevaleht, 8 March 1930, PDF p. 7](https://dea.digar.ee/?a=is&oid=paevalehtew19300308&type=staticpdf#page=7) reported objections involving Karula, Hummuli, Keeni and Tõlliste.
+- [Postimees, 16 March 1930, PDF p. 6](https://dea.digar.ee/?a=is&oid=postimeesew19300316&type=staticpdf#page=6) reported protests affecting **5 of 19 parishes**, including Keeni and Holdre. The number of individual complaints remains unknown.
+- [Lõuna-Eesti, 18 March 1930, PDF p. 2](https://dea.digar.ee/?a=is&oid=lounaeesti19300318&type=staticpdf#page=2) reported a request to annul the Holdre election. The outcomes for Holdre, Keeni and Karula remain unverified.
+- [Lõuna-Eesti, 20 March 1930, PDF p. 1](https://dea.digar.ee/?a=is&oid=lounaeesti19300320&type=staticpdf#page=1) reported that Hummuli’s election stood. [Lõuna-Eesti, 20 March 1930, PDF p. 2](https://dea.digar.ee/?a=is&oid=lounaeesti19300320&type=staticpdf#page=2) reported that the court rejected the Tõlliste protest. [Postimees, 20 March 1930, PDF p. 6](https://dea.digar.ee/?a=is&oid=postimeesew19300320&type=staticpdf#page=6) and [Päevaleht, 20 March 1930, PDF p. 4](https://dea.digar.ee/?a=is&oid=paevalehtew19300320&type=staticpdf#page=4) also reported that both elections stood. These accounts do not confirm Hummuli’s electorate or individual seat awards.
+
+### Valga county figures and limits
+
+For the [Valga county council election](EE-1930-county.md#valga), [Postimees, 5 March 1930, PDF p. 6](https://dea.digar.ee/?a=is&oid=postimeesew19300305&type=staticpdf#page=6) gave 17,800 electors. [Lõuna-Eesti, 6 March 1930, PDF p. 2](https://dea.digar.ee/?a=is&oid=lounaeesti19300306&type=staticpdf#page=2) reported **more than 17,800 electors** and **more than 13,500 voters**. Neither account establishes the number of blue county slips. The group votes in these roundups and the later county review concern the county election.
+
+Joint attendance does not establish how many white parish slips voters submitted. Parish list votes and counts of valid and invalid parish slips remain unverified for all the municipalities above. Only Hummuli and Laanemetsa have reported seat allocations here. A signed canvass, any revised allocations and county-wide and national rural totals remain unverified.
+
+The Valgamaa check on 26 December 2026 used cached public issue PDFs because DIGAR returned HTTP 503. Automated screening of 180 March issues across 14 titles covered 1,286 pages, with targeted checks of selected passages. Coverage is incomplete and damaged digits can affect the readings.
 
 The National Archives catalogues election records for [Keeni, ERA.4742.1.172](https://ais.ra.ee/et/description-unit/view?id=110701274352) and [Järva, ERA.2424.1.775](https://ais.ra.ee/et/description-unit/view?id=110100591713). The underlying protocols remain unverified.
 

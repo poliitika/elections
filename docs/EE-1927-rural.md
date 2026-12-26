@@ -50,11 +50,17 @@ Võrumaa's printed 47-row total combines rural and borough councils. Its 45,341 
 
 ## Coverage and arithmetic
 
-The eleven surveys cover **374 rural councils**. Of these, 372 have numerical returns and two have notices only. The press also documents Naissaar, bringing the evidence here to **at least 375 distinct rural councils**. This count measures coverage. The national numbers of councils due to elect, councils that held a poll and councils elected without a poll remain unverified.
+The eleven surveys cover **374 rural councils**. They give 372 numerical returns and notices only for Kooraste and Mõniste. The press also documents Naissaar, bringing the evidence here to **at least 375 distinct rural councils**. This count measures coverage. The national numbers of councils due to elect, councils that held a poll and councils elected without a poll remain unverified.
 
 [Päevaleht, 19 February 1927, p. 4](https://dea.digar.ee/?a=is&oid=paevalehtew19270219&type=staticpdf#page=4) gives the dates of 20–21 February. [Võru Teataja, 19 February, p. 1](https://dea.digar.ee/?a=is&oid=woruteataja19270219&type=staticpdf#page=1) describes the nationwide scope and [Oma Maa, 22 February, p. 1](https://dea.digar.ee/?a=is&oid=omamaa19270222&type=staticpdf#page=1) reports the close of voting. The figure of 379 municipalities in [Järva Teataja, 29 March, p. 1](https://dea.digar.ee/?a=is&oid=jarvateatajaew19270329&type=staticpdf#page=1) comes from a different administrative comparison. It cannot establish how many councils were eligible or how many went uncontested.
 
-**Naissaar** is absent from the April Harjumaa table. [Päevaleht, 6 May 1927, p. 3](https://dea.digar.ee/?a=is&oid=paevalehtew19270506&type=staticpdf#page=3) reports that the Harju county administration approved the rural returns except Naissaar’s because of irregularities there. [Vaba Maa, 16 June, p. 3](https://dea.digar.ee/?a=is&oid=wabamaa19270616&type=staticpdf#page=3) reports that the court upheld the administration’s protest and that a new rural poll was scheduled for **26 June**. Its completion and results remain unverified. Naissaar contributes no figures below. The [March county election and August rerun](#harjumaa-municipal-returns) were separate.
+**Naissaar** is absent from the April Harjumaa table. [Päevaleht, 6 May 1927, p. 3](https://dea.digar.ee/?a=is&oid=paevalehtew19270506&type=staticpdf#page=3) reports that the Harju county administration approved the rural returns except Naissaar’s because of irregularities there. [Vaba Maa, 16 June, p. 3](https://dea.digar.ee/?a=is&oid=wabamaa19270616&type=staticpdf#page=3) reports that the court upheld the administration’s protest and that a new rural poll was scheduled for **26 June**. The notice gives no second day. Whether voting took place remains unknown. No approval or numerical return for the replacement poll has been verified.
+
+The Naissaar council minutes and correspondence in [TLA.884.3.507](https://ais.ra.ee/et/description-unit/view?id=124020046965) span 8 January 1927–4 January 1928. Those file dates establish neither a poll nor the first meeting of a new council. The Supreme Court file [ERA.1356.2.849](https://ais.ra.ee/et/description-unit/view?id=110100562773), catalogued under 1928, concerns Harju county’s protest against a district magistrate’s **20 September 1927** decision on arrangements to elect the municipal executive. The outcome of that proceeding remains unknown. It supplies no confirmation of a public council election.
+
+[Postimees, 2 June 1927, p. 4](https://dea.digar.ee/?a=is&oid=postimeesew19270602&type=staticpdf#page=4) reports Naissaar’s nonparticipation in the Harju county council election. The [March county election and August rerun](#harjumaa-municipal-returns) were separate. Naissaar contributes no figures to the rural totals.
+
+The six Naissaar and Kooraste archive references here and in the [Võrumaa discussion](#võrumaa-disputes-and-repeat-elections) rely on saved public AIS catalogue descriptions checked on 26 December 2026. Archive restrictions prevented live verification. The underlying case files, minutes and signed returns were not examined.
 
 ### Comparing the eleven surveys
 
@@ -83,7 +89,7 @@ The two turnout calculations are **301,479 / 480,559 = 62.74%** from the overvie
 
 **One-list returns.** Pakri recorded 216 attending and 216 votes, Saku 136 and 132, and Viiratsi 86 and 86. Each has one list and 15 seats. [Sakala, 24 February 1927, p. 3](https://dea.digar.ee/?a=is&oid=sakalaew19270224&type=staticpdf#page=3) also reports a single list in Viiratsi. The other 369 numerical rural rows show at least two lists. A single list alone does not establish election without voting.
 
-**Repeats and disputes.** Three councils have specific evidence of completed repeats here. [Sangaste](#local-returns) contributes the 8–9 May replacement once. [Kooraste and Mõniste](#võrumaa-disputes-and-repeat-elections) have notices in April and repeat reports in June, with no numerical returns to add. The [Petserimaa survey](#petserimaa-municipal-returns) combines February and May without assigning dates to individual rows. The [Pärnumaa court notes](#pärnumaa-municipal-returns) and [Kambja schedule](#tartumaa-disputes-and-press-comparisons) do not verify further completed polls.
+**Repeats and disputes.** Three councils have evidence of completed repeats. The surveys count [Sangaste’s 8–9 May replacement](#local-returns) once. June reports support repeats in [Kooraste and Mõniste](#võrumaa-disputes-and-repeat-elections). The press allocation of 15 seats in Mõniste is supplementary and leaves all survey totals unchanged. The [Petserimaa survey](#petserimaa-municipal-returns) combines February and May without assigning dates to individual rows. The [Pärnumaa court notes](#pärnumaa-municipal-returns) and [Kambja schedule](#tartumaa-disputes-and-press-comparisons) do not verify further completed polls.
 
 In addition to the [earlier Viljandimaa reports](#viljandimaa-earlier-returns-and-disputes), [Sakala, 12 March 1927, p. 5](https://dea.digar.ee/?a=is&oid=sakalaew19270312&type=staticpdf#page=5) reports an annulment in rural Viljandi, a challenge in Kaarli and the overturning of an election committee decision in Kärstna. No replacement return was verified for these cases. Each survey row counts once.
 
@@ -1841,11 +1847,35 @@ Each cell gives **votes/seats**. Of 517 possible pairs, 22 belong to the two not
 
 ### Võrumaa disputes and repeat elections
 
-[Võru Teataja, 3 March 1927, p. 2](https://dea.digar.ee/?a=is&oid=woruteataja19270303&type=staticpdf#page=2) discusses the elections in Kooraste and Mõniste. [Postimees, 8 April 1927, p. 4](https://dea.digar.ee/?a=is&oid=postimeesew19270408&type=staticpdf#page=4) reports the annulments, describes problems with the lists and announces new council elections for **15–16 May**. The first day is harder to read, but a separate check supports 15 May. The April survey keeps the two notices in place of figures.
+[Võru Teataja, 3 March 1927, p. 2](https://dea.digar.ee/?a=is&oid=woruteataja19270303&type=staticpdf#page=2) discusses the elections in Kooraste and Mõniste. [Postimees, 8 April 1927, p. 4](https://dea.digar.ee/?a=is&oid=postimeesew19270408&type=staticpdf#page=4) reports the annulments, describes problems with the lists and announces new council elections for **15–16 May**. The first day is hard to read there. [Võru Teataja, 7 April, p. 3](https://dea.digar.ee/?a=is&oid=woruteataja19270407&type=staticpdf#page=3) gives both day numbers and [Rahva Sõna, 13 April, p. 6](https://dea.digar.ee/?a=is&oid=rahvasona19270413&type=staticpdf#page=6) gives both dates for the two municipalities. [Kaja, 12 April, p. 6](https://dea.digar.ee/?a=is&oid=kaja19270412-1&type=staticpdf#page=6) and [Võru Teataja, 28 April, p. 2](https://dea.digar.ee/?a=is&oid=woruteataja19270428&type=staticpdf#page=2) also support the Kooraste schedule.
 
-[Postimees, 12 June 1927, p. 4](https://dea.digar.ee/?a=is&oid=postimeesew19270612&type=staticpdf#page=4) and [Võru Teataja, 14 June 1927, p. 3](https://dea.digar.ee/?a=d&d=woruteataja19270614.1.3) report on both municipalities after the annulments. The latter describes their municipal administrations after a second election. This supports a repeat in both places. The June accounts do not independently confirm the polling days, supply numerical returns or establish final approval. Neither repeat adds a count to the April table.
+[Postimees, 12 June 1927, p. 4](https://dea.digar.ee/?a=is&oid=postimeesew19270612&type=staticpdf#page=4) and [Võru Teataja, 14 June 1927, p. 3](https://dea.digar.ee/?a=d&d=woruteataja19270614.1.3) report on both municipalities after the annulments. The latter describes their municipal administrations after a second election. This supports a repeat in both places. The actual polling days, electorates, attendance and list votes remain unverified for both. The April survey retains notices in rows 11 and 22.
 
 The Võru county council election of 20–21 March 1927 had 48,099 electors and 23,757 participants (*Maaomavalitsus*, 10 May 1927, [p. 146](https://www.digar.ee/arhiiv/et/download/135807#page=14) and [p. 147](https://www.digar.ee/arhiiv/et/download/135807#page=15)). The rural subtotal excludes that contest, Võru city and both borough elections.
+
+#### Mõniste seats reported in June
+
+[Lõuna-Eesti, 1 June 1927, p. 3](https://dea.digar.ee/?a=is&oid=lounaeesti19270601&type=staticpdf#page=3) and [Võru Teataja, 2 June 1927, p. 3](https://dea.digar.ee/?a=is&oid=woruteataja19270602&type=staticpdf#page=3) report that the new council had been elected and confirmed. The nearly identical notices may share a source. They announce **3 June** for the first meeting. The approving authority, decision date and certified return remain unverified.
+
+| Press grouping | Seats |
+| --- | ---: |
+| Farmers | 3 |
+| Socialists | 6 |
+| Settlers | 4 |
+| Progressives | 2 |
+| Sum | 15 |
+
+Three OCR checks of each complete tally reproduced all four figures. In *Lõuna-Eesti* the settlers’ 4 starts the next line. That paper calls the last group progressive landholders. *Võru Teataja* appears to use householders in the tally and landholders in the comparison. These press groupings establish neither the number of lists nor their correspondence to survey groups A–K.
+
+Compared with the annulled election, farmers and Socialists retained their seat counts, settlers gained and progressives lost seats. The size of the shift and the full earlier allocation remain unresolved.
+
+#### Kooraste annulment and election costs
+
+The Supreme Court catalogue entry [ERA.1356.2.256](https://ais.ra.ee/et/description-unit/view?id=110100493131) describes the election committee’s appeal against a district magistrate’s **2 March 1927** decision annulling the council election. The appeal outcome remains unverified. [ERA.4813.2.65](https://ais.ra.ee/et/description-unit/view?id=110702563367) identifies municipal correspondence on the 1927 council election without giving results. A separate county protest concerned the selection of the municipal secretary. Its file [ERA.4436.1.1344](https://ais.ra.ee/et/description-unit/view?id=110703539826) spans **16 May–27 June 1927**. The opening date coincides with the second scheduled polling day but cannot confirm it.
+
+[Võru Teataja, 6 September 1927, p. 2](https://dea.digar.ee/?a=is&oid=woruteataja19270906&type=staticpdf#page=2) reports that the new council could convene only after a second election. The council sought to recover the first election’s costs from the election committee members. The court held that the municipality bore the costs. The report appears to say that the court set aside the recovery decision, though the wording is less clear on that point.
+
+The challenge to a council resolution on election costs in [ERA.4436.1.1346](https://ais.ra.ee/et/description-unit/view?id=110703539845) spans **14 June–31 August 1927**. The subject and dates fit the September report. The catalogue supplies neither the ruling nor its date. The cost dispute establishes no further annulment of the vote. The replacement council’s seat count and approval remain unverified.
 
 ## Local returns
 

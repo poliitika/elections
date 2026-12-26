@@ -404,7 +404,7 @@ The [38 Viljandimaa municipalities](EE-1927-rural.md#viljandimaa-municipal-retur
 
 The [64 Tartumaa municipalities](EE-1927-rural.md#tartumaa-municipal-returns) recorded 48,236 participants and 47,821 group votes. The gap of 415 remains unclassified. The municipal rolls total 72,408 against 72,443 printed. Luunja’s 25 group seats against 15 council seats account for the entire ten-seat excess in group E. The survey counts Kambja once. The reported schedule for a new poll does not establish that it took place.
 
-The [Võrumaa survey](EE-1927-rural.md#võrumaa-municipal-returns) gives figures for 43 of 45 rural municipalities. Kooraste and Mõniste have notices in place of counts. June reports indicate that both voted again, but the exact dates and results remain unverified. Excluding [Antsla and Võõpsu boroughs](EE-1926-1927-urban.md#boroughs-in-the-võrumaa-survey) leaves 29,449 participants and 29,295 votes. The gap of 154 remains unclassified. Rõuge’s 25 group seats against 16 council seats account for the nine-seat excess in group J.
+The [Võrumaa survey](EE-1927-rural.md#võrumaa-municipal-returns) gives figures for 43 of 45 rural municipalities. Kooraste and Mõniste have notices in place of counts. June reports indicate that both voted again. The [Mõniste seat figures](EE-1927-rural.md#mõniste-seats-reported-in-june) total 15 and are separate from the April survey. The actual polling dates and Kooraste’s allocation remain unverified. Excluding [Antsla and Võõpsu boroughs](EE-1926-1927-urban.md#boroughs-in-the-võrumaa-survey) leaves 29,449 participants and 29,295 votes. The gap of 154 remains unclassified. Rõuge’s 25 group seats against 16 council seats account for the nine-seat excess in group J.
 
 #### March 1927 county council elections
 

@@ -49,7 +49,7 @@ Vaba Maa reported **16 candidate lists in Petseri rural municipality** and **27 
 
 ## Local returns
 
-The Orajõe reports are followed by municipal tables for [Tartumaa](#tartumaa-rural-councils), [Saaremaa](#saaremaa-rural-councils), [Pärnumaa](#pärnumaa-rural-councils), [Järvamaa](#järvamaa-rural-councils) and [Valgamaa](#valgamaa-rural-councils).
+The Orajõe reports are followed by municipal tables for [Tartumaa](#tartumaa-rural-councils), [Saaremaa](#saaremaa-rural-councils), [Pärnumaa](#pärnumaa-rural-councils), [Järvamaa](#järvamaa-rural-councils), [Valgamaa](#valgamaa-rural-councils), [Läänemaa](#läänemaa-rural-councils) and [Viljandimaa](#viljandimaa-rural-councils).
 
 The Pärnu edition of *Postimees* reported that Orajõe’s **4–5 November** poll was annulled. Its 15 January issue published **17–18 February 1924** as the dates set for the replacement election, and *Pärnumaa Teataja* reported the same schedule on 13 February. The 3 April issue of *Pärnumaa Teataja* refers to a council meeting and decision. [Postimees, Pärnu edition, 8 January 1924, PDF p. 1](https://dea.digar.ee/?a=is&oid=postimeesparnuva19240108&type=staticpdf#page=1) · [15 January 1924, PDF p. 1](https://dea.digar.ee/?a=is&oid=postimeesparnuva19240115&type=staticpdf#page=1) · [Pärnumaa Teataja, 13 February 1924, PDF p. 4](https://dea.digar.ee/?a=is&oid=parnumaateataja19240213&type=staticpdf#page=4) · [3 April 1924, PDF p. 4](https://dea.digar.ee/?a=is&oid=parnumaateataja19240403&type=staticpdf#page=4)
 
@@ -275,3 +275,100 @@ Orajõe’s row 18 reproduces the survey figures. As the [local reports](#local-
 | 20 | Tõlliste | 698 | 271 | 38.8% | 38.83% | 15 |
 | | **Local sum** | **17,879** | **8,530** | — | **47.71%** | **328** |
 | | **Published county total** | **17,879** | **8,532** | **47.7%** | **47.72%** | **328** |
+
+### Läänemaa rural councils
+
+*Maaomavalitsus* 1924 no. 6 gives participation on [p. 108](https://www.digar.ee/arhiiv/et/download/135753#page=12) and council seats in the final column on [p. 109](https://www.digar.ee/arhiiv/et/download/135753#page=13). The 35 rows sum to the published totals. **†** Vaikna’s provisional electorate of 888 is based on a second reading of the digits. The alternative 828 reduces the sum by 60. Paadremaa and Sipa retain the printed percentages despite differences of more than two percentage points from the calculated rates.
+
+[Waba Maa, 9 November 1923, p. 6](https://dea.digar.ee/?a=is&oid=wabamaa19231109&type=staticpdf#page=6) reports four lists and 17 seats for Asuküla. The two clear allocations of 9 and 6 account for only 15 seats. The adjacent Sinalepa report provides no secure numerical comparison.
+
+| Row | Municipality | Eligible | Participants | Printed turnout | Calculated turnout | Seats |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: |
+| 1 | Asuküla | 1,158 | 689 | 59.49% | 59.50% | 17 |
+| 2 | Emmaste | 2,256 | 659 | 29.21% | 29.21% | 25 |
+| 3 | Haimre | 1,300 | 486 | 37.38% | 37.38% | 18 |
+| 4 | Jõgisoo | 654 | 282 | 43.12% | 43.12% | 15 |
+| 5 | Kalju | 444 | 119 | 26.8% | 26.80% | 15 |
+| 6 | Keina | 2,294 | 977 | 42.59% | 42.59% | 25 |
+| 7 | Kirbla | 1,406 | 412 | 29.3% | 29.30% | 20 |
+| 8 | Koluvere | 765 | 239 | 31.24% | 31.24% | 15 |
+| 9 | Kõrgesaare | 2,004 | 877 | 43.76% | 43.76% | 24 |
+| 10 | Lihula | 1,840 | 870 | 47.28% | 47.28% | 21 |
+| 11 | Luiste | 740 | 309 | 41.76% | 41.76% | 15 |
+| 12 | Lähtru | 657 | 226 | 34.4% | 34.40% | 15 |
+| 13 | Martna | 1,425 | 605 | 42.45% | 42.46% | 19 |
+| 14 | Massu | 1,674 | 590 | 35.24% | 35.24% | 21 |
+| 15 | Märjamaa | 1,984 | 467 | 23.59% | 23.54% | 21 |
+| 16 | Oru | 1,304 | 737 | 56.52% | 56.52% | 18 |
+| 17 | Paadremaa | 904 | 518 | 55.1% | 57.30% | 15 |
+| 18 | Paatsalu | 1,313 | 508 | 38.7% | 38.69% | 18 |
+| 19 | Palivere | 757 | 568 | 75.03% | 75.03% | 15 |
+| 20 | Passlepa | 863 | 277 | 32.09% | 32.10% | 15 |
+| 21 | Piirsalu | 1,016 | 644 | 63.38% | 63.39% | 15 |
+| 22 | Rikholdi | 852 | 525 | 61.62% | 61.62% | 16 |
+| 23 | Saulepi | 1,333 | 578 | 43.36% | 43.36% | 18 |
+| 24 | Sinalepa | 1,186 | 578 | 48.73% | 48.74% | 17 |
+| 25 | Sipa | 387 | 121 | 36.26% | 31.27% | 15 |
+| 26 | Sooniste | 516 | 278 | 53.87% | 53.88% | 15 |
+| 27 | Sutlepa | 683 | 269 | 39.38% | 39.39% | 15 |
+| 28 | Suuremõisa | 2,218 | 823 | 37.1% | 37.11% | 25 |
+| 29 | Taebla | 880 | 430 | 48.86% | 48.86% | 15 |
+| 30 | Vaikna | 888† | 297 | 33.44% | 33.45% | 15 |
+| 31 | Velise | 2,122 | 624 | 29.4% | 29.41% | 24 |
+| 32 | Veltsa | 717 | 459 | 64.01% | 64.02% | 15 |
+| 33 | Vigala | 2,224 | 435 | 19.56% | 19.56% | 25 |
+| 34 | Vormsi | 1,560 | 890 | 57.05% | 57.05% | 20 |
+| 35 | Võnnu | 692 | 302 | 43.64% | 43.64% | 15 |
+| | **Läänemaa** | **43,016** | **17,668** | **41.07%** | **41.07%** | **632** |
+
+### Viljandimaa rural councils
+
+*Maaomavalitsus* 1924 no. 2 gives participation on [p. 42](https://www.digar.ee/arhiiv/et/download/135749#page=18) and council seats in the final column on [p. 43](https://www.digar.ee/arhiiv/et/download/135749#page=19). The 38 rows sum to the published totals with three provisional readings marked **†**.
+
+- Puiatu’s printed turnout reads 57.1% in an isolated crop, with 57.4% an alternative.
+- Põltsamaa-Uue’s electorate reads 778 on a second inspection. The alternative 718 reduces the sum by 60.
+- Viljandi rural municipality reads 599 participants in a wider crop, consistent with the printed 45.6%. The narrower reading of 509 gives 38.71% and a county sum of 18,079.
+
+[Sakala, 7 November 1923, p. 3, rightmost column](https://dea.digar.ee/?a=is&oid=sakalaew19231107&type=staticpdf#page=3) reports Sürgavere list votes of 68, 68, 116, 85 and 113 (450) and seats of 3, 3, 4, 3 and 4 (17). Tuhalaane’s 38, 162, 14, 89, 52, 137 and 23 votes total 515. The differences from survey participation (455 and 525 respectively) remain unclassified. A probable Puiatu report gives 336 participants and 135, 89 and 112 votes, though the locality reading is uncertain. [Waba Maa, 15 November 1923, p. 6](https://dea.digar.ee/?a=is&oid=wabamaa19231115&type=staticpdf#page=6) also covers Tuhalaane, but its seat allocation is unclear.
+
+| Row | Municipality | Eligible | Participants | Printed turnout | Calculated turnout | Seats |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: |
+| 1 | Adavere | 789 | 314 | 39.8% | 39.80% | 15 |
+| 2 | Aidu | 795 | 343 | 43.1% | 43.14% | 15 |
+| 3 | Heimthali | 794 | 306 | 38.5% | 38.54% | 15 |
+| 4 | Holstre | 1,468 | 656 | 44.7% | 44.69% | 19 |
+| 5 | Imavere | 1,344 | 553 | 41.4% | 41.15% | 18 |
+| 6 | Kaarli | 795 | 255 | 32.1% | 32.08% | 15 |
+| 7 | Kabala | 1,946 | 764 | 39.3% | 39.26% | 23 |
+| 8 | Kurista | 686 | 349 | 50.9% | 50.87% | 15 |
+| 9 | Kärstna | 739 | 377 | 51.0% | 51.01% | 15 |
+| 10 | Kõo | 2,472 | 1,384 | 56.0% | 55.99% | 25 |
+| 11 | Kõpu-Suure | 1,648 | 943 | 57.2% | 57.22% | 20 |
+| 12 | Loodi | 657 | 354 | 53.9% | 53.88% | 15 |
+| 13 | Lustivere | 887 | 198 | 22.2% | 22.32% | 15 |
+| 14 | Olustvere | 1,728 | 810 | 46.9% | 46.88% | 20 |
+| 15 | Pajusi | 1,315 | 521 | 39.6% | 39.62% | 18 |
+| 16 | Puiatu | 588 | 336 | 57.1%† | 57.14% | 15 |
+| 17 | Päri | 221 | 114 | 51.6% | 51.58% | 15 |
+| 18 | Pärsti | 477 | 164 | 34.4% | 34.38% | 15 |
+| 19 | Põltsamaa-Uue | 778† | 280 | 35.9% | 35.99% | 15 |
+| 20 | Põltsamaa-Vana | 1,536 | 533 | 34.7% | 34.70% | 20 |
+| 21 | Riidaja | 451 | 301 | 66.7% | 66.74% | 15 |
+| 22 | Rutikvere | 407 | 193 | 47.2% | 47.42% | 15 |
+| 23 | Soosaare | 911 | 357 | 39.2% | 39.19% | 15 |
+| 24 | Suislepi-U. | 553 | 316 | 57.1% | 57.14% | 15 |
+| 25 | Suislepi-V. | 1,258 | 402 | 31.9% | 31.96% | 18 |
+| 26 | Sürgavere | 1,151 | 455 | 39.5% | 39.53% | 17 |
+| 27 | Taevere | 1,267 | 681 | 53.7% | 53.75% | 17 |
+| 28 | Tarvastu | 2,755 | 1,060 | 38.5% | 38.48% | 25 |
+| 29 | Tuhalaane | 894 | 525 | 58.7% | 58.72% | 15 |
+| 30 | Tännasilma | 1,041 | 467 | 44.9% | 44.86% | 16 |
+| 31 | Vastemõisa | 2,559 | 1,369 | 53.5% | 53.50% | 25 |
+| 32 | Uusna | 309 | 181 | 58.6% | 58.58% | 15 |
+| 33 | Viiratsi | 193 | 59 | 30.6% | 30.57% | 15 |
+| 34 | Viljandi | 1,315 | 599† | 45.6% | 45.55% | 19 |
+| 35 | Võidu-U. | 1,026 | 259 | 25.2% | 25.24% | 16 |
+| 36 | Võidu-V. | 655 | 276 | 42.1% | 42.14% | 15 |
+| 37 | Võisiku | 2,409 | 782 | 32.5% | 32.46% | 25 |
+| 38 | Õisu | 832 | 333 | 40.0% | 40.02% | 15 |
+| | **Viljandimaa** | **41,649** | **18,169** | **43.6%** | **43.62%** | **656** |

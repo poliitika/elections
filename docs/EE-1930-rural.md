@@ -50,3 +50,21 @@ A dash means the report gives no separate figure for that group.
 ## Väinjärve in Järvamaa
 
 [Järvamaa, 8 March 1930, PDF p. 4](https://dea.digar.ee/?a=is&oid=jarvamaa19300308&type=staticpdf#page=4) gives a **tentative partial split** of 14 seats for farmers, 6 for settlers and 3 for socialists. Some OCR passes read 8 for settlers or included an adjacent stroke after 14. The independent list’s result is unclear, so the council size remains open. The separate figures of 13, 6 and 4 describe the previous council.
+
+## Harjumaa and Virumaa municipal returns
+
+These press accounts give list figures in publication order. The attendance figures refer to the joint poll. They do not establish counts of white municipal slips, blue county slips or invalid papers.
+
+### Naissaare in Harjumaa
+
+[Waba Maa, 11 March 1930, PDF p. 6](https://dea.digar.ee/?a=is&oid=wabamaa19300311&type=staticpdf#page=6) reports **6 and 9 seats** for the two lists. Both that account and [Päevaleht, 13 March 1930, PDF p. 5](https://dea.digar.ee/?a=is&oid=paevalehtew19300313&type=staticpdf#page=5) report **304 attending** the same poll. The papers may share a source. The second account corroborates attendance only. Its lower page image did not allow a separate check of the OCR. The electorate remains unknown because the first reading is incomplete and the second is uncertain.
+
+### Virumaa
+
+* **Sõmeru** — [Virumaa Teataja, 11 March 1930, PDF p. 2](https://dea.digar.ee/?a=is&oid=virumaavana19300311&type=staticpdf#page=2) reports **1,109 attending**. The five lists received 540, 341, 85, 82 and 80 votes according to the OCR, with 12, 7, 2, 1 and 1 seats respectively. Farmers and settlers appear first and second. All four OCR passes on cropped figures reproduced the vote counts, but the figures conflict with attendance. The settlers’ seat count is tentative. Page OCR reads 7 and cropped readings split between 7 and 1. The electorate also remains uncertain, with readings of 2,032 and 2,082.
+* **Küti** — [Virumaa Teataja, 11 March 1930, PDF p. 3](https://dea.digar.ee/?a=is&oid=virumaavana19300311&type=staticpdf#page=3) gives farmers 12 seats, settlers 10 and three other lists 1 each.
+* **Rakvere rural municipality** — [the same issue, PDF p. 3](https://dea.digar.ee/?a=is&oid=virumaavana19300311&type=staticpdf#page=3) reports 349 votes for farmers and 222 for settlers. These partial figures cover the rural council only. Tight crops lost or misread the leading digit of 349. Four wider readings agreed with the page OCR.
+
+### Arithmetic checks
+
+The reported seat splits sum to 15 for Naissaare, 25 for Küti and provisionally 23 for Sõmeru using the 7 reading. **Sõmeru’s list figures sum to 1,128, exceeding attendance by 19.** The discrepancy remains unresolved. The sum is an arithmetic check only. No independent publication has been verified for these seat or vote figures, and their final status is unknown.

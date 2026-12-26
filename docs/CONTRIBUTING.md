@@ -308,11 +308,13 @@ The ordinary rural poll was set for 4–5 November. Auvere-Joala voted on 25–2
 
 #### December 1923 city and borough elections
 
-The [urban election survey](EE-1923-urban.md) gives partial returns for ten cities and five boroughs. [Tapa and Türi](EE-1923-urban.md#borough-returns) voted on 8–9 December. The six Tapa entries in *Päevaleht* sum to 799 votes and 17 seats. Kilingi-Nõmme and Sindi voted on 15–16 December, with 566 and 954 participants respectively according to the press. The same dates were announced for Nõmme near Tallinn, where the actual polling days remain unverified.
+The [urban election survey](EE-1923-urban.md) gives partial returns for eleven cities and five boroughs. [Tapa and Türi](EE-1923-urban.md#borough-returns) voted on 8–9 December. The six Tapa entries in *Päevaleht* sum to 799 votes and 17 seats.
+
+Mõisaküla, Kilingi-Nõmme and Sindi voted on 15–16 December. *Päevaleht*’s eight Mõisaküla entries sum to 994 votes and 16 seats. The Pärnu edition of *Vaba Maa* reported 997 votes cast and two invalid, leaving a difference of one vote. The press reported 566 participants in Kilingi-Nõmme and 954 in Sindi. The same dates were announced for Nõmme near Tallinn, where the actual polling days remain unverified.
 
 Kuressaare reported 1,538 valid and 22 invalid votes out of 1,560 cast. Paide and Haapsalu voted on 8–9 December. The press figures sum to 1,583 votes and 20 seats for Paide and 1,999 votes and 29 seats for Haapsalu. The Haapsalu list total is 12 below the reported 2,011 participants.
 
-Petseri appears separately in the court evidence. In 1924 the Supreme Court reversed the annulment of Tallinn’s December poll and upheld the annulment of Petseri’s. The final Tallinn list totals after review and any replacement poll in Petseri remain unverified.
+According to [press reports of the 1924 court decisions](EE-1923-urban.md#court-decisions-in-1924), both December polls in Tallinn and Petseri remained in force. The Supreme Court reversed the annulment in Tallinn. In Petseri the lower court rejected the request to annul the election and the Supreme Court dismissed the appeal. The final Tallinn list totals after review remain unverified.
 
 #### December 1923 county council elections
 

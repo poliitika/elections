@@ -1,0 +1,65 @@
+# Finland — municipal elections, 1933 and 1936
+
+Helsinki and Turku voted on **4–5 December 1933** and **4–5 December 1936** for the 1934–36 and 1937–39 councils. Other municipalities could finish on the first day. The national tables include Åland’s elections a year later. The 1936 totals lack returns from **Kiuruvesi and Kittilä**. Sources checked 26 December 2026.
+
+## Timing and constituencies
+
+The [Municipal Election Act of 27 November 1917, §§1–2](https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1917/108-051) set 4 December as the opening day and allowed a council to extend voting to the next day. Each municipality formed one constituency, which could contain several polling areas. The 21 February 1925 amendment dispensed with polling where only one list was approved (notes to yearbook tables 257 and 261 below).
+
+**Åland.** The [January 1935](https://otos.stat.fi/bitstreams/f444552d-cac7-4f85-b470-d7c00d9c299f/download#page=37) and [July 1937](https://otos.stat.fi/bitstreams/16f36ffb-f423-4aaf-9051-4c4220657978/download#page=37) issues of Tilastokatsauksia (p. 37 in each) place the island elections in 1934 and December 1937 respectively. Mariehamn voted on **4 December 1934**, according to Åland, [1 December, p. 1](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1811152?page=1) and [5 December, p. 2](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1811151?page=2). [Hufvudstadsbladet, 6 December 1937, p. 7](https://digi.kansalliskirjasto.fi/sanomalehti/binding/2214084?page=7) reports voting on Saturday, **4 December 1937**. These reports do not establish a common date for all island municipalities. Åland’s separate legal provisions remain unverified.
+
+The [Finlex amendment history](https://www.finlex.fi/fi/lainsaadanto/1917/108-051) lists three intervening acts. Suomen Virallinen Lehti dates the acts. Maalaiskunta describes selected procedural changes. These checks cover only the provisions cited.
+
+| Act | Contemporary evidence |
+| --- | --- |
+| 98/1933, 24 March ([1 April 1933, p. 1](https://digi.kansalliskirjasto.fi/sanomalehti/binding/3305010?page=1)) | [August 1933, digitised pp. 3–4](https://digi.kansalliskirjasto.fi/aikakausi/binding/893763?page=3) gives 1 September as commencement and discusses alliances and eligibility checks. [February 1935, p. 10](https://digi.kansalliskirjasto.fi/aikakausi/binding/893793?page=10) links §8(2) on lists to this amendment. |
+| 243/1934, 25 May ([31 May 1934, p. 1](https://digi.kansalliskirjasto.fi/sanomalehti/binding/3306216?page=1)) | Effective 1 July ([June 1934, p. 18, item 9](https://digi.kansalliskirjasto.fi/aikakausi/binding/893781?page=18)). Under §11 the central board met on 1 October instead of 15 October, with a further meeting on 15 October ([October 1936, p. 5](https://digi.kansalliskirjasto.fi/aikakausi/binding/893831?page=5)). |
+| 25/1935, 16 January ([21 January 1935, p. 1](https://digi.kansalliskirjasto.fi/sanomalehti/binding/3306499?page=1)) | [October 1936, p. 3](https://digi.kansalliskirjasto.fi/aikakausi/binding/893832?page=3) cites §10(3) for filing alliance documents before noon on 4 November. |
+
+## Revised national returns
+
+The [1936 statistical yearbook, table 257, pp. 308–309, PDF p. 243](https://otos.stat.fi/bitstreams/72e5a351-988c-47cb-af99-660e7b97d02f/download#page=243) pairs the 1933 poll with the 1934–36 councils. The [1938 yearbook, table 261, pp. 314–315, PDF p. 250](https://otos.stat.fi/bitstreams/3ccbea56-e789-4600-a3b4-518845bfaf5f/download#page=250) pairs 1936 with 1937–39. Note 3 excludes the two missing returns from both parts of the latter table. **All** means all constituencies covered by that table, including those without a poll. Polling areas and seats use this full coverage.
+
+| Cycle | Scope | Constituencies polled / all | Polling areas | Eligible in all | Eligible where polled | Voters | Turnout | Valid papers | Rejected papers | Seats |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1933 | Finland | 554 / 601 | 3,087 | 1,905,380 | 1,841,943 | 838,855 | 45.54% | 834,579 | 4,276 | 11,087 |
+| 1933 | Cities | 38 / 38 | 192 | 418,420 | 418,420 | 219,806 | 52.53% | 218,338 | 1,468 | 1,084 |
+| 1933 | Rural group | 516 / 563 | 2,895 | 1,486,960 | 1,423,523 | 619,049 | 43.49% | 616,241 | 2,808 | 10,003 |
+| 1933 | Åland | 9 / 16 | 34 | 15,015 | 10,525 | 1,793 | 17.04% | 1,782 | 11 | 184 |
+| 1936 | Finland | 577 / 600 | 3,230 | 1,985,902 | 1,964,890 | 945,188 | 48.10% | 942,581 | 2,607 | 11,120 |
+| 1936 | Cities | 38 / 38 | 202 | 461,115 | 461,115 | 250,313 | 54.28% | 249,785 | 528 | 1,116 |
+| 1936 | Rural group | 539 / 562 | 3,028 | 1,524,787 | 1,503,775 | 694,875 | 46.21% | 692,796 | 2,079 | 10,004 |
+| 1936 | Åland | 10 / 16 | 39 | 14,638 | 11,467 | 2,240 | 19.53% | 2,229 | 11 | 184 |
+
+**Turnout** divides voters by eligible electors where a poll took place. In 1933 the 47 constituencies without a poll accounted for 63,437 electors. In 1936 the 23 accounted for 21,012. The missing returns are outside that count. Using all covered electors would give 44.03% and 47.59%, compared with the published 45.5% and 48.1%.
+
+The rural group includes market towns (both reviews, p. 37). Cities plus the rural group reproduce every national count. Åland overlaps those rows. Valid and rejected papers sum to voters in each row. The yearbooks group votes and seats as bourgeois, socialist and other, in that order. Local alliances cannot be mapped directly to these groups.
+
+| Cycle | Valid votes | Council seats |
+| --- | --- | --- |
+| 1933 | 518,258 + 301,176 + 15,145 = 834,579 | 7,815 + 3,183 + 89 = 11,087 |
+| 1936 | 587,159 + 349,377 + 6,045 = 942,581 | 7,726 + 3,359 + 35 = 11,120 |
+
+### Coverage and conflicting totals
+
+- **1933 returns.** The [January 1935 review, pp. 37–40](https://otos.stat.fi/bitstreams/f444552d-cac7-4f85-b470-d7c00d9c299f/download#page=37) still lacked some returns, including from Åland. It gave 1,891,750 eligible overall, 834,943 voters out of 1,828,866 where polled, 830,674 valid votes and 10,987 seats. The [July 1937 review, pp. 37–40](https://otos.stat.fi/bitstreams/16f36ffb-f423-4aaf-9051-4c4220657978/download#page=37) updates those totals but still gives 46 single-list municipalities on p. 37. The reason for the difference from 601 − 554 = 47 remains unresolved.
+- **1933 polling areas.** Table 257 gives 192 + 2,895 = **3,087**, also the sum of its nine province rows. The comparison rows in the [1937 yearbook, table 258, pp. 308–309](https://otos.stat.fi/bitstreams/69a62e0b-c744-4323-874f-1fc5de8095f3/download#page=246), table 261 above, [1939, table 259, pp. 312–313](https://otos.stat.fi/bitstreams/b580db7b-372f-414b-9014-855673ee846f/download#page=248) and [1940, table 264, pp. 326–327](https://otos.stat.fi/bitstreams/56f926bf-b40b-4fb0-b77c-e380facb2d48/download#page=262) give **3,187**. The table here follows the two matching breakdowns.
+- **1936 returns.** Table 258 recorded 559 polling constituencies out of 576, 932,887 voters and 10,796 seats. The July 1937 review describes outstanding appeals and the pending Åland poll. It gives 17 single-list municipalities, 1,951,344 eligible overall, 934,460 voters out of 1,933,166 where polled, 931,856 valid votes and 10,800 seats. The 1939 and 1940 yearbooks retain table 261’s revised totals. These statistics establish no national certification date.
+
+## Helsinki
+
+**1933.** [Helsingin Sanomat, 5 December, p. 5](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1831191?page=5) covers the first day and [Uusi Suomi, 6 December, p. 1](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1805101?page=1) the close. The latter’s early count of 81,417 is 51 below the [1934 city yearbook, tables 291–293, pp. 286–287, PDF pp. 258–259](https://www.hel.fi/static/tieke/digitoidut_asiakirjat/helsingin_kaupungin_tilastolliset_vuosikirjat/pdf/tilastollinen_vuosikirja_1934.pdf#page=258). The yearbook gives 32,268 + 49,200 = **81,468 voters** out of 148,611 (54.82%), 81,149 valid + 319 rejected = 81,468 papers and 59 seats.
+
+**1936.** [Uusi Suomi, 5 December, p. 8](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1802880?page=8) and [Helsingin Sanomat, 6 December, p. 9](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1983374?page=9) cover the two days. The [1937 city yearbook, tables 277–280, pp. 281–284, PDF pp. 255–258](https://www.hel.fi/static/tieke/digitoidut_asiakirjat/helsingin_kaupungin_tilastolliset_vuosikirjat/pdf/tilastollinen_vuosikirja_1937.pdf#page=255) gives 52 polling areas and 59 seats. Tables 277–279 record 36,274 + 53,601 = **89,875 voters** out of 164,505 (54.63%). The 89,886 valid and 138 rejected papers total **90,024 papers**, 149 more than the reported voters. The discrepancy remains unresolved.
+
+## Turku
+
+The municipal central board’s §42 notices dated **9 December 1933** and **7 December 1936** confirm both polling days and council terms. Turun Sanomat published them on [14 December 1933, p. 7](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1930749?page=7) and [11 December 1936, p. 7](https://digi.kansalliskirjasto.fi/sanomalehti/binding/2103635?page=7). The notices do not resolve the conflicting press counts below. The board’s aggregate returns remain unverified and searchable newspaper text may contain recognition errors.
+
+| Poll | Participation and count checks |
+| --- | --- |
+| 1933 participation | [Uusi Aura, 6 December, p. 1](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1939303?page=1) and [Turunmaa, 8 December, p. 2](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1932818?page=2) give 8,053 + 10,778 = **18,831 voters** (reported as 51.7%). |
+| 1933 conflicting totals | Turun Sanomat gave 36,300 eligible on [5 December, p. 1](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1930782?page=1). Its [6 December report, p. 1](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1930775?page=1) and 1936 comparison below pair **18,225 voters** with 36,455 eligible and 51.7%. Those counts yield 49.99%. Using 18,831 with 36,455 gives 51.66%. |
+| 1933 count | [Turun Sanomat, 8 December, p. 1](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1930771?page=1) and [Uusi Aura, 8 December, p. 1](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1939299?page=1) give group votes of 2,905 + 4,231 + 4,053 + 7,080 + 447 + 35 = 18,751. Adding 67 rejected gives **18,818 papers**, 13 below 18,831. Seats sum to 7 + 11 + 10 + 18 + 1 = 47. |
+| 1936 participation | [Turun Sanomat, 6 December, p. 5](https://digi.kansalliskirjasto.fi/sanomalehti/binding/2103539?page=5) gives 8,688 + 11,334 = **20,022 voters** out of 37,732 eligible (53.06%). |
+| 1936 count | [Åbo Underrättelser, 8 December, p. 1](https://digi.kansalliskirjasto.fi/sanomalehti/binding/2671971?page=1) reports **20,020 voters**, two fewer. Group votes sum to 8,752 + 3,969 + 3,253 + 2,107 + 1,128 + 789 = 19,998. Adding 22 rejected gives 20,020 papers. Seats sum to 22 + 9 + 8 + 5 + 2 + 1 = 47. [Uusi Aura, 8 December, p. 1](https://digi.kansalliskirjasto.fi/sanomalehti/binding/2124183?page=1) compares 20,020 with 18,818 in 1933. |

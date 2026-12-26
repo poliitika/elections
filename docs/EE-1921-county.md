@@ -31,12 +31,13 @@ The National Archives dates the Petseri election complaint files ERA.1356.2.893 
 
 ## Aggregate observations
 
-The table covers all eleven counties. A dash indicates an unverified or inapplicable figure. Only Valga has a separately reported participant count. Physical ballot paper counts remain unverified across all eleven counties. “List votes” sums individual list figures. “Reported votes” gives the totals printed for Harju and Saare. Rows from different sources or stages must be read separately.
+The table covers all eleven counties. A dash indicates an unverified or inapplicable figure. Only Valga has a separately reported participant count. Physical ballot paper counts remain unverified across all eleven counties. “List votes” gives the sum of the individual list figures or, for Järva, the press group figures. “Reported votes” gives the totals printed for Harju and Saare. Rows from different sources or stages must be read separately.
 
 | County | Observation | Groups | List votes | Reported votes | Reported invalid | Elected seats | Authorized seats | Source |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | Harju | Final press return by group | 7 | — | 31,220 | — | 18 | — | [Tallinna Teataja, 5 April 1921, p. 3](https://dea.digar.ee/?a=is&oid=tallinnateataja19210405&type=staticpdf#page=3) |
 | Harju | Official elected roster | — | — | — | — | 18 | — | [Riigi Teataja, 22 April 1921, printed p. 180, PDF p. 4](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210422&type=staticpdf#page=4) |
+| Järva | Press return by group | 7 | 18,282 | — | — | 15 | — | [Tallinna Teataja, 10 March 1921, p. 2](https://dea.digar.ee/?a=is&oid=tallinnateataja19210310&type=staticpdf#page=2) |
 | Järva | Official elected roster | 5 | — | — | — | 15 | — | [Riigi Teataja, 22 April, printed p. 180](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210422&type=staticpdf#page=4) |
 | Lääne | Partial press return by list | 5 | 21,927 | — | — | — | — | [Päevaleht, 3 March 1921, p. 4](https://dea.digar.ee/?a=is&oid=paevalehtew19210303&type=staticpdf#page=4) |
 | Lääne | Official elected roster | 5 | — | — | — | 15 | — | [Riigi Teataja, 13 April 1921, printed p. 156, PDF p. 8](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210413&type=staticpdf#page=8) |
@@ -53,9 +54,10 @@ The table covers all eleven counties. A dash indicates an unverified or inapplic
 | Viljandi | Reported list return | — | 27,494 | — | — | 15 | — | [Kaja, 4 March, p. 1](https://dea.digar.ee/?a=is&oid=kaja19210304-1&type=staticpdf#page=1) |
 | Viljandi | Official elected roster | — | — | — | — | 15 | — | [Riigi Teataja, 2 August, PDF p. 4](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210802&type=staticpdf#page=4) |
 | Viru | Reported final list return | 6 | 31,377 | — | — | 22 | — | [Päevaleht, 6 March, article PDF p. 3](https://dea.digar.ee/?a=is&oid=paevalehtew19210306.2.15&type=logicalsectionpdf#page=3) |
-| Võru | Official elected roster | — | — | — | — | 18 | — | [Riigi Teataja, 22 April, printed p. 180](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210422&type=staticpdf#page=4) |
+| Võru | Updated press return by list | 7 | 24,842 | — | — | 16 | — | [Wõru Teataja, 7 March 1921, p. 3](https://dea.digar.ee/?a=is&oid=woruteataja19210307&type=staticpdf#page=3) |
+| Võru | Official council size after revision | 4 | — | — | — | — | 16 | [Riigi Teataja, 22 April 1921, printed p. 180 (PDF p. 4)](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210422&type=staticpdf#page=4) |
 
-Järva’s roster assigns **6, 4, 2, 2 and 1 seats** to five groups. The six Viru list figures sum to **31,377 votes and 22 seats**. [Järva roster, Riigi Teataja, 22 April, PDF p. 4](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210422&type=staticpdf#page=4) · [Viru return, Päevaleht, 6 March, article PDF p. 3](https://dea.digar.ee/?a=is&oid=paevalehtew19210306.2.15&type=logicalsectionpdf#page=3)
+The six Viru list figures sum to **31,377 votes and 22 seats**. [Viru return, Päevaleht, 6 March, article PDF p. 3](https://dea.digar.ee/?a=is&oid=paevalehtew19210306.2.15&type=logicalsectionpdf#page=3)
 
 ### Harju and Lääne
 
@@ -99,6 +101,50 @@ Waba Maa combines lists 3 and 4 at **8,068**. Päevaleht combines lists 3 and 5 
 The final Lääne vote count remains open. The reported votes do not establish turnout. For both counties the electorate, participation, valid and invalid ballot counts and dates of final administrative or judicial decisions remain unverified.
 
 The National Archives catalogues list election records for both counties, including Harju’s committee returns. Public scans of those records were not located. [Harju, ERA.40.1.393](https://ais.ra.ee/et/description-unit/view?id=110250328214) · [Harju, TLA.884.1.375](https://ais.ra.ee/et/description-unit/view?id=124019971630) · [Lääne, ERA.40.1.395](https://ais.ra.ee/et/description-unit/view?id=110250328218)
+
+### Järva and Võru
+
+Sources checked on 26 December 2026.
+
+**Järva.** [Riigi Teataja, 22 April 1921, printed p. 180 (PDF p. 4)](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210422&type=staticpdf#page=4) records the **27–28 February 1921** poll and Interior Ministry approval on **26 March**. The notice is dated **30 March** at Paide, four days after approval. Järva’s roster assigns **6, 4, 2, 2 and 1 seats** to five groups. The official list headings appear in the order **6, 3, 2, 4, 7**. The correspondence between those numbers and the five seat counts remains unverified.
+
+[Waba Maa, 7 March 1921, p. 3](https://dea.digar.ee/?a=is&oid=wabamaa19210307&type=staticpdf#page=3) and [Kaja, 8 March 1921, p. 3](https://dea.digar.ee/?a=is&oid=kaja19210308-1&type=staticpdf#page=3) each give Labour one entry with 4 seats. Kaja calls its count final. The scans leave the earlier Labour vote figure and one digit in Kaja’s Social Democrat tally uncertain. The preliminary comparison in [Dorpater Nachrichten, 9 March 1921, p. 1](https://dea.digar.ee/?a=is&oid=dorpaternachrichten19210309&type=staticpdf#page=1) gives Farmers 6 seats, Labour 4, Independent Socialists and Social Democrats 2 each, and the People’s Party 1.
+
+[Tallinna Teataja, 10 March 1921, p. 2](https://dea.digar.ee/?a=is&oid=tallinnateataja19210310&type=staticpdf#page=2) lists two Labour groups in the county return, including a parish group. The table follows the paper’s order and uses translated group labels.
+
+| Järva press group | Votes | Seats |
+| --- | ---: | ---: |
+| Germans | 729 | 0 |
+| Social Democrats | 2,381 | 2 |
+| Labour | 4,151 | 4 |
+| Independent Socialists | 2,704 | 2 |
+| Parish Labour group | 156 | 0 |
+| Farmers | 6,430 | 6 |
+| People’s Party | 1,731 | 1 |
+| **Sum** | **18,282** | **15** |
+
+The two Labour entries sum to **4,307** within the 10 March return. The scope of the earlier Labour entry and Järva’s polling district coverage remain unclear.
+
+**Võru.** [Wõru Teataja, 26 February 1921, p. 1](https://dea.digar.ee/?a=is&oid=woruteataja19210226&type=staticpdf#page=1) announced the county poll for **27–28 February** and the city poll for **26–27 February**. The later county returns establish that voting took place but do not independently confirm both dates.
+
+[Wõru Teataja, 5 March 1921, p. 1](https://dea.digar.ee/?a=is&oid=woruteataja19210305&type=staticpdf#page=1) reported **99 polling districts** with returns and **10 outstanding**. Lists 2, 5, 6 and 7 had 5,804, 10,125, 191 and 1,548 votes respectively. The other early readings are uncertain. [Wõru Teataja, 7 March 1921, p. 3](https://dea.digar.ee/?a=is&oid=woruteataja19210307&type=staticpdf#page=3) refers to reports from all districts and gives updated county figures. The paper does not establish a certified count.
+
+| Võru list | Votes | Seats |
+| ---: | ---: | ---: |
+| 1 | 280 | 0 |
+| 2 | 6,473 | 4 |
+| 3 | 5,561 | 4 |
+| 4 | 5 | 0 |
+| 5 | 10,597 | 7 |
+| 6 | 191 | 0 |
+| 7 | 1,735 | 1 |
+| **Sum** | **24,842** | **16** |
+
+[Dorpater Nachrichten, 9 March 1921, p. 1](https://dea.digar.ee/?a=is&oid=dorpaternachrichten19210309&type=staticpdf#page=1) also reports 16 seats in its preliminary comparison, with 7 for Farmers, 4 each for Labour and Social Democrats and 1 for another group. [Kaja, 15 March 1921, p. 2](https://dea.digar.ee/?a=is&oid=kaja19210315-1&type=staticpdf#page=2) confirms the Farmers’ 10,597 votes and 7 seats.
+
+[Wõru Teataja, 14 March 1921, p. 1](https://dea.digar.ee/?a=is&oid=woruteataja19210314&type=staticpdf#page=1) gives the election commission’s figure of 16 seats and says approval was expected. The explanatory note in [Riigi Teataja, 22 April 1921, printed p. 180 (PDF p. 4)](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210422&type=staticpdf#page=4) records a reduction **from 18 to 16 seats** when territory passed to Valga county. The official headings are lists **2, 3, 5 and 7**, the four lists winning seats in the 7 March account. The per-list allocation comes from the press. The **26 March** approval applies to Järva alone. Võru’s approval date remains unverified.
+
+Both vote sums are calculated from the press entries. A separately printed vote total, electorate, turnout and counts of valid and invalid ballots remain unverified for each county.
 
 ### Saare
 

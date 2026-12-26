@@ -258,7 +258,9 @@ The [Paldiski roster](EE-1921-urban.md#additional-city-rosters) lists 20 council
 
 #### February and April 1921 county council elections
 
-The [county council returns](EE-1921-county.md) cover all eleven counties, with gaps in the vote counts. Official rosters confirm 18 seats in Harju and 15 in Lääne. On 5 April, *Tallinna Teataja* reported a final Harju tally of 31,220 votes across seven groups. The [partial Lääne returns](EE-1921-county.md#harju-and-lääne) published on 3 March sum to 21,927 votes. Reports disagree on whether 73 or 74 districts had reported. Published election notices also give the seats filled in Järva, Pärnu, Saare, Viljandi and Võru.
+The [county council returns](EE-1921-county.md) cover all eleven counties, with gaps in the vote counts. Official rosters confirm 18 seats in Harju and 15 in Lääne. On 5 April, *Tallinna Teataja* reported a final Harju tally of 31,220 votes across seven groups. The [partial Lääne returns](EE-1921-county.md#harju-and-lääne) published on 3 March sum to 21,927 votes. Reports disagree on whether 73 or 74 districts had reported. Published election notices also give the seats filled in Pärnu, Saare and Viljandi.
+
+The [Järva and Võru](EE-1921-county.md#järva-and-võru) press returns sum to 18,282 votes and 15 seats in Järva and 24,842 votes and 16 seats in Võru. The Interior Ministry approved Järva’s result on 26 March. *Riigi Teataja* records that the transfer of territory to Valga reduced Võru’s council from 18 seats to 16. Võru’s approval date remains unverified.
 
 For [Saare](EE-1921-county.md#saare), *Saaremaa* reported 30,720 electors and 20,759 votes, including 158 invalid. The remaining 20,601 votes match the six list counts in *Meie Maa*. The lists won 15 seats in total. The scan of *Kaja* agrees with *Saaremaa*, though its searchable text misreads both the vote total and the invalid count.
 

@@ -49,7 +49,7 @@ Vaba Maa reported **16 candidate lists in Petseri rural municipality** and **27 
 
 ## Local returns
 
-The Orajõe reports are followed by municipal tables for [Tartumaa](#tartumaa-rural-councils), [Saaremaa](#saaremaa-rural-councils) and [Pärnumaa](#pärnumaa-rural-councils).
+The Orajõe reports are followed by municipal tables for [Tartumaa](#tartumaa-rural-councils), [Saaremaa](#saaremaa-rural-councils), [Pärnumaa](#pärnumaa-rural-councils), [Järvamaa](#järvamaa-rural-councils) and [Valgamaa](#valgamaa-rural-councils).
 
 The Pärnu edition of *Postimees* reported that Orajõe’s **4–5 November** poll was annulled. Its 15 January issue published **17–18 February 1924** as the dates set for the replacement election, and *Pärnumaa Teataja* reported the same schedule on 13 February. The 3 April issue of *Pärnumaa Teataja* refers to a council meeting and decision. [Postimees, Pärnu edition, 8 January 1924, PDF p. 1](https://dea.digar.ee/?a=is&oid=postimeesparnuva19240108&type=staticpdf#page=1) · [15 January 1924, PDF p. 1](https://dea.digar.ee/?a=is&oid=postimeesparnuva19240115&type=staticpdf#page=1) · [Pärnumaa Teataja, 13 February 1924, PDF p. 4](https://dea.digar.ee/?a=is&oid=parnumaateataja19240213&type=staticpdf#page=4) · [3 April 1924, PDF p. 4](https://dea.digar.ee/?a=is&oid=parnumaateataja19240403&type=staticpdf#page=4)
 
@@ -212,3 +212,66 @@ Orajõe’s row 18 reproduces the survey figures. As the [local reports](#local-
 | 42 | Võlla | 1,044 | 290 | 28% | 27.78% | 16 |
 | | **Local sum** | **43,044** | **22,733** | — | — | **720** |
 | | **Published county total** | **44,278** | **22,733** | **51.33%** | **51.34%** | **720** |
+
+### Järvamaa rural councils
+
+*Maaomavalitsus* 1924 no. 1 gives the counts and turnout on [p. 8 (PDF p. 8)](https://www.digar.ee/arhiiv/et/download/135755#page=8) and the seats in the far-right column of [p. 9 (PDF p. 9)](https://www.digar.ee/arhiiv/et/download/135755#page=9). The 20 rows follow the survey order and match the county totals for electors, participants and seats. Alliku’s counts give 20.88% against 28.7% printed. Käru’s give 45.63% against 44.6% printed. **†** marks the uncertain final digit of Kirna’s printed rate.
+
+[Waba Maa, 14 November 1923, PDF p. 6, col. 1](https://dea.digar.ee/?a=is&oid=wabamaa19231114&type=staticpdf#page=6) reports a complaint about Võhmuta’s election before the Paide court. The outcome and any repeat poll remain unverified.
+
+| Row | Municipality | Eligible | Participants | Printed turnout | Calculated turnout | Seats |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: |
+| 1 | Albu | 2,314 | 843 | 36.4% | 36.43% | 25 |
+| 2 | Alliku | 1,461 | 305 | 28.7% | 20.88% | 20 |
+| 3 | Ambla | 2,393 | 1,054 | 44.4% | 44.05% | 25 |
+| 4 | Anna | 880 | 405 | 46.2% | 46.02% | 15 |
+| 5 | Einmanni | 879 | 250 | 28.1% | 28.44% | 16 |
+| 6 | Esna | 2,136 | 460 | 21.6% | 21.54% | 25 |
+| 7 | Kapu | 596 | 297 | 49.8% | 49.83% | 15 |
+| 8 | Kirna | 655 | 294 | 44.8%† | 44.89% | 15 |
+| 9 | Koigi | 1,812 | 804 | 44.3% | 44.37% | 21 |
+| 10 | Kuksema | 1,485 | 660 | 44.4% | 44.44% | 20 |
+| 11 | Käru | 1,247 | 569 | 44.6% | 45.63% | 17 |
+| 12 | Lehtse | 2,464 | 1,047 | 42.4% | 42.49% | 25 |
+| 13 | Liigvalla | 1,571 | 614 | 39.1% | 39.08% | 19 |
+| 14 | Mäo | 1,446 | 562 | 38.1% | 38.87% | 20 |
+| 15 | Nõmküla | 1,749 | 793 | 45.3% | 45.34% | 22 |
+| 16 | Särevere | 2,068 | 842 | 40.7% | 40.72% | 25 |
+| 17 | Vahastu | 371 | 142 | 38.2% | 38.27% | 15 |
+| 18 | Väinjärve | 2,649 | 1,102 | 41.5% | 41.60% | 25 |
+| 19 | Väätsa | 1,171 | 568 | 48.5% | 48.51% | 17 |
+| 20 | Võhmuta | 1,587 | 512 | 31.6% | 32.26% | 21 |
+| | **Järvamaa** | **30,934** | **12,123** | **39.1%** | **39.19%** | **403** |
+
+### Valgamaa rural councils
+
+[Maaomavalitsus 1924 no. 6, p. 105 (PDF p. 9)](https://www.digar.ee/arhiiv/et/download/135753#page=9) lists 20 municipalities in the order below. The participation figures sum to **8,530**, two fewer than the **8,532** in the [county summary (no. 8, p. 142, PDF p. 14)](https://www.digar.ee/arhiiv/et/download/135760#page=14). The electorate and seat totals agree. The two-person difference remains unallocated.
+
+**†** marks provisional readings. Separate checks of Paju’s seat cell favor 16, though the full page also yields a reading of 18. The final digit of Taagepera’s printed percentage is uncertain.
+
+[Waba Maa, 9 November 1923, PDF p. 6, cols. 1–2](https://dea.digar.ee/?a=is&oid=wabamaa19231109&type=staticpdf#page=6) also gives Koorküla 284 participants out of 469 and a seat split of 11 and 4. It describes Taagepera’s 487 of 1,067 as about 45%. Hummuli’s reported 10, 4 and 2 seats sum to the survey’s 16.
+
+| Row | Municipality | Eligible | Participants | Printed turnout | Calculated turnout | Seats |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: |
+| 1 | Helme | 789 | 340 | 43% | 43.09% | 15 |
+| 2 | Holdre | 357 | 222 | 62% | 62.18% | 15 |
+| 3 | Hummuli | 934 | 609 | 65.2% | 65.20% | 16 |
+| 4 | Jõgeveste | 617 | 360 | 58.3% | 58.35% | 15 |
+| 5 | Kaagjärve | 940 | 440 | 47% | 46.81% | 15 |
+| 6 | Karula | 1,788 | 701 | 39% | 39.21% | 21 |
+| 7 | Keeni | 510 | 291 | 57% | 57.06% | 15 |
+| 8 | Koorküla | 469 | 284 | 60.5% | 60.55% | 15 |
+| 9 | Kuigatsi | 2,200 | 1,074 | 49% | 48.82% | 25 |
+| 10 | Laanemetsa | 837 | 480 | 57.3% | 57.35% | 15 |
+| 11 | Laatre | 788 | 275 | 35% | 34.90% | 15 |
+| 12 | Leebiku | 366 | 258 | 70.5% | 70.49% | 15 |
+| 13 | Lõve | 533 | 310 | 58.1% | 58.16% | 15 |
+| 14 | Paju | 1,212 | 186 | 15.34% | 15.35% | 16† |
+| 15 | Patküla | 559 | 255 | 45.6% | 45.62% | 15 |
+| 16 | Sangaste | 2,103 | 1,012 | 48% | 48.12% | 25 |
+| 17 | Sooru | 301 | 144 | 47.8% | 47.84% | 15 |
+| 18 | Taagepera | 1,067 | 487 | 45.64%† | 45.64% | 15 |
+| 19 | Taheva | 811 | 531 | 65.47% | 65.47% | 15 |
+| 20 | Tõlliste | 698 | 271 | 38.8% | 38.83% | 15 |
+| | **Local sum** | **17,879** | **8,530** | — | **47.71%** | **328** |
+| | **Published county total** | **17,879** | **8,532** | **47.7%** | **47.72%** | **328** |

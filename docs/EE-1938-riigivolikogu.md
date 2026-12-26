@@ -6,7 +6,7 @@ Polling took place on 24–25 February 1938 in 72 of 80 constituencies. The eigh
 
 ## Constituencies 1–18
 
-The constituency tables cover 62 of the 72 constituencies that held polls. The table below gives 16 electorate figures from preliminary press reports published after polling closed. The figures were transcribed using optical character recognition (OCR). A dash marks an unverified electorate.
+The tables give partial figures for 63 of the 72 constituencies that held polls. The national press table below gives 16 electorate readings from OCR of preliminary reports published after polling closed. A dash marks an electorate that the two national papers do not corroborate. The separate Tallinn report adds coverage for 7 and further figures for 6. Each constituency counts once.
 
 | Constituency | Area | Eligible voters |
 |---:|---|---:|
@@ -31,9 +31,24 @@ The constituency tables cover 62 of the 72 constituencies that held polls. The t
 
 The 16 readings have support in both [Postimees, 26 February 1938, p. 5](https://dea.digar.ee/?a=is&oid=postimeesew19380226&type=staticpdf#page=5) and Päewaleht, printed p. 5 on both [26 February 1938, PDF scan 8](https://dea.digar.ee/?a=is&oid=paevalehtew19380226&type=staticpdf#page=8) and [28 February 1938, PDF scan 6](https://dea.digar.ee/?a=is&oid=paevalehtew19380228&type=staticpdf#page=6). Both Päewaleht text layers place the figures on PDF page 5. The two issues repeat one newspaper’s report, and both newspapers may have used the same dispatch. For 7 and 15, Postimees OCR reads 753 and 1,037 respectively, while Päewaleht reads 7,513 and 10,037. Neither short reading has been expanded.
 
-[Waba Maa, 25 February 1938, p. 1](https://dea.digar.ee/?a=is&oid=wabamaa19380225&type=staticpdf#page=1) gives first-day electorates of 9,628 for 5, 7,542 for 6, 10,609 for 8 and 8,497 for 11. All four differ from the later reports. The first-day station figures also conflict with the district totals in 6 and 8. For 9, the first-day figure belongs to polling station 16. The reading for 6 is especially uncertain. OCR of the 26 February Päewaleht scan gives 7,582, while Postimees and the 28 February Päewaleht scan support 7,532. No turnout rate or city total was used to resolve a discrepancy.
+[Waba Maa, 25 February 1938, p. 1](https://dea.digar.ee/?a=is&oid=wabamaa19380225&type=staticpdf#page=1) gives first-day electorates of 9,628 for 5, 7,542 for 6, 10,609 for 8 and 8,497 for 11. All four differ from the later reports. The first-day station figures also conflict with the district totals in 6 and 8. For 9, the first-day figure belongs to polling station 16. The reading for 6 is especially uncertain. OCR of the 26 February Päewaleht scan gave 7,582 in one pass and 7,532 at higher resolution. Postimees and the 28 February Päewaleht scan also support 7,532. No turnout rate or city total was used to resolve a discrepancy.
+
+For 15, [Teataja, 28 February 1938, PDF 7](https://dea.digar.ee/?a=is&oid=teatajakaja19380228&type=staticpdf#page=7) and [Pärnumaa Teataja, 1 March 1938, PDF 7](https://dea.digar.ee/?a=is&oid=parnumaateataja19380301&type=staticpdf#page=7) cover individual localities. The district electorate remains unverified.
 
 The [legal schedule, Riigi Teataja 71, 3 September 1937, act 592, annex 1, pp. 1356–1360](https://dea.digar.ee/?a=is&oid=AKriigiteataja19370903&type=staticpdf#page=48) defines the constituencies. The area labels above are abbreviated. [Page 1360](https://dea.digar.ee/?a=is&oid=AKriigiteataja19370903&type=staticpdf#page=52) assigns parts of Tallinn and Nõmme to 11 and the rest of Nõmme to 12. The city totals below remain separate.
+
+### Tallinn reports for 6 and 7
+
+[Waba Maa, 26 February 1938, PDF 5](https://dea.digar.ee/?a=is&oid=wabamaa19380226&type=staticpdf#page=5) gives these preliminary city figures. Both electorates differ from Päewaleht’s readings above.
+
+| Constituency | Eligible voters | Attendance | Invalid votes |
+|---:|---:|---:|---:|
+| 6 | 7,678 | 4,857 | 40 |
+| 7 | 7,730 | 4,693 | 172 |
+
+[PDF 13 of the same issue](https://dea.digar.ee/?a=is&oid=wabamaa19380226&type=staticpdf#page=13) repeats both electorates. It also gives **4,921** for 7. That figure remains unclassified and separate from the reported attendance of 4,693. The order of any revisions is unknown. The [first-day report of 25 February](https://dea.digar.ee/?a=is&oid=wabamaa19380225&type=staticpdf#page=1) gives 7,542 eligible for 6 and 7,513 for 7.
+
+Numeric OCR at two resolutions supports the PDF 5 readings. Other passes read 1,678 for 6 and 7,130 for 7, and 175 or 178 invalid votes for 7. The city report does not settle either electorate.
 
 ## Constituencies 19, 23–25
 

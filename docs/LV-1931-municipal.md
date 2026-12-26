@@ -6,6 +6,14 @@ Rural parishes and counties voted on **28 February and 1 March**. Cities voted o
 
 The [Cities Act, 6 December 1930, no. 22, act 183, §§ 70–79, pp. 435–436](https://dom.lndb.lv/data/obj/file/20953767.pdf#page=11) set the poll for the last Sunday in March and the preceding Saturday. Latvian citizens of both sexes aged 21 or older qualified after two months of city residence, subject to §§ 72–73. Each city elected one council for four years. Under § 75 the [1930 census, p. 13, first two city rows](https://dom.lndb.lv/data/obj/file/18035159.pdf#page=15) puts Rīga (377,917 residents) in the 100-seat band and Liepāja (57,238) in the 80-seat band. These census counts determine council size only.
 
+The last column of the [1930 census city table, p. 13, PDF p. 15](https://dom.lndb.lv/data/obj/file/18035159.pdf#page=15) puts Bauska and Krustpils in the same population band. Jēkabpils falls in the next band. [Cities Act § 75, 6 December 1930, no. 22, act 183, p. 436, PDF p. 12](https://dom.lndb.lv/data/obj/file/20953767.pdf#page=12) gives the standard council sizes below. The census counts residents. It cannot establish the size of the electorate or which lists won seats.
+
+| City | Census row | Residents | § 75 population band | Statutory seats |
+|---|---:|---:|---:|---:|
+| Bauska | 16 | 4,841 | 3,001–5,000 | 25 |
+| Jēkabpils | 12 | 5,607 | 5,001–10,000 | 30 |
+| Krustpils | 27 | 3,213 | 3,001–5,000 | 25 |
+
 Voters could submit one list unchanged or alter it using entries from other lists. A single paper could therefore contribute votes to several lists. The city commission combined precinct returns and allocated seats using the votes credited to each list, a citywide quota and fractional remainders. Lists could agree to pool remainders. [Act §§ 85–101, pp. 437–438](https://dom.lndb.lv/data/obj/file/20953767.pdf#page=13) · [Interior Ministry instructions, 20 January 1931, no. 457, p. 3, points 18 and 20–21](https://dom.lndb.lv/data/obj/file/3581118.pdf#page=3)
 
 Under [§ 106, p. 439](https://dom.lndb.lv/data/obj/file/20953767.pdf#page=15), the city board had five days from receipt of the result to publish it in *Valdības Vēstnesis*. The election took effect on publication. The date on a board notice does not establish when the board received the result.
@@ -125,6 +133,8 @@ The city board confirmed voting on **28–29 March** in [*Valdības Vēstnesis*,
 
 ## Bauska
 
+[Iekšlietu Ministrijas Vēstnesis, 10 March 1931, no. 470, p. 1, col. 2](https://dom.lndb.lv/data/obj/file/14466989.pdf#page=1) reports a four-day delay in preparing the election commissions. This does not establish a postponement or a polling date.
+
 [*Zemgales Balss*, 1 April 1931, no. 74, p. 3, columns 1–2](https://periodika.lv/periodika2-viewer/document/pdf?issue=719975#page=3) reported the following results. The 29 March date belongs to a separate item above the report. Bauska’s polling dates remain unverified. The entry for list 10 continues at the top of column 2.
 
 | List | Votes | Seats |
@@ -142,11 +152,65 @@ The city board confirmed voting on **28–29 March** in [*Valdības Vēstnesis*,
 | 11 | 111 | 1 |
 | **Calculated sum** | **2,835** | **25 or 24** |
 
-The **2,835 list votes** are the sum of the reported figures. They do not establish how many ballots were cast or valid. For **list 8**, repeated readings give one seat and the text layer gives zero. The other ten lists sum to 24 seats, giving **25 or 24 seats** in all.
+The **2,835 list votes** are the sum of the reported figures. They do not establish how many ballots were cast or valid. For **list 8**, repeated readings give one seat and the text layer gives zero. The other ten lists sum to 24 seats, giving **25 or 24 seats** in all. Only the 25-seat reading matches the statutory size if the other ten entries are correct. Section 75 cannot settle whether list 8 won a seat.
 
 For **list 9**, the paper compares an earlier **296 votes and 2 seats** with **351 votes and 3 seats** in 1931. Only the latter figures enter the totals. The comparison year is unspecified.
 
 [*Zemgales Balss*, 9 April 1931, no. 77, p. 3, column 2](https://periodika.lv/periodika2-viewer/document/pdf?issue=719977#page=3) describes the new council under list numbers **1–11**. Those references provide no independent seat count or certification. The register, turnout, reviewed result and any repeat poll remain unverified.
+
+## Jēkabpils and Krustpils
+
+The two cities held separate elections on **28–29 March 1931**. The city boards published their results on different dates. [Cities Act §§ 106–107, p. 439, PDF p. 15](https://dom.lndb.lv/data/obj/file/20953767.pdf#page=15) distinguish publication of the elected council from the complaints process.
+
+- **Jēkabpils.** The city board’s [§ 106 notice in Valdības Vēstnesis, 13 April 1931, no. 80, PDF p. 5, col. 4](https://dom.lndb.lv/data/obj/file/1053933.pdf#page=5) confirms both polling days.
+- **Krustpils.** The board dated its [notice in Valdības Vēstnesis, 10 April 1931, no. 78, PDF p. 6, cols. 1–2](https://dom.lndb.lv/data/obj/file/1052827.pdf#page=6) **4 April**. It confirms both polling days and expressly states that lists **4, 10, 16 and 17** each won **zero seats**. The notice supplies no other allocation used here.
+
+### Preliminary list votes
+
+[Jēkabpils Ziņas, 1 April 1931, no. 13, p. 3, col. 1](https://periodika.lv/periodika2-viewer/document/pdf?issue=938349#page=3) reports Jēkabpils above Krustpils. List numbers are local to each city. The dash marks the end of the Krustpils series after list 19. The sums use the preferred readings of uncertain digits.
+
+| Local list | Jēkabpils votes | Krustpils votes |
+|---:|---:|---:|
+| 1 | 178 | 52 |
+| 2 | 135 | 142 |
+| 3 | 94 | 236 |
+| 4 | 518 | 45 |
+| 5 | 102 | 83 |
+| 6 | 247 | 126 |
+| 7 | 62 | 107 |
+| 8 | 193 | 53 |
+| 9 | 107 | 64 |
+| 10 | 154 | 33 |
+| 11 | 169 | 132 |
+| 12 | 172 | 128 |
+| 13 | 25 | 74 |
+| 14 | 51 | 114 |
+| 15 | 105 | 124 |
+| 16 | 94 | 40 |
+| 17 | 62 | 20 |
+| 18 | 50 | 70 |
+| 19 | 127 | 301 |
+| 20 | 122 | — |
+| 21 | 295 | — |
+| **Sum** | **3,062** | **1,944** |
+
+### Jēkabpils
+
+The 1 April report gives **3,083 participants**, up from **2,671 in 1928**, and **21 invalid papers** in 1931. The preferred list readings sum to 3,083 − 21 = **3,062**. A closer reading supports 178 for list 1. The alternatives are 92 for list 3, 195 for list 8 and 179 for list 12. The sum alone cannot settle the readings. Lists 3 and 8 give the same combined figure with 94 and 193 as with 92 and 195.
+
+[Jēkabpils Ziņas, 9 April 1931, no. 14, p. 1, right column](https://periodika.lv/periodika2-viewer/document/pdf?issue=757446#page=1) groups the 30 seats as **17 right and 13 left**. It links **list 21** to **295 voters and three representatives**. The list number is unrelated to the 21 invalid papers. A complete reviewed allocation, a turnout rate and a decision on any local challenge remain unverified.
+
+### Krustpils
+
+The 1 April report gives **1,947 papers**, **three invalid** and **92% participation**. Its figure of **1,924** counts participants at the previous election. The exact electoral rolls of both cities remain unverified.
+
+The preferred readings sum to 1,947 − 3 = **1,944**. List 5 reads 83 or 88. The last figure for list 19 is unclear in the archive text, with readings of 301 and 801. Only 83 and 301 together reconcile the reported figures. Both remain provisional.
+
+A separate breakdown gives **384 unchanged papers** and **1,557 altered papers**. They total **1,941**, three fewer than the 1,944 papers left after excluding invalid papers. That gap remains unclassified. The breakdown describes changes to papers and supplies no further list votes.
+
+The newspaper projects **nine left and 16 right**. It also compares **16 Latvian and nine Jewish** seats with the earlier figures of **12 and seven**, respectively. The two current classifications each cover the same 25 seats. Neither gives a complete allocation by list.
+
+[Jēkabpils Ziņas, 30 April 1931, no. 17, p. 2, col. 1](https://periodika.lv/periodika2-viewer/document/pdf?issue=922174#page=2) reports that the **Latgale Regional Court** heard a challenge to the legality of the Krustpils city election on **18 April**. It issued no decision at that hearing and allowed two weeks to gather evidence. No later ruling, revised allocation or repeat poll was verified. The **30 May** meeting reported in [Jēkabpils Ziņas, 4 June 1931, no. 22, p. 1](https://periodika.lv/periodika2-viewer/document/pdf?issue=762598#page=1) concerned the **Krustpils parish council**. It provides no evidence of a decision on the city poll.
 
 ## Rural parishes and counties
 

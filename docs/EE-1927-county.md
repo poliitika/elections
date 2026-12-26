@@ -42,11 +42,45 @@ Valga’s numeric list votes sum to 10,719 against 10,426 participants. Viljandi
 
 ## Järva and Lääne March polls and court decisions
 
-**Järva.** For the 20–21 March poll, Postimees reported 18,587 votes cast, turnout of 60%, and 15 seats. Its list figures include the farmers (6,421 votes and six seats), settlers (3,280 votes and three seats), and socialists (3,187 votes and three seats). These three rows are a partial breakdown. Järvamaa also reported 18,587 votes and about 60% turnout. [Postimees, 27 March, p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19270327&type=staticpdf#page=2) · [Järvamaa, issue catalogued 25 March, scan p. 4](https://dea.digar.ee/?a=is&oid=jarvamaa19270325&type=staticpdf#page=4)
+### Järva
+
+For the 20–21 March poll, [Järvamaa, 25 March, PDF p. 4](https://dea.digar.ee/?a=is&oid=jarvamaa19270325&type=staticpdf#page=4) and [Postimees, 27 March, PDF p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19270327&type=staticpdf#page=2) both count **18,587 people who voted**. The latter reports 60% turnout, as does [Päevaleht, 23 March, PDF p. 2](https://dea.digar.ee/?a=is&oid=paevalehtew19270323&type=staticpdf#page=2). Estimates of about 50% appear in [Kaja, 23 March, PDF p. 3](https://dea.digar.ee/?a=is&oid=kaja19270323-1&type=staticpdf#page=3), [Virumaa Teataja, 26 March, PDF p. 3](https://dea.digar.ee/?a=is&oid=virumaavana19270326&type=staticpdf#page=3) and [Pärnumaa Teataja, 26 March, PDF p. 3](https://dea.digar.ee/?a=is&oid=parnumaateataja19270326&type=staticpdf#page=3). The three accounts may share a source. No verified roll settles the difference.
+
+The table aligns the county lists across reports. The first column of figures is especially uncertain because of OCR. The last column gives the tentative seat split for the 15-member council from the 27 March report.
+
+| List | Päevaleht, 23 March | [Järvamaa, 25 March, PDF p. 1](https://dea.digar.ee/?a=is&oid=jarvamaa19270325&type=staticpdf#page=1) | Postimees, 27 March | Seats |
+|---|---:|---:|---:|---:|
+| Farmers | 6,422 | 6,421 | 6,421 | 6 |
+| Settlers | 3,280 | 3,280 | 3,280 | 3 |
+| Socialists | 3,587 | 2,858 | 3,187 | 3 |
+| Second settler list | 1,659 | 1,659 | 1,659 | 1 |
+| Labour | 1,766 | 1,756 | 1,756 | 1 |
+| Second farmer list | 1,455 | 1,458 | 1,458 | 1? |
+| Workers | 460 | 450 | 450 | — |
+| Remaining list | 373 | 378 | 373 | — |
+
+The three vote columns sum to **19,002, 18,260 and 18,584** in date order. The last sum is three below attendance. Cropped OCR also gave 372 for the last list in Postimees. The second farmer list’s seat glyph resembles a letter, so the seat sum of 15 depends on reading it as 1. Dashes mark missing separate seat entries in both tables. None of the differences establishes a count of invalid papers.
 
 The Rakvere–Paide lower court annulled the Järva election. The Supreme Court reversed the annulment on 23 May, leaving the March poll in force. Maaleht reported the county council's first sitting on 2 June. [Postimees, 24 May, p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19270524&type=staticpdf#page=2) · [Vaba Maa, 21 June, scan p. 5](https://dea.digar.ee/?a=is&oid=wabamaa19270621&type=staticpdf#page=5) · [Maaleht, 4 June, p. 3](https://dea.digar.ee/?a=is&oid=maatln19270604&type=staticpdf#page=3)
 
-**Lääne.** Kaja reported 22,832 participants and about 50% turnout in March. Postimees reported 22,832 votes cast and 60% turnout. Its 27 March account repeated 22,832. The rates conflict, and the papers use different count labels. The March reports give the settlers 7,099 votes and six seats and the farmers 5,806 votes and four seats. The socialists received two seats, and the Christian, Labour and People's parties one each. The six reported allocations sum to 15 seats. [Kaja, 23 March, p. 3](https://dea.digar.ee/?a=is&oid=kaja19270323-1&type=staticpdf#page=3) · [Postimees, 23 March, p. 5](https://dea.digar.ee/?a=is&oid=postimeesew19270323&type=staticpdf#page=5) · [Postimees, 27 March, p. 7](https://dea.digar.ee/?a=is&oid=postimeesew19270327&type=staticpdf#page=7)
+### Lääne
+
+[Kaja, 23 March, PDF p. 3](https://dea.digar.ee/?a=is&oid=kaja19270323-1&type=staticpdf#page=3), [Virumaa Teataja, 26 March, PDF p. 3](https://dea.digar.ee/?a=is&oid=virumaavana19270326&type=staticpdf#page=3) and [Pärnumaa Teataja, 26 March, PDF p. 3](https://dea.digar.ee/?a=is&oid=parnumaateataja19270326&type=staticpdf#page=3) report **22,832 participants and about 50% turnout**. The regional pages closely follow Kaja and may repeat the same report. [Postimees, 23 March, PDF p. 5](https://dea.digar.ee/?a=is&oid=postimeesew19270323&type=staticpdf#page=5) gives **22,832 votes and 60%**, while [Postimees, 27 March, PDF p. 7](https://dea.digar.ee/?a=is&oid=postimeesew19270327&type=staticpdf#page=7) counts 22,832 people voting. The electorate reading is too uncertain to resolve the rates.
+
+The seat column follows Kaja and the regional reports. The People’s Party and Christians appear together with one seat. The Swedish list has a separate seat, also shown against 1,546 votes in Postimees on 23 March.
+
+| List | Kaja, 23 March and regional reports, 26 March | Postimees, 23 March | [Waba Maa, 24 March, PDF p. 4](https://dea.digar.ee/?a=is&oid=wabamaa19270324&type=staticpdf#page=4) | Seats |
+|---|---:|---:|---:|---:|
+| Settlers | 7,099 | 7,059? | 6,999 | 6 |
+| Farmers | 5,806 | 5,806 | 5,806 | 4 |
+| Socialists | 3,227 | 3,227 | 3,207 | 2 |
+| People’s Party and Christians | 2,307 | 2,307 | 2,307 | 1 |
+| Labour | 1,919 | 1,919 | 1,919 | 1 |
+| Swedish list | 1,546 | 1,546 | 1,546 | 1 |
+| Second settler list | 884 | 884 | 884 | — |
+| Remaining list | 44 | 44 | 44 | — |
+
+The columns sum to **22,832, 22,792 and 22,712**. The reported seats sum to 15. The middle sum depends on the uncertain 7,059 OCR reading. Postimees on 27 March gives 7,099. [Järvamaa, 25 March, PDF p. 1](https://dea.digar.ee/?a=is&oid=jarvamaa19270325&type=staticpdf#page=1) supports the alternative 6,999 and 3,207. Numeric crops support 5,806 where Pärnumaa Teataja page OCR gives 5,800. Crops of the Virumaa Teataja attendance figure yielded both 22,832 and 22,882. These sums check the press readings only. They do not establish classified ballot totals or resolve the conflicting turnout reports.
 
 The Tallinn–Haapsalu lower court dismissed the Lääne challenge. On 1 June the Supreme Court left the March election in force. Maaleht reported three Lääne complaints dismissed. For both counties the court chronology rests on contemporary press accounts, and certified rulings, exact electorates, separate valid and invalid ballot counts, and complete final list totals remain unverified. [Pärnumaa Teataja, 4 June, scan p. 3](https://dea.digar.ee/?a=is&oid=parnumaateataja19270604&type=staticpdf#page=3) · [Maaleht, 4 June, p. 2](https://dea.digar.ee/?a=is&oid=maatln19270604&type=staticpdf#page=2)
 

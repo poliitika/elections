@@ -30,3 +30,23 @@ The National Archives catalogues election records for [Keeni, ERA.4742.1.172](ht
 - **Are, Pärnumaa.** Three lists competed. The report gives 12 seats combined for the two farmers’ lists and 3 for the workers’ list, for a calculated total of 15 seats. [Pärnu Päevaleht, 5 March 1930, p. 4, Are item](https://dea.digar.ee/?a=is&oid=parnupaevaleht19300305&type=staticpdf#page=4)
 
 The three press items give no raw white-slip or invalid-slip counts. Final canvass status is unverified.
+
+## Saaremaa municipal votes and seats
+
+The three council splits below come from contemporary press reports. Each adds to the reported council size. The group labels summarize local lists, and the figures have not been verified against certified returns.
+
+| Municipality | Farmers | Settlers | Socialists | Smallholders | Reported seats |
+|---|---:|---:|---:|---:|---:|
+| Laimjala | 7 | 6 | 4 | — | 17 |
+| Torgu | 13 | 2 | 10 | — | 25 |
+| Kaarma-Suurvald | 8 | 11 | — | 4 | 23 |
+
+A dash means the report gives no separate figure for that group.
+
+[Saaremaa Teataja, 11 March 1930, PDF p. 1](https://dea.digar.ee/?a=is&oid=saaremaateataja19300311&type=staticpdf#page=1) reports **871 municipal votes** in Laimjala. Farmers received 429, settlers 290 and socialists 152. The report does not establish a separate valid-slip total. The seat split is less certain than the votes. OCR of individual digits varied for the farmers’ 7 and settlers’ 6, although narrower crops reproduced both readings.
+
+[Saaremaa Teataja, 18 March 1930, PDF p. 1](https://dea.digar.ee/?a=is&oid=saaremaateataja19300318&type=staticpdf#page=1) gives the Torgu split in the first column and Kaarma-Suurvald in the second. For Torgu, three of four OCR passes read 25 seats and one read 20. The report gives **2,287 eligible and 1,458 attending** the joint poll. A separate figure of **1,411** appears to refer to valid municipal votes, but the validity label breaks across lines and remains uncertain. These figures do not establish counts of white municipal slips, blue county slips or invalid papers.
+
+## Väinjärve in Järvamaa
+
+[Järvamaa, 8 March 1930, PDF p. 4](https://dea.digar.ee/?a=is&oid=jarvamaa19300308&type=staticpdf#page=4) gives a **tentative partial split** of 14 seats for farmers, 6 for settlers and 3 for socialists. Some OCR passes read 8 for settlers or included an adjacent stroke after 14. The independent list’s result is unclear, so the council size remains open. The separate figures of 13, 6 and 4 describe the previous council.

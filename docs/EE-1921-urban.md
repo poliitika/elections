@@ -96,6 +96,8 @@ The gazette dates the Estonian city council poll to **12–13 February** and lis
 | 6 | 65 | 0 | — |
 | **Sum** | **3,309** | **39** | **40** |
 
+[Rajalane, 15 February 1921, PDF p. 3](https://dea.digar.ee/?a=is&oid=rajalane19210215&type=staticpdf#page=3) reports **40 seats**, compared with **39** in Vaba Maa on **15 February 1921**. In Rajalane’s own order, the votes are 1,300, 698, 572, 544, 132 and 65, and the seats are 16, 9, 7, 7, 1 and 0. The sequences are separate from the numbered lists above. Rajalane’s **572** versus Vaba Maa’s **570** accounts for the difference between 3,311 and 3,309 list votes. Neither sum establishes turnout. The same-day reports give no evidence of a later seat award.
+
 The gazette groups all elected entries under lists 1–5. The reason for the seat difference and any challenge to the Estonian city poll remain unverified. The press also discussed municipal representation on the Latvian side of divided Valga. The **13 June** sitting belongs to the [county council](EE-1921-county.md). [Postimees, 22 March, p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19210322&type=staticpdf#page=2) · [Postimees, 16 June, p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19210616&type=staticpdf#page=2) · [National Archives ERA.40.1.453](https://ais.ra.ee/et/description-unit/view?id=110250329097)
 
 ### Petseri

@@ -6,7 +6,7 @@ The rural election law distinguished envelopes and slips. Identical duplicate sl
 
 ## County surveys
 
-The *Maaomavalitsus* tables cover the February rural poll, with May polling also recorded for [Valgamaa](#valgamaa-municipal-returns) and Petserimaa. Calculated turnout uses the attendance and electorate shown and rounds to two decimal places. The Petserimaa, Pärnumaa, [Saaremaa](#saaremaa-municipal-returns), Tartumaa, Viljandimaa and [Virumaa](#virumaa-municipal-returns) list-vote figures sum the published group tallies. For [Järvamaa](#järvamaa-municipal-returns), the summary uses the printed 18,544 votes. The individual group entries sum to 18,814. The [Harjumaa](#harjumaa-municipal-returns), [Läänemaa](#läänemaa-municipal-returns) and Võrumaa rows exclude the boroughs included in the published surveys. Their rural turnout rates are calculated from the remaining rows. For Harjumaa, the published subtotals and footnote give 34,312 rural votes, while the [municipal entries give 34,298](#harjumaa-vote-totals). Dashes mark figures omitted from this transcription. The conflicting electorate counts for Petserimaa leave its turnout rate unresolved.
+The *Maaomavalitsus* tables cover the February rural poll, with May polling also recorded for [Valgamaa](#valgamaa-municipal-returns) and Petserimaa. Calculated turnout uses the attendance and electorate shown and rounds to two decimal places. The Petserimaa, [Pärnumaa](#pärnumaa-municipal-returns), [Saaremaa](#saaremaa-municipal-returns), Tartumaa, Viljandimaa and [Virumaa](#virumaa-municipal-returns) list-vote figures sum the published group tallies. For Pärnumaa, the published totals give 28,613 participants and 28,350 votes. The municipal entries give 28,713 participants and 28,370 votes. For [Järvamaa](#järvamaa-municipal-returns), the summary uses the printed 18,544 votes. The individual group entries sum to 18,814. The [Harjumaa](#harjumaa-municipal-returns), [Läänemaa](#läänemaa-municipal-returns) and Võrumaa rows exclude the boroughs included in the published surveys. Their rural turnout rates are calculated from the remaining rows. For Harjumaa, the published subtotals and footnote give 34,312 rural votes, while the [municipal entries give 34,298](#harjumaa-vote-totals). Dashes mark figures omitted from this transcription. The conflicting electorate counts for Petserimaa leave its turnout rate unresolved.
 
 | Survey | Municipal rows | Eligible | Attended | Printed turnout | Calculated turnout | List votes | Seats | Source, printed pages |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
@@ -34,13 +34,13 @@ Petserimaa's table names **20–21 February and 8–9 May**. Its 11 electorate e
 
 [Postimees, 7 March 1927, p. 1](https://dea.digar.ee/?a=is&oid=postimeesew19270307&type=staticpdf#page=1) reports that on **4 March** the Petseri district judge annulled the February elections in **Senno and Irboska**, ordered new elections there and confirmed the result in **Satserinna**. The complaints included an allegation that one person voted for several others. The account does not establish which allegations the judge upheld in each municipality. The National Archives catalogue documents two Senno complaints ([ERA.4457.1.997](https://ais.ra.ee/et/description-unit/view?id=110703573804) and [ERA.4457.1.998](https://ais.ra.ee/et/description-unit/view?id=110703573811)) and one for Satserinna ([ERA.4457.1.999](https://ais.ra.ee/et/description-unit/view?id=110703573832)). Those entries describe the files without giving the rulings. The orders alone do not establish where voting took place on 8–9 May.
 
-In Pärnumaa, [Pärnu Päevaleht, 8 March 1927, p. 1](https://dea.digar.ee/?a=is&oid=parnupaevaleht19270308&type=staticpdf#page=1) reported 33 parish council elections approved so far and no annulments yet. The county report leaves the status of Kaelase and Penuja open. The September survey marks both returns as annulled by court decision. See [Maaomavalitsus, no. 14, p. 260](https://www.digar.ee/arhiiv/et/download/135819#page=6) and [p. 261, including the court annotations](https://www.digar.ee/arhiiv/et/download/135819#page=7).
+In Pärnumaa, [Pärnu Päevaleht, 8 March 1927, p. 1](https://dea.digar.ee/?a=is&oid=parnupaevaleht19270308&type=staticpdf#page=1) reported 33 parish council elections approved so far and no annulments yet. The county report leaves the status of Kaelase and Penuja open. The September survey records two court annulments in the right margin of p. 261. The first note spans the lines for Jõõpre (8) and Kaelase (9). Its attribution to Kaelase is tentative. The second note aligns with Penuja (20). Neither note names a municipality or dates a decision. The [municipal table](#pärnumaa-municipal-returns) retains all 42 returns. See [Maaomavalitsus, no. 14, p. 260](https://www.digar.ee/arhiiv/et/download/135819#page=6) and [p. 261, including the court annotations](https://www.digar.ee/arhiiv/et/download/135819#page=7).
 
 **Kaelase.** [Waba Maa, Pärnu edition, 4 March 1927, p. 1](https://dea.digar.ee/?a=is&oid=vabamaaparnu19270304&type=staticpdf#page=1) reported **63%** turnout and 15 seats divided **6, 4, 3, 2** in press order. The September survey gives 564 eligible, 364 attending and **64%** turnout. In table order the four groups received 66, 133, 98 and 65 votes (362 in all), with **3, 6, 4, 2** seats respectively. Both allocations sum to 15 seats, but the order differs and the groups cannot be matched by position.
 
 [Postimees, Pärnu edition, 23 March 1927, p. 1](https://dea.digar.ee/?a=is&oid=postimeesparnuva19270323&type=staticpdf#page=1) reported a new parish executive in Kaelase. [Pärnumaa Teataja, 26 March 1927, p. 4](https://dea.digar.ee/?a=is&oid=parnumaateataja19270326&type=staticpdf#page=4) reported that the parish head had been elected. These reports establish neither a new popular vote for the council nor approval of the council election.
 
-**Penuja.** [Postimees, Pärnu edition, 3 March 1927, p. 1](https://dea.digar.ee/?a=is&oid=postimeesparnuva19270303&type=staticpdf#page=1) reported 474 eligible and 339 attending. The Farmers’ Assemblies received 153 votes, the Socialists 91 and workers and cottagers 93. The three lists total 337 votes. The September survey gives the same roll and attendance, reports **71%** turnout and shows just two groups with 153 votes and 10 seats, and 91 votes and 5 seats respectively. The fate of the third list remains unknown. Neither parish’s figures establish invalid ballot counts or confirmed mandates.
+**Penuja.** [Postimees, Pärnu edition, 3 March 1927, p. 1](https://dea.digar.ee/?a=is&oid=postimeesparnuva19270303&type=staticpdf#page=1) reported 474 eligible and 339 attending. The Farmers’ Assemblies received 153 votes, the Socialists 91 and workers and cottagers 93. The three lists total 337 votes, two fewer than attendance. The September survey gives the same roll and attendance, reports **71%** turnout and shows just two groups with 153 votes and 10 seats, and 91 votes and 5 seats respectively. The two groups total 244 votes, leaving a gap of 95. The difference between the vote sums equals the 93 votes reported for the third list. The fate of the third list remains unknown. Neither parish’s figures establish invalid ballot counts or confirmed mandates.
 
 The AIS catalogue gives file dates of 25 February–7 March 1927 for [Kaelase, ERA.1097.1.733](https://ais.ra.ee/et/description-unit/view?id=110100542509) and 28 February–23 May 1927 for [Penuja, ERA.1097.1.744](https://ais.ra.ee/et/description-unit/view?id=110100542535). The file dates do not establish when the courts ruled or when residents voted. As of 26 December 2026, the scope and dates of both rulings and the exact polling days remain unverified. No source checked confirms a proposed or completed replacement poll, new results or certification in either parish.
 
@@ -945,6 +945,187 @@ The row sums exceed the printed totals for C by 1,926 votes and 22 seats and fal
 | 9 | Satserinna |  |  |  |  |  |  | 24 |  | 24 |
 | 10 | Senno | 13 | 1 | 4 | 2 |  |  | 5 |  | 25 |
 | 11 | Vilo | 1 |  | 22 | 2 |  |  |  |  | 25 |
+
+## Pärnumaa municipal returns
+
+*Maaomavalitsus*, [25 September 1927, no. 14](https://www.digar.ee/arhiiv/et/download/135819#page=1), gives the council sizes, list counts, rolls, attendance, turnout and groups A–B on [p. 260](https://www.digar.ee/arhiiv/et/download/135819#page=6). [Page 261](https://www.digar.ee/arhiiv/et/download/135819#page=7) continues with groups C–I and the court notes. All 42 municipalities appear under the rural heading. No row carries a borough designation. Row 13 is rural Kilingi.
+
+These figures cover the February rural council cycle. The 20–21 March county election is separate. The table includes the survey figures for Kaelase and Penuja regardless of the court notes. It establishes neither final approval nor a replacement poll.
+
+### Pärnumaa turnout and council size
+
+The municipal rolls, list counts and council sizes agree with the printed totals. Attendance adds to 100 more than the printed total. The survey has no separate vote-total column. The nine printed group subtotals give 28,350 votes, while the 135 individual vote entries give 28,370.
+
+| Basis | Roll | Attendance | Printed turnout | Calculated | Lists | Seats | Group votes | Gap |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Published totals and group subtotals | 44,754 | 28,613 | 63.9% | 63.93% | 267 | 722 | 28,350 | 263 |
+| Sum of rows 1–42 | 44,754 | 28,713 | | 64.16% | 267 | 722 | 28,370 | 343 |
+
+Calculated turnout is attendance divided by the roll, expressed as a percentage and rounded half up to two places. The simple mean of the printed local rates is 64.69%. Five printed rates differ from the calculated rates by at least one percentage point. They are Audru (3), Enge (4), Reiu (24), Uue-Vändra (35) and Voltveti (41). Audru gives 919 attending out of 1,493, or 61.55% against 54% printed. The row retains 919 despite the rate conflict and the gap of 101.
+
+The votes column adds the group entries for each municipality. The gap is attendance less votes. The 28 positive gaps total 358, including 101 in Audru, 95 in Penuja, 73 in Jäärja and 23 in Voltveti. Twelve rows balance. In Suigu (27) the votes exceed attendance by 10 and in Vee (39) by 5. The net gap across municipalities is **343**, compared with **263** from the published totals. All differences remain unclassified.
+
+| No. | Municipality | Roll | Attendance | Printed | Calculated | Lists | Seats | Votes | Gap |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | Abja | 2,058 | 1,230 | 59% | 59.77% | 4 | 22 | 1,226 | 4 |
+| 2 | Are | 625 | 349 | 55% | 55.84% | 4 | 15 | 347 | 2 |
+| 3 | Audru | 1,493 | 919 | 54% | 61.55% | 4 | 19 | 818 | 101 |
+| 4 | Enge | 1,031 | 630 | 60% | 61.11% | 4 | 16 | 628 | 2 |
+| 5 | Hallinga | 701 | 396 | 56% | 56.49% | 5 | 15 | 396 | 0 |
+| 6 | Häädemeeste | 1,137 | 757 | 66% | 66.58% | 10 | 17 | 751 | 6 |
+| 7 | Jäärja | 732 | 569 | 77% | 77.73% | 11 | 15 | 496 | 73 |
+| 8 | Jõõpre | 551 | 312 | 56% | 56.62% | 4 | 15 | 311 | 1 |
+| 9 | Kaelase | 564 | 364 | 64% | 64.54% | 4 | 15 | 362 | 2 |
+| 10 | Kaisma | 811 | 590 | 73% | 72.75% | 12 | 15 | 589 | 1 |
+| 11 | Karksi | 1,800 | 1,370 | 76% | 76.11% | 7 | 20 | 1,368 | 2 |
+| 12 | Kihnu | 661 | 445 | 67% | 67.32% | 7 | 15 | 443 | 2 |
+| 13 | Kilingi | 1,153 | 674 | 58% | 58.46% | 7 | 16 | 673 | 1 |
+| 14 | Koonga | 1,910 | 992 | 52% | 51.94% | 16 | 22 | 990 | 2 |
+| 15 | Laatre | 592 | 318 | 53% | 53.72% | 5 | 15 | 318 | 0 |
+| 16 | Laiksaare | 1,151 | 830 | 72% | 72.11% | 6 | 16 | 826 | 4 |
+| 17 | Lelle | 1,303 | 828 | 63% | 63.55% | 10 | 18 | 826 | 2 |
+| 18 | Orajõe | 1,525 | 1,027 | 67% | 67.34% | 13 | 22 | 1,027 | 0 |
+| 19 | Pati | 1,117 | 633 | 56% | 56.67% | 9 | 17 | 632 | 1 |
+| 20 | Penuja | 474 | 339 | 71% | 71.52% | 3 | 15 | 244 | 95 |
+| 21 | Polli | 1,003 | 717 | 71% | 71.49% | 4 | 16 | 715 | 2 |
+| 22 | Pornuse | 939 | 633 | 67% | 67.41% | 4 | 15 | 629 | 4 |
+| 23 | Pöögle | 400 | 328 | 82% | 82.00% | 2 | 15 | 328 | 0 |
+| 24 | Reiu | 236 | 172 | 78% | 72.88% | 2 | 15 | 172 | 0 |
+| 25 | Sauga | 1,133 | 580 | 51% | 51.19% | 3 | 18 | 576 | 4 |
+| 26 | Seliste | 1,333 | 745 | 55% | 55.89% | 4 | 18 | 745 | 0 |
+| 27 | Suigu | 242 | 190 | 78% | 78.51% | 2 | 15 | 200 | −10 |
+| 28 | Taali | 1,556 | 888 | 57% | 57.07% | 7 | 20 | 888 | 0 |
+| 29 | Tahkuranna | 1,099 | 587 | 53% | 53.41% | 10 | 17 | 587 | 0 |
+| 30 | Talli | 837 | 592 | 70% | 70.73% | 5 | 15 | 588 | 4 |
+| 31 | Tammiste | 568 | 460 | 80% | 80.99% | 9 | 15 | 460 | 0 |
+| 32 | Tori | 2,382 | 1,494 | 62% | 62.72% | 4 | 25 | 1,493 | 1 |
+| 33 | Tõstamaa | 1,487 | 968 | 65% | 65.10% | 7 | 19 | 965 | 3 |
+| 34 | Uue-Kariste | 631 | 375 | 59% | 59.43% | 4 | 15 | 375 | 0 |
+| 35 | Uue-Vändra | 1,614 | 957 | 58% | 59.29% | 5 | 21 | 953 | 4 |
+| 36 | Uulu | 1,103 | 696 | 63% | 63.10% | 10 | 17 | 694 | 2 |
+| 37 | Vana-Kariste | 1,397 | 1,122 | 80% | 80.31% | 6 | 19 | 1,114 | 8 |
+| 38 | Vana-Vändra | 2,171 | 1,579 | 72% | 72.73% | 5 | 25 | 1,577 | 2 |
+| 39 | Vee | 614 | 434 | 71% | 70.68% | 2 | 15 | 439 | −5 |
+| 40 | Viluvere | 269 | 194 | 72% | 72.12% | 5 | 15 | 194 | 0 |
+| 41 | Voltveti | 1,332 | 845 | 61% | 63.44% | 14 | 16 | 822 | 23 |
+| 42 | Võlla | 1,019 | 585 | 57% | 57.41% | 8 | 16 | 585 | 0 |
+
+### Pärnumaa list votes and seats
+
+The letters follow the printed pairs across the spread and apply only to Pärnumaa. Groups E–G represent occupational interests and H–I represent village interests. Their political descriptions do not establish party affiliation. The 267 lists come from the separate list-count column. The last two columns preserve the printed shares.
+
+| Group | Description | Printed votes | Row votes | Printed seats | Row seats | Printed vote % | Printed seat % |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| A | Farmers’ Assemblies | 3,901 | 3,901 | 114 | 114 | 13.74 | 15.7 |
+| B | Settlers, state tenants and smallholders’ association | 2,176 | 2,176 | 50 | 50 | 7.63 | 6.95 |
+| C | Labour Party | 431 | 431 | 9 | 9 | 1.6 | 1.25 |
+| D | Estonian Socialist Workers’ Party | 3,100 | 3,100 | 70 | 70 | 10.9 | 9.74 |
+| E | Landholders’ occupational interests | 8,446 | 8,456 | 232 | 232 | 30.0 | 32.1 |
+| F | Other occupational groups, bourgeois orientation | 1,560 | 1,560 | 40 | 40 | 5.5 | 5.56 |
+| G | Occupational groups, socialist orientation | 3,715 | 3,715 | 83 | 83 | 13.0 | 11.5 |
+| H | Village interests, bourgeois orientation | 3,937 | 3,947 | 101 | 101 | 13.83 | 14.0 |
+| I | Village interests, socialist orientation | 1,084 | 1,084 | 23 | 23 | 3.8 | 3.2 |
+| | Sum of columns | 28,350 | 28,370 | 722 | 722 | 100 | 100 |
+
+The vote entries in E and H each exceed their printed subtotal by 10. The other seven groups agree. The figures do not identify which entries account for either difference. Each set of printed shares adds to 100%, but some shares differ from the counts. Using the printed subtotals, E has 29.79% of 28,350 votes, H has 13.89% and D has 9.70% of 722 seats.
+
+The B entry for Orajõe (18) reads 413/10. **Taali (28) B is provisionally 214/5.** A heavy mark precedes the 5 near the inner margin. Five seats agree with the printed council size of 20 and the B subtotal of 50. On this reading the 133 individual seat figures agree with all 42 council sizes and all nine group subtotals.
+
+Each pair gives votes/seats. An empty cell has no numerical entry. A dash after the slash marks an unreported seat count in C for Koonga (14) with 32 votes and Vana-Vändra (38) with 23. The final column adds the reported seats across A–I.
+
+#### Pärnumaa groups A–E
+
+| No. | Municipality | A | B | C | D | E |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: |
+| 1 | Abja |  |  |  |  | 490/9 |
+| 2 | Are |  |  |  |  | 270/12 |
+| 3 | Audru | 293/7 |  |  |  | 284/7 |
+| 4 | Enge |  |  |  |  |  |
+| 5 | Hallinga |  |  |  |  | 249/9 |
+| 6 | Häädemeeste |  |  |  | 173/4 | 459/11 |
+| 7 | Jäärja |  |  |  |  | 398/12 |
+| 8 | Jõõpre | 115/6 |  |  |  | 137/6 |
+| 9 | Kaelase | 66/3 |  |  |  | 133/6 |
+| 10 | Kaisma |  | 107/3 |  |  | 327/8 |
+| 11 | Karksi |  | 143/2 |  |  | 252/4 |
+| 12 | Kihnu |  |  |  |  |  |
+| 13 | Kilingi |  | 47/1 |  |  | 347/9 |
+| 14 | Koonga | 174/5 | 141/4 | 32/— |  | 271/6 |
+| 15 | Laatre | 136/7 |  |  |  |  |
+| 16 | Laiksaare | 295/6 |  | 53/1 | 262/5 |  |
+| 17 | Lelle | 190/5 |  |  | 110/2 | 274/5 |
+| 18 | Orajõe |  | 413/10 |  | 313/7 | 160/3 |
+| 19 | Pati |  |  |  | 71/2 | 411/11 |
+| 20 | Penuja | 153/10 |  |  | 91/5 |  |
+| 21 | Polli | 210/5 |  |  | 247/6 |  |
+| 22 | Pornuse |  | 141/4 |  |  | 210/5 |
+| 23 | Pöögle | 203/9 | 125/6 |  |  |  |
+| 24 | Reiu |  |  |  |  | 100/9 |
+| 25 | Sauga | 218/7 |  |  |  | 255/8 |
+| 26 | Seliste | 149/4 |  | 323/8 |  |  |
+| 27 | Suigu | 68/5 |  |  |  | 132/10 |
+| 28 | Taali | 159/4 | 214/5 |  | 238/6 |  |
+| 29 | Tahkuranna | 84/3 | 42/1 |  |  | 303/9 |
+| 30 | Talli |  |  |  |  | 359/10 |
+| 31 | Tammiste |  |  |  |  |  |
+| 32 | Tori |  |  |  |  | 821/14 |
+| 33 | Tõstamaa | 192/4 |  |  | 255/5 | 299/6 |
+| 34 | Uue-Kariste | 114/5 | 59/2 |  | 156/6 |  |
+| 35 | Uue-Vändra |  |  |  |  | 547/12 |
+| 36 | Uulu |  |  |  |  | 477/12 |
+| 37 | Vana-Kariste | 239/4 | 120/1 |  | 656/13 | 99/1 |
+| 38 | Vana-Vändra | 658/11 | 262/4 | 23/— | 528/9 |  |
+| 39 | Vee |  |  |  |  |  |
+| 40 | Viluvere |  |  |  |  | 134/11 |
+| 41 | Voltveti | 185/4 | 362/7 |  |  |  |
+| 42 | Võlla |  |  |  |  | 258/7 |
+
+#### Pärnumaa groups F–I
+
+| No. | Municipality | F | G | H | I | A–I seats |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: |
+| 1 | Abja |  | 460/9 | 276/4 |  | 22 |
+| 2 | Are |  | 77/3 |  |  | 15 |
+| 3 | Audru |  | 241/5 |  |  | 19 |
+| 4 | Enge |  |  | 628/16 |  | 16 |
+| 5 | Hallinga | 147/6 |  |  |  | 15 |
+| 6 | Häädemeeste | 119/2 |  |  |  | 17 |
+| 7 | Jäärja |  |  | 98/3 |  | 15 |
+| 8 | Jõõpre |  | 59/3 |  |  | 15 |
+| 9 | Kaelase |  | 98/4 | 65/2 |  | 15 |
+| 10 | Kaisma |  | 123/3 | 32/1 |  | 15 |
+| 11 | Karksi | 89/1 | 600/9 |  | 284/4 | 20 |
+| 12 | Kihnu |  |  | 443/15 |  | 15 |
+| 13 | Kilingi |  | 238/5 | 41/1 |  | 16 |
+| 14 | Koonga |  |  | 372/7 |  | 22 |
+| 15 | Laatre |  | 72/4 | 64/2 | 46/2 | 15 |
+| 16 | Laiksaare |  |  | 216/4 |  | 16 |
+| 17 | Lelle |  | 121/3 |  | 131/3 | 18 |
+| 18 | Orajõe |  | 141/2 |  |  | 22 |
+| 19 | Pati | 150/4 |  |  |  | 17 |
+| 20 | Penuja |  |  |  |  | 15 |
+| 21 | Polli |  | 258/5 |  |  | 16 |
+| 22 | Pornuse | 278/6 |  |  |  | 15 |
+| 23 | Pöögle |  |  |  |  | 15 |
+| 24 | Reiu | 72/6 |  |  |  | 15 |
+| 25 | Sauga |  | 103/3 |  |  | 18 |
+| 26 | Seliste |  |  | 90/2 | 183/4 | 18 |
+| 27 | Suigu |  |  |  |  | 15 |
+| 28 | Taali |  |  | 277/5 |  | 20 |
+| 29 | Tahkuranna | 124/3 |  | 34/1 |  | 17 |
+| 30 | Talli |  |  |  | 229/5 | 15 |
+| 31 | Tammiste |  |  | 387/12 | 73/3 | 15 |
+| 32 | Tori | 210/3 | 462/8 |  |  | 25 |
+| 33 | Tõstamaa |  |  | 219/4 |  | 19 |
+| 34 | Uue-Kariste | 46/2 |  |  |  | 15 |
+| 35 | Uue-Vändra | 64/1 | 342/8 |  |  | 21 |
+| 36 | Uulu | 81/2 |  | 136/3 |  | 17 |
+| 37 | Vana-Kariste |  |  |  |  | 19 |
+| 38 | Vana-Vändra |  |  |  | 106/1 | 25 |
+| 39 | Vee |  |  | 439/15 |  | 15 |
+| 40 | Viluvere |  | 45/3 | 15/1 |  | 15 |
+| 41 | Voltveti | 111/2 | 164/3 |  |  | 16 |
+| 42 | Võlla | 69/2 | 111/3 | 115/3 | 32/1 | 16 |
 
 ## Local returns
 

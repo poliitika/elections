@@ -366,6 +366,8 @@ In [Järvamaa](EE-1927-rural.md#järvamaa-municipal-returns), the survey gives 1
 
 The [eleven Petserimaa rolls](EE-1927-rural.md#petserimaa-municipal-returns) total 34,666 against 32,666 printed. Attendance exceeds the 17,753 list votes by 154. The farmers’ and mixed groups differ from their printed totals by 1,926 votes and 22 seats in opposite directions.
 
+For [42 Pärnumaa municipalities](EE-1927-rural.md#pärnumaa-municipal-returns), the published totals give 28,613 participants and 28,350 group votes. The municipal entries sum to 28,713 participants and 28,370 votes. The gaps of 263 and 343 remain unexplained. Both counts include the disputed returns.
+
 The [17 Saaremaa municipalities](EE-1927-rural.md#saaremaa-municipal-returns) reported 20,310 participants and 19,691 list votes. The difference of 619 includes 365 in Muhu-Suur and 101 in Abroka. Its cause remains unknown.
 
 The [19 Valgamaa municipalities](EE-1927-rural.md#valgamaa-municipal-returns) recorded 11,508 participants and 11,484 valid votes. The difference of 24 remains unclassified. The printed council sizes total 312 seats. The individual group entries total 313, with discrepancies in Holdre, Taheva and Tõlliste.

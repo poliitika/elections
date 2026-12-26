@@ -6,7 +6,7 @@ The **County Council Election Act** was adopted on 6 September 1920 and publishe
 
 ## County returns
 
-The Estonian Counties Association published the eleven-county table in *Maaomavalitsus*, no. 2, February 1924. The table below preserves its printed participation counts and turnout rates. A separate count of submitted, valid or invalid papers remains unverified. Checked 22 December 2026. [Issue catalogue](https://www.digar.ee/arhiiv/et/perioodika/31003) · [Discussion, printed p. 39](https://www.digar.ee/arhiiv/et/download/135752#page=19) · [Eligibility, participation and lists, printed p. 40](https://www.digar.ee/arhiiv/et/download/135752#page=20) · [Seats, printed p. 41](https://www.digar.ee/arhiiv/et/download/135752#page=21)
+The Estonian Counties Association published the eleven-county table in *Maaomavalitsus*, no. 2, February 1924. The table below preserves its printed participation counts and turnout rates. A separate national count of submitted, valid or invalid papers remains unverified. Checked 22 December 2026. [Issue catalogue](https://www.digar.ee/arhiiv/et/perioodika/31003) · [Discussion, printed p. 39](https://www.digar.ee/arhiiv/et/download/135752#page=19) · [Eligibility, participation and lists, printed p. 40](https://www.digar.ee/arhiiv/et/download/135752#page=20) · [Seats, printed p. 41](https://www.digar.ee/arhiiv/et/download/135752#page=21)
 
 | Reporting unit | Eligible | Participants | Reported turnout | Lists | Seats |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -63,6 +63,80 @@ The ten numeric seat entries sum to **182**. Column 3 has a blank seat cell. Two
 Press list numbers and group columns use different numbering. Each pair counts once. Neither final press report establishes official confirmation or a corrected electorate.
 
 The February table’s eight vote entries sum to **30,509** (8,360 + 888 + 5,129 + 4,367 + 735 + 5,549 + 4,757 + 724). With 70,602 eligible voters, that sum gives the printed **43.21%**. The printed **30,609 participants** give **43.35%**. This match does not establish which numerator the publication used. The group sum is 100 below the participant count and 80 above the January vote report. Both differences remain unclassified.
+
+## Petseri and Võru county returns
+
+The following comparisons concern the county polls of **9–10 December 1923**. They exclude city, borough and rural municipal elections. Both counties are already in the totals above. Rows 4 and 11 of [Maaomavalitsus, no. 2, February 1924, p. 40](https://www.digar.ee/arhiiv/et/download/135752#page=20) and [p. 41](https://www.digar.ee/arhiiv/et/download/135752#page=21) use the national group numbers. A dash means no separate figure was identified. Sums include only the numerical entries.
+
+| Survey group | Petseri votes | Petseri seats | Võru votes | Võru seats |
+|---|---:|---:|---:|---:|
+| 1. Farmers | 4,167 | 5 | 8,560 | 7 |
+| 2. Settlers, state tenants and smallholders | 1,094 | — | 1,548 | 1 |
+| 3. National liberals and demobilised soldiers | — | — | 239 | — |
+| 4. Estonian People’s Party | — | — | 1,148 | 1 |
+| 5. Union of Settlers and Tenants | — | — | 548 | — |
+| 6. Christian People’s Party | — | — | — | — |
+| 7. Social Democrats and independent socialists | 292 | — | 3,161 | 3 |
+| 8. Working People’s United Front | — | — | 1,861 | 1 |
+| 9. Labour Party | 158 | — | — | — |
+| 10. Other groups | 6,985 | 9 | 652 | — |
+| 11. National minorities | 1,067 | 1 | — | — |
+| **Sum of entries** | **13,763** | **15** | **17,717** | **13** |
+
+### Petseri
+
+The survey gives 14,100 participants among 33,158 electors (42.5% printed, 42.52% calculated), 38 submitted lists and 15 seats. The six vote entries fall **337 short of participation**. No complete independent county vote series or reviewed paper count was verified to explain the gap.
+
+[Kaja, 21 December 1923, p. 6](https://dea.digar.ee/?a=is&oid=kaja19231221-1&type=staticpdf#page=6) reports one seat for the Russian nationalists, nine for the United Democrats and five for the farmers and Setu grouping. This gives 15 seats. The survey assigns five, nine and one to groups 1, 10 and 11 respectively. The matching numbers alone do not establish which press labels correspond to the survey groups. The 1,067 votes in group 11 and Viru’s 3,453 sum to the printed national 4,520.
+
+### Võru
+
+**15 December.** [Kaja, 15 December 1923, p. 3](https://dea.digar.ee/?a=is&oid=kaja19231215-1&type=staticpdf#page=3) describes its tally as final. [Oma Maa, 15 December 1923, p. 3](https://dea.digar.ee/?a=is&oid=omamaa19231215&type=staticpdf#page=3) gives a shorter series. The table follows Kaja’s order. A–C distinguish three smaller entries whose correspondence to later lists is uncertain.
+
+| Group or line | Kaja votes | Kaja seats | Oma Maa votes | Oma Maa seats |
+|---|---:|---:|---:|---:|
+| Farmers | 8,345 | 8 | 8,345 | 8 |
+| Socialists | 3,162 | 3 | 3,162 | 3 |
+| Labour | 2,679 | 2 | 2,679 | 2 |
+| Front | 1,861 | 1 | 1,861 | 1 |
+| Settlers and state tenants | 1,548 | 1 | 1,548 | 1 |
+| People’s Party | 1,148 | 1 | — | — |
+| Veterans, settlers and tenants | 548 | — | 548 | — |
+| Smaller line A | 229 | — | 229 | — |
+| Smaller line B | 227 | — | — | — |
+| Smaller line C | 215 | — | — | — |
+
+The ten provisional Kaja readings sum to **19,962**. The archive text layer gives 1,648, 648 and 216 in place of 1,548, 548 and 215, producing 20,163. Repeated checks of the page favor the table readings. Oma Maa also gives 1,548 and 548. Kaja’s seats add to **16**, including eight for farmers. Oma Maa also gives farmers eight. Neither series establishes county attendance.
+
+**17 December.** [Wõru Teataja, 17 December 1923, p. 4](https://dea.digar.ee/?a=is&oid=woruteataja19231217&type=staticpdf#page=4) reports **20,459 participants** in its final account. It records **63 invalid papers**, leaving **20,396 votes**. The reported turnout of 45% on a roll of 45,601 compares with 44.86% in the survey and 44.87% calculated. The table follows the local return’s 14 lines and uses only the current seat figures.
+
+| Line | Votes | Seats |
+|---|---:|---:|
+| 1. United Front | 1,861 | 1 |
+| 2. Social Democrats and independents | 3,161 | 3 |
+| 3. Labour | 2,679 | 2 |
+| 4. War veterans | 548 | — |
+| 5. Farmers | 8,345 | 7 |
+| 6. Settlers | 1,548 | 1 |
+| 7. People’s Party | 1,148 | 1 |
+| 8. Local settlers | 55 | — |
+| 9. Non-partisan | 24 | — |
+| 10. Additional settlers | 215 | — |
+| List 11 | 234 | — |
+| List 12 | 139 | — |
+| List 13 | 195 | — |
+| List 14 | 144 | — |
+| **Sum of entries** | **20,296** | **15** |
+
+The lines total **20,296**, exactly **100 below** the stated 20,396. Farmers have seven seats and the socialist line has 3,161 votes against 3,162 on 15 December. The survey’s 8,560 equals 8,345 + 215 and its 652 equals 55 + 24 + 234 + 195 + 144. The local 139 on line 12 and the survey’s 239 in group 3 differ by 100. These numerical comparisons do not establish a correction.
+
+**Labour.** In the survey, Võru’s group 9 cell appears blank. The press gives Labour **2,679 votes and two seats**. That pair appears on the Viljandi row on p. 41, two rows above Võru. It remains there. The printed national Labour total is 15,446. Comparing the stated local return with the survey entries gives 20,396 − 17,717 = 2,679 votes and 15 − 13 = 2 seats. The difference from attendance is 20,459 − 17,717 = 2,742, comprising the same 2,679 plus the 63 reported invalid papers. The 100-vote shortfall compares the local line sum with the stated 20,396 and is separate from this calculation.
+
+### Council size and reported approvals
+
+[Kaja, 21 December 1923, p. 6](https://dea.digar.ee/?a=is&oid=kaja19231221-1&type=staticpdf#page=6) reports that Võru’s council size had been set at 16 and was then set at 15 after a protest. The account does not establish a recount or the withdrawal of any particular mandate.
+
+[Kaja, 23 December 1923, p. 1](https://dea.digar.ee/?a=is&oid=kaja19231223-1&type=staticpdf#page=1) names Võru among the county elections already approved by the Interior Ministry. [Päewaleht, 8 January 1924, p. 3](https://dea.digar.ee/?a=is&oid=paevalehtew19240108&type=staticpdf#page=3) reports approval in all counties except Tartu, covering Petseri indirectly by 8 January. [Kaja, 10 January 1924, p. 1](https://dea.digar.ee/?a=is&oid=kaja19240110-1&type=staticpdf#page=1) reports that Tartu had been the last outstanding county and all were now approved. These are publication dates. The exact approval dates, signed decisions and separate appeal judgments remain unverified for both counties.
 
 ## Karksi follow-up poll
 

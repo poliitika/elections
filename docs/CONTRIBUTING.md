@@ -348,6 +348,8 @@ The [eleven-county return](EE-1923-county.md) reports 217,064 participants, 163 
 
 In [Tartu county](EE-1923-county.md#tartu-county), the eight group entries sum to 30,509 votes. Dividing by 70,602 eligible voters reproduces the printed 43.21%. The reported 30,609 participants give 43.35%. The source leaves the difference of 100 unexplained.
 
+The [Petseri and Võru county returns](EE-1923-county.md#petseri-and-võru-county-returns) show separate discrepancies. Petseri’s survey entries total 13,763 votes, 337 below participation. In Võru, Wõru Teataja reported 20,396 counted votes and 63 invalid papers. Its 14 lines total 20,296. The 2,679 votes and two seats that the press attributed to Labour in Võru appear on the Viljandi row in the survey.
+
 #### 1926–1927 city and borough elections
 
 The [local returns for nine cities and five boroughs](EE-1926-1927-urban.md) include polls in December 1926 and January 1927. Tallinn reported 50,373 valid and 328 invalid votes. Valga’s 70.4% refers to the previous election. The two January 1927 accounts yield 66.70% and 66.91%. The two Tartu accounts differ by 108 participants. The Supreme Court reversed the annulment of Mustla’s December election on 1 April 1927. The announced March repeat poll remains unverified.

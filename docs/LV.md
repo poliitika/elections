@@ -1,6 +1,6 @@
 # Latvia: Saeima elections
 
-For local elections, see [Latvia’s 1931 municipal elections](LV-1931-municipal.md).
+For local elections, see [Latvia’s 1928 municipal elections](LV-1928-municipal.md) and [Latvia’s 1931 municipal elections](LV-1931-municipal.md).
 
 ## 6th Saeima, 1995
 

@@ -10,7 +10,7 @@ National and electoral district totals by country. [Estonia](data/ee.json) · [J
 
 [Lithuania, 2012–2024](data/lt.json) · [Seimas sources and ballot definitions](docs/LT.md). Turnout and ballot counts refer to the nationwide list vote. `mixed_member` separates list and single-member contests, including runoffs and reruns. Do not sum the two tiers’ candidate counts. Check `candidate_basis`: registered candidates need not all have stood on polling day. In 2012 only 139 of 141 seats were filled in October; two districts voted again in March 2013.
 
-Historical municipal surveys cover Finland in [1928](docs/FI-1928-municipal.md), [1930](docs/FI-1930-municipal.md), [1933 and 1936](docs/FI-1933-1936-municipal.md), as well as [Latvia in 1931](docs/LV-1931-municipal.md). These figures are documented separately from the parliamentary JSON files.
+Historical municipal surveys cover Finland in [1928](docs/FI-1928-municipal.md), [1930](docs/FI-1930-municipal.md), [1933 and 1936](docs/FI-1933-1936-municipal.md) and Latvia in [1928](docs/LV-1928-municipal.md) and [1931](docs/LV-1931-municipal.md). These figures are documented separately from the parliamentary JSON files.
 
 Each `data/<country_code>.json` contains an `elections` map. Use the full ID, which distinguishes elections held in the same year. `election_date` is the first regular polling day. `election_end_date`, where present, is the last day of the same poll. In the corresponding [parliamentary snapshot](https://github.com/poliitika/parliaments/tree/main/data), `term_id` points to `terms` and `assembly_id` points to `assemblies`.
 

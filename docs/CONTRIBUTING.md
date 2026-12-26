@@ -202,6 +202,8 @@ The [1917 election rules](EE-1917-county.md) provided for separate votes at coun
 
 Three newspapers report that 97 electors attended the [Harju meeting](EE-1917-county.md#harju-county-council) in Tallinn on 7–8 July Gregorian. *Postimees* gives 103 electors in all and dates both elections to 8 July. For [Viru](EE-1917-county.md#viru-county-council), *Päevaleht* reports election proceedings in Rakvere on 12 August Gregorian after a dispute at the earlier meeting. Separate ballot totals remain unverified for both counties.
 
+At the [Lääne meeting](EE-1917-county.md#lääne-county-council) on 8 July Gregorian, 63 of 75 electors attended. In [Saare](EE-1917-county.md#saare-county-council), *Postimees* reported that the county election had been annulled and review of the Maapäev election deferred. Reports disagree on the August date for new voting.
+
 At the [Tartu meeting](EE-1917-county.md#tartu-county-council), *Postimees* reported 135 Maapäev list votes and 133 county list votes plus two neutral votes. For [Viljandi](EE-1917-county.md#viljandi-county-council), *Päevaleht* reported five Maapäev seats and 15 county seats.
 
 #### City council elections in 1917

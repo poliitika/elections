@@ -206,7 +206,7 @@ The [1917 election rules](EE-1917-county.md) provided for separate votes at coun
 
 [Pärnu](EE-1917-urban.md#pärnu) and [Viljandi](EE-1917-urban.md#viljandi) voted on 23 July Julian (5 August Gregorian). In Pärnu, 6,413 list votes and 49 invalid votes account for all 6,462 reported participants. The final seat allocation remains unverified. In Viljandi, reports agree on the allocation of 29 seats but give 888 and 383 votes for list 2.
 
-The [Tallinn returns](EE-1917-urban.md#tallinn) for 6 August Julian (19 August Gregorian) report 70,050 votes and 101 seats. The vote columns and seat counts cannot yet be matched list by list.
+The [Tallinn returns](EE-1917-urban.md#tallinn) for 6 August Julian (19 August Gregorian) report 70,050 votes and 101 seats. The vote columns and seat counts cannot yet be matched list by list. On 1 September Julian (14 September Gregorian), the council elected [nine representatives to Maapäev](EE-1917-urban.md#maapäev).
 
 Contemporary reports place the [Narva city election](EE-1917-urban.md#narva) on 13 August Julian (26 August Gregorian), one week later than the National Library chronology. The council sittings on 26 and 28 July Julian (8 and 10 August Gregorian) took place in [Viljandi](EE-1917-urban.md#viljandi).
 

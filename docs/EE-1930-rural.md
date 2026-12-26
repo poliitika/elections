@@ -120,9 +120,33 @@ The three council splits below come from contemporary press reports. Each adds t
 
 A dash means the report gives no separate figure for that group.
 
-[Saaremaa Teataja, 11 March 1930, PDF p. 1](https://dea.digar.ee/?a=is&oid=saaremaateataja19300311&type=staticpdf#page=1) reports **871 municipal votes** in Laimjala. Farmers received 429, settlers 290 and socialists 152. The report does not establish a separate valid-slip total. The seat split is less certain than the votes. OCR of individual digits varied for the farmers’ 7 and settlers’ 6, although narrower crops reproduced both readings.
+[Saaremaa Teataja, 11 March 1930, PDF p. 1, column 5](https://dea.digar.ee/?a=is&oid=saaremaateataja19300311&type=staticpdf#page=1) reports **871 municipal votes** in Laimjala. Farmers received 429, settlers 290 and socialists 152. The report gives no separate valid-vote total. Earlier readings of the first two seat figures varied. The text layer and all eight new OCR passes on the same crop gave 7, 6 and 4 in that order.
 
-[Saaremaa Teataja, 18 March 1930, PDF p. 1](https://dea.digar.ee/?a=is&oid=saaremaateataja19300318&type=staticpdf#page=1) gives the Torgu split in the first column and Kaarma-Suurvald in the second. For Torgu, three of four OCR passes read 25 seats and one read 20. The report gives **2,287 eligible and 1,458 attending** the joint poll. A separate figure of **1,411** appears to refer to valid municipal votes, but the validity label breaks across lines and remains uncertain. These figures do not establish counts of white municipal slips, blue county slips or invalid papers.
+[Saaremaa Teataja, 18 March 1930, PDF p. 1](https://dea.digar.ee/?a=is&oid=saaremaateataja19300318&type=staticpdf#page=1) reports **2,287 eligible and 1,458 attending** the joint poll in Torgu (column 1). All eight new OCR passes gave 25 seats, resolving an earlier reading of 20 in favour of the sum of 13, 10 and 2. The separate **1,411 probably counts valid municipal votes**. The validity label breaks across lines, but five of six Fraktur OCR passes support that reading after allowing for a diacritic variation. These checks repeat one printing. No second publication confirmed the three seat splits above.
+
+The same page gives **1,930 eligible and 1,246 votes cast** in Kaarma-Suurvald (column 2). The wording leaves both attendance and the number of valid votes open.
+
+### Further Saaremaa parish returns
+
+[Saaremaa Teataja, 11 March 1930, PDF p. 1](https://dea.digar.ee/?a=is&oid=saaremaateataja19300311&type=staticpdf#page=1) covers Lümanda in column 5 and Maasi and Muhu-Hellamaa in column 4. The [18 March 1930 issue, PDF p. 1](https://dea.digar.ee/?a=is&oid=saaremaateataja19300318&type=staticpdf#page=1) covers Loona in column 1, Leisi in column 2 and Kogula across columns 1–2.
+
+| Parish | Eligible | Joint attendance | Valid municipal votes | List votes and seats |
+|---|---:|---:|---:|---|
+| Lümanda | 2,021 | 1,470 | 1,461 probable | Farmers 521 votes and 9 seats, socialists 455 and 8, settlers 273 and 5, nonpartisans 212 and 3. These sum to 1,461 votes and the reported 25 seats. The validity label is uncertain. |
+| Maasi | 1,362 | 1,073 | 1,073 | All votes were reportedly accepted. The text layer and six of eight OCR passes support 681 votes for farmers. With 392 for settlers the sum is 1,073. The variant 631 leaves a shortfall of 50. Farmers took 12 seats and settlers 7, totalling 19. |
+| Loona | 1,770 | 1,217 | 1,206 | The likely split is 7 farmers, 7 smallholders, 1 settler, 1 seat of uncertain affiliation and 7 socialists. These account for all 23 reported seats. |
+| Leisi | 1,749 | 1,301 | 1,295 | The report distinguishes valid votes from attendance. The seat split remains unverified. |
+| Kogula | 2,275 | 1,600 | 1,592 | The apparent continuation in column 2 gives farmers 12 seats and settlers 13, totalling 25. Attribution to Kogula remains provisional. |
+
+[Meie Maa, 11 March 1930, PDF p. 2, column 1](https://dea.digar.ee/?a=is&oid=meiemaaew19300311&type=staticpdf#page=2) gives **517** for the first group in Lümanda, apparently the farmers, four fewer than *Saaremaa Teataja*. Readings of the second group vary between **273 and 278**. The table follows *Saaremaa Teataja* throughout.
+
+For **Muhu-Hellamaa**, both papers support 312 votes for farmers and 409 for settlers. *Saaremaa Teataja* also gives farmers 6 seats. These are partial results.
+
+### Saaremaa paper counts and election review
+
+The reports leave the counts of white municipal slips, blue county slips and invalid papers for each election open. An envelope could contain slips of only one colour. The gap of 47 in Torgu therefore remains unclassified. Even the statement that all votes in Maasi were valid gives no separate inventory of papers.
+
+The sources checked on 26 December 2026 establish no parish election approval, annulment or repeat poll. The text layer of [Rahva Sõna, 16 March 1930, PDF p. 7](https://dea.digar.ee/?a=is&oid=rahvasona19300316&type=staticpdf#page=7) appears to describe later appointments to parish executive offices. [Saaremaa Teataja, 25 March 1930, PDF p. 1, column 3](https://dea.digar.ee/?a=is&oid=saaremaateataja19300325&type=staticpdf#page=1) reports approval of city business, and [Meie Maa, 29 March 1930, PDF p. 1, column 1](https://dea.digar.ee/?a=is&oid=meiemaaew19300329&type=staticpdf#page=1) discusses the Kaarma council budget. None establishes a ruling on the parish elections.
 
 ## Järvamaa
 

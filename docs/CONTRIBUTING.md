@@ -270,7 +270,7 @@ The May notices announced the division of four rural municipalities into eleven 
 
 The [rural council survey](EE-1923-rural.md) covers 358 municipalities in ten counties. It reports 430,695 eligible voters, 184,142 participants and 6,441 seats. These counts give 42.75% turnout. The survey prints 42.54% and gives no numerical row for Petserimaa. Newspapers reported about 35% turnout in Petserimaa separately.
 
-The ordinary rural poll was set for 4–5 November. Auvere-Joala’s poll was scheduled for 25–26 November and Orajõe’s replacement poll for 17–18 February 1924. Whether either poll took place as scheduled remains unverified.
+The ordinary rural poll was set for 4–5 November. Auvere-Joala voted on 25–26 November 1923 and again on 27–28 January 1924 after annulment. Orajõe’s replacement council met on 10 March 1924. The announced 17–18 February polling dates remain unconfirmed.
 
 #### December 1923 city and borough elections
 

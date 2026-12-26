@@ -198,7 +198,7 @@ The [official timetable, PDF p. 3](https://www.valimised.ee/sites/default/files/
 
 #### County council elections in 1917
 
-The [1917 election rules](EE-1917-county.md) provided for separate votes at county electoral meetings to choose county councillors and rural representatives to Maapäev. The Järva report records 41 votes for the county council. The two list counts add to 36, leaving five votes unexplained.
+The [1917 election rules](EE-1917-county.md) provided for separate votes at county electoral meetings to choose county councillors and rural representatives to Maapäev. The [Järva report](EE-1917-county.md#järva-county-council) gives 41 votes and describes seven councillors elected from list 1 and four from list 2. The same page can be read as 23 or 28 votes for list 1, alongside 13 for list 2. The first figure remains uncertain.
 
 #### City council elections in 1917
 

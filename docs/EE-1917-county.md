@@ -1,6 +1,6 @@
 # Estonian county council elections, 1917
 
-Sources checked on 23 December 2026.
+Sources checked on 23 and 26 December 2026.
 
 Rural electoral meetings chose delegates to county electoral meetings, where separate ballots selected county councillors and rural representatives to **Maapäev**, the provisional provincial council. The Russian Provisional Government's **30 March Julian / 12 April Gregorian** decree gave county councils **7–15 members**. Its territorial provisions brought specified northern Livonian areas into the Estonian Governorate and provided for boundary demarcation. The implementing rules name Tartu, Võru, Viljandi, Pärnu and Saare among the transferred counties they cover. [Eestimaa Kubermangu Teataja, 6 April 1917 issue, decree, PDF pp. 1–2](https://dea.digar.ee/?a=is&oid=ekmteataja19170406&type=staticpdf#page=1) · [29 June 1917 issue, implementing rules, PDF pp. 6–7](https://dea.digar.ee/?a=is&oid=ekmteataja19170629&type=staticpdf#page=6) · [List of counties, PDF p. 7](https://dea.digar.ee/?a=is&oid=ekmteataja19170629&type=staticpdf#page=7)
 
@@ -12,6 +12,10 @@ The April election rules set **23 May Julian / 5 June Gregorian** for the initia
 
 ## Järva county council
 
-*Päevaleht* dates the Järva electoral meeting in Paide to **24 June Julian / 7 July Gregorian**. The issue masthead prints both **30 June and 13 July 1917**, and the paired election calendar supports the conversion. The report records **41 votes** in the county council ballot and gives **23** for list 1 and **13** for list 2. Those figures sum to **36**, a discrepancy of **5** that the report leaves unexplained. It gives **11 seats to elect** and **7 candidates** on list 1. The final seat allocation and counts of first-stage voters and ballot papers remain unverified. [Päevaleht, 30 June / 13 July 1917, masthead, PDF p. 1](https://dea.digar.ee/?a=is&oid=paevalehtew19170630&type=staticpdf#page=1) · [Järva report, PDF p. 2](https://dea.digar.ee/?a=is&oid=paevalehtew19170630&type=staticpdf#page=2)
+*Päevaleht* dates the Järva electoral meeting in Paide to **24 June Julian / 7 July Gregorian**. The issue masthead gives **30 June Julian / 13 July Gregorian 1917**. The parish electors voted separately for the Maapäev and the county council. The report describes a single list for the Maapäev, but the vote figures for that ballot are unclear. Neither ballot establishes how many electors had their credentials accepted or how many people voted or submitted papers in the parishes.
+
+For the **11 county council seats**, the paper reports that the meeting declared all **7** candidates on list 1 and the first **4** on list 2 elected. This allocation comes from the reported declaration. Subsequent official certification remains unverified.
+
+The report gives **41 votes** in the county ballot and **13** for list 2. For list 1, the PDF’s searchable text gives **23**, while fresh optical character recognition of the same page suggests **28**. The last digit is ambiguous. The two readings give totals of **36** and **41** respectively. Agreement with the reported total cannot settle the digit, and repeated recognition of one scan provides no independent confirmation. The five-vote difference under the first reading does not establish any invalid votes. [Päevaleht, 30 June / 13 July 1917, masthead, PDF p. 1](https://dea.digar.ee/?a=is&oid=paevalehtew19170630&type=staticpdf#page=1) · [Järva report, 30 June / 13 July 1917, PDF p. 2, lower part of column 4](https://dea.digar.ee/?a=is&oid=paevalehtew19170630&type=staticpdf#page=2)
 
 See the [1918–1920 county council note](EE-1918-1920-county.md) for the resumption of council business, the Temporary Government’s decision of 30 December 1918 extending council mandates and the subsequent direct-election framework.

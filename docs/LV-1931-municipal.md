@@ -91,6 +91,28 @@ The 27 numeric rows sum to **21,218 votes and 60 seats**. Of these, 22 show seat
 
 Subtracting reported invalid papers leaves 23,624 − 1,436 = **22,188**. This exceeds the sum of reported list votes by **970**. Papers and credited votes are distinct measures under §§ 85–101. The difference remains unexplained and establishes neither missing ballots nor a total for list 19. The newspaper gives 353 votes per seat. The numeric rows yield 21,218 ÷ 60 = 353.63, with no verified commission calculation.
 
+## Jelgava
+
+Jelgava voted on **28–29 March**. The city published the result in [*Valdības Vēstnesis*, 17 April 1931, no. 84, p. 5, heading and list headings 1–17](https://dom.lndb.lv/data/obj/file/1053547.pdf#page=5) and [*Valdības Vēstnesis*, 17 April 1931, no. 84, p. 6, upper part](https://dom.lndb.lv/data/obj/file/1053547.pdf#page=6) (list headings 18–24). The headings match the **24 lists submitted** before polling. The figure of 33,048 in [*Iekšlietu Ministrijas Vēstnesis*, 10 March 1931, no. 470, p. 1, columns 1–2](https://dom.lndb.lv/data/obj/file/14466989.pdf#page=1) counts residents, so it cannot serve as the electoral roll.
+
+[*Iekšlietu Ministrijas Vēstnesis*, 31 March 1931, no. 476, p. 1, column 1 and top of column 4](https://dom.lndb.lv/data/obj/file/7217114.pdf#page=1) reports **18,456 votes cast** out of **about 22,000 electors**. The detailed report gives **83.8%** participation and the overview gives **about 84%**. Dividing by the approximate electorate gives 83.89%. The exact roll and valid ballot count remain unknown. The votes-per-councillor figure reads 308 in the text layer and 808 in two further readings. The uncertain digit rules out deriving a seat total from this figure.
+
+A Rīga dispatch dated 31 March in [*Revalsche Zeitung*, 1 April 1931, p. 2, right-hand column](https://dea.digar.ee/cgi-bin/dea?a=is&oid=revalschezeitung19310401&type=staticpdf#page=2) forecast **five German seats**. Neither the forecast nor the numbered headings establish seats won. List votes, seat allocations and any approval or dispute decision remain unverified.
+
+## Tukums
+
+The city board confirmed voting on **28–29 March** in [*Valdības Vēstnesis*, 15 April 1931, no. 82, p. 7, column 3 through the last column](https://dom.lndb.lv/data/obj/file/1053634.pdf#page=7). The notice cites § 106 and publishes the result under list headings **1–10**. The numbers identify lists and give no seat totals. The roll, participation, group votes, seat allocation and any review or repeat poll remain unverified.
+
+## Rīgas Jūrmala
+
+Before polling, the 10 March ministry paper (no. 470, p. 1) reported **15 lists** in column 1 and **19** in column 3, with 402 candidacies in both accounts. One further reading of the second figure is unclear. The third column gives 8,013 residents and 534 residents per list. Dividing 8,013 by 15 gives 534.2, consistent with the rounded ratio. The conflicting list counts remain unresolved.
+
+The 31 March dispatch in the 1 April *Revalsche Zeitung* (p. 2) reports an increase from one German representative without identifying the comparison year. The new count reads **3** in the text layer and **8** in two further readings. The dispatch predates the court decision.
+
+**Five council places changed after judicial review.** In [*Valdības Vēstnesis*, 11 May 1931, no. 103, p. 8, upper left, points 1–2](https://dom.lndb.lv/data/obj/file/1024772.pdf#page=8), the city board reported the **28 April** judgment of the administrative division of the Rīga Regional Court. The court declared list **11** unlawful and annulled the election commission’s decision admitting its candidates to the council. The board cites gazette no. 81 for the earlier publication. That issue could not be checked independently.
+
+Point 2 reports replacements for five councillors and cites lists **3, 4, 6, 8 and 13**. Those references do not establish how many seats each list received. The notice gives no basis for linking list 11 to the German group or concluding that the entire election was annulled or repeated. The poll dates, roll, participation, vote totals and full revised allocation remain unverified. The separate council and audit commission matter in the 31 March ministry paper (no. 476, p. 1, lower middle) concerns council business.
+
 ## Rural parishes and counties
 
 [Act 177 of 14 November 1930, no. 21, p. 412, §§ 3 and 6](https://dom.lndb.lv/data/obj/file/20953716.pdf#page=4) replaced [act 119 of 30 August](https://dom.lndb.lv/data/obj/file/20953201.pdf#page=1). Parish voters had to be Latvian citizens aged 21 or older on the first polling day and resident in the parish for at least four months before list submission. Voting fell on the first Sunday in March and the preceding Saturday.

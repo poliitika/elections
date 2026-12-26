@@ -58,6 +58,49 @@ The May figures are 2,710 for farmers, 1,017 in the People’s Party column, 844
 
 Earlier comparisons in [Lõuna-Eesti, 23 March, PDF p. 1](https://dea.digar.ee/?a=is&oid=lounaeesti19270323&type=staticpdf#page=1) and [Päevaleht, 24 March, PDF p. 7](https://dea.digar.ee/?a=is&oid=paevalehtew19270324&type=staticpdf#page=7) give preliminary readings of 2,511 for farmers, 1,013 for the People’s list and 847 for settlers. The first paper also gives 219 for Labour. Its socialist figure reads 5,828 in page OCR, while a crop and Päevaleht support 5,628. These early figures do not resolve the later discrepancy or establish a valid or invalid ballot count.
 
+### Pärnu and Saare regional returns
+
+The press accounts below cover the **20–21 March 1927 county council elections**. Each row sums six reported vote figures. The survey groups settlers and smallholders together. The May figures come from the two halves of the survey table ([Maaomavalitsus, 10 May 1927, p. 146](https://www.digar.ee/arhiiv/et/download/135807#page=14) and [Maaomavalitsus, 10 May 1927, p. 147](https://www.digar.ee/arhiiv/et/download/135807#page=15)). The comparisons leave the eight-county subtotal unchanged.
+
+#### Pärnu
+
+| Report | Socialists | Farmers’ Assemblies | Settlers | Labour | People’s Party | Workers | Sum |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Postimees (Pärnu edition), 23 March 1927, p. 1](https://dea.digar.ee/?a=is&oid=postimeesparnuva19270323&type=staticpdf#page=1) | 8,809 | 8,741 | 4,065 | 2,786 | 703 | 480 | 25,584 |
+| [Pärnu Päevaleht, 24 March 1927, p. 1](https://dea.digar.ee/?a=is&oid=parnupaevaleht19270324&type=staticpdf#page=1) | 8,809 | 8,775 | 4,065 | 2,786 | 655 | 492 | 25,582 |
+| [Koit, 26 March 1927, p. 4](https://dea.digar.ee/?a=is&oid=koitepl19270326&type=staticpdf#page=4) | 8,809 | 8,775 | 4,065 | 2,786 | 655 | 495 | 25,585 |
+| [Vaba Maa (Pärnu edition), 4 April 1927, p. 1](https://dea.digar.ee/?a=is&oid=vabamaaparnu19270404&type=staticpdf#page=1) | 8,868 | 8,854 | 4,124 | 2,682 | 689 | 496 | 25,713 |
+| *Maaomavalitsus*, 10 May 1927 | 8,868 | 8,854 | 4,124 | 2,802 | 689 | 496 | **25,833** |
+
+The March returns were provisional. [Dorpater Zeitung, 23 March 1927, p. 3](https://dea.digar.ee/?a=is&oid=dorpaterzeitung19270323&type=staticpdf#page=3) reported 22,956 participants (50%) with four municipal returns missing. [Kaja, 27 March 1927, p. 7](https://dea.digar.ee/?a=is&oid=kaja19270327-1&type=staticpdf#page=7) gave the Socialists 8,868 votes and the Settlers 4,121. Other digits in that account remain unclear.
+
+[Pärnumaa, 5 April 1927, p. 1](https://dea.digar.ee/?a=is&oid=parnumaaajale19270405&type=staticpdf#page=1) repeats the six figures from *Vaba Maa*. On 4 April *Vaba Maa* reported **25,954 participants from 47,920 eligible**, describing turnout as over 50%. The survey repeats both counts and prints 54.1%. The counts give 54.16%. [Pärnumaa Teataja, 9 April 1927, p. 4](https://dea.digar.ee/?a=is&oid=parnumaateataja19270409&type=staticpdf#page=4) reported **25,833 votes**, matching the May sum. Labour’s 2,802 in May versus 2,682 on 4–5 April accounts for the entire 120-vote difference between the two sums. Participation exceeds the 4 April sum by 241 and the May sum by 121. No verified correction explains the Labour difference. The gaps cannot be classified as invalid ballots.
+
+The preliminary allocation in *Postimees* on 23 March, [Pärnu Päevaleht, 13 April 1927, p. 1](https://dea.digar.ee/?a=is&oid=parnupaevaleht19270413&type=staticpdf#page=1) and the May survey agree on **15 seats**. The Socialists and Farmers’ Assemblies each received six, the Settlers two and Labour one. [Maa, 7 April 1927, p. 3](https://dea.digar.ee/?a=is&oid=maatln19270407&type=staticpdf#page=3) and [Kaja, 7 April 1927, p. 3](https://dea.digar.ee/?a=is&oid=kaja19270407-1&type=staticpdf#page=3) reported Interior Ministry approval by **7 April**, corroborated by [Pärnumaa Teataja, 16 April 1927, p. 4](https://dea.digar.ee/?a=is&oid=parnumaateataja19270416&type=staticpdf#page=4).
+
+#### Saare
+
+The three smaller entries follow each paper’s own order. Their positions alone cannot identify the same group across reports. The May order is other settlers, other farmers and the People’s Party. Following the survey’s joint-list note on p. 146, the sum counts each printed figure once.
+
+| Report | Socialists | Farmers’ Assemblies | Settlers | Three smaller entries | Sum |
+|---|---:|---:|---:|---|---:|
+| [Saaremaa, 23 March 1927, p. 1](https://dea.digar.ee/?a=is&oid=saaremaa19270323&type=staticpdf#page=1) | 9,118 | 8,529 | 2,635 | 310, 227, 159 | 20,978 |
+| [Uus Rahva Hääl, 25 March 1927, p. 1](https://dea.digar.ee/?a=is&oid=uusrahvahaal19270325&type=staticpdf#page=1) | 9,118 | 8,529 | 2,632 | 161, 225, 322 | 20,987 |
+| [Pärnumaa Teataja, 26 March 1927, p. 3](https://dea.digar.ee/?a=is&oid=parnumaateataja19270326&type=staticpdf#page=3) | 9,118 | 8,529 | 2,637 | 309, 159, 225 | 20,977 |
+| [Uus Rahva Hääl, 8 April 1927, p. 1](https://dea.digar.ee/?a=is&oid=uusrahvahaal19270408&type=staticpdf#page=1) | 9,146 | 8,670 | 2,569 | 368, 220, 172 | **21,145** |
+| [Meie Maa, 9 April 1927, p. 1](https://dea.digar.ee/?a=is&oid=meiemaaew19270409&type=staticpdf#page=1) | 9,246 | 8,670 | 2,569 | 368, 220, 172 | 21,245 |
+| *Maaomavalitsus*, 10 May 1927 | 9,146 | 8,670 | 2,569 | 358, 220, 172 | **21,135** |
+
+[Dorpater Zeitung, 23 March 1927, p. 3](https://dea.digar.ee/?a=is&oid=dorpaterzeitung19270323&type=staticpdf#page=3) reported 20,977 and 70% participation. [Meie Maa, 24 March 1927, p. 1](https://dea.digar.ee/?a=is&oid=meiemaaew19270324&type=staticpdf#page=1) and *Uus Rahva Hääl* on 25 March gave 20,987 and 65%. All three early reports agree with the survey on **15 seats** for the Socialists (7), Farmers’ Assemblies (6) and Settlers (2).
+
+Both April reports give **21,145 valid votes** and 64.75% participation. *Uus Rahva Hääl* reports **32,655 eligible**. Dividing the valid votes by that roll gives 64.75%. Its five Socialist, ten Farmers’ and five Settlers’ entries sum to 9,146, 8,670 and 2,569 respectively. These components are already included in the 8 April row. *Meie Maa* gives the Socialists 9,246, putting its sum 100 above its own stated valid total.
+
+The May survey gives **33,655 eligible**, 1,000 more than the April roll, and **21,269 participants**. The survey prints 63.0% turnout. The counts give 63.20%. The 358 versus 368 accounts for the ten-vote difference between the May and 8 April sums. May participation exceeds the survey sum by 134 and the April valid count by 124. Neither difference establishes a count of invalid ballots.
+
+[Kaja, 7 April 1927, p. 3](https://dea.digar.ee/?a=is&oid=kaja19270407-1&type=staticpdf#page=3) and [Saaremaa, 9 April 1927, p. 1](https://dea.digar.ee/?a=is&oid=saaremaa19270409&type=staticpdf#page=1) reported that approval was pending. [Kaja, 28 April 1927, p. 5](https://dea.digar.ee/?a=is&oid=kaja19270428-1&type=staticpdf#page=5) and [Postimees, 28 April 1927, p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19270428&type=staticpdf#page=2) reported approval by **28 April**, corroborated by [Meie Maa, 30 April 1927, p. 1](https://dea.digar.ee/?a=is&oid=meiemaaew19270430&type=staticpdf#page=1).
+
+The reports establish when the press announced approval. The dates of the signed decisions and any appeal outcomes remain unverified for both counties.
+
 ## Järva and Lääne March polls and court decisions
 
 ### Järva

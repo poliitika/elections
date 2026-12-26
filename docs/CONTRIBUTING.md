@@ -318,7 +318,9 @@ The ordinary rural poll was set for 4–5 November. Auvere-Joala voted on 25–2
 
 #### December 1923 city and borough elections
 
-The [urban election survey](EE-1923-urban.md) gives numerical returns for thirteen cities and twelve boroughs. [Elva, Kunda, Otepää, Tapa and Türi](EE-1923-urban.md#borough-returns) voted on 8–9 December. Two press accounts each give Kunda 16 seats. The six Tapa entries in *Päevaleht* sum to 799 votes and 17 seats.
+The [urban election survey](EE-1923-urban.md) gives numerical returns for thirteen cities and fourteen boroughs. [Elva, Kallaste, Kunda, Mustvee, Otepää, Tapa and Türi](EE-1923-urban.md#borough-returns) voted on 8–9 December. Two press accounts each give Kunda 16 seats. The six Tapa entries in *Päevaleht* sum to 799 votes and 17 seats.
+
+Kallaste’s two lists received 677 votes and 16 seats according to *Postimees*. For Mustvee, the provisional figures in *Postimees* sum to 935 votes and those in *Päevaleht* to 938. The seat split remains unverified.
 
 The provisional figures in *Kaja* sum to 15 seats in Elva and 16 in Otepää. Two digits in the Elva report are unclear. For Otepää, the entries in *Postimees* appear to total 17 seats, although a comparison in the same report suggests 16.
 
@@ -350,9 +352,13 @@ The [local returns for five cities and three boroughs](EE-1926-1927-urban.md) in
 
 The [rural council surveys](EE-1927-rural.md) cover all eleven counties. The Võrumaa rural subtotal excludes the boroughs of Antsla and Võõpsu. The ordinary poll took place on 20–21 February. Valgamaa includes the Sangaste rerun on 8–9 May, and the Petserimaa table also covers both months. A 4 March decision ordered new elections in Senno and Irboska. The sources do not identify which Petserimaa municipalities voted in May. The county council elections were scheduled separately for March.
 
+The [eleven Petserimaa rolls](EE-1927-rural.md#petserimaa-municipal-returns) total 34,666 against 32,666 printed. Attendance exceeds the 17,753 list votes by 154. The farmers’ and mixed groups differ from their printed totals by 1,926 votes and 22 seats in opposite directions.
+
 #### March 1927 county council elections
 
 The [eight-county return](EE-1927-county.md) gives 192,603 participants and 138 elected members. It excludes Järva, Lääne and Harju. For Viljandi, Sakala reported 22,344 valid votes after review, matching the eight list counts in Oma Maa. The May table’s vote figures sum to 23,060. Separate reports count 18,587 people voting in Järva and 22,832 in Lääne. The reported turnout rates and list totals vary by source. Contemporary reports say the Supreme Court upheld the March elections in Järva and Lääne.
+
+The [Pärnu and Saare comparisons](EE-1927-county.md#pärnu-and-saare-regional-returns) give 15 seats in each county. In Pärnu the Labour figures explain the difference between 25,713 votes in the April press and 25,833 in the May survey. For Saare, the April press gives 32,655 eligible and 21,145 valid votes. The May survey gives 33,655 eligible and 21,269 participants.
 
 Harju voted again on 21–22 August after the Supreme Court upheld the annulment of its March election. The [initial count](EE-1927-county.md#participation-and-review) of 26,500 valid and 124 invalid votes matches the 26,624 participants. After county review, 26,390 valid and 246 invalid votes totalled 26,636. The excess of 12 remains unexplained. The press reported ministerial approval by 23 September. The decision date remains unverified.
 

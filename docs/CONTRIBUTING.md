@@ -236,7 +236,9 @@ Tallinn, Rakvere, Võru, Pärnu and Narva voted on 25 May. For Tallinn, the ten 
 
 The official rosters record 29 seats in Rakvere, 23 in Võru, 56 in Pärnu and 45 in Narva. Viljandi voted on 1 June. Its official roster and *Sakala* agree on the allocation of 28 seats. Press accounts disagree on the vote count for list 1.
 
-*Vaba Maa* reported 559 votes in Petseri on 28 September and a subsequent challenge to the election. The court’s ruling remains unverified. Reports also refer to a council elected in undivided Valga in 1919. The polling date is unknown. The July 1920 transfer of municipal administration followed the division of the town.
+*Vaba Maa* reported 559 votes in Petseri on 28 September and a subsequent challenge to the election. The court’s ruling remains unverified.
+
+Reports refer to a council elected in [undivided Valga](EE-1919-urban.md#narva-valga-and-petseri) in 1919. The press reported a Latvian proposal to hold elections by 15 October. The actual polling date remains unverified. The July 1920 transfer of municipal administration followed the division of the town.
 
 #### 1921 city and borough elections
 

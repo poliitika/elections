@@ -502,7 +502,14 @@ Orava’s tens digit is illegible. If the printed electorate of 42,930 includes 
 | Saru | 557 | 320 | 57% | 57.45% |
 | Veriora | 1,302 | 695 | 53% | 53.38% |
 
-[Postimees, 28 November 1923, p. 2, col. 4](https://dea.digar.ee/?a=is&oid=postimeesew19231128&type=staticpdf#page=2) reports protests in Veriora and Lasva. The survey records all three annulments. Repeat dates and results remain unverified. A separate protest in Rogosi leaves its survey entry unchanged.
+[Postimees, 28 November 1923, p. 2, col. 4](https://dea.digar.ee/?a=is&oid=postimeesew19231128&type=staticpdf#page=2) reports protests in Veriora and Lasva. A separate protest in Rogosi leaves its survey entry unchanged. [Päevaleht, 29 December 1923, p. 7](https://dea.digar.ee/?a=is&oid=paevalehtew19231229&type=staticpdf#page=7) reports that a justice of the peace annulled the 4–5 November elections in Lasva, Veriora and Saru following county government protests. It gives an apparent repeat schedule of 3–4 February 1924 for Lasva and Veriora, though the first date is unclear. Saru’s date was still unset.
+
+Two reports disagree on **Lasva’s repeat**. Both give 731 eligible voters.
+
+- [Waba Maa, 13 February 1924, p. 6](https://dea.digar.ee/?a=is&oid=wabamaa19240213&type=staticpdf#page=6) attributes the annulment to Võru’s first judicial district and reports polling on 3–4 February, with 482 participants (65.9% reported, 65.94% calculated) and 15 elected.
+- [Wõru Teataja, 14 February 1924, p. 2](https://dea.digar.ee/?a=is&oid=woruteataja19240214&type=staticpdf#page=2) reports polling on 4–5 February, with 492 participants (67.31% calculated). Its breakdown of 278 men and 214 women sums to 492. The date difference and ten-person gap remain unresolved.
+
+[Wõru Teataja, 4 March 1924, p. 2](https://dea.digar.ee/?a=is&oid=woruteataja19240304&type=staticpdf#page=2) reports that **Saru** held a repeat with 19 lists submitted. Its poll date, turnout and seat allocation remain unverified. For **Veriora**, only the tentative schedule is documented. The specific legal grounds, judgment dates and formal approval of repeat results remain unconfirmed. The survey totals exclude these repeats.
 
 The 10 November report agrees with the survey on participation in Antsla-Vastse, Krabi, Meeksi and Vaabina. Its Krootuse figures match Kõlleste’s 613 of 882 and 70%, but the locality identification remains uncertain. The Saaluse press count is unclear.
 

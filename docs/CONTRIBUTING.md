@@ -310,6 +310,8 @@ The [43 Harjumaa rows](EE-1923-rural.md#harjumaa-rural-councils) match the publi
 
 The [46 Võrumaa rows](EE-1923-rural.md#võrumaa-rural-councils) include 43 numerical returns and three annulled polls in Lasva, Saru and Veriora. The 43 returns account for 20,840 participants and 732 seats. Across all ten counties the 355 numerical returns total 184,140 participants, two fewer than the published subtotal.
 
+Two accounts of Lasva’s February 1924 repeat give different dates and participant counts. *Waba Maa* reports 482 of 731 voting on 3–4 February. *Wõru Teataja* reports 492 of 731 on 4–5 February. It also reports a repeat in Saru with 19 lists submitted. Actual repeat polling in Veriora remains unverified.
+
 The ordinary rural poll was set for 4–5 November. Auvere-Joala voted on 25–26 November 1923 and again on 27–28 January 1924 after annulment. Orajõe’s replacement council met on 10 March 1924. The announced 17–18 February polling dates remain unconfirmed.
 
 #### December 1923 city and borough elections

@@ -14,7 +14,20 @@ In March 1919, *Maaliit* reported proposed rural election dates including **9 Ma
 
 The Interior Ministry set **21 September 1919** for rural municipalities whose March elections had yet to take place. *Saaremaa* reported the same revised date for the municipalities covered in that county. [Postimees, 7 August 1919, PDF p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19190807&type=staticpdf#page=2) · [Saaremaa, 13 August 1919, PDF p. 3](https://dea.digar.ee/?a=is&oid=saaremaa19190813&type=staticpdf#page=3)
 
-A notice for **20–21 September** lists a Kaarli polling district. The Pihtla notice gave **22 September**, and an 11 October report discussed postponement of the Pihtla election. Completed polling dates for both cases remain unverified. [Sakala, 17 September 1919, PDF p. 4](https://dea.digar.ee/?a=is&oid=sakalaew19190917&type=staticpdf#page=4) · [Saaremaa, 20 September 1919, PDF p. 3](https://dea.digar.ee/?a=is&oid=saaremaa19190920&type=staticpdf#page=3) · [Meie Maa, 11 October 1919, PDF p. 2](https://dea.digar.ee/?a=is&oid=meiemaaew19191011&type=staticpdf#page=2)
+**Kaarli (Viljandimaa).** A notice for **20–21 September 1919** identifies a Kaarli polling district. The later notices for 21 October and 6 November concern school staffing by the council. Actual polling dates and municipal results remain unverified. [Sakala, 17 September 1919, PDF p. 4](https://dea.digar.ee/?a=is&oid=sakalaew19190917&type=staticpdf#page=4) · [Sakala, 13 October 1919, PDF p. 4](https://dea.digar.ee/?a=is&oid=sakalaew19191013&type=staticpdf#page=4) · [Sakala, 29 October 1919, PDF p. 4](https://dea.digar.ee/?a=is&oid=sakalaew19191029&type=staticpdf#page=4) · [Sakala, 5 November 1919, PDF p. 4](https://dea.digar.ee/?a=is&oid=sakalaew19191105&type=staticpdf#page=4)
+
+**Pihtla (Saaremaa).** On 30 September, *Meie Maa* reported that the rural council election took place on **14 September 1919**. It gave **2,000 electors**, **454 votes cast** and **16 votes declared invalid**. [Meie Maa, 30 September 1919, PDF p. 2](https://dea.digar.ee/?a=is&oid=meiemaaew19190930&type=staticpdf#page=2)
+
+| Pihtla list | Reported votes | Reported seats |
+|---|---:|---:|
+| 1 | 50 | 3 |
+| 2 | 385 | 16 |
+| 3 | 103 | 6 |
+| Calculated sum | 538 | 25 |
+
+The list votes plus the invalid votes total **554**, exceeding the reported votes cast by **100**. The discrepancy remains unresolved. The press figures are provisional and cannot establish turnout.
+
+The notices published on 20 September announce that the council would select teachers on 22 September. The 11 October report also discusses school staffing. These sources give no evidence that the council election was postponed. [Saaremaa, 20 September 1919, PDF p. 3](https://dea.digar.ee/?a=is&oid=saaremaa19190920&type=staticpdf#page=3) · [Meie Maa, 20 September 1919, PDF p. 4](https://dea.digar.ee/?a=is&oid=meiemaaew19190920&type=staticpdf#page=4) · [Meie Maa, 11 October 1919, PDF p. 2](https://dea.digar.ee/?a=is&oid=meiemaaew19191011&type=staticpdf#page=2)
 
 - **Kuremaa, 7 September 1919.** The local return gives **18 council seats**, divided **6 and 12**. The electorate, attendance, list votes and ballot-paper counts remain unverified. [Postimees, 12 September 1919, PDF p. 6](https://dea.digar.ee/?a=is&oid=postimeesew19190912&type=staticpdf#page=6)
 - **Kavastu, Tartumaa, 7 September 1919.** The local report gives **1,500 eligible voters** and **about 350 votes cast**. [Maaliit, 11 September 1919, PDF p. 3](https://dea.digar.ee/?a=is&oid=maaliit19190911&type=staticpdf#page=3)

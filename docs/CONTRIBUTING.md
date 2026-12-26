@@ -224,7 +224,7 @@ The [county council records](EE-1918-1920-county.md) document resumed sittings i
 
 #### 1919 rural council elections
 
-The [rural council records](EE-1919-rural.md) document polling in Kuremaa and Kavastu on 7 September and in Kärla on 21 September. In Kärla, 344 of 1,904 listed voters participated (18.07%). The temporary rules for Petserimaa allowed appointments. The archive catalogue dates a ministry file to 31 March 1920 and gives no polling date.
+The [rural council records](EE-1919-rural.md) document polling in Kuremaa and Kavastu on 7 September, Pihtla on 14 September and Kärla on 21 September. Pihtla’s reported list votes and invalid votes together exceed the stated total by 100. In Kärla, 344 of 1,904 listed voters participated (18.07%). The temporary rules for Petserimaa allowed appointments. The archive catalogue dates a ministry file to 31 March 1920 and gives no polling date.
 
 #### 1919 city elections
 

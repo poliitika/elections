@@ -318,7 +318,9 @@ The ordinary rural poll was set for 4–5 November. Auvere-Joala voted on 25–2
 
 #### December 1923 city and borough elections
 
-The [urban election survey](EE-1923-urban.md) gives numerical returns for thirteen cities and fourteen boroughs. [Elva, Kallaste, Kunda, Mustvee, Otepää, Tapa and Türi](EE-1923-urban.md#borough-returns) voted on 8–9 December. Two press accounts each give Kunda 16 seats. The six Tapa entries in *Päevaleht* sum to 799 votes and 17 seats.
+The [urban election survey](EE-1923-urban.md) gives numerical returns for thirteen cities and sixteen boroughs. [Elva, Jõgeva, Kallaste, Kunda, Mustvee, Otepää, Tapa and Türi](EE-1923-urban.md#borough-returns) voted on 8–9 December. Two press accounts each give Kunda 16 seats. The six Tapa entries in *Päevaleht* sum to 799 votes and 17 seats.
+
+For Jõgeva, the four entries in *Postimees* total 375 votes and 15 seats. Põltsamaa voted on 15–16 December. *Sakala* reported 17 seats. Two readings of its second list give totals of 830 or 821 votes. The provisional readings of *Postimees* give 17 seats and 55% turnout or 15 seats and 33% turnout.
 
 Kallaste’s two lists received 677 votes and 16 seats according to *Postimees*. For Mustvee, the provisional figures in *Postimees* sum to 935 votes and those in *Päevaleht* to 938. The seat split remains unverified.
 

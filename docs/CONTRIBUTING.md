@@ -360,6 +360,8 @@ The [eleven Petserimaa rolls](EE-1927-rural.md#petserimaa-municipal-returns) tot
 
 The [17 Saaremaa municipalities](EE-1927-rural.md#saaremaa-municipal-returns) reported 20,310 participants and 19,691 list votes. The difference of 619 includes 365 in Muhu-Suur and 101 in Abroka. Its cause remains unknown.
 
+The [19 Valgamaa municipalities](EE-1927-rural.md#valgamaa-municipal-returns) recorded 11,508 participants and 11,484 valid votes. The difference of 24 remains unclassified. The printed council sizes total 312 seats. The individual group entries total 313, with discrepancies in Holdre, Taheva and Tõlliste.
+
 #### March 1927 county council elections
 
 The [eight-county return](EE-1927-county.md) gives 192,603 participants and 138 elected members. It excludes Järva, Lääne and Harju. For Viljandi, Sakala reported 22,344 valid votes after review, matching the eight list counts in Oma Maa. The May table’s vote figures sum to 23,060. Separate reports count 18,587 people voting in Järva and 22,832 in Lääne. The reported turnout rates and list totals vary by source. Contemporary reports say the Supreme Court upheld the March elections in Järva and Lääne.

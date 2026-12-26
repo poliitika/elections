@@ -6,14 +6,14 @@ The rural election law distinguished envelopes and slips. Identical duplicate sl
 
 ## County surveys
 
-The *Maaomavalitsus* tables cover the February rural poll, with May polling also recorded for Valgamaa and Petserimaa. Calculated turnout uses the attendance and electorate shown and rounds to two decimal places. The Petserimaa, Pärnumaa, [Saaremaa](#saaremaa-municipal-returns), Tartumaa and Viljandimaa list-vote figures sum the published group tallies. For [Järvamaa](#järvamaa-municipal-returns), the summary uses the printed 18,544 votes. The individual group entries sum to 18,814. The Võrumaa row is derived from the mixed survey as described below. Dashes mark figures omitted from this transcription. The conflicting electorate counts for Petserimaa leave its turnout rate unresolved.
+The *Maaomavalitsus* tables cover the February rural poll, with May polling also recorded for [Valgamaa](#valgamaa-municipal-returns) and Petserimaa. Calculated turnout uses the attendance and electorate shown and rounds to two decimal places. The Petserimaa, Pärnumaa, [Saaremaa](#saaremaa-municipal-returns), Tartumaa and Viljandimaa list-vote figures sum the published group tallies. For [Järvamaa](#järvamaa-municipal-returns), the summary uses the printed 18,544 votes. The individual group entries sum to 18,814. The Võrumaa row is derived from the mixed survey as described below. Dashes mark figures omitted from this transcription. The conflicting electorate counts for Petserimaa leave its turnout rate unresolved.
 
 | Survey | Municipal rows | Eligible | Attended | Printed turnout | Calculated turnout | List votes | Seats | Source, printed pages |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
 | Harjumaa | 44 | 55,956 | 34,960 | 62.4% | 62.48% | — | 801 | 10 April, [108](https://www.digar.ee/arhiiv/et/download/135817#page=8)–[109](https://www.digar.ee/arhiiv/et/download/135817#page=9) |
 | Virumaa | 40 | 65,119 | 39,491 | 60.95% | 60.64% | — | 825 | 10 April, [110](https://www.digar.ee/arhiiv/et/download/135817#page=10)–[111](https://www.digar.ee/arhiiv/et/download/135817#page=11) |
 | Läänemaa | 36 | 45,346 | 27,052 | 59.65% | 59.66% | 26,810 | 644 | 10 June, [164](https://www.digar.ee/arhiiv/et/download/135805#page=16)–[165](https://www.digar.ee/arhiiv/et/download/135805#page=17) |
-| Valgamaa, including the Sangaste rerun | 19 | 16,992 | 11,508 | 67% | 67.73% | — | 312 | 10 June, [166](https://www.digar.ee/arhiiv/et/download/135805#page=18)–[167](https://www.digar.ee/arhiiv/et/download/135805#page=19) |
+| Valgamaa, including the Sangaste rerun | 19 | 16,992 | 11,508 | 67% | 67.73% | 11,484 | 312 | 10 June, [166](https://www.digar.ee/arhiiv/et/download/135805#page=18)–[167](https://www.digar.ee/arhiiv/et/download/135805#page=19) |
 | Järvamaa | 20 | 31,180 | 18,626 | 59.73% | 59.74% | 18,544 | 402 | 25 October, [296](https://www.digar.ee/arhiiv/et/download/135808#page=10)–[297](https://www.digar.ee/arhiiv/et/download/135808#page=11) |
 | Saaremaa | 17 | 32,485 | 20,310 | — | 62.52% | 19,691 | 368 | 25 October, [298](https://www.digar.ee/arhiiv/et/download/135808#page=12)–[299](https://www.digar.ee/arhiiv/et/download/135808#page=13) |
 | Petserimaa, February and May | 11 | 32,666 | 17,907 | — | — | 17,753 | 272 | 25 October, [298](https://www.digar.ee/arhiiv/et/download/135808#page=12)–[299](https://www.digar.ee/arhiiv/et/download/135808#page=13) |
@@ -45,6 +45,115 @@ In Pärnumaa, [Pärnu Päevaleht, 8 March 1927, p. 1](https://dea.digar.ee/?a=is
 The AIS catalogue gives file dates of 25 February–7 March 1927 for [Kaelase, ERA.1097.1.733](https://ais.ra.ee/et/description-unit/view?id=110100542509) and 28 February–23 May 1927 for [Penuja, ERA.1097.1.744](https://ais.ra.ee/et/description-unit/view?id=110100542535). The file dates do not establish when the courts ruled or when residents voted. As of 26 December 2026, the scope and dates of both rulings and the exact polling days remain unverified. No source checked confirms a proposed or completed replacement poll, new results or certification in either parish.
 
 Võrumaa's printed 47-row total combines rural and borough councils. Its 45,341 eligible, 30,400 attending, 30,246 list votes and 758 seats include Antsla alev (787 eligible, 641 attending, 641 list votes and 15 seats) and Võõpsu alev (357 eligible, 310 attending, 310 list votes and 15 seats). The rural subtotal deducts these two borough rows. The combined counts give 67.05% turnout, compared with the printed 60.5%. [Electorate and attendance, p. 130](https://www.digar.ee/arhiiv/et/download/135811#page=14) · [Votes and seats, p. 131](https://www.digar.ee/arhiiv/et/download/135811#page=15)
+
+## Valgamaa municipal returns
+
+*Maaomavalitsus*, 10 June 1927, no. 10, gives the rolls, attendance, turnout, list counts and groups A–C on [p. 166](https://www.digar.ee/arhiiv/et/download/135805#page=18). [Page 167](https://www.digar.ee/arhiiv/et/download/135805#page=19) continues with groups D–K and the printed council sizes. The note across both pages dates the rural elections to 20–21 February except for Sangaste, where the February poll was annulled. The survey counts **Sangaste’s 8–9 May repeat once**, in row 15. The [local account](#local-returns) traces the annulment and repeat. The 20–21 March county elections are separate.
+
+### Valgamaa turnout and council size
+
+The survey totals are 16,992 eligible voters, 11,508 participants, 158 lists and 312 printed seats. Turnout is 67% printed and 67.73% calculated. Calculated percentages round half up to two decimals, so Kuikatsi’s 70.625% becomes 70.63%. The table retains the survey spelling Kuikatsi and the printed rates, including Helme’s 68% and Holdre’s 59%.
+
+Page 166 uses **11,484 valid votes** as the base for vote shares. Both the printed group totals and the municipal vote entries add to that figure. The last column subtracts the displayed votes from attendance. The **24** difference across ten municipalities remains unclassified.
+
+| No. | Municipality | Roll | Attendance | Printed | Calculated | Lists | Printed seats | Votes | Gap |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | Helme | 693 | 461 | 68% | 66.52% | 6 | 15 | 461 | 0 |
+| 2 | Holdre | 381 | 212 | 59% | 55.64% | 5 | 15 | 212 | 0 |
+| 3 | Hummuli | 1,053 | 700 | 66% | 66.48% | 5 | 16 | 700 | 0 |
+| 4 | Jõgeveste | 630 | 492 | 78% | 78.10% | 9 | 15 | 492 | 0 |
+| 5 | Kaagjärve | 906 | 525 | 58% | 57.95% | 6 | 15 | 525 | 0 |
+| 6 | Karula | 1,807 | 1,147 | 63% | 63.48% | 19 | 20 | 1,144 | 3 |
+| 7 | Keeni | 522 | 354 | 67% | 67.82% | 4 | 15 | 353 | 1 |
+| 8 | Koorküla | 477 | 316 | 66% | 66.25% | 3 | 15 | 316 | 0 |
+| 9 | Kuikatsi | 2,240 | 1,582 | 70% | 70.63% | 12 | 25 | 1,576 | 6 |
+| 10 | Laanemetsa | 866 | 622 | 71% | 71.82% | 11 | 15 | 621 | 1 |
+| 11 | Laatre | 813 | 596 | 73% | 73.31% | 4 | 15 | 594 | 2 |
+| 12 | Leebiku | 348 | 319 | 91% | 91.67% | 4 | 15 | 319 | 0 |
+| 13 | Lõve | 543 | 432 | 79% | 79.56% | 5 | 15 | 430 | 2 |
+| 14 | Patküla | 531 | 371 | 70% | 69.87% | 10 | 15 | 371 | 0 |
+| 15 | Sangaste | 2,119 | 1,206 | 57% | 56.91% | 11 | 25 | 1,202 | 4 |
+| 16 | Sooru | 514 | 334 | 65% | 64.98% | 8 | 15 | 333 | 1 |
+| 17 | Taagepera | 1,056 | 695 | 65% | 65.81% | 19 | 16 | 694 | 1 |
+| 18 | Taheva | 768 | 579 | 75% | 75.39% | 6 | 15 | 576 | 3 |
+| 19 | Tõlliste | 725 | 565 | 78% | 77.93% | 11 | 15 | 565 | 0 |
+
+The 18 municipalities that voted in February together account for 14,873 eligible voters, 10,302 participants, 147 lists, 10,282 votes and 287 printed seats. Adding Sangaste’s May figures once reproduces each survey total.
+
+### Valgamaa list votes and seats
+
+The municipal council sizes and the printed group subtotals each add to **312 seats**. Summing individual group entries gives **313 seats**. Three municipalities differ from their printed size of 15.
+
+- **Holdre** has 18 seats across C (5), F (7) and J (6), three above the printed size.
+- **Taheva** has 12 seats across B, C, E and F (3 each), three below the printed size. K has 8 votes with no seat figure.
+- **Tõlliste** has 16 seats across B (3), C (3), E (5) and F (5), one above the printed size. H has 16 votes with no seat figure.
+
+By group, C adds to 33 seats against 30 printed and E to 19 against 21 printed. The allocation remains unresolved. A–K follow the Valgamaa columns from left to right. “Row votes” and “Row seats” sum the displayed municipal entries within each group.
+
+| Group | Description | Printed votes | Row votes | Printed seats | Row seats |
+| --- | --- | ---: | ---: | ---: | ---: |
+| A | Farmers’ Assemblies | 500 | 500 | 18 | 18 |
+| B | People’s Party | 251 | 251 | 6 | 6 |
+| C | Settlers, state tenants and smallholders’ association | 1,280 | 1,280 | 30 | 33 |
+| D | Labour Party | 83 | 83 | 2 | 2 |
+| E | Estonian Socialist Workers’ Party | 845 | 845 | 21 | 19 |
+| F | Other farmers’ lists | 3,021 | 3,021 | 82 | 82 |
+| G | Other settlers’ lists | 1,489 | 1,489 | 48 | 48 |
+| H | Other bourgeois lists | 623 | 623 | 16 | 16 |
+| I | Other socialist lists | 193 | 193 | 5 | 5 |
+| J | Landless people, workers and smallholders | 2,986 | 2,986 | 78 | 78 |
+| K | Miscellaneous other lists | 213 | 213 | 6 | 6 |
+| | Total | 11,484 | 11,484 | 312 | 313 |
+
+Each populated group cell gives **votes/seats**. A dash after the slash marks a missing seat figure. A blank cell means neither figure is reported. The last column of the second table sums the displayed seats across all 11 groups.
+
+#### Valgamaa groups A–F
+
+| No. | Municipality | A | B | C | D | E | F |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | Helme |  |  | 28/1 |  |  | 150/5 |
+| 2 | Holdre |  |  | 34/5 |  |  | 98/7 |
+| 3 | Hummuli |  |  |  |  |  | 227/5 |
+| 4 | Jõgeveste | 170/7 |  | 18/— |  |  |  |
+| 5 | Kaagjärve |  |  | 186/5 |  |  | 191/6 |
+| 6 | Karula |  | 35/— | 235/5 |  | 109/2 | 325/6 |
+| 7 | Keeni |  |  |  |  |  | 134/6 |
+| 8 | Koorküla | 63/3 |  |  |  |  |  |
+| 9 | Kuikatsi |  |  | 421/7 |  |  | 548/9 |
+| 10 | Laanemetsa | 185/6 |  |  | 83/2 | 51/1 |  |
+| 11 | Laatre |  |  |  |  | 309/8 | 127/3 |
+| 12 | Leebiku |  |  |  |  |  | 83/4 |
+| 13 | Lõve |  |  |  |  |  | 133/5 |
+| 14 | Patküla |  |  | 70/3 |  |  | 144/5 |
+| 15 | Sangaste |  |  | 46/1 |  |  | 517/11 |
+| 16 | Sooru |  |  |  |  |  | 50/2 |
+| 17 | Taagepera | 82/2 |  |  |  |  | 11/— |
+| 18 | Taheva |  | 120/3 | 122/3 |  | 223/3 | 103/3 |
+| 19 | Tõlliste |  | 96/3 | 120/3 |  | 153/5 | 180/5 |
+
+#### Valgamaa groups G–K
+
+| No. | Municipality | G | H | I | J | K | A–K seats |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | Helme | 74/2 | 209/7 |  |  |  | 15 |
+| 2 | Holdre |  |  |  | 80/6 |  | 18 |
+| 3 | Hummuli |  |  |  | 473/11 |  | 16 |
+| 4 | Jõgeveste | 67/2 | 22/— |  | 215/6 |  | 15 |
+| 5 | Kaagjärve |  | 48/1 | 100/3 |  |  | 15 |
+| 6 | Karula |  |  |  | 336/6 | 104/1 | 20 |
+| 7 | Keeni | 37/1 |  | 19/— | 163/8 |  | 15 |
+| 8 | Koorküla | 172/8 |  |  | 81/4 |  | 15 |
+| 9 | Kuikatsi | 84/1 |  |  | 523/8 |  | 25 |
+| 10 | Laanemetsa | 138/3 |  | 74/2 | 90/1 |  | 15 |
+| 11 | Laatre | 158/4 |  |  |  |  | 15 |
+| 12 | Leebiku |  |  |  | 135/6 | 101/5 | 15 |
+| 13 | Lõve | 250/9 |  |  | 47/1 |  | 15 |
+| 14 | Patküla |  |  |  | 157/7 |  | 15 |
+| 15 | Sangaste |  | 111/2 |  | 528/11 |  | 25 |
+| 16 | Sooru | 219/11 | 32/1 |  | 32/1 |  | 15 |
+| 17 | Taagepera | 290/7 | 185/5 |  | 126/2 |  | 16 |
+| 18 | Taheva |  |  |  |  | 8/— | 12 |
+| 19 | Tõlliste |  | 16/— |  |  |  | 16 |
 
 ## Järvamaa municipal returns
 

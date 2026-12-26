@@ -282,7 +282,7 @@ The [eleven-county return](EE-1923-county.md) reports 217,064 participants, 163 
 
 #### 1926–1927 city and borough elections
 
-The [local returns for five cities and three boroughs](EE-1926-1927-urban.md) include polls in December 1926 and January 1927. Tallinn reported 50,373 valid and 328 invalid votes. The two Tartu accounts differ by 108 participants. Mustla's original result was annulled and the outcome of the proposed rerun remains unverified.
+The [local returns for five cities and three boroughs](EE-1926-1927-urban.md) include polls in December 1926 and January 1927. Tallinn reported 50,373 valid and 328 invalid votes. Valga’s 70.4% refers to the previous election. The two January 1927 accounts yield 66.70% and 66.91%. The two Tartu accounts differ by 108 participants. Mustla's original result was annulled and the outcome of the proposed rerun remains unverified.
 
 #### February 1927 rural council elections
 

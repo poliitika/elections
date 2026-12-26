@@ -101,6 +101,61 @@ The May survey gives **33,655 eligible**, 1,000 more than the April roll, and **
 
 The reports establish when the press announced approval. The dates of the signed decisions and any appeal outcomes remain unverified for both counties.
 
+### Tartu and Viru regional returns
+
+Both counties are already in the eight-county subtotal. The tables compare press returns for the 20–21 March 1927 county council elections with rows 4 and 7 of [Maaomavalitsus, 10 May 1927, p. 146](https://www.digar.ee/arhiiv/et/download/135807#page=14) and [p. 147](https://www.digar.ee/arhiiv/et/download/135807#page=15). They exclude city and rural municipal elections. A slash pairs a minor press list with a May category for numerical comparison only. A dash means no separate figure. Sums use only the figures shown.
+
+#### Tartu
+
+[Postimees, 23 March 1927, p. 5](https://dea.digar.ee/?a=is&oid=postimeesew19270323&type=staticpdf#page=5) still lacked some polling returns. Its seven figures sum to 34,490. [Dorpater Zeitung, 23 March 1927, p. 3](https://dea.digar.ee/?a=is&oid=dorpaterzeitung19270323&type=staticpdf#page=3) gave participation as 34,478, about 40%, and reported 25 seats. [Virumaa Teataja, 26 March 1927, p. 3](https://dea.digar.ee/?a=is&oid=virumaavana19270326&type=staticpdf#page=3) reported 34,473 votes, matching its group sum.
+
+| Group | 23 March Postimees | 26 March Virumaa Teataja | 29 March Postimees | 1 April Teataja | May survey | Seats, 26 March and May |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Farmers | 9,471 | 9,422 | 9,713 | 9,713 | 9,713 | 7 |
+| People’s Party | 5,746 | 5,770 | 5,834 | 6,834 | 5,834 | 4 |
+| Settlers | 5,849 | 5,848 | 6,172 | 6,172 | 6,172 | 4 |
+| Labour | 1,409 | 1,409 | 1,459 | 1,459 | 1,459 | 1 |
+| Socialists | 11,582 | 11,582 | 12,000 | 12,000 | 12,000 | 9 |
+| Maarahva Liit / other farmers | 212 | 230 | 217 | 217 | 217 | — |
+| Second minor list / mixed | 221 | 212 | 220 | 220 | 220 | — |
+| **Sum** | **34,490** | **34,473** | **35,615** | **36,615** | **35,615** | **25** |
+
+[Postimees, 29 March 1927, p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19270329&type=staticpdf#page=2) gave the final count as **35,615 accepted votes and 308 invalid votes**. Together they account for all 35,923 participants from an electorate of 78,958 (45.5%). The seven group figures match May and total 1,142 more than on 26 March.
+
+[Kaja, 29 March 1927, p. 3](https://dea.digar.ee/?a=is&oid=kaja19270329-1&type=staticpdf#page=3) and [Teataja, 1 April 1927, p. 4](https://dea.digar.ee/?a=is&oid=teatajakaja19270401&type=staticpdf#page=4) gave the People’s Party 6,834 votes against 5,834 in Postimees and the survey. Teataja’s series totals 36,615, exceeding the May group sum by 1,000 and participation by 692.
+
+[Postimees, 3 April 1927, p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19270403&type=staticpdf#page=2) reported approval. [Kaja, 5 April 1927, p. 1](https://dea.digar.ee/?a=is&oid=kaja19270405-1&type=staticpdf#page=1) dated Interior Ministry approval for Tartu to **2 April**.
+
+#### Viru
+
+[Postimees, 23 March 1927, p. 5](https://dea.digar.ee/?a=is&oid=postimeesew19270323&type=staticpdf#page=5) reported 34,198 votes. [Dorpater Zeitung, 23 March 1927, p. 3](https://dea.digar.ee/?a=is&oid=dorpaterzeitung19270323&type=staticpdf#page=3) gave the same number as participation, 50%, and reported 23 seats. [Virulane, 26 March 1927, p. 3](https://dea.digar.ee/?a=is&oid=virulane19270326&type=staticpdf#page=3) called its figures final. Its eleven lines sum to 34,364. All three press series below give the same seat allocation.
+
+| Group | 26 March Virulane | 6 April Virumaa Teataja | 7 April Põhja Kodu | May survey | Press seats | May seats |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Farmers | 8,418 | 8,428 | 8,426 | 8,428 | 6 | 6 |
+| Christian | 1,285 | 1,292 | 1,291 | 1,292 | 1 | 1 |
+| People’s Party | 1,322 | 1,311 | 1,311 | 1,311 | 1 | 1 |
+| Settlers | 9,538 | 9,522 | 9,522 | 9,522 | 7 | 7 |
+| Labour | 3,496 | 3,477 | 8,427 | 3,476 | 2 | 2 |
+| Socialists | 4,867 | 5,003 | 5,003 | 5,003 | 4 | 4 |
+| Russian list | 2,078 | 2,027 | 2,027 | — | 1 | — |
+| Minority list | 1,696 | 1,675 | 1,675 | — | 1 | — |
+| National minorities combined | — | — | — | 3,702 | — | 2 |
+| Additional settler list / other settlers | 304 | 303 | 303 | 303 | — | — |
+| Maarahva Liit / other bourgeois | 336 | 413 | 403 | 413 | — | — |
+| Remaining list / mixed | 1,024 | 1,023 | 1,023 | 1,023 | — | — |
+| **Sum** | **34,364** | **34,474** | **39,411** | **34,473** | **23** | **23** |
+
+[Virumaa Teataja, 6 April 1927, p. 1](https://dea.digar.ee/?a=is&oid=virumaavana19270406&type=staticpdf#page=1) reported **34,958 participants**. Its 34,473 valid and 484 invalid votes add to **34,957**, one fewer. That sum matches May’s participation from 68,857 electors (50.77%). The newspaper’s eleven group figures total **34,474**, one above its stated valid count. Adding 484 to the group sum gives 34,958. Labour’s 3,477 against 3,476 in May accounts for the one-vote difference between the group sums. The April minority figures of 2,027 and 1,675 votes, one seat each, match May’s combined 3,702 votes and two seats.
+
+[Põhja Kodu, 7 April 1927, p. 3](https://dea.digar.ee/?a=is&oid=pohjakodu19270407&type=staticpdf#page=3) gave Labour 8,427 votes and two seats. Its Farmers, Christian and Maarahva Liit figures also differ from Virumaa Teataja’s. Its sum of 39,411 exceeds the 6 April group sum by 4,937 and conflicts with both participation figures. The digits in [Päewaleht, 6 April 1927, p. 6](https://dea.digar.ee/?a=is&oid=paevalehtew19270406&type=staticpdf#page=6) were too unclear to verify another series.
+
+The survey includes Viru’s 413 votes under other bourgeois lists. The county figures in that column sum to 2,372 against the printed subtotal of 1,959. The difference equals 413, but its cause remains unresolved.
+
+[Kaja, 7 April 1927, p. 3](https://dea.digar.ee/?a=is&oid=kaja19270407-1&type=staticpdf#page=3) listed Viru as awaiting approval. [Päewaleht, 22 April 1927, p. 3](https://dea.digar.ee/?a=is&oid=paevalehtew19270422&type=staticpdf#page=3) reported review and approval, and [Kaja, 22 April 1927, p. 3](https://dea.digar.ee/?a=is&oid=kaja19270422-1&type=staticpdf#page=3) reported the Interior Minister’s approval. [Postimees, 23 April 1927, p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19270423&type=staticpdf#page=2) placed approval two days before publication. This points to **21 April**, with approval reported by **22 April**.
+
+No signed approval decision, separately dated recount or appeal ruling was verified for either county. No independent press figure for the Viru electorate was verified. The invalid counts come from the press reports. No further ballots are classified from the differences.
+
 ## Järva and Lääne March polls and court decisions
 
 ### Järva

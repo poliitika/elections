@@ -368,6 +368,8 @@ The [eight-county return](EE-1927-county.md) gives 192,603 participants and 138 
 
 The [Pärnu and Saare comparisons](EE-1927-county.md#pärnu-and-saare-regional-returns) give 15 seats in each county. In Pärnu the Labour figures explain the difference between 25,713 votes in the April press and 25,833 in the May survey. For Saare, the April press gives 32,655 eligible and 21,145 valid votes. The May survey gives 33,655 eligible and 21,269 participants.
 
+The [Tartu and Viru reports](EE-1927-county.md#tartu-and-viru-regional-returns) give separate counts of valid and invalid votes. In Tartu, 35,615 accepted and 308 invalid votes account for all 35,923 participants. In Viru, 34,473 valid and 484 invalid votes match the May survey’s 34,957 participants. *Virumaa Teataja* reported 34,958 participants on 6 April. Its group figures total 34,474 votes, one above its stated valid count.
+
 Harju voted again on 21–22 August after the Supreme Court upheld the annulment of its March election. The [initial count](EE-1927-county.md#participation-and-review) of 26,500 valid and 124 invalid votes matches the 26,624 participants. After county review, 26,390 valid and 246 invalid votes totalled 26,636. The excess of 12 remains unexplained. The press reported ministerial approval by 23 September. The decision date remains unverified.
 
 #### 1929–1930 city and borough elections

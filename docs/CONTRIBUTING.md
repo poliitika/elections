@@ -284,6 +284,8 @@ The [1922 council decisions and appeals](EE-1921-county.md#1922-council-decision
 
 The [rural council reports](EE-1921-rural.md) cover the ordinary 19–20 June poll, local results and September repeat polls in Virumaa. Petserimaa postponed its June elections.
 
+For [Saare’s rural councils](EE-1921-rural.md#saare-rural-councils), *Meie Maa* reported 30,428 electors, 13,457 votes cast, 103 candidate lists and 374 councillors. The number of participants remains unverified. In Kudina, *Postimees* reported 1,080 participants among 1,900 electors.
+
 #### August 1922 rural council elections in Petserimaa
 
 The May notices announced the division of four rural municipalities into eleven and proposed elections on 12–13 August. [Reports of the completed poll](EE-1921-rural.md#petserimaas-1922-reorganization) give 13–14 August 1922. Newspapers reported turnout for ten municipalities. Laura’s reported 50% applies to the annulled August poll. A July 1923 report describes the replacement council, though the exact polling dates remain uncertain. Countywide turnout remains unknown because the electorate and participant counts are missing.

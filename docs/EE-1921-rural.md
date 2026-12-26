@@ -1,6 +1,6 @@
 # Estonia’s 1921 rural council elections
 
-Sources checked on 22 December 2026.
+1921 sources checked on 26 December 2026.
 
 The Interior Ministry set the ordinary rural council elections for **19–20 June 1921**. April notices published the schedule. A later account of an election dispute dates the rural polling to those two days. [Vaba Maa, 17 April 1921, PDF p. 3](https://dea.digar.ee/?a=is&oid=wabamaa19210417&type=staticpdf#page=3) · [Wõru Teataja, 28 April 1921, PDF p. 1](https://dea.digar.ee/?a=is&oid=woruteataja19210428&type=staticpdf#page=1) · [Vaba Maa, 28 August 1921, PDF p. 4](https://dea.digar.ee/?a=is&oid=wabamaa19210828&type=staticpdf#page=4)
 
@@ -11,12 +11,23 @@ The rural council election law, *Wallanõukogude walimisseadus*, was passed on *
 | Reporting unit | Published observation | Source |
 | --- | --- | --- |
 | Puurmani rural municipality | 594 votes | [Postimees, 22 June 1921, PDF p. 3](https://dea.digar.ee/?a=is&oid=postimeesew19210622&type=staticpdf#page=3) |
+| Kudina, Tartu county | 1,900 electors, 1,080 participants, ten submitted lists and 23 council members. The exact polling dates and list allocations remain unverified. | [Postimees, 23 June 1921, p. 3, col. 1](https://dea.digar.ee/?a=is&oid=postimeesew19210623&type=staticpdf#page=3) |
 | Rõngu rural municipality | 66% participation and 18 council seats | [Postimees, 23 June 1921, PDF p. 3](https://dea.digar.ee/?a=is&oid=postimeesew19210623&type=staticpdf#page=3) |
 | Võrumaa | About 50% participation in the county’s rural elections | [Postimees, 2 July 1921, PDF p. 7](https://dea.digar.ee/?a=is&oid=postimeesew19210702&type=staticpdf#page=7) |
 
 Puurmani’s report gives a vote total. Participant and physical ballot counts remain unverified. The electorate and participant counts behind the reported percentages for Rõngu and Võrumaa also remain unverified. The catalogue entries for Virumaa’s rural result files provide no public scan links. The ten-county survey covers the later election cycle and has no 1921 rows. National totals and the number of councils elected without polling remain unverified for 1921. [National Archives, ERA.26.2.497](https://ais.ra.ee/et/description-unit/view?id=110100599258) · [ERA.26.2.563](https://ais.ra.ee/et/description-unit/view?id=110100600358) · [Maaomavalitsus 1924 no. 8, p. 142 (PDF p. 14)](https://www.digar.ee/arhiiv/et/download/135760#page=14) · [p. 143 (PDF p. 15)](https://www.digar.ee/arhiiv/et/download/135760#page=15) · [1923 rural council elections](EE-1923-rural.md)
 
+### Saare rural councils
+
+Across Saare’s rural municipalities, *Meie Maa* reported **30,428 electors, 13,457 votes cast, 103 candidate lists and 374 councillors**. Separate counts of participants and valid papers remain unverified. The [27–28 February county council election](EE-1921-county.md#saare) filled a separate 15-seat council. [Meie Maa, 9 July 1921, p. 1, col. 3](https://dea.digar.ee/?a=is&oid=meiemaaew19210709&type=staticpdf#page=1)
+
+The local press announced the 19–20 June schedule. By 29 June the county administration had confirmed the rural council elections in **Pihtla, Kärla, Laimjala and Kogula**. Exact local polling dates and the outcome in Mustjala remain unverified. [Meie Maa, 15 June 1921, p. 3, col. 3](https://dea.digar.ee/?a=is&oid=meiemaaew19210615&type=staticpdf#page=3) · [Meie Maa, 29 June 1921, p. 1, col. 3](https://dea.digar.ee/?a=is&oid=meiemaaew19210629&type=staticpdf#page=1)
+
+In Pihtla **one list received 529 votes**. The report leaves the municipal total and seat allocation unclear. The council met on 10 July to choose its executive. [Meie Maa, 9 July 1921, p. 1, col. 4](https://dea.digar.ee/?a=is&oid=meiemaaew19210709&type=staticpdf#page=1) · [Meie Maa, 16 July 1921, p. 3, col. 2](https://dea.digar.ee/?a=is&oid=meiemaaew19210716&type=staticpdf#page=3)
+
 ## Postponements and repeats
+
+In Saare county, *Meie Maa* reported a challenge to Kihelkonna’s rural council election and the prospect of a new poll. Whether a repeat took place, its date and its result remain unverified. [Meie Maa, 16 July 1921, p. 3, col. 3](https://dea.digar.ee/?a=is&oid=meiemaaew19210716&type=staticpdf#page=3)
 
 June reports describe the postponement of Petserimaa’s 1921 rural council elections. A 30 July local notice gives **31 July** in connection with a planned rural council election. The dates and municipal coverage of any subsequent polling in 1921 remain unverified. The Petserimaa rural election correspondence catalogue covers **7 May 1920–31 October 1921**, and its digitization link opens a sign-in page. [Wõru Teataja, 23 June 1921, PDF p. 3](https://dea.digar.ee/?a=is&oid=woruteataja19210623&type=staticpdf#page=3) · [Päevaleht, 27 June 1921, PDF p. 3](https://dea.digar.ee/?a=is&oid=paevalehtew19210627&type=staticpdf#page=3) · [Wõru Teataja, 30 July 1921, PDF p. 3](https://dea.digar.ee/?a=is&oid=woruteataja19210730&type=staticpdf#page=3) · [National Archives, ERA.13.1.1](https://ais.ra.ee/et/description-unit/view?id=110701066461)
 

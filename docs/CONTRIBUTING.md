@@ -240,11 +240,11 @@ The temporary rules for Petserimaa allowed appointments. The archive catalogue d
 
 #### 1919 city elections
 
-The [municipal election reports](EE-1919-urban.md) give polling dates for eleven cities. Four voted on 18 May. The official rosters list 29 elected councillors in Haapsalu, 20 in Paide and 35 in Kuressaare. Tartu’s eight list counts sum to 17,539 valid votes. Pärnu’s five lists total 5,749 votes, with 58 invalid votes reported separately.
+The [municipal election reports](EE-1919-urban.md) give polling dates for eleven cities. Four voted on 18 May. The official rosters list 29 elected councillors in Haapsalu, 20 in Paide and 35 in Kuressaare. Tartu’s eight list counts sum to 17,539 valid votes. In Pärnu, the five lists total 5,749 votes. Adding the 58 reported invalid votes gives 5,807, which exceeds the 26 May report by 95.
 
 Tallinn, Rakvere, Võru, Pärnu and Narva voted on 25 May. For Tallinn, the ten list counts reconciled across three newspapers sum to 25,286, matching the May 1919 total in *Päevaleht*. Its 1921 comparison gives 29,190 votes. The reason for the difference remains unverified.
 
-For [Haapsalu](EE-1919-urban.md#haapsalu-paide-and-kuressaare), *Sakala* reported 1,406 voters and *Dorpater Zeitung* reported 1,474 votes cast. Their coverage remains uncertain. In [Rakvere](EE-1919-urban.md#viljandi-rakvere-võru-and-pärnu), the tentative list counts sum to 2,036, which leaves 40 of the 2,076 reported votes unexplained.
+For [Haapsalu](EE-1919-urban.md#haapsalu-paide-and-kuressaare), *Sakala* reported 1,406 voters and *Dorpater Zeitung* reported 1,474 votes cast. Their coverage remains uncertain. In [Rakvere](EE-1919-urban.md#viljandi-rakvere-võru-and-pärnu), *Postimees* reported 2,076 votes cast and 40 invalid papers on 28 May. Subtracting the invalid papers gives 2,036, matching the tentative list total.
 
 For [Narva](EE-1919-urban.md#narva-valga-and-petseri), the list counts in three Estonian newspapers sum to 6,198 votes. *Dorpater Zeitung* reported 6,193 votes cast, but its three entries total 6,213. The official roster confirms 45 seats. A certified vote count remains unverified.
 

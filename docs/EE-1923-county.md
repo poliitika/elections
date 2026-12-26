@@ -210,6 +210,103 @@ Waba Maa’s Labour figure appears to be 2,089. The text layer reads 2,080, whic
 
 [Sakala, 29 December 1923, p. 3](https://dea.digar.ee/?a=is&oid=sakalaew19231229&type=staticpdf#page=3) reports approval in Viljandi and says no protest was lodged. [Päewaleht, 8 January 1924, p. 3](https://dea.digar.ee/?a=is&oid=paevalehtew19240108&type=staticpdf#page=3) reports approval in all counties except Tartu, covering Viru indirectly by 8 January. [Kaja, 10 January 1924, p. 1](https://dea.digar.ee/?a=is&oid=kaja19240110-1&type=staticpdf#page=1) reports that Tartu had been the last outstanding county and all were approved. These are publication dates. Exact approval dates, signed decisions, appeal judgments and complete independent reviews of the paper counts remain unverified for both counties.
 
+## Harju and Järva county returns
+
+Both counties are included in the national totals for **9–10 December 1923**. The comparison excludes city, borough and rural council elections. Rows 1–2 of [Maaomavalitsus no. 2, February 1924, p. 40](https://www.digar.ee/arhiiv/et/download/135752#page=20) and [Maaomavalitsus no. 2, February 1924, p. 41](https://www.digar.ee/arhiiv/et/download/135752#page=21) use the national group numbers. A dash marks a blank or a figure not separately reported. Sums include only the numerical entries.
+
+| Survey group | Harju votes | Harju seats | Järva votes | Järva seats |
+| --- | ---: | ---: | ---: | ---: |
+| 1. Farmers | 8,806 | 7 | 6,773 | 7 |
+| 2. Settlers, state tenants and smallholders | 3,862 | 3 | 2,753 | 3 |
+| 3. National liberals and demobilised soldiers | — | — | — | — |
+| 4. Estonian People’s Party | 1,096 | — | 1,146 | 1 |
+| 5. Union of Settlers and Tenants | 1,346 | 1 | — | — |
+| 6. Christian People’s Party | 1,564 | 1 | — | — |
+| 7. Social Democrats and independent socialists | 980 | — | 1,978 | 2 |
+| 8. Working People’s United Front | 3,551 | 3 | 1,101 | 1 |
+| 9. Labour Party | 2,670 | 2 | 1,644 | 1 |
+| 10. Other groups | 1,384 | 1 | — | — |
+| 11. National minorities | — | — | — | — |
+| **Sum of entries** | **25,259** | **18** | **15,395** | **15** |
+
+- **Harju** had 25,341 participants among 54,411 eligible voters (46.5% printed, 46.57% calculated), 18 lists and 18 seats. The vote entries fall **82 short of participation**.
+- **Järva** had 15,571 participants among 30,795 eligible voters (50.56% printed and calculated), nine lists and 15 seats. The vote entries fall **176 short of participation**.
+
+**Column 8.** In county order, with Petseri blank, the United Front votes sum to 3,551 + 1,101 + 1,036 + 4,425 + 949 + 4,757 + 1,085 + 2,184 + 1,935 + 1,861 = **22,884**. The seats sum to 3 + 1 + 3 + 1 + 4 + 2 + 1 + 1 + 1 = **17**. The damaged national figure reads tentatively as 22,934 (50 above the county sum) or possibly 22,534 (350 below). The later press figures of 3,552 for Harju and 1,110 for Järva differ from the survey by one and nine. Substituting both as an arithmetic check gives 22,894, leaving both readings unresolved.
+
+### Harju
+
+[Kaja, 14 December 1923, p. 3](https://dea.digar.ee/?a=is&oid=kaja19231214-1&type=staticpdf#page=3) lacked returns from nine municipalities. [Waba Maa, 16 December 1923, p. 3](https://dea.digar.ee/?a=is&oid=wabamaa19231216&type=staticpdf#page=3) still lacked several returns, including Kaiu. [Kaja, 16 December 1923, p. 3](https://dea.digar.ee/?a=is&oid=kaja19231216-1&type=staticpdf#page=3) and [Koit, 18 December 1923, p. 4](https://dea.digar.ee/?a=is&oid=koitepl19231218&type=staticpdf#page=4) give a broader count with Kaiu still outstanding. A and B distinguish two settler entries by position and size. The abbreviated press labels do not establish an exact correspondence with the survey groups.
+
+| Harju press group | Kaja, 14 Dec | Waba Maa, 16 Dec | Kaja, 16 Dec | Koit, 18 Dec |
+| --- | ---: | ---: | ---: | ---: |
+| Farmers | 6,167 | 7,847 | 8,811 | 8,811 |
+| Settler line A | 649 | 901 | 1,108 | 1,108 |
+| Settler line B | 2,248 | 2,567 | 2,728 | 2,728 |
+| Labour and national liberals | 2,074 | 2,449 | 2,701 | 2,701 |
+| Christian People’s Party | 1,172 | 1,418 | 1,549 | 1,549 |
+| Socialists | 728 | 827 | 979 | 979 |
+| People’s Party | 810 | 1,044 | 1,158 | 1,158 |
+| United Front | 2,546 | 3,153 | 3,552 | 3,552 |
+| Fishers and coast | 1,369 | 1,383 | 1,385 | 1,358 |
+| Other settler and smallholder line | 975 | 1,123 | 1,344 | 1,344 |
+| **Sum of entries** | **18,738** | **22,712** | **25,315** | **25,288** |
+
+The totals change as follows if each uncertain entry is replaced separately with the reading from the archive text layer.
+
+- **Kaja, 14 December.** The last line reads 973 instead of 975, giving 18,736.
+- **Waba Maa, 16 December.** Settler line B reads 2,507 instead of 2,567, giving 22,652. The fishers’ 1,383 is also tentative.
+- **Kaja, 16 December.** The People’s Party reads 1,168 instead of 1,158, giving 25,325.
+- **Koit, 18 December.** Settler line A reads 1,106 instead of 1,108, giving 25,286.
+
+Koit reports 42 municipalities, about **52,000 eligible voters** and **25,315 votes**. These last two figures agree with the stronger readings in Kaja on 16 December, whose text layer gives 62,000 and 25,316. The ratio 25,315 ÷ 52,000 gives 48.68% for the incomplete press return. Koit’s preferred group sum of 25,288 falls **27** below its stated count. The fishers’ 1,358 against Kaja’s 1,385 accounts for the difference between the two group sums.
+
+[Dorpater Nachrichten, 20 December 1923, p. 2](https://dea.digar.ee/?a=is&oid=dorpaternachrichten19231220&type=staticpdf#page=2) combines the two settler entries. [Waba Maa, 18 December 1923, p. 6](https://dea.digar.ee/?a=is&oid=wabamaa19231218&type=staticpdf#page=6) gives the same seat distribution and reports 1,108 plus 2,728 or 2,726 for the three-seat group, giving 3,836 or 3,834. Its fishers’ figure is unclear. The table follows the 20 December report. [Waba Maa, 29 December 1923, p. 6](https://dea.digar.ee/?a=is&oid=wabamaa19231229&type=staticpdf#page=6) supports 18 seats, with 13 in the text layer.
+
+| Harju press group | 20 December votes | Seats |
+| --- | ---: | ---: |
+| Farmers | 8,811 | 7 |
+| Settlers A + B | 3,836 | 3 |
+| Labour and national liberals | 2,701 | 2 |
+| Christian People’s Party | 1,549 | 1 |
+| Socialists | 979 | — |
+| People’s Party | 1,158 | — |
+| United Front | 3,552 | 3 |
+| Fishers and coast | 1,385 | 1 |
+| Other settler and smallholder line | 1,344 | 1 |
+| **Sum of entries** | **25,315** | **18** |
+
+Counting the joint entry once gives **25,315**, matching Kaja’s 16 December sum. This is **56 above** the survey group sum of 25,259 and **26 below** the 25,341 participants. The later press series does not establish a separate Kaiu count. Neither difference can be assigned to Kaiu, Keila or rejected papers.
+
+### Järva
+
+[Kaja, 12 December 1923, p. 4](https://dea.digar.ee/?a=is&oid=kaja19231212-1&type=staticpdf#page=4) reports 13 municipalities outstanding. [Päewaleht, 12 December 1923, p. 8](https://dea.digar.ee/?a=is&oid=paevalehtew19231212&type=staticpdf#page=8) corroborates the 296 votes for the United Front. [Kaja, 15 December 1923, p. 3](https://dea.digar.ee/?a=is&oid=kaja19231215-1&type=staticpdf#page=3) reports about 50% participation and all municipal returns in hand. Receipt of the returns does not establish completion of scrutiny. [Oma Maa, 15 December 1923, p. 3](https://dea.digar.ee/?a=is&oid=omamaa19231215&type=staticpdf#page=3) and [Dorpater Nachrichten, 17 December 1923, p. 3](https://dea.digar.ee/?a=is&oid=dorpaternachrichten19231217&type=staticpdf#page=3) support the later figures. The list numbers follow the early press. Each joint entry counts once and the seats refer to the December poll.
+
+| Järva lists and group | 12 Dec votes | 15–17 Dec votes | Seats |
+| --- | ---: | ---: | ---: |
+| 1 Settlers | 618 | 2,764 | 3 |
+| 2 Socialists and independents | 566 | 1,986 | 2 |
+| 3 + 4 Labour | 466 | 1,616 | 1 |
+| 5 Agricultural Labour list | 287 | 1,306 | 1 |
+| 6 United Front | 296 | 1,110 | 1 |
+| 7 People’s Party and allies including Christians | 365 | 1,180 | 1 |
+| 8 + 9 Farmers | 1,690 | 5,765 | 6 |
+| **Sum of entries** | **4,288** | **15,727** | **15** |
+
+Kaja’s 15 December text layer gives farmers 5,766 instead of 5,765, raising the sum to 15,728. The preferred **15,727** exceeds survey participation of 15,571 by **156** and the survey group sum of 15,395 by **332**.
+
+The press gives the Agricultural Labour list and the farmers a combined 1,306 + 5,765 = 7,071 votes and 1 + 6 = 7 seats. This is 298 more votes than survey group 1 and the same number of seats. Comparing the other press lines with survey groups 2, 7, 9, 8 and 4 respectively gives +11, +8, −28, +9 and +34, a further 34 votes. The press groups Christians with the People’s Party and allies. Survey column 6 is blank for Järva. These comparisons do not establish how the survey classified the lists.
+
+### Scrutiny and reported approvals in Harju and Järva
+
+[Kaja, 2 January 1924, p. 3](https://dea.digar.ee/?a=is&oid=kaja19240102-1&type=staticpdf#page=3) reports that the Interior Ministry had reviewed the county elections except in Järva, Harju and Tartu. [Waba Maa, 3 January 1924, p. 6](https://dea.digar.ee/?a=is&oid=wabamaa19240103&type=staticpdf#page=6) identifies Harju and Tartu as still under review and reports follow-up voting in **one unnamed Harju municipality**. The earlier omission of Kaiu does not identify that municipality. The poll dates, reason and result remain unverified.
+
+[Päewaleht, 8 January 1924, p. 3](https://dea.digar.ee/?a=is&oid=paevalehtew19240108&type=staticpdf#page=3) and [Postimees, 8 January 1924, p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19240108&type=staticpdf#page=2) report Interior Ministry approval for Harju and for all counties except Tartu. This covers Järva indirectly by **8 January**. [Kaja, 10 January 1924, p. 1](https://dea.digar.ee/?a=is&oid=kaja19240110-1&type=staticpdf#page=1) reports that Tartu was the last county and all were approved. These are publication dates. The signed decisions and exact approval dates remain unverified.
+
+**Keila.** [Postimees, 17 January 1924, p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19240117&type=staticpdf#page=2) reports Harju approval and discusses **eight disputed People’s Party papers** at Keila and the possibility of fresh voting. [Ühendus, 19 January 1924, p. 4](https://dea.digar.ee/?a=is&oid=uhendus19240119&type=staticpdf#page=4) also discusses the eight papers. The 17 January comparison gives 1,122 − 1,096 = **26**. The lower figure matches Harju’s survey group 4. The same difference of 26 appears between 25,315 press votes and 25,341 survey participants. No link between the two comparisons was established. The eight papers do not establish an invalid count. No changed award, order for fresh voting or completed Keila repeat was verified.
+
+[Kaja, 20 January 1924, p. 3](https://dea.digar.ee/?a=is&oid=kaja19240120-1&type=staticpdf#page=3) covers the new councils’ meetings on 19 January. [Kaja, 28 February 1924, p. 4](https://dea.digar.ee/?a=is&oid=kaja19240228-1&type=staticpdf#page=4) concerns Järva’s executive election and council proceedings. Neither establishes a repeat of the December popular vote. No repeat poll was verified for Järva. County election appeal judgments and complete counts of submitted, valid and invalid papers remain unverified for both counties.
+
 ## Karksi follow-up poll
 
 **Karksi precinct II voted on 23–24 December 1923.** The Pärnu county administration’s notice under § 74 of the county election law includes both the regular 9–10 December poll and the later precinct vote in one county result ([Riigi Teataja, 29 January 1924, nos. 17–18, p. 212, PDF p. 16](https://dea.digar.ee/?a=is&oid=AKriigiteataja19240129&type=staticpdf#page=16)).

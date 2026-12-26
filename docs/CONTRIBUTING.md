@@ -310,9 +310,11 @@ The ordinary rural poll was set for 4–5 November. Auvere-Joala voted on 25–2
 
 #### December 1923 city and borough elections
 
-The [urban election survey](EE-1923-urban.md) gives partial returns for eleven cities and five boroughs. [Tapa and Türi](EE-1923-urban.md#borough-returns) voted on 8–9 December. The six Tapa entries in *Päevaleht* sum to 799 votes and 17 seats.
+The [urban election survey](EE-1923-urban.md) gives partial returns for twelve cities and six boroughs. [Tapa and Türi](EE-1923-urban.md#borough-returns) voted on 8–9 December. The six Tapa entries in *Päevaleht* sum to 799 votes and 17 seats.
 
-Mõisaküla, Kilingi-Nõmme and Sindi voted on 15–16 December. *Päevaleht*’s eight Mõisaküla entries sum to 994 votes and 16 seats. The Pärnu edition of *Vaba Maa* reported 997 votes cast and two invalid, leaving a difference of one vote. The press reported 566 participants in Kilingi-Nõmme and 954 in Sindi. The same dates were announced for Nõmme near Tallinn, where the actual polling days remain unverified.
+Mõisaküla, Kilingi-Nõmme, Nõmme near Tallinn and Sindi voted on 15–16 December. *Päevaleht*’s eight Mõisaküla entries sum to 994 votes and 16 seats. The Pärnu edition of *Vaba Maa* reported 997 votes cast and two invalid, leaving a difference of one vote. The press reported 566 participants in Kilingi-Nõmme and 954 in Sindi. In Nõmme near Tallinn, *Dorpater Nachrichten* reported 1,709 votes cast. Its figures reconcile to 1,695 list votes, one empty envelope and 13 invalid papers.
+
+[Võru city](EE-1923-urban.md#city-returns) voted on 8–9 December. The list votes in *Võrumaa* sum to 2,537 and those in *Dorpater Nachrichten* to 2,568. The first sum is 11 below the reported 2,548 votes cast and the second is 20 above.
 
 Kuressaare reported 1,538 valid and 22 invalid votes out of 1,560 cast. Paide and Haapsalu voted on 8–9 December. The press figures sum to 1,583 votes and 20 seats for Paide and 1,999 votes and 29 seats for Haapsalu. The Haapsalu list total is 12 below the reported 2,011 participants.
 

@@ -328,9 +328,9 @@ The provisional figures in *Kaja* sum to 15 seats in Elva and 16 in Otepää. Tw
 
 For Tõrva, *Lõuna-Eesti* reported 805 participants and 58% turnout. The two readings of the seat figures total 16 or 21. Kärdla’s 33 seats reported in September describe the previous council. Its December election results remain unverified.
 
-Jõhvi borough also voted on 8–9 December. The court rejected a renewed request to annul the election on 11 January 1924. The vote and seat counts remain unverified.
+The [borough notices](EE-1923-urban.md#poll-dates) show seven numbered list headings for Jõhvi (8–9 December) and four for Suure-Jaani (15–16 December). Vote and seat totals remain unverified for both. On 11 January 1924 the court rejected a renewed request to annul the Jõhvi election. Keila held its separate borough poll on 13–14 December 1924.
 
-Paldiski voted on 8–9 December. Two press accounts each give 20 seats. Narva-Jõesuu announced the same dates, but the exact polling days remain unverified. Its four lists received 565 votes and the council had 17 seats. The difference of 15 between the list total and the reported 580 votes cast remains unexplained.
+Paldiski voted on 8–9 December. Two press accounts each give 20 seats. *Riigi Teataja* confirms that Narva-Jõesuu also voted on 8–9 December. Its four lists received 565 votes and the council had 17 seats. The difference of 15 between the list total and the reported 580 votes cast remains unexplained.
 
 Mõisaküla, Kilingi-Nõmme, Nõmme near Tallinn and Sindi voted on 15–16 December. *Päevaleht*’s eight Mõisaküla entries sum to 994 votes and 16 seats. The Pärnu edition of *Vaba Maa* reported 997 votes cast and two invalid, leaving a difference of one vote. The press reported 566 participants in Kilingi-Nõmme and 954 in Sindi. In Nõmme near Tallinn, *Dorpater Nachrichten* reported 1,709 votes cast. Its figures reconcile to 1,695 list votes, one empty envelope and 13 invalid papers.
 

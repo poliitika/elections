@@ -307,6 +307,93 @@ The press gives the Agricultural Labour list and the farmers a combined 1,306 + 
 
 [Kaja, 20 January 1924, p. 3](https://dea.digar.ee/?a=is&oid=kaja19240120-1&type=staticpdf#page=3) covers the new councils’ meetings on 19 January. [Kaja, 28 February 1924, p. 4](https://dea.digar.ee/?a=is&oid=kaja19240228-1&type=staticpdf#page=4) concerns Järva’s executive election and council proceedings. Neither establishes a repeat of the December popular vote. No repeat poll was verified for Järva. County election appeal judgments and complete counts of submitted, valid and invalid papers remain unverified for both counties.
 
+## Lääne and Saare county returns
+
+The national totals already include both counties for **9–10 December 1923**. Rows 3 and 6 of *Maaomavalitsus* no. 2, February 1924, [p. 40, PDF 20](https://www.digar.ee/arhiiv/et/download/135752#page=20) and [p. 41, PDF 21](https://www.digar.ee/arhiiv/et/download/135752#page=21), use the national group numbers. A dash marks a blank in the survey. The sums include only the numerical entries.
+
+| Survey group | Lääne votes | Lääne seats | Saare votes | Saare seats |
+| --- | ---: | ---: | ---: | ---: |
+| 1. Farmers | 6,680 | 6 | 5,356 | 6 |
+| 2. Settlers, state tenants and smallholders | 901 | — | 217 | — |
+| 3. National liberals and demobilised soldiers | 94 | — | — | — |
+| 4. Estonian People’s Party | — | — | — | — |
+| 5. Union of Settlers and Tenants | 6,140 | 5 | 2,105 | 2 |
+| 6. Christian People’s Party | 2,239 | 2 | 816 | 1 |
+| 7. Social Democrats and independent socialists | 1,746 | 1 | 3,971 | 5 |
+| 8. Working People’s United Front | 1,036 | — | 949 | 1 |
+| 9. Labour Party | — | — | 792 | — |
+| 10. Other groups | 1,550 | 1 | — | — |
+| 11. National minorities | — | — | — | — |
+| **Sum of entries** | **20,386** | **15** | **14,206** | **15** |
+
+- **Lääne** had 20,639 participants among 43,350 eligible voters (47.6% printed, 47.610% calculated), 15 lists and 15 seats. The vote entries fall **253 short of participation**. Column 10 reads 1,550 with a separate 1 for the seat. The printed 2.48% conflicts with 1,550 / 20,639 = 7.51%. The county entries in that column sum to the printed total of 11,818 (1,384 + 1,550 + 6,985 + 220 + 175 + 852 + 652).
+- **Saare** had 14,283 participants among 31,360 eligible voters (46% printed, 45.545% calculated), nine lists and 15 seats. The vote entries fall **77 short of participation**. In column 6 the seat digit 1 sits one line above 816, between the Pärnu and Saare vote lines. The table reads it with Saare. The Christian seat reported on 12 and 19 December and the January notice of representation for local list 6 support that reading. The other four seat digits sum to 14.
+
+The national discrepancies remain unresolved. With 2,239 and 816 in column 6, the county entries sum to 5,900 against 5,354 printed. With 1,036 and 949 in column 8, they sum to 22,884 against the possible readings of 22,934 and 22,534.
+
+### Lääne
+
+The press used **local list numbers** and sometimes combined lists. [Postimees, 5 December 1923, PDF 2](https://dea.digar.ee/?a=is&oid=postimeesew19231205&type=staticpdf#page=2) reported a dispute involving the county election committee and the People’s Party over list 6 before polling.
+
+- [Kaja, 11 December 1923, PDF 3](https://dea.digar.ee/?a=is&oid=kaja19231211-1&type=staticpdf#page=3) gave a partial county return from some municipalities. Its **8,225** votes comprise Farmers 2,607, Christian 1,160, Hiiumaa 431, smallholders 274, settlers 362, three Labour lines of 317, 1,842 (county) and 130 (Hiiumaa), Communists 481, socialists 567 and demobilised soldiers 54.
+- [Waba Maa, 12 December 1923, PDF 7](https://dea.digar.ee/?a=is&oid=wabamaa19231212&type=staticpdf#page=7) had returns from 70% of precincts, with 30% outstanding. The tentative counts by list sum to **15,346**. List 1 had 822, list 2 had 1,477, lists 3, 4 and 13 had 4,770, lists 5, 7, 8, 11 and 12 had 4,637, list 6 had 1,354, list 9 had 1,101, list 10 had 667, list 14 had 434 and list 15 had 84. Reading the last figure as 24 gives 15,286. Other possible readings on the same page are 4,657 for 4,637 and 454 for 434.
+
+[Kaja, 12 December 1923, PDF 4](https://dea.digar.ee/?a=is&oid=kaja19231212-1&type=staticpdf#page=4) still lacked returns. [Kaja, 16 December 1923, p. 3](https://dea.digar.ee/?a=is&oid=kaja19231216-1&type=staticpdf#page=3) reported the completed count. The table aligns the earlier groups with the later lists for comparison. A dash in the press table means no separate seat figure.
+
+| Local list or group | Kaja votes, 12 Dec | Kaja votes, 16 Dec | Seats, 16 Dec |
+| --- | ---: | ---: | ---: |
+| Farmers combined | 5,286 | 6,675 | 6 |
+| List 1 | 885 | 1,036 | — |
+| Socialists, list 2 | 1,567 | 1,746 | 1 |
+| Smallholders, settlers, tenants and Labour, lists 3 and 4 | 4,648 | 3,975 + 1,484 | 5 combined |
+| Christian, Swedish and People’s alliance, list 6 | 1,594 | 2,223 | 2 |
+| Joint Hiiumaa representation, list 9 | 1,104 | 1,106 | 1 |
+| Settler grouping, list 10 | 752 | 901 | — |
+| Labour, list 13 | 508 | 642 | — |
+| Smallholders, list 14 | 440 | 449 | — |
+| Demobilised soldiers, list 15 | 83 | 94 | — |
+| **Sum of entries** | **16,867** | **20,331** | **15** |
+
+[Postimees, 13 December 1923, PDF 2](https://dea.digar.ee/?a=is&oid=postimeesew19231213&type=staticpdf#page=2) gave six figures totalling **15,637**. It reported 835 for the United Front, 5,385 for Farmers, 5,156 for the Labour grouping, 1,567 for socialists, 1,594 for the Christian alliance and 1,100 for Hiiumaa. The Labour figure equals 4,648 + 508 in Kaja. Whether the two reports covered the same precincts is unclear.
+
+The early figure for local list 1 is uncertain. On 12 December the Kaja text layer gives 883, 1,667, 1,894, 782, 808 and 33 where the digits read 885, 1,567, 1,594, 752, 508 and 83 respectively. On 16 December the weaker readings of 1,636 and 1,434 for 1,036 and 1,484 would raise the sum by 550 to 20,881.
+
+The 16 December sum of **20,331** is 55 below the survey group sum and 308 below survey participation. The survey has 5 more votes for Farmers and 16 more in column 6. Lists 3, 4 and 13 sum to 6,101, or 39 below column 5. Lists 9 and 14 sum to 1,555, or 5 above column 10. The remaining figures match numerically. These differences account for 55 (5 + 16 + 39 − 5) without establishing how the survey classified the lists. Labour’s 642 remains a separate press figure. Survey column 9 is blank.
+
+[Päewaleht, 18 December 1923, PDF 6](https://dea.digar.ee/?a=is&oid=paevalehtew19231218&type=staticpdf#page=6) and [Koit, 20 December 1923, PDF 3](https://dea.digar.ee/?a=is&oid=koitepl19231220&type=staticpdf#page=3) put participation above 47%, with the precise fraction unclear. Both report Labour 642, two seats for the Christian alliance and one for the joint Hiiumaa list. The 1,106 votes belong to Hiiumaa. The United Front won no seat.
+
+### Saare
+
+[Waba Maa, 12 December 1923, PDF 7](https://dea.digar.ee/?a=is&oid=wabamaa19231212&type=staticpdf#page=7) reported **14,185** participants among **31,524** eligible voters (45% reported, 44.997% calculated). Its six figures appear to be Farmers 5,351, socialists 3,984, settlers 2,360, United Front 945, Christian 816 and Labour 791. They sum to **14,247**, or 62 above reported participation. The five represented groups had 6, 5, 2, 1 and 1 seats respectively. The uncertain 2,360 stands separately from the 2,080 and 218 in the seven-group return below. The survey has 164 fewer eligible voters and 98 more participants.
+
+[Kaja, 12 December 1923, PDF 4](https://dea.digar.ee/?a=is&oid=kaja19231212-1&type=staticpdf#page=4) gave seven groups. [Saaremaa, 19 December 1923, p. 1](https://dea.digar.ee/?a=is&oid=saaremaa19231219&type=staticpdf#page=1) reported the election committee’s reviewed counts. [Meie Maa, 19 December 1923, p. 2](https://dea.digar.ee/?a=is&oid=meiemaaew19231219&type=staticpdf#page=2) reported 45% participation and confirmed the same five seat awards as the early return.
+
+| Press group | Kaja votes, 12 Dec | Saaremaa votes, 19 Dec | Change | Seats | Survey column |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Farmers | 5,351 | 5,356 | +5 | 6 | 1 |
+| Socialists | 3,984 | 3,971 | -13 | 5 | 7 |
+| Smallholders | 2,080 | 2,105 | +25 | 2 | 5 |
+| United Front | 945 | 949 | +4 | 1 | 8 |
+| Christian | 816 | 816 | 0 | 1 | 6 |
+| Labour | 791 | 792 | +1 | 0 | 9 |
+| Settlers | 218 | 217 | -1 | 0 | 2 |
+| **Sum** | **14,185** | **14,206** | **+21** | **15** | — |
+
+Kaja and Saaremaa called the group with 945 and then 949 votes Communist. The table uses the survey label United Front, also used for list 5 in the official notice. Kaja explicitly reported no seats for Labour or the separate settler line. Their survey seat cells are blank.
+
+[Päewaleht, 13 December 1923, PDF 7](https://dea.digar.ee/?a=is&oid=paevalehtew19231213&type=staticpdf#page=7) reads 3,964 for the socialists, giving a sum of **14,165**. [Koit, 15 December 1923, PDF 3](https://dea.digar.ee/?a=is&oid=koitepl19231215&type=staticpdf#page=3) supports 3,984. Its smallholder seat digit reads 2 on rechecking. The alternative 3 would give 16 seats with the other four awards. All seven reviewed vote counts match the survey. The group sum rose by **21** while reported participation rose by **98**. The resulting gap of **77** remains unclassified.
+
+### Review and official publication in Lääne and Saare
+
+[Kaja, 23 December 1923, p. 1](https://dea.digar.ee/?a=is&oid=kaja19231223-1&type=staticpdf#page=1) reported that the Interior Ministry had approved both county elections. [Päewaleht, 8 January 1924, PDF 3](https://dea.digar.ee/?a=is&oid=paevalehtew19240108&type=staticpdf#page=3) and [Kaja, 10 January 1924, p. 1](https://dea.digar.ee/?a=is&oid=kaja19240110-1&type=staticpdf#page=1) give the wider approval chronology. The signed decisions and exact dates of approval remain unverified.
+
+- [Riigi Teataja, 4 January 1924, no. 2, p. 20, PDF 8](https://dea.digar.ee/?a=is&oid=AKriigiteataja19240104&type=staticpdf#page=8) published the Lääne notice dated **18 December 1923**. The represented lists were 2, 3, 4, 5, 6, 7, 8, 9, 11 and 12. List 9 was joint Hiiumaa representation.
+- [Riigi Teataja, 26 January 1924, p. 196, PDF 16](https://dea.digar.ee/?a=is&oid=AKriigiteataja19240126&type=staticpdf#page=16) published the Saare notice. The represented lists were 2, 4, 5, 6, 7, 8 and 9. List 5 was the United Front and list 6 Christian.
+
+In both notices the first of two apparent 6s in the text layer reads 5 on checking the digits. Each heading identifies a local list. Several seats could go to the same list.
+
+No separate county-wide counts of valid or invalid papers, post-poll appeal outcomes or repeat county polls were verified for either county. The differences remain unclassified. The comparison excludes city, borough and rural council elections and later votes within councils.
+
 ## Karksi follow-up poll
 
 **Karksi precinct II voted on 23–24 December 1923.** The Pärnu county administration’s notice under § 74 of the county election law includes both the regular 9–10 December poll and the later precinct vote in one county result ([Riigi Teataja, 29 January 1924, nos. 17–18, p. 212, PDF p. 16](https://dea.digar.ee/?a=is&oid=AKriigiteataja19240129&type=staticpdf#page=16)).

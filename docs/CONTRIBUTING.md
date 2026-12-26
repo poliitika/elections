@@ -354,6 +354,8 @@ The [Viljandi and Viru comparisons](EE-1923-county.md#viljandi-and-viru-county-r
 
 The [Harju and Järva survey entries](EE-1923-county.md#harju-and-järva-county-returns) total 25,259 and 15,395 votes respectively. The later press figures of 25,315 and 15,727 fall 26 below participation in Harju and exceed it by 156 in Järva. The report of follow-up voting in Harju names no municipality. Neither the missing Kaiu return nor the eight disputed papers in Keila identify it.
 
+The [Lääne and Saare survey entries](EE-1923-county.md#lääne-and-saare-county-returns) total 20,386 and 14,206 votes respectively, falling short of reported participation by 253 and 77. In Lääne, Kaja’s completed count was 55 below the survey sum. In Saare, all seven figures reported after the election committee’s review match the survey.
+
 #### 1926–1927 city and borough elections
 
 The [local returns for seventeen cities and five boroughs](EE-1926-1927-urban.md) include polls in December 1926 and January 1927. Tallinn reported 50,373 valid and 328 invalid votes. Valga’s 70.4% refers to the previous election. The two January 1927 accounts yield 66.70% and 66.91%. The two Tartu accounts differ by 108 participants. The Supreme Court reversed the annulment of Mustla’s December election on 1 April 1927. The announced March repeat poll remains unverified.

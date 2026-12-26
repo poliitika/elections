@@ -22,6 +22,8 @@ The *Maaomavalitsus* tables cover the February rural poll, with May polling also
 | Viljandimaa | 38 | 40,990 | 26,318 | 64.2% | 64.21% | 26,239 | 659 | 10 May, [144](https://www.digar.ee/arhiiv/et/download/135807#page=12)–[145](https://www.digar.ee/arhiiv/et/download/135807#page=13) |
 | Võrumaa, derived rural subtotal | 45 | 44,197 | 29,449 | — | 66.63% | 29,295 | 728 | 25 April, [130](https://www.digar.ee/arhiiv/et/download/135811#page=14)–[131](https://www.digar.ee/arhiiv/et/download/135811#page=15) |
 
+[Coverage and arithmetic](#coverage-and-arithmetic) compares these figures with the municipal rows and explains where Naissaar and the repeat polls fit.
+
 Among the rural rows with printed turnout, the largest differences are 0.31 percentage points in Virumaa and 0.73 in Valgamaa. Truncating the count ratios at the printed precision reproduces the published rural rates outside Virumaa. [Harjumaa and Virumaa, pp. 108–111](https://www.digar.ee/arhiiv/et/download/135817#page=8) · [Läänemaa and Valgamaa, pp. 164–167](https://www.digar.ee/arhiiv/et/download/135805#page=16) · [Järvamaa, pp. 296–297](https://www.digar.ee/arhiiv/et/download/135808#page=10)
 
 **Virumaa.** The unweighted mean of the 40 municipal percentages [printed on p. 110](https://www.digar.ee/arhiiv/et/download/135817#page=10) is 60.952%, which rounds to the published **60.95%**. That match alone cannot establish how the editors calculated turnout. Giving each municipality equal weight but using its unrounded attendance ratio yields **61.08%**.
@@ -45,6 +47,45 @@ In Pärnumaa, [Pärnu Päevaleht, 8 March 1927, p. 1](https://dea.digar.ee/?a=is
 The AIS catalogue gives file dates of 25 February–7 March 1927 for [Kaelase, ERA.1097.1.733](https://ais.ra.ee/et/description-unit/view?id=110100542509) and 28 February–23 May 1927 for [Penuja, ERA.1097.1.744](https://ais.ra.ee/et/description-unit/view?id=110100542535). The file dates do not establish when the courts ruled or when residents voted. As of 26 December 2026, the scope and dates of both rulings and the exact polling days remain unverified. No source checked confirms a proposed or completed replacement poll, new results or certification in either parish.
 
 Võrumaa's printed 47-row total combines rural and borough councils. Its 45,341 eligible, 30,400 attending, 30,246 list votes and 758 seats include Antsla alev (787 eligible, 641 attending, 641 list votes and 15 seats) and Võõpsu alev (357 eligible, 310 attending, 310 list votes and 15 seats). The rural subtotal deducts these two borough rows. The combined counts give 67.05% turnout, compared with the printed 60.5%. [Electorate and attendance, p. 130](https://www.digar.ee/arhiiv/et/download/135811#page=14) · [Votes and seats, p. 131](https://www.digar.ee/arhiiv/et/download/135811#page=15)
+
+## Coverage and arithmetic
+
+The eleven surveys cover **374 rural councils**. Of these, 372 have numerical returns and two have notices only. The press also documents Naissaar, bringing the evidence here to **at least 375 distinct rural councils**. This count measures coverage. The national numbers of councils due to elect, councils that held a poll and councils elected without a poll remain unverified.
+
+[Päevaleht, 19 February 1927, p. 4](https://dea.digar.ee/?a=is&oid=paevalehtew19270219&type=staticpdf#page=4) gives the dates of 20–21 February. [Võru Teataja, 19 February, p. 1](https://dea.digar.ee/?a=is&oid=woruteataja19270219&type=staticpdf#page=1) describes the nationwide scope and [Oma Maa, 22 February, p. 1](https://dea.digar.ee/?a=is&oid=omamaa19270222&type=staticpdf#page=1) reports the close of voting. The figure of 379 municipalities in [Järva Teataja, 29 March, p. 1](https://dea.digar.ee/?a=is&oid=jarvateatajaew19270329&type=staticpdf#page=1) comes from a different administrative comparison. It cannot establish how many councils were eligible or how many went uncontested.
+
+**Naissaar** is absent from the April Harjumaa table. [Päevaleht, 6 May 1927, p. 3](https://dea.digar.ee/?a=is&oid=paevalehtew19270506&type=staticpdf#page=3) reports that the Harju county administration approved the rural returns except Naissaar’s because of irregularities there. [Vaba Maa, 16 June, p. 3](https://dea.digar.ee/?a=is&oid=wabamaa19270616&type=staticpdf#page=3) reports that the court upheld the administration’s protest and that a new rural poll was scheduled for **26 June**. Its completion and results remain unverified. Naissaar contributes no figures below. The [March county election and August rerun](#harjumaa-municipal-returns) were separate.
+
+### Comparing the eleven surveys
+
+The first pair counts rural rows / rows with figures. From Roll through Gap, a pair gives the [county overview](#county-surveys) first and the sum of municipal entries second. A single figure means they agree. For lists, the first figure comes from the survey totals in each county section after borough deductions. Group votes and seats sum the individual group entries separately. The last column counts groups with votes but no seat figure, **64 entries across 53 rural councils**. Those blanks remain unreported.
+
+| County | Rural rows / numeric | Roll | Attending | Lists | Votes | Seats | Gap | Group votes | Group seats | Missing seat figures |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Harjumaa](#harjumaa-municipal-returns) | 43 / 43 | 55,353 | 34,554 | 282 / 272 | 34,312 / 34,298 | 786 | 242 / 256 | 34,298 | 786 | 0 |
+| [Virumaa](#virumaa-municipal-returns) | 40 / 40 | 65,119 / 65,092 | 39,491 / 39,521 | 340 | 39,127 | 825 | 364 / 394 | 39,127 | 831 | 6 |
+| [Läänemaa](#läänemaa-municipal-returns) | 35 / 35 | 44,380 | 26,467 | 230 | 26,234 | 628 | 233 | 26,234 | 628 | 4 |
+| [Valgamaa](#valgamaa-municipal-returns) | 19 / 19 | 16,992 | 11,508 | 158 | 11,484 | 312 | 24 | 11,484 | 313 | 7 |
+| [Järvamaa](#järvamaa-municipal-returns) | 20 / 20 | 31,180 | 18,626 | 120 | 18,544 | 402 | 82 | 18,814 | 402 | 0 |
+| [Saaremaa](#saaremaa-municipal-returns) | 17 / 17 | 32,485 | 20,310 | 153 | 19,691 | 368 | 619 | 19,691 | 368 | 0 |
+| [Petserimaa](#petserimaa-municipal-returns) | 11 / 11 | 32,666 / 34,666 | 17,907 | 205 | 17,753 | 272 | 154 | 17,753 | 272 | 5 |
+| [Pärnumaa](#pärnumaa-municipal-returns) | 42 / 42 | 44,754 | 28,613 / 28,713 | 267 | 28,350 / 28,370 | 722 | 263 / 343 | 28,370 | 722 | 2 |
+| [Tartumaa](#tartumaa-municipal-returns) | 64 / 64 | 72,443 / 72,408 | 48,236 | 501 | 47,821 | 1,125 | 415 | 47,821 | 1,135 | 12 |
+| [Viljandimaa](#viljandimaa-municipal-returns) | 38 / 38 | 40,990 | 26,318 | 222 / 212 | 26,239 | 659 | 79 | 26,239 | 659 | 6 |
+| [Võrumaa](#võrumaa-municipal-returns) | 45 / 43 | 44,197 | 29,449 | 452 | 29,295 | 728 | 154 | 29,295 | 737 | 22 |
+| Arithmetic only | 374 / 372 | 480,559 / 482,497 | 301,479 / 301,609 | 2,930 / 2,910 | 298,850 / 298,856 | 6,827 | 2,629 / 2,753 | 299,126 | 6,853 | 64 |
+
+The two turnout calculations are **301,479 / 480,559 = 62.74%** from the overview and **301,609 / 482,497 = 62.51%** from municipal entries. Both combine different polling dates and omit unreported figures. Neither is a national return. The [Harjumaa footnote](#harjumaa-vote-totals) enters the overview once. The group entries give 270 more votes than the municipal vote column, all in Järvamaa, and a net 26 more seats across Virumaa, Valgamaa, Tartumaa and Võrumaa.
+
+**Boroughs.** The 378 survey rows include Keila borough (Harjumaa 44), Kärdla (Läänemaa 36), Antsla and Võõpsu (Võrumaa 46–47). Both rural calculations already exclude their combined 2,713 registered voters, 1,942 attending, 23 lists, 1,932 votes and 61 seats. Rural Keila (Harjumaa 12) remains in both.
+
+**Gaps.** Attendance minus votes gives 2,629 on the overview basis and 2,753 from the municipal columns. Among the 372 numerical rural rows, 262 positive differences total 2,785 and 107 rows balance. Järvakandi (−17), Suigu (−10) and Vee (−5) reduce the sum by 32. Using the group vote sum with the same municipal attendance gives 2,483. All these differences remain unclassified.
+
+**One-list returns.** Pakri recorded 216 attending and 216 votes, Saku 136 and 132, and Viiratsi 86 and 86. Each has one list and 15 seats. [Sakala, 24 February 1927, p. 3](https://dea.digar.ee/?a=is&oid=sakalaew19270224&type=staticpdf#page=3) also reports a single list in Viiratsi. The other 369 numerical rural rows show at least two lists. A single list alone does not establish election without voting.
+
+**Repeats and disputes.** Three councils have specific evidence of completed repeats here. [Sangaste](#local-returns) contributes the 8–9 May replacement once. [Kooraste and Mõniste](#võrumaa-disputes-and-repeat-elections) have notices in April and repeat reports in June, with no numerical returns to add. The [Petserimaa survey](#petserimaa-municipal-returns) combines February and May without assigning dates to individual rows. The [Pärnumaa court notes](#pärnumaa-municipal-returns) and [Kambja schedule](#tartumaa-disputes-and-press-comparisons) do not verify further completed polls.
+
+In addition to the [earlier Viljandimaa reports](#viljandimaa-earlier-returns-and-disputes), [Sakala, 12 March 1927, p. 5](https://dea.digar.ee/?a=is&oid=sakalaew19270312&type=staticpdf#page=5) reports an annulment in rural Viljandi, a challenge in Kaarli and the overturning of an election committee decision in Kärstna. No replacement return was verified for these cases. Each survey row counts once.
 
 ## Harjumaa municipal returns
 

@@ -138,6 +138,78 @@ The lines total **20,296**, exactly **100 below** the stated 20,396. Farmers hav
 
 [Kaja, 23 December 1923, p. 1](https://dea.digar.ee/?a=is&oid=kaja19231223-1&type=staticpdf#page=1) names Võru among the county elections already approved by the Interior Ministry. [Päewaleht, 8 January 1924, p. 3](https://dea.digar.ee/?a=is&oid=paevalehtew19240108&type=staticpdf#page=3) reports approval in all counties except Tartu, covering Petseri indirectly by 8 January. [Kaja, 10 January 1924, p. 1](https://dea.digar.ee/?a=is&oid=kaja19240110-1&type=staticpdf#page=1) reports that Tartu had been the last outstanding county and all were now approved. These are publication dates. The exact approval dates, signed decisions and separate appeal judgments remain unverified for both counties.
 
+## Viljandi and Viru county returns
+
+Rows 9 and 10 of [Maaomavalitsus, no. 2, February 1924, p. 40](https://www.digar.ee/arhiiv/et/download/135752#page=20) and [p. 41](https://www.digar.ee/arhiiv/et/download/135752#page=21) cover the county polls of **9–10 December 1923**. Both counties are already in the totals above. The comparisons exclude city, borough and rural municipal elections. Group numbers follow the national table. A dash means no separate entry was identified.
+
+| Survey group | Viljandi votes | Viljandi seats | Viru votes | Viru seats |
+|---|---:|---:|---:|---:|
+| 1. Farmers | 7,935 | 7 | 7,996 | 7 |
+| 2. Settlers, state tenants and smallholders | 115 | — | 2,252 | 2 |
+| 3. National liberals and demobilised soldiers | 180 | — | 414 | — |
+| 4. Estonian People’s Party | 439 | — | 678 | — |
+| 5. Union of Settlers and Tenants | 4,736 | 4 | 5,260 | 5 |
+| 6. Christian People’s Party | — | — | 546 | — |
+| 7. Social Democrats and independent socialists | 3,507 | 3 | 1,428 | 1 |
+| 8. Working People’s United Front | 2,184 | 1 | 1,935 | 1 |
+| 9. Labour Party | 2,679 | 2 | 2,074 | 2 |
+| 10. Other groups | — | — | 852 | — |
+| 11. National minorities | — | — | 3,453 | 3 |
+| **Sum of entries** | **21,775** | **17** | **26,888** | **21** |
+
+### Viljandi
+
+The survey reports 19,124 participants among 41,422 electors (46.2% printed, 46.17% calculated), 13 submitted lists and 15 seats. The group entries exceed participation by **2,651** and the council size by **two seats**.
+
+[Sakala, 13 December 1923, p. 2](https://dea.digar.ee/?a=is&oid=sakalaew19231213&type=staticpdf#page=2) gives the figures then available. [Oma Maa, 13 December 1923, p. 3](https://dea.digar.ee/?a=is&oid=omamaa19231213&type=staticpdf#page=3) describes its tally as final. Both combine lists 3, 4, 7 and 8, including Labour and settlers. [Waba Maa, 13 December 1923, p. 4](https://dea.digar.ee/?a=is&oid=wabamaa19231213&type=staticpdf#page=4) gives 4,720 for the combined group. The seats in Sakala agree with [Oma Maa, 15 December 1923, p. 2](https://dea.digar.ee/?a=is&oid=omamaa19231215&type=staticpdf#page=2). The numbers below identify lists in the press accounts.
+
+| List numbers and group | Sakala votes | Oma Maa votes | Seats |
+|---|---:|---:|---:|
+| 1 United Front | 2,176 | 2,179 | 1 |
+| 2 Socialists | 3,499 | 3,569 | 3 |
+| 3, 4, 7, 8 Labour and settlers | 4,665 | 4,748 | 4 |
+| 5, 6, 9, 12 Farmers | 7,837 | 7,926 | 7 |
+| 10 People’s Party | 408 | 435 | — |
+| 11 National liberals | 177 | 181 | — |
+| 13 Settlers | 110 | 115 | — |
+| **Sum** | **18,872** | **19,153** | **15** |
+
+The Sakala sum uses 7,837 for farmers. The text layer reads 7,337, which would give 18,372. The parallel parliamentary figures are excluded. Oma Maa’s 19,153 exceeds survey participation by 29. A later comparison in [Sakala, 8 January 1924, p. 1](https://dea.digar.ee/?a=is&oid=sakalaew19240108&type=staticpdf#page=1) appears to give farmers 7,935, as in the survey, with an alternative reading of 7,925.
+
+**Column 2.** The reading of 115 agrees with the accompanying 0.6% and Oma Maa. The archive text layer reads 1,151. The numerical entries on p. 40 give 3,862 + 2,753 + 901 + 1,094 + 217 + 888 + 380 + 115 + 2,252 + 1,548 = 14,010, the printed national total.
+
+**Column 9.** The press gives the joint Labour and settlers group four seats. Survey group 5 has four seats and 4,736 votes, 12 below Oma Maa’s joint figure. No separate Viljandi Labour award of 2,679 and two seats was verified in these accounts.
+
+On p. 41 the **2,679 votes and two seats** appear on the Viljandi row, above Viru’s 2,074 and two seats. The [Võru comparison](#võru) records the same 2,679 and two seats in the local press and an apparently blank Labour cell in that county’s survey row. In county order the numerical entries give 2,670 + 1,644 + 158 + 4,705 + 792 + 724 + 2,679 + 2,074 = 15,446. Agreement with the printed total cannot settle attribution. As an arithmetic check, 21,775 − 2,679 = 19,096 and 17 − 2 = 15. That still leaves 28 against the 19,124 participants. The entry stays on the Viljandi row.
+
+### Viru
+
+The survey gives 27,048 participants among 64,256 electors (42.09% both printed and calculated), 12 submitted lists and 21 seats. [Kaja, 14 December 1923, p. 3](https://dea.digar.ee/?a=is&oid=kaja19231214-1&type=staticpdf#page=3) reports 42% turnout. [Waba Maa, 14 December 1923, p. 6](https://dea.digar.ee/?a=is&oid=wabamaa19231214&type=staticpdf#page=6) describes its figures as final. [Põhja Kodu, 18 December 1923, p. 1](https://dea.digar.ee/?a=is&oid=pohjakodu19231218&type=staticpdf#page=1) corroborates the 21-seat distribution. The table follows the 14 December order and includes only the current seat awards.
+
+| Press group | Kaja votes | Waba Maa votes | Seats |
+|---|---:|---:|---:|
+| Farmers | 7,874 | 7,874 | 7 |
+| Settlers and state tenants | 2,252 | 2,252 | 2 |
+| Labour | 2,080 | 2,089 | 2 |
+| Liberal farmers | 844 | 844 | — |
+| Minority lists | 2,229 | 2,229 | 2 |
+| National liberals | 414 | 414 | — |
+| People’s Party | 673 | 678 | — |
+| Larger settler group | 5,266 | 5,276 | 5 |
+| Christian People’s Party | 559 | 559 | — |
+| Russian list | 1,222 | 1,222 | 1 |
+| Socialists | 1,419 | 1,427 | 1 |
+| United Front | 1,921 | 1,947 | 1 |
+| **Sum** | **26,753** | **26,811** | **21** |
+
+**Column 6.** The survey’s 546 aligns with Viru’s 5,260 and 1,428 on p. 41. No separate seat figure appears for this group. The five county counts sum to 5,900 against 5,354 printed, a difference of exactly 546. The Christian line reads 559 in both press text layers, 13 above the survey. Kaja’s middle digit is uncertain. A reading of 539 gives 26,733.
+
+Waba Maa’s Labour figure appears to be 2,089. The text layer reads 2,080, which gives 26,802. The two minority lines total 2,229 + 1,222 = 3,451 and three seats against the survey’s 3,453 and three seats. The survey group sum of 26,888 is 135 above the main Kaja reading and 77 above Waba Maa. It falls **160 short of participation**. Neither county’s discrepancies establish an invalid-paper count or justify changing the survey entries.
+
+### Reported approvals in Viljandi and Viru
+
+[Sakala, 29 December 1923, p. 3](https://dea.digar.ee/?a=is&oid=sakalaew19231229&type=staticpdf#page=3) reports approval in Viljandi and says no protest was lodged. [Päewaleht, 8 January 1924, p. 3](https://dea.digar.ee/?a=is&oid=paevalehtew19240108&type=staticpdf#page=3) reports approval in all counties except Tartu, covering Viru indirectly by 8 January. [Kaja, 10 January 1924, p. 1](https://dea.digar.ee/?a=is&oid=kaja19240110-1&type=staticpdf#page=1) reports that Tartu had been the last outstanding county and all were approved. These are publication dates. Exact approval dates, signed decisions, appeal judgments and complete independent reviews of the paper counts remain unverified for both counties.
+
 ## Karksi follow-up poll
 
 **Karksi precinct II voted on 23–24 December 1923.** The Pärnu county administration’s notice under § 74 of the county election law includes both the regular 9–10 December poll and the later precinct vote in one county result ([Riigi Teataja, 29 January 1924, nos. 17–18, p. 212, PDF p. 16](https://dea.digar.ee/?a=is&oid=AKriigiteataja19240129&type=staticpdf#page=16)).

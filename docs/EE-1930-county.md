@@ -1,6 +1,6 @@
 # March 1930 county council elections
 
-The order of 19 September 1929 set **2–3 March 1930** for the rural and county council elections. The opening-day report listed eleven counties. The joint poll used one envelope per voter, with white slips for rural councils and blue slips for county councils. Officials recorded envelopes containing slips of only one colour, separated the slips and checked validity in separate protocols. County law distinguished envelopes, invalid papers and votes credited to lists. The [rural council note](EE-1930-rural.md) covers the rural results. Sources checked 22 December 2026, with Harju, Järva, Lääne, Petseri, Pärnu, Saare, Tartu, Valga, Viljandi and Viru checked on 26 December 2026. [Riigi Teataja, 27 September 1929, art. 551 point 3, PDF p. 2](https://dea.digar.ee/?a=is&oid=AKriigiteataja19290927&type=staticpdf#page=2) · [Päevaleht, 2 March 1930, article PDF p. 1](https://dea.digar.ee/?a=is&oid=paevalehtew19300302.2.4&type=logicalsectionpdf#page=1) · [Riigi Teataja, 4 October 1929, art. 558, PDF p. 2](https://dea.digar.ee/?a=is&oid=AKriigiteataja19291004&type=staticpdf#page=2) · [County election law, art. 118, §§ 46–51, PDF p. 8](https://dea.digar.ee/?a=is&oid=AKriigiteataja19261230&type=staticpdf#page=8)
+The order of 19 September 1929 set **2–3 March 1930** for the rural and county council elections. The opening-day report listed eleven counties. The joint poll used one envelope per voter, with white slips for rural councils and blue slips for county councils. Officials recorded envelopes containing slips of only one colour, separated the slips and checked validity in separate protocols. County law distinguished envelopes, invalid papers and votes credited to lists. The [rural council note](EE-1930-rural.md) covers the rural results. Sources checked 22 December 2026, with Harju, Järva, Lääne, Petseri, Pärnu, Saare, Tartu, Valga, Viljandi, Viru and Võru checked on 26 December 2026. [Riigi Teataja, 27 September 1929, art. 551 point 3, PDF p. 2](https://dea.digar.ee/?a=is&oid=AKriigiteataja19290927&type=staticpdf#page=2) · [Päevaleht, 2 March 1930, article PDF p. 1](https://dea.digar.ee/?a=is&oid=paevalehtew19300302.2.4&type=logicalsectionpdf#page=1) · [Riigi Teataja, 4 October 1929, art. 558, PDF p. 2](https://dea.digar.ee/?a=is&oid=AKriigiteataja19291004&type=staticpdf#page=2) · [County election law, art. 118, §§ 46–51, PDF p. 8](https://dea.digar.ee/?a=is&oid=AKriigiteataja19261230&type=staticpdf#page=8)
 
 ## Seats
 
@@ -33,7 +33,7 @@ The county association’s *Maaomavalitsus* no. 6, 25 March 1930, “Uute maavol
 - **Valga.** [Group votes and review](#valga) give two readings of the 15 March tally, 12,913 or 12,893. The ministry initially withheld confirmation.
 - **Viljandi.** The committee accepted [28,535 valid votes](#viljandi) after checking district returns.
 - **Viru.** The [reviewed count](#viru) accounts for 43,888 participants with 43,610 votes and 278 invalid votes.
-- **Võru.** The final return in the 11 March newspaper gives 49,295 eligible and 36,219 attending. Its 35,681 valid votes, 55 invalid votes and 483 described as empty sum to 36,219. The number of physical blue slips in the empty category remains unverified. [Võru Teataja, 11 March, p. 2](https://dea.digar.ee/?a=is&oid=woruteataja19300311&type=staticpdf#page=2)
+- **Võru.** The [11 March report](#võru) counts 36,219 participants in the joint poll out of 49,295 eligible. It reports 35,681 valid county votes, 55 invalid and 483 participants who submitted only a parish slip.
 
 Attendance, envelopes and white slips measure different things from blue county slips. A nationwide count of blue slips remains unverified. For Harju and Petseri, the sources establish no exact electorate, final attendance, envelope total or count of blank county papers.
 
@@ -261,3 +261,34 @@ The columns align groups across reports. Postimees puts Labour before the Social
 | Viru | Settlers 8, Farmers 9, Labour 3, Socialists 3, Russian 1 | 24 |
 
 The review and approval reports do not certify the vote breakdowns. No signed court ruling was verified.
+
+### Võru
+
+[Võru Teataja, 4 March 1930, PDF p. 3](https://dea.digar.ee/?a=is&oid=woruteataja19300304&type=staticpdf#page=3) gives a partial county tally. A 4 March dispatch in [Waba Maa, 5 March 1930, PDF p. 3](https://dea.digar.ee/?a=is&oid=wabamaa19300305&type=staticpdf#page=3) agrees with [Võru Teataja, 6 March 1930, PDF p. 1](https://dea.digar.ee/?a=is&oid=woruteataja19300306&type=staticpdf#page=1) and [Maaleht, 6 March 1930, PDF p. 3](https://dea.digar.ee/?a=is&oid=maalehtpre19300306&type=staticpdf#page=3) on the five current vote counts. The vote columns exclude earlier elections, local subtotals and city polls.
+
+| Group | 4 March partial | 5–6 March common figures | Kaja, 5 March | Lõuna-Eesti, 6 March | Võru Teataja, 11 March | 1930 institutional seats |
+|---|---:|---:|---:|---:|---:|---:|
+| Farmers’ Assemblies | 10,915 | 13,677 | 13,677 | 13,677 | 18,800? | 7 |
+| Socialists | 7,393 | 8,816 | 8,116 | 8,814 | 8,821 | 4 |
+| Settlers | 5,892 | 7,384 | 7,384 | 7,384 | 7,517 | 3 |
+| People’s Party | 3,157 | 3,799 | 3,799 | 3,799 | 3,838 | 2 |
+| Labour | 1,401 | 1,704 | 1,704 | 1,704 | 1,705 | — |
+| Calculated sum | 28,758 | 35,380 | 34,680 | 35,378 | 40,681? | 16 |
+
+[Kaja, 5 March 1930, PDF p. 1](https://dea.digar.ee/?a=is&oid=kaja19300305-1&type=staticpdf#page=1) reads 8,116 for the Socialists. [Lõuna-Eesti, 6 March 1930, PDF p. 2](https://dea.digar.ee/?a=is&oid=lounaeesti19300306&type=staticpdf#page=2) reports figures from all districts and gives 8,814. [Postimees, 5 March 1930, PDF p. 3](https://dea.digar.ee/?a=is&oid=postimeesew19300305&type=staticpdf#page=3) supports 8,814 but its People’s Party figure is unclear. The 35,378 sum therefore uses Lõuna-Eesti alone. [Kaja, 13 March 1930, PDF p. 4](https://dea.digar.ee/?a=is&oid=kaja19300313-1&type=staticpdf#page=4) recalls an earlier stage when final figures from six parishes were still outstanding. The reports do not establish how much those parishes contributed to the differences.
+
+[Võru Teataja, 11 March 1930, PDF p. 2](https://dea.digar.ee/?a=is&oid=woruteataja19300311&type=staticpdf#page=2) describes the result as final after the county committee’s Saturday review and says the seat count stood. It gives **36,219 attending out of 49,295 eligible** (73.47% by calculation). Kaja on 13 March supports 36,219. A closer reading of its electorate figure favours 49,295 over 49,296.
+
+According to the 11 March account, the **483** described as empty were participants who submitted only the parish slip. The 35,681 valid and 55 invalid county votes sum to 35,736. Adding the 483 parish-only participants accounts for all 36,219 attending the joint poll. Physical county slip and envelope counts remain unverified. The report gives no basis to count the 483 as empty envelopes, blank county slips or additional invalid votes. [Võru Teataja, 15 March 1930, PDF p. 1](https://dea.digar.ee/?a=is&oid=woruteataja19300315&type=staticpdf#page=1) also discusses the committee’s work on parish returns.
+
+The 11 March Farmers’ Assemblies figure appears to read **18,800**, putting the five groups 5,000 above the reported valid total. Both that report and Kaja on 13 March give components of 8,588 + 3,367 + 1,845 = **13,800**. Substituting that calculated sum alone would give 35,681, or 301 above the common early tally. This reconciliation is conditional. No printed correction was verified.
+
+The seven apparent People’s Party components on 11 March sum to **3,638** (61 + 164 + 890 + 450 + 692 + 672 + 709). The **200** difference from 3,838 remains unresolved. Substituting both component sums would give 35,481. Labour’s 972 + 385 + 164 + 184 give 1,705. Uncertain digits prevent a reliable breakdown of the Settlers’ 7,517.
+
+The early seat figures in Waba Maa on 5 March and Võru Teataja and Lõuna-Eesti on 6 March agree with [Maaomavalitsus no. 6, 25 March 1930, p. 103, PDF p. 15](https://www.digar.ee/arhiiv/et/download/135873#page=15) and [p. 104, PDF p. 16](https://www.digar.ee/arhiiv/et/download/135873#page=16). The 1930 institutional order is Settlers 3, Farmers’ Assemblies 7, Socialists 4 and People’s Party 2 (16 seats). Labour has no separate seat entry.
+
+For **1927**, the same four institutional rows give 2, 5, 6 and 1 seats. Waba Maa’s 1927 vote comparison in the table’s group order gives 7,798, 7,841, 2,933, 2,382 and 1,808 (22,762).
+
+[Võru Teataja, 1 April 1930, PDF p. 1](https://dea.digar.ee/?a=is&oid=woruteataja19300401&type=staticpdf#page=1) presents the election as confirmed. It reports that the county executive had received a letter saying the ministry would raise no protest against the election. No signed certification date or separate Võru ruling was verified. The challenge in [Kaja, 26 March 1930, PDF p. 3](https://dea.digar.ee/?a=is&oid=kaja19300326-1&type=staticpdf#page=3) concerns Viru. The proceedings before the Tartu–Võru court in [Lõuna-Eesti, 3 April 1930, PDF p. 3](https://dea.digar.ee/?a=is&oid=lounaeesti19300403&type=staticpdf#page=3) concern Valga.
+
+[Kaja, 3 April 1930, PDF p. 5](https://dea.digar.ee/?a=is&oid=kaja19300403-1&type=staticpdf#page=5) schedules the new council for 11 April. [Võru Teataja, 10 April 1930, PDF p. 1](https://dea.digar.ee/?a=is&oid=woruteataja19300410&type=staticpdf#page=1) announces the first sitting and [Võru Teataja, 12 April 1930, PDF p. 5](https://dea.digar.ee/?a=is&oid=woruteataja19300412&type=staticpdf#page=5) reports it. The sitting does not establish an approval date.

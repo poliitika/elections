@@ -350,6 +350,8 @@ In [Tartu county](EE-1923-county.md#tartu-county), the eight group entries sum t
 
 The [Petseri and Võru county returns](EE-1923-county.md#petseri-and-võru-county-returns) show separate discrepancies. Petseri’s survey entries total 13,763 votes, 337 below participation. In Võru, Wõru Teataja reported 20,396 counted votes and 63 invalid papers. Its 14 lines total 20,296. The 2,679 votes and two seats that the press attributed to Labour in Võru appear on the Viljandi row in the survey.
 
+The [Viljandi and Viru comparisons](EE-1923-county.md#viljandi-and-viru-county-returns) retain the survey’s group entries. In Viljandi these sum to 21,775 votes and 17 seats against 19,124 participants and 15 council seats. The local press combines Labour and settlers. In Viru the groups total 26,888 votes, 160 below participation. The 546 votes in column 6 equal the difference between the sum of county entries and the printed national total for that group.
+
 #### 1926–1927 city and borough elections
 
 The [local returns for eleven cities and five boroughs](EE-1926-1927-urban.md) include polls in December 1926 and January 1927. Tallinn reported 50,373 valid and 328 invalid votes. Valga’s 70.4% refers to the previous election. The two January 1927 accounts yield 66.70% and 66.91%. The two Tartu accounts differ by 108 participants. The Supreme Court reversed the annulment of Mustla’s December election on 1 April 1927. The announced March repeat poll remains unverified.
@@ -409,6 +411,8 @@ The [Pärnu report](EE-1930-county.md#pärnu) of 24 March counted 34,022 partici
 On 14 March, Postimees reported 54,252 votes cast in [Tartu](EE-1930-county.md#tartu). The valid count remains unclear. In [Valga](EE-1930-county.md#valga), one unclear digit in the Socialist vote gives two possible totals, 12,913 and 12,893. After a ministry protest, Tartu Maaleht reported on 17 April that the election had been recognised as lawful.
 
 The [Viljandi committee](EE-1930-county.md#viljandi) accepted 28,535 valid votes after reviewing district returns. In [Viru](EE-1930-county.md#viru), the reviewed counts of 43,610 votes credited to groups and 278 invalid votes account for all 43,888 participants. The early report omitted one district. Its contribution to the increase of 1,196 participants remains unknown.
+
+In [Võru](EE-1930-county.md#võru), Võru Teataja reported 36,219 participants in the joint poll. It counted 35,681 valid and 55 invalid county votes and said 483 participants submitted only a parish slip. The Farmers’ Assemblies components sum to 13,800 against an apparent 18,800. The People’s Party components fall 200 short of the reported group total.
 
 #### January 1934 local elections
 

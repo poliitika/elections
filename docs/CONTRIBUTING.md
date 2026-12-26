@@ -352,6 +352,8 @@ The [local returns for five cities and three boroughs](EE-1926-1927-urban.md) in
 
 The [rural council surveys](EE-1927-rural.md) cover all eleven counties. The Võrumaa rural subtotal excludes the boroughs of Antsla and Võõpsu. The ordinary poll took place on 20–21 February. Valgamaa includes the Sangaste rerun on 8–9 May, and the Petserimaa table also covers both months. A 4 March decision ordered new elections in Senno and Irboska. The sources do not identify which Petserimaa municipalities voted in May. The county council elections were scheduled separately for March.
 
+In [Järvamaa](EE-1927-rural.md#järvamaa-municipal-returns), the survey gives 18,626 participants and 18,544 votes. The difference of 82 remains unclassified. Individual group entries sum to 18,814 votes. They fall 30 short of the printed total in Esna and exceed it by 300 in Lehtse.
+
 The [eleven Petserimaa rolls](EE-1927-rural.md#petserimaa-municipal-returns) total 34,666 against 32,666 printed. Attendance exceeds the 17,753 list votes by 154. The farmers’ and mixed groups differ from their printed totals by 1,926 votes and 22 seats in opposite directions.
 
 The [17 Saaremaa municipalities](EE-1927-rural.md#saaremaa-municipal-returns) reported 20,310 participants and 19,691 list votes. The difference of 619 includes 365 in Muhu-Suur and 101 in Abroka. Its cause remains unknown.
@@ -371,6 +373,8 @@ The [city and borough returns](EE-1929-1930-urban.md) cover a staggered election
 #### March 1930 rural and county council elections
 
 The [rural election note](EE-1930-rural.md) covers attendance in six Valgamaa municipalities and rural council results in Paatsalu, Taebla, Are, Laimjala, Torgu and Kaarma-Suurvald. It also covers Naissaare, Küti, Sõmeru, rural Rakvere, Kaarli, Taevere and Roela. The Vesneri count covers one of three polling stations. Sõmeru’s list votes exceed reported attendance by 19. The Väinjärve seat figures are tentative and incomplete. At the joint poll on 2–3 March, voters used one envelope for white rural council slips and blue county council slips. An envelope could contain just one colour. Keep attendance and the two slip counts separate. The [county council returns](EE-1930-county.md) give seat allocations for all eleven counties, totalling 188 seats, and reported vote or attendance figures for all eleven.
+
+For [Harju](EE-1930-county.md#harju), the 11 March press figures provisionally sum to 37,315 or 37,310 votes. The 27 March report in *Kaja* says the ministry raised no objection to the Harju election. It covers only that county. The [Petseri committee](EE-1930-county.md#petseri) recognized 24,667 valid votes on 18 March. The press reported well over 100 invalidated votes without an exact count.
 
 The [Viljandi committee](EE-1930-county.md#viljandi) accepted 28,535 valid votes after reviewing district returns. In [Viru](EE-1930-county.md#viru), the reviewed counts of 43,610 votes credited to groups and 278 invalid votes account for all 43,888 participants. The early report omitted one district. Its contribution to the increase of 1,196 participants remains unknown.
 

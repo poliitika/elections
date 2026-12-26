@@ -6,7 +6,7 @@ The rural election law distinguished envelopes and slips. Identical duplicate sl
 
 ## County surveys
 
-The *Maaomavalitsus* tables cover the February rural poll, with May polling also recorded for Valgamaa and Petserimaa. Calculated turnout uses the attendance and electorate shown and rounds to two decimal places. The Petserimaa, Pärnumaa, [Saaremaa](#saaremaa-municipal-returns), Tartumaa and Viljandimaa list-vote figures sum the published group tallies. The Võrumaa row is derived from the mixed survey as described below. Dashes mark figures omitted from this transcription. The conflicting electorate counts for Petserimaa leave its turnout rate unresolved.
+The *Maaomavalitsus* tables cover the February rural poll, with May polling also recorded for Valgamaa and Petserimaa. Calculated turnout uses the attendance and electorate shown and rounds to two decimal places. The Petserimaa, Pärnumaa, [Saaremaa](#saaremaa-municipal-returns), Tartumaa and Viljandimaa list-vote figures sum the published group tallies. For [Järvamaa](#järvamaa-municipal-returns), the summary uses the printed 18,544 votes. The individual group entries sum to 18,814. The Võrumaa row is derived from the mixed survey as described below. Dashes mark figures omitted from this transcription. The conflicting electorate counts for Petserimaa leave its turnout rate unresolved.
 
 | Survey | Municipal rows | Eligible | Attended | Printed turnout | Calculated turnout | List votes | Seats | Source, printed pages |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
@@ -45,6 +45,118 @@ In Pärnumaa, [Pärnu Päevaleht, 8 March 1927, p. 1](https://dea.digar.ee/?a=is
 The AIS catalogue gives file dates of 25 February–7 March 1927 for [Kaelase, ERA.1097.1.733](https://ais.ra.ee/et/description-unit/view?id=110100542509) and 28 February–23 May 1927 for [Penuja, ERA.1097.1.744](https://ais.ra.ee/et/description-unit/view?id=110100542535). The file dates do not establish when the courts ruled or when residents voted. As of 26 December 2026, the scope and dates of both rulings and the exact polling days remain unverified. No source checked confirms a proposed or completed replacement poll, new results or certification in either parish.
 
 Võrumaa's printed 47-row total combines rural and borough councils. Its 45,341 eligible, 30,400 attending, 30,246 list votes and 758 seats include Antsla alev (787 eligible, 641 attending, 641 list votes and 15 seats) and Võõpsu alev (357 eligible, 310 attending, 310 list votes and 15 seats). The rural subtotal deducts these two borough rows. The combined counts give 67.05% turnout, compared with the printed 60.5%. [Electorate and attendance, p. 130](https://www.digar.ee/arhiiv/et/download/135811#page=14) · [Votes and seats, p. 131](https://www.digar.ee/arhiiv/et/download/135811#page=15)
+
+## Järvamaa municipal returns
+
+The lower table in *Maaomavalitsus*, 25 October 1927, no. 16, covers the 20–21 February rural council elections. The 20–21 March county council elections are separate. [Page 296](https://www.digar.ee/arhiiv/et/download/135808#page=10) gives the municipalities in survey order, turnout, list counts and groups A–E. [Page 297](https://www.digar.ee/arhiiv/et/download/135808#page=11) continues the rows with groups F–L and the printed municipal vote and seat totals.
+
+### Järvamaa turnout and council size
+
+The rows reproduce the survey totals of 31,180 eligible voters, 18,626 participants, 120 lists and 402 seats. Combined turnout is 59.73% printed and 59.74% calculated. The table retains the survey spellings, including Einmanni, Nõmküla and the apparent reading Veinjärve. Väätsa’s roll reads 1,111.
+
+The printed municipal vote totals add to **18,544**. The last column subtracts those votes from attendance. The **82** difference remains unclassified. Attendance matches the printed votes in Kapu and Kuksema and exceeds them in the other 18 municipalities. Albu (11) and Liigvalla (10) have the largest gaps.
+
+| No. | Municipality | Roll | Attendance | Printed | Calculated | Lists | Seats | Printed votes | Gap |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | Albu | 2,332 | 1,324 | 56% | 56.78% | 3 | 25 | 1,313 | 11 |
+| 2 | Alliku | 1,431 | 758 | 52% | 52.97% | 4 | 20 | 754 | 4 |
+| 3 | Ambla | 2,487 | 1,411 | 56% | 56.74% | 5 | 25 | 1,407 | 4 |
+| 4 | Anna | 877 | 553 | 63% | 63.06% | 4 | 15 | 552 | 1 |
+| 5 | Einmanni | 1,078 | 559 | 51% | 51.86% | 5 | 17 | 557 | 2 |
+| 6 | Esna | 2,220 | 1,219 | 54% | 54.91% | 7 | 25 | 1,214 | 5 |
+| 7 | Kapu | 630 | 405 | 64% | 64.29% | 6 | 15 | 405 | 0 |
+| 8 | Kirna | 633 | 405 | 64% | 63.98% | 4 | 15 | 400 | 5 |
+| 9 | Koigi | 1,727 | 1,143 | 66% | 66.18% | 7 | 21 | 1,141 | 2 |
+| 10 | Kuksema | 1,335 | 895 | 67% | 67.04% | 4 | 19 | 895 | 0 |
+| 11 | Käru | 1,317 | 821 | 62% | 62.34% | 9 | 18 | 815 | 6 |
+| 12 | Lehtse | 2,489 | 1,316 | 53% | 52.87% | 7 | 25 | 1,312 | 4 |
+| 13 | Liigvalla | 1,378 | 961 | 69% | 69.74% | 8 | 19 | 951 | 10 |
+| 14 | Mäo | 1,402 | 830 | 59% | 59.20% | 4 | 20 | 824 | 6 |
+| 15 | Nõmküla | 1,793 | 1,022 | 57% | 57.00% | 10 | 22 | 1,018 | 4 |
+| 16 | Särevere | 2,085 | 1,292 | 62% | 61.97% | 5 | 23 | 1,290 | 2 |
+| 17 | Vahastu | 342 | 215 | 62% | 62.87% | 4 | 15 | 210 | 5 |
+| 18 | Veinjärve | 2,858 | 1,717 | 60% | 60.08% | 14 | 25 | 1,715 | 2 |
+| 19 | Väätsa | 1,111 | 602 | 54% | 54.19% | 4 | 17 | 599 | 3 |
+| 20 | Võhmuta | 1,655 | 1,178 | 71% | 71.18% | 6 | 21 | 1,172 | 6 |
+
+### Järvamaa list votes and seats
+
+The 12 printed group totals also add to **18,544 votes**. Adding the individual municipal entries within each group gives **18,814 votes**, a difference of **+270**. Two rows account for this difference.
+
+- **Esna (−30)** has 1,219 participants and 1,214 printed votes. Its group entries total 1,184 votes. The attendance gap is 5.
+- **Lehtse (+300)** has 1,316 participants and 1,312 printed votes. Its group entries total 1,612 votes. The attendance gap is 4.
+
+The column sums differ from the printed subtotals by −30 in A and +300 in G. The entries for Esna in A (254 votes, 6 seats) and Lehtse in G (515 votes, 4 seats) retain their readings. The arithmetic alone cannot establish a correction.
+
+A–L follow the Järvamaa columns from left to right. “Row votes” and “Row seats” sum the municipal entries for each group. The printed seat subtotal for E is indistinct and provisionally reads 9. Its municipal seats add to 9 (2 + 2 + 5). The full wording of K remains uncertain. Each municipality’s seat entries add to its printed council size.
+
+| Group | Description | Printed votes | Row votes | Printed seats | Row seats |
+| --- | --- | ---: | ---: | ---: | ---: |
+| A | Farmers’ Assemblies | 4,944 | 4,914 | 108 | 108 |
+| B | People’s Party | 115 | 115 | 2 | 2 |
+| C | Settlers, state tenants and smallholders’ association | 2,934 | 2,934 | 71 | 71 |
+| D | Labour Party | 211 | 211 | 4 | 4 |
+| E | Estonian Socialist Workers’ Party | 510 | 510 | 9? | 9 |
+| F | Estonian Workers’ Party | 184 | 184 | 4 | 4 |
+| G | Other farmers’ lists | 2,523 | 2,823 | 59 | 59 |
+| H | Other settlers’ lists | 2,533 | 2,533 | 54 | 54 |
+| I | Other non-party bourgeois lists | 1,201 | 1,201 | 24 | 24 |
+| J | Miscellaneous mixed lists | 370 | 370 | 8 | 8 |
+| K | Joint lists including smallholders and workers (provisional) | 2,536 | 2,536 | 48 | 48 |
+| L | Workers’ lists | 483 | 483 | 11 | 11 |
+| | Total | 18,544 | 18,814 | 402 | 402 |
+
+Each populated group cell gives **votes/seats**. Blank cells indicate no readable numerical entry. The final column of the second table sums the displayed votes across all 12 groups.
+
+#### Järvamaa groups A–F
+
+| No. | Municipality | A | B | C | D | E | F |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | Albu | 688/13 |  | 368/7 |  |  |  |
+| 2 | Alliku |  |  | 144/4 |  |  |  |
+| 3 | Ambla | 361/7 |  |  |  |  |  |
+| 4 | Anna | 153/4 |  | 248/8 |  |  |  |
+| 5 | Einmanni | 200/6 |  | 261/8 |  |  |  |
+| 6 | Esna | 254/6 |  | 273/6 |  |  |  |
+| 7 | Kapu |  |  |  |  |  |  |
+| 8 | Kirna | 156/6 |  |  |  |  |  |
+| 9 | Koigi | 500/9 |  |  |  |  |  |
+| 10 | Kuksema | 299/7 |  | 395/9 |  |  |  |
+| 11 | Käru |  |  |  |  |  |  |
+| 12 | Lehtse | 216/4 | 77/1 | 311/6 |  | 114/2 |  |
+| 13 | Liigvalla | 293/6 |  | 85/2 |  |  |  |
+| 14 | Mäo | 346/9 |  |  |  | 108/2 | 184/4 |
+| 15 | Nõmküla | 426/10 |  | 282/6 |  |  |  |
+| 16 | Särevere | 537/11 |  |  |  |  |  |
+| 17 | Vahastu |  |  | 49/3 |  |  |  |
+| 18 | Veinjärve |  |  | 249/4 |  |  |  |
+| 19 | Väätsa | 143/4 | 38/1 | 269/8 |  |  |  |
+| 20 | Võhmuta | 342/6 |  |  | 211/4 | 288/5 |  |
+
+#### Järvamaa groups G–L
+
+| No. | Municipality | G | H | I | J | K | L | A–L votes |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | Albu |  |  |  |  | 257/5 |  | 1,313 |
+| 2 | Alliku | 407/11 |  | 91/2 |  |  | 112/3 | 754 |
+| 3 | Ambla |  | 340/6 | 355/6 |  | 351/6 |  | 1,407 |
+| 4 | Anna | 61/1 | 90/2 |  |  |  |  | 552 |
+| 5 | Einmanni |  |  |  |  | 96/3 |  | 557 |
+| 6 | Esna | 119/2 | 289/6 |  |  | 249/5 |  | 1,184 |
+| 7 | Kapu | 150/6 | 139/5 |  |  | 116/4 |  | 405 |
+| 8 | Kirna | 80/3 | 164/6 |  |  |  |  | 400 |
+| 9 | Koigi | 64/1 | 473/10 |  |  | 104/1 |  | 1,141 |
+| 10 | Kuksema |  |  |  |  | 201/3 |  | 895 |
+| 11 | Käru | 261/6 | 68/1 | 161/3 | 245/6 | 80/2 |  | 815 |
+| 12 | Lehtse | 515/4 |  |  |  | 379/8 |  | 1,612 |
+| 13 | Liigvalla | 61/1 | 172/4 | 340/6 |  |  |  | 951 |
+| 14 | Mäo |  | 186/5 |  |  |  |  | 824 |
+| 15 | Nõmküla |  | 84/1 |  |  | 226/5 |  | 1,018 |
+| 16 | Särevere |  | 194/3 | 87/1 |  | 135/2 | 337/6 | 1,290 |
+| 17 | Vahastu | 76/6 |  | 51/4 |  |  | 34/2 | 210 |
+| 18 | Veinjärve | 880/14 | 182/2 | 62/1 |  | 342/4 |  | 1,715 |
+| 19 | Väätsa | 149/4 |  |  |  |  |  | 599 |
+| 20 | Võhmuta |  | 152/3 | 54/1 | 125/2 |  |  | 1,172 |
 
 ## Saaremaa municipal returns
 

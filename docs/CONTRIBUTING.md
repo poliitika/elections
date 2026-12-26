@@ -228,7 +228,7 @@ The [rural council records](EE-1919-rural.md) document polling in Kuremaa and Ka
 
 #### 1919 city elections
 
-The [municipal election reports](EE-1919-urban.md) give polling dates for eleven cities. Four voted on 18 May. The official rosters list 29 elected councillors in Haapsalu, 20 in Paide and 35 in Kuressaare. Tartu’s eight list counts sum to 17,539 valid votes.
+The [municipal election reports](EE-1919-urban.md) give polling dates for eleven cities. Four voted on 18 May. The official rosters list 29 elected councillors in Haapsalu, 20 in Paide and 35 in Kuressaare. Tartu’s eight list counts sum to 17,539 valid votes. Pärnu’s five lists total 5,749 votes, with 58 invalid votes reported separately.
 
 Tallinn, Rakvere, Võru, Pärnu and Narva voted on 25 May. For Tallinn, the ten list counts reconciled across three newspapers sum to 25,286, matching the May 1919 total in *Päevaleht*. Its 1921 comparison gives 29,190 votes. The reason for the difference remains unverified.
 
@@ -274,7 +274,7 @@ The ordinary rural poll was set for 4–5 November. Auvere-Joala’s poll was sc
 
 #### December 1923 city and borough elections
 
-The [urban election survey](EE-1923-urban.md) gives partial returns for seven cities and five boroughs. The seven include Narva, Pärnu and Rakvere, checked on 26 December 2026. Petseri appears separately in the court evidence. In 1924 the Supreme Court reversed the annulment of Tallinn’s December poll and upheld the annulment of Petseri’s. The final Tallinn list totals after review and any replacement poll in Petseri remain unverified.
+The [urban election survey](EE-1923-urban.md) gives partial returns for ten cities and five boroughs. Kuressaare reported 1,538 valid and 22 invalid votes out of 1,560 cast. The Paide and Haapsalu list counts are incomplete. Petseri appears separately in the court evidence. In 1924 the Supreme Court reversed the annulment of Tallinn’s December poll and upheld the annulment of Petseri’s. The final Tallinn list totals after review and any replacement poll in Petseri remain unverified.
 
 #### December 1923 county council elections
 

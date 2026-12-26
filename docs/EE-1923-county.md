@@ -394,19 +394,93 @@ In both notices the first of two apparent 6s in the text layer reads 5 on checki
 
 No separate county-wide counts of valid or invalid papers, post-poll appeal outcomes or repeat county polls were verified for either county. The differences remain unclassified. The comparison excludes city, borough and rural council elections and later votes within councils.
 
+## Pärnu and Valga county returns
+
+Rows 5 and 8 of [Maaomavalitsus, no. 2, February 1924](https://www.digar.ee/arhiiv/et/perioodika/31003) cover the **9–10 December 1923** county elections. Pärnu’s result includes the [Karksi follow-up poll](#karksi-follow-up-poll). Both counties already contribute to the national figures. [Page 40 (PDF 20)](https://www.digar.ee/arhiiv/et/download/135752#page=20) gives participation and groups 1–3. [Page 41 (PDF 21)](https://www.digar.ee/arhiiv/et/download/135752#page=21) gives groups 4–11 and total seats. A dash preserves a blank in the survey.
+
+| Survey group | Pärnu votes | Pärnu seats | Valga votes | Valga seats |
+| --- | ---: | ---: | ---: | ---: |
+| 1 Farmers | 8,422 | 7 | 2,339 | 5 |
+| 2 Settlers, state tenants and smallholders | — | — | 380 | — |
+| 3 National liberals and demobilised soldiers | — | — | 190 | — |
+| 4 Estonian People’s Party | 399 | — | 435 | — |
+| 5 Union of Settlers and Tenants | — | — | 667 | 1 |
+| 6 Christian People’s Party | — | — | — | — |
+| 7 Social Democrats and independent socialists | 2,713 | 2 | 3,630 | 7 |
+| 8 Working People’s United Front | 4,425 | 3 | 1,085 | 2 |
+| 9 Labour Party | 4,705 | 3 | — | — |
+| 10 Other groups | 220 | — | 175 | — |
+| 11 National minorities | — | — | — | — |
+| **Cell sums** | **20,884** | **15** | **8,901** | **15** |
+
+- **Pärnu** recorded 20,939 participants among 44,108 eligible voters, 47.47% both as printed and calculated. There were 12 lists and 15 seats. Participation exceeds the group sum by **55**. The People’s Party figure of 399 in column 4 sits one line high, with 1.9% immediately below.
+- **Valga** recorded 8,951 participants among 17,700 eligible voters, 50.59% as printed and 50.57% by division. The survey gives 12 lists and 15 seats. Participation exceeds the group sum by **50**. Column 4 reads 435. Column 10 appears to read 175, with 145 a weaker reading because the middle digit is damaged.
+
+Neither gap establishes an invalid-paper count. The raised seat digit **1** in column 6 sits one line above [Saare’s 816](#saare), about two lines below Pärnu’s vote figures. It belongs with Saare, whose other seats sum to 14. Pärnu’s four seat figures already total 15. The Saare press returns and official publication support that placement. Column 6 is blank for both Pärnu and Valga.
+
+### Pärnu
+
+[Oma Maa, 15 December 1923, p. 2](https://dea.digar.ee/?a=d&d=omamaa19231215.1.2) ([PDF 2](https://dea.digar.ee/?a=is&oid=omamaa19231215&type=staticpdf#page=2)) reports the early total and seat division. [Kaja, 15 December 1923, p. 3](https://dea.digar.ee/?a=d&d=kaja19231215-1.1.3) ([PDF 3](https://dea.digar.ee/?a=is&oid=kaja19231215-1&type=staticpdf#page=3)) gives all six vote lines, including 211. Its weaker machine reading of 29,591 conflicts with the first report and the six-line sum of 20,591. [Vaba Maa (Pärnu), 21 December 1923, PDF 1](https://dea.digar.ee/?a=is&oid=vabamaaparnu19231221&type=staticpdf#page=1) gives a second count before the follow-up.
+
+[Vaba Maa (Pärnu), 29 December 1923, PDF 1](https://dea.digar.ee/?a=is&oid=vabamaaparnu19231229&type=staticpdf#page=1) **directly reports 247 votes at Karksi precinct II on 23–24 December.** The last column adds each of the five reported precinct figures to the corresponding 21 December line. A dash means no separate entry was used. The early 211 and later 220 remain unassigned.
+
+| Press line | 15 Dec votes | 15 Dec seats | 21 Dec votes | Karksi II (reported 29 Dec) | 21 Dec plus Karksi II |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Farmers | 8,375 | 7 | 8,372 | 50 | 8,422 |
+| Labour and settlers | 4,715 | 3 | 4,654 | 51 | 4,705 |
+| United Front | 4,194 | 3 | 4,306 or 4,806 | 119 | 4,425 or 4,925 |
+| Socialists | 2,689 | 2 | 2,688 | 25 | 2,713 |
+| People’s Party | 407 | — | 397 | 2 | 399 |
+| Other line | 211 | — | 220 | — | — |
+| **Sums** | 20,591 | 15 | 20,637 or 21,137 | 247 | 20,664 or 21,164 (five lines) |
+
+The 21 December report gives two group totals separately from their component lists. Labour and settlers’ local lists 1, 3, 4 and 5 read 1,510 + 1,332 + 1,085 + 727 = **4,654**. Farmers’ lists 6–9 read 1,686 + 1,946 + 3,030 + 1,710 = **8,372**. Comparison with other printed digits favours 1,332 and 3,030 over 1,882 and 8,030. Those component readings remain tentative. Local list numbers differ from the survey columns.
+
+The hundreds digit for the United Front on 21 December is unclear. Comparison with other digits suggests **4,306**, while the searchable text and a second automated reading give **4,806**. The resulting six-line sums of 20,637 and 21,137 exceed the 15 December sum by 46 and 546 respectively. Neither is a reported participation figure. For Karksi II the Farmers and socialist figures read 50 and 25 on rechecking, against weaker readings of 60 and 26. The five preferred readings sum to the separately printed 247.
+
+Adding 247 to the two possible six-line sums gives **20,884 or 21,384**. The first agrees with the survey group sum. That agreement cannot settle the digit, identify the 220 line or establish a zero precinct vote for it.
+
+The press and the survey group the lists differently. Compared with 15 December, the survey group sum is **293** higher and participation is **348** higher. Neither difference measures the Karksi vote. Count Pärnu’s 20,939 participants once, without adding the 247 again.
+
+### Valga
+
+[Kaja, 12 December 1923, PDF 4](https://dea.digar.ee/?a=is&oid=kaja19231212-1&type=staticpdf#page=4) gives a partial county return with 2,031 votes for the socialists, 1,507 for Farmers (weaker reading 1,807), 732 for Communists, 400 for settlers, 266 for the People’s Party and 77 for demobilised soldiers. Two further figures, 297 and 81, remain unassigned. The later sums exclude this partial return.
+
+The county table starts in [Lõuna-Eesti, 12 December 1923, PDF 1](https://dea.digar.ee/?a=is&oid=lounaeesti19231212&type=staticpdf#page=1) and continues in [Lõuna-Eesti, 15 December 1923, PDF 1](https://dea.digar.ee/?a=is&oid=lounaeesti19231215&type=staticpdf#page=1), which gives totals, a list key and seats. The component votes follow the local list numbers in each row. Compare [Kaja, 15 December 1923, PDF 3](https://dea.digar.ee/?a=is&oid=kaja19231215-1&type=staticpdf#page=3) and [Dorpater Nachrichten, 17 December 1923, PDF 3](https://dea.digar.ee/?a=is&oid=dorpaternachrichten19231217&type=staticpdf#page=3). The latter supports the People’s Party reading of 451 against the weaker Kaja reading of 461.
+
+| Press line | Local lists | Lõuna-Eesti components | Regional votes | Kaja votes | Regional less Kaja | Seats |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Settlers and state tenants | 1 | 669 | 669 | 669 | 0 | 1 |
+| Socialists | 2 | 3,735 | 3,735 | 3,632 | +103 | 7 |
+| United Front | 3 | 1,085 | 1,085 | 1,085 | 0 | 2 |
+| Farmers | 4, 5, 7 | 1,105 + 435 + 798 | 2,338 | 2,333 | +5 | 5 |
+| People’s Party | 6 | 453 | 453 | 451 | +2 | — |
+| Demobilised soldiers | 8 | 125 | 125 | 125 | 0 | — |
+| National liberals | 9 | 66 | 66 | 65 | +1 | — |
+| Liberal farmers | 10 | 155 | 155 | 176 | -21 | — |
+| Cooperative farmers and settlers | 11, 12 | 132 + 262 | 394 | 402 | -8 | — |
+| **Sums** | 12 | 9,020 | 9,020 | 8,938 | +82 | 15 |
+
+**Participation and group votes.** Lõuna-Eesti reports **9,020** out of **17,378**, or **51.9%**. The twelve lists sum to 9,020. The survey electorate is 322 higher, participation 69 lower and the group sum 119 lower. Kaja’s 8,938 is 82 below the regional sum and 37 above the survey group sum. These differences do not identify ballots changed on review.
+
+The survey gives Farmers 2,339 against 2,338 and 2,333, socialists 3,630 against 3,735 and 3,632, and the People’s Party 435 against 453 and 451. All three series give the United Front 1,085. The demobilised and national liberal lines sum to 191 in Lõuna-Eesti and 190 in Kaja, compared with 190 in survey column 3. Keep the survey’s 380, 667 and 175 in columns 2, 5 and 10. The press figures of 669, 394 or 402, and 155 or 176 retain the local labels above. A numerical match alone cannot identify a list.
+
+**Seats.** The seat column follows Lõuna-Eesti and Kaja. A dash indicates that no separate seat figure is shown. Lõuna-Eesti assigns one settler seat to local list 1. The survey shows one seat under the Union of Settlers and Tenants in column 5. [Postimees, 15 December 1923, PDF 9](https://dea.digar.ee/?a=is&oid=postimeesew19231215&type=staticpdf#page=9) gives the same split of 1, 7, 2 and 5 and discusses counting and a **14-vote** shortfall for the People’s Party. No ruling changing the result was verified.
+
+[Waba Maa, 18 December 1923, PDF 6](https://dea.digar.ee/?a=is&oid=wabamaa19231218&type=staticpdf#page=6) closely matches the regional votes. The Front figure reads 1,085 on rechecking, with 1,086 a weaker reading. The Front seat digit appears to be **1**, like the settlers’ digit. Those four seat figures sum to **14**. The difference from 15 remains unresolved.
+
+**Approval and publication.** [Kaja, 23 December 1923, PDF 1](https://dea.digar.ee/?a=is&oid=kaja19231223-1&type=staticpdf#page=1) reports ministry approval of Valga’s county election by 23 December. [Riigi Teataja, 26 January 1924, p. 195, PDF 15](https://dea.digar.ee/?a=is&oid=AKriigiteataja19240126&type=staticpdf#page=15) publishes the represented county lists under 1, 2, 3, 4, 5 and 7. The middle Farmers number reads 5 on a separate digit check, against a weaker text reading of 6. The headings establish which lists won representation. The vote differences remain unresolved. No signed approval date, separate Valga county repeat poll, invalid-paper total or conclusive appeal ruling was verified in these pages.
+
 ## Karksi follow-up poll
 
-**Karksi precinct II voted on 23–24 December 1923.** The Pärnu county administration’s notice under § 74 of the county election law includes both the regular 9–10 December poll and the later precinct vote in one county result ([Riigi Teataja, 29 January 1924, nos. 17–18, p. 212, PDF p. 16](https://dea.digar.ee/?a=is&oid=AKriigiteataja19240129&type=staticpdf#page=16)).
+**Karksi precinct II voted on 23–24 December 1923.** The Pärnu county administration’s notice under § 74 of the county election law includes both the regular 9–10 December poll and the later precinct vote in one county result ([Riigi Teataja, 29 January 1924, nos. 17–18, p. 212, PDF p. 16](https://dea.digar.ee/?a=is&oid=AKriigiteataja19240129&type=staticpdf#page=16)). The notice records 15 seats. Its four headings are 1 Labour and settlers, 2 socialists, 3 Farmers and 4 United Front. These identifiers differ from the December local list numbers. The three-year term gives no January decision date.
 
-Only two commission members appeared at the precinct for the regular poll. [Waba Maa, 18 December 1923, p. 8](https://dea.digar.ee/?a=d&d=wabamaa19231218.1.8) dates the Interior Minister’s order for fresh voting to **13 December**. [Postimees (Pärnu), 19 December 1923, p. 1](https://dea.digar.ee/?a=d&d=postimeesparnuva19231219.1.1) also reports the direction to the county. The signed order remains unverified. Waba Maa reported **629** electors in precinct II out of **1,723** in Karksi. The index for [Päewaleht, 23 December 1923, p. 8](https://dea.digar.ee/?a=d&d=paevalehtew19231223.1.8) reads **620**, but the scan did not resolve the last digit. Both counts refer to eligible voters.
+Only two commission members appeared at the precinct for the regular poll. [Waba Maa, 18 December 1923, p. 8](https://dea.digar.ee/?a=d&d=wabamaa19231218.1.8) ([PDF 8](https://dea.digar.ee/?a=is&oid=wabamaa19231218&type=staticpdf#page=8)) dates the Interior Minister’s order for fresh voting to **13 December**. [Postimees (Pärnu), 19 December 1923, p. 1](https://dea.digar.ee/?a=d&d=postimeesparnuva19231219.1.1) ([PDF 1](https://dea.digar.ee/?a=is&oid=postimeesparnuva19231219&type=staticpdf#page=1)) also reports the direction to the county. The signed order remains unverified.
 
-[Vaba Maa (Pärnu), 21 December 1923, p. 1](https://dea.digar.ee/?a=d&d=vabamaaparnu19231221.1.1) announced the December dates. According to [Postimees (Pärnu), 5 January 1924, p. 1](https://dea.digar.ee/?a=d&d=postimeesparnuva19240105.1.1), the Interior Ministry instructed Pärnu to add the Karksi result and recalculate the distribution of seats among lists. [Kaja, 6 January 1924, p. 7](https://dea.digar.ee/?a=is&oid=kaja19240106-1&type=staticpdf#page=7) reported that the result was known. [Vaba Maa (Pärnu), 10 January 1924, p. 1](https://dea.digar.ee/?a=d&d=vabamaaparnu19240110.1.1) and [Pärnumaa Teataja, 16 January 1924, p. 4](https://dea.digar.ee/?a=is&oid=parnumaateataja19240116&type=staticpdf#page=4) reported approval. The decision date remains unverified.
+Waba Maa reported **629** electors in precinct II out of **1,723** in Karksi. The index for [Päewaleht, 23 December 1923, p. 8](https://dea.digar.ee/?a=d&d=paevalehtew19231223.1.8) ([PDF 8](https://dea.digar.ee/?a=is&oid=paevalehtew19231223&type=staticpdf#page=8)) reads **620**, but the scan did not resolve the last digit. Both counts refer to eligible voters. The [29 December precinct report](https://dea.digar.ee/?a=is&oid=vabamaaparnu19231229&type=staticpdf#page=1) appears to give **627** eligible voters, with 827 a weaker reading. The roll figures remain unresolved. The [Pärnu comparison](#pärnu) gives the five vote figures and the directly reported total of 247.
 
-| Pärnu county return | Participants | Group votes in source order | Seats |
-| --- | ---: | --- | --- |
-| Preliminary, before Karksi II. [Oma Maa, 15 December 1923, p. 2](https://dea.digar.ee/?a=d&d=omamaa19231215.1.2) and [Kaja, 15 December 1923, p. 3](https://dea.digar.ee/?a=d&d=kaja19231215-1.1.3) | **20,591** | 8,375 + 4,715 + 4,194 + 2,689 + 407 + 211 = **20,591** | 7 + 3 + 3 + 2 = **15** |
-| Published in [Maaomavalitsus, no. 2, February 1924](https://www.digar.ee/arhiiv/et/perioodika/31003), [p. 40](https://www.digar.ee/arhiiv/et/download/135752#page=20) and [p. 41](https://www.digar.ee/arhiiv/et/download/135752#page=21) | **20,939** of 44,108 eligible (47.47%) | 8,422 + 399 + 2,713 + 4,425 + 4,705 + 220 = **20,884** | 7 + 2 + 3 + 3 = **15** |
+[Vaba Maa (Pärnu), 21 December 1923, p. 1](https://dea.digar.ee/?a=d&d=vabamaaparnu19231221.1.1) announced the December dates. According to [Postimees (Pärnu), 5 January 1924, p. 1](https://dea.digar.ee/?a=d&d=postimeesparnuva19240105.1.1) ([PDF 1](https://dea.digar.ee/?a=is&oid=postimeesparnuva19240105&type=staticpdf#page=1)), the Interior Ministry instructed Pärnu to add the Karksi result and recalculate the distribution of seats among lists. [Kaja, 6 January 1924, p. 7](https://dea.digar.ee/?a=is&oid=kaja19240106-1&type=staticpdf#page=7) reported that the result was known.
 
-The published table counts 12 lists and gives votes by group. The two sources list groups in different orders. Participation differs by **348** between reports, while the two group sums differ by **293**. The published group sum falls **55** short of participation. Neither a separate Karksi II count nor an invalid-ballot total can be inferred. The Pärnu row above retains the published 20,939 participants without adding a separate precinct count.
+[Vaba Maa (Pärnu), 10 January 1924, p. 1](https://dea.digar.ee/?a=d&d=vabamaaparnu19240110.1.1) ([PDF 1](https://dea.digar.ee/?a=is&oid=vabamaaparnu19240110&type=staticpdf#page=1)) reported approval. [Pärnumaa Teataja, 16 January 1924, PDF 4](https://dea.digar.ee/?a=is&oid=parnumaateataja19240116&type=staticpdf#page=4) also reported approval at the precinct. Its rural council material is separate. Neither the signed approval date nor a separate appeal disposition was verified.
 
 The Petseri dispute in [Postimees, 7 December 1923, p. 5](https://dea.digar.ee/?a=is&oid=postimeesew19231207&type=staticpdf#page=5) and the 17–18 February dates in the 16 January Pärnu report concern rural council elections. [Pärnumaa Teataja, 23 January 1924, p. 4](https://dea.digar.ee/?a=d&d=parnumaateataja19240123.1.4) describes a Karksi parish council meeting. No further county council poll was verified.

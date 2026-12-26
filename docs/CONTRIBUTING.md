@@ -344,7 +344,7 @@ According to [press reports of the 1924 court decisions](EE-1923-urban.md#court-
 
 #### December 1923 county council elections
 
-The [eleven-county return](EE-1923-county.md) reports 217,064 participants, 163 lists and 182 seats. The county electorates sum to 476,763, ten above the printed total. Pärnu’s official notice combines the ordinary 9–10 December poll and the [23–24 December vote in Karksi precinct II](EE-1923-county.md#karksi-follow-up-poll). The county figures do not establish participation in that precinct.
+The [eleven-county return](EE-1923-county.md) reports 217,064 participants, 163 lists and 182 seats. The county electorates sum to 476,763, ten above the printed total. Pärnu’s official notice combines the ordinary 9–10 December poll and the [23–24 December vote in Karksi precinct II](EE-1923-county.md#karksi-follow-up-poll). On 29 December, *Vaba Maa* (Pärnu) reported 247 votes in the precinct. No separate participant count was verified.
 
 In [Tartu county](EE-1923-county.md#tartu-county), the eight group entries sum to 30,509 votes. Dividing by 70,602 eligible voters reproduces the printed 43.21%. The reported 30,609 participants give 43.35%. The source leaves the difference of 100 unexplained.
 
@@ -355,6 +355,8 @@ The [Viljandi and Viru comparisons](EE-1923-county.md#viljandi-and-viru-county-r
 The [Harju and Järva survey entries](EE-1923-county.md#harju-and-järva-county-returns) total 25,259 and 15,395 votes respectively. The later press figures of 25,315 and 15,727 fall 26 below participation in Harju and exceed it by 156 in Järva. The report of follow-up voting in Harju names no municipality. Neither the missing Kaiu return nor the eight disputed papers in Keila identify it.
 
 The [Lääne and Saare survey entries](EE-1923-county.md#lääne-and-saare-county-returns) total 20,386 and 14,206 votes respectively, falling short of reported participation by 253 and 77. In Lääne, Kaja’s completed count was 55 below the survey sum. In Saare, all seven figures reported after the election committee’s review match the survey.
+
+The [Pärnu and Valga survey entries](EE-1923-county.md#pärnu-and-valga-county-returns) total 20,884 and 8,901 votes respectively, against 20,939 and 8,951 participants. In Valga, *Lõuna-Eesti* reported 9,020 participants on a smaller electoral roll. Its twelve list counts also sum to 9,020.
 
 #### 1926–1927 city and borough elections
 

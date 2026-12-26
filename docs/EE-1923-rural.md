@@ -49,7 +49,7 @@ Vaba Maa reported **16 candidate lists in Petseri rural municipality** and **27 
 
 ## Local returns
 
-[Tartumaa’s 63 municipal returns and press comparisons](#tartumaa-rural-councils) follow the Orajõe reports.
+The Orajõe reports are followed by municipal tables for [Tartumaa](#tartumaa-rural-councils), [Saaremaa](#saaremaa-rural-councils) and [Pärnumaa](#pärnumaa-rural-councils).
 
 The Pärnu edition of *Postimees* reported that Orajõe’s **4–5 November** poll was annulled. Its 15 January issue published **17–18 February 1924** as the dates set for the replacement election, and *Pärnumaa Teataja* reported the same schedule on 13 February. The 3 April issue of *Pärnumaa Teataja* refers to a council meeting and decision. [Postimees, Pärnu edition, 8 January 1924, PDF p. 1](https://dea.digar.ee/?a=is&oid=postimeesparnuva19240108&type=staticpdf#page=1) · [15 January 1924, PDF p. 1](https://dea.digar.ee/?a=is&oid=postimeesparnuva19240115&type=staticpdf#page=1) · [Pärnumaa Teataja, 13 February 1924, PDF p. 4](https://dea.digar.ee/?a=is&oid=parnumaateataja19240213&type=staticpdf#page=4) · [3 April 1924, PDF p. 4](https://dea.digar.ee/?a=is&oid=parnumaateataja19240403&type=staticpdf#page=4)
 
@@ -133,3 +133,82 @@ The following dates refer to publication. The reports do not establish each muni
 | 62 | Vorbuse | 234 | 101 | 43.16% | 43.16% | 15 |
 | 63 | Võtikvere | 2,193 | 843 | 38.44% | 38.44% | 25 |
 | | **Tartumaa** | **70,712** | **31,498** | **43.95%** | **44.54%** | **1,118** |
+
+### Saaremaa rural councils
+
+[Maaomavalitsus 1924 no. 2, p. 41 (PDF p. 17)](https://www.digar.ee/arhiiv/et/download/135749#page=17) lists 12 municipalities. The table follows the survey order and takes seats from the far-right column. The counts sum to the published totals. **†** marks provisional readings. Mustjala and Leisi each appear to have 21 seats, though the last digit can also be read as 4. The subtotal agrees with 21 each but cannot settle either reading.
+
+A closer check of Pihtla’s electorate favors 2,235 over 2,255. [Saaremaa, 21 November 1923, PDF p. 3, col. 1](https://dea.digar.ee/?a=is&oid=saaremaa19231121&type=staticpdf#page=3) also reports 25 council seats. [Meie Maa, 14 November 1923, PDF p. 3, col. 2](https://dea.digar.ee/?a=is&oid=meiemaaew19231114&type=staticpdf#page=3) gives 472 votes and six lists for Kärla. Kärla falls outside these 12 rows, and its votes are excluded from the participation sum.
+
+| Row | Municipality | Eligible | Participants | Printed turnout | Calculated turnout | Seats |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: |
+| 1 | Kaarma-Suur | 2,170 | 556 | 26% | 25.62% | 25 |
+| 2 | Abroka | 1,442 | 296 | 21% | 20.53% | 20 |
+| 3 | Lümmada | 2,053 | 649 | 32% | 31.61% | 25 |
+| 4 | Kihelkonna | 2,211 | 481 | 22% | 21.75% | 20 |
+| 5 | Mustjala | 1,920 | 864 | 45% | 45.00% | 21† |
+| 6 | Loona | 1,710 | 525 | 31% | 30.70% | 20 |
+| 7 | Leisi | 1,678 | 484 | 29% | 28.84% | 21† |
+| 8 | Maasi | 1,352 | 432 | 32% | 31.95% | 19 |
+| 9 | Muhu-Suur | 1,754 | 467 | 27% | 26.62% | 23 |
+| 10 | Uuemõisa | 1,821 | 575 | 32% | 31.58% | 20 |
+| 11 | Laimjala | 1,242 | 476 | 38% | 38.33% | 17 |
+| 12 | Pihtla | 2,235 | 859 | 38% | 38.43% | 25 |
+| | **Saaremaa** | **21,588** | **6,664** | **32%** | **30.87%** | **256** |
+
+### Pärnumaa rural councils
+
+*Maaomavalitsus* 1924 no. 2 gives the local counts and printed percentages on [p. 44 (PDF p. 20)](https://www.digar.ee/arhiiv/et/download/135749#page=20) and council seats on [p. 45 (PDF p. 21)](https://www.digar.ee/arhiiv/et/download/135749#page=21). The 42 rows follow the survey order. **All local electorate readings and the rates calculated from them are provisional.** Participants and seats sum to the published totals. The local electorates sum to **43,044**, which is **1,234 below** the published 44,278. The county calculation uses the published electorate. The gap remains unallocated.
+
+**†** marks additional uncertainty. Abja’s seat count reads as 23 or 25 and Tammiste’s electorate as 563 or 565. The table uses the first reading in each case. Taali’s printed 34% differs from 54.19% calculated. Tõstama’s printed 53% differs from 95.59% calculated using the apparent electorate of 817. The sources do not explain these differences.
+
+[Postimees, Pärnu edition, 8 November 1923, PDF p. 1, col. 4](https://dea.digar.ee/?a=is&oid=postimeesparnuva19231108&type=staticpdf#page=1) agrees on Vana-Vändra’s 2,039 electors and 25 seats. The adjacent Vändra return gives 1,687 electors. Its identification with Uue-Vändra (1,637 in row 36) remains uncertain.
+
+Orajõe’s row 18 reproduces the survey figures. As the [local reports](#local-returns) explain, the November poll was annulled. The replacement poll was scheduled for 17–18 February 1924 and the new council first met on 10 March. The exact repeat dates and results remain unverified.
+
+| Row | Municipality | Eligible | Participants | Printed turnout | Calculated turnout | Seats |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: |
+| 1 | Abja | 1,957 | 1,134 | 59% | 57.95% | 23† |
+| 2 | Are | 610 | 242 | 40% | 39.67% | 15 |
+| 3 | Audru | 1,455 | 693 | 47% | 47.63% | 19 |
+| 4 | Enge | 1,023 | 519 | 50% | 50.73% | 16 |
+| 5 | Hallinga | 632 | 274 | 43% | 43.35% | 15 |
+| 6 | Häädemeeste | 1,089 | 669 | 61% | 61.43% | 17 |
+| 7 | Jäärja | 705 | 425 | 60% | 60.28% | 15 |
+| 8 | Jõõpre | 541 | 309 | 57% | 57.12% | 15 |
+| 9 | Kaisma | 728 | 329 | 45% | 45.19% | 15 |
+| 10 | Kaelase | 551 | 296 | 54% | 53.72% | 15 |
+| 11 | Karksi | 1,735 | 1,020 | 59% | 58.79% | 20 |
+| 12 | Kihnu | 683 | 278 | 40% | 40.70% | 15 |
+| 13 | Kilingi | 1,111 | 506 | 45% | 45.54% | 16 |
+| 14 | Koonga | 2,035 | 640 | 31% | 31.45% | 22 |
+| 15 | Laatre | 580 | 327 | 56% | 56.38% | 15 |
+| 16 | Laiksaare | 1,102 | 870 | 79% | 78.95% | 16 |
+| 17 | Lelle | 1,195 | 453 | 38% | 37.91% | 18 |
+| 18 | Orajõe | 1,283 | 688 | 53% | 53.62% | 21 |
+| 19 | Pati | 1,143 | 598 | 52% | 52.32% | 17 |
+| 20 | Penuja | 470 | 252 | 53% | 53.62% | 15 |
+| 21 | Polli | 1,013 | 629 | 62% | 62.09% | 16 |
+| 22 | Pornuse | 960 | 601 | 62% | 62.60% | 15 |
+| 23 | Pöögle | 413 | 247 | 60% | 59.81% | 15 |
+| 24 | Reiu | 242 | 170 | 71% | 70.25% | 15 |
+| 25 | Sauga | 1,145 | 347 | 30% | 30.31% | 18 |
+| 26 | Seli | 1,415 | 657 | 41% | 46.43% | 18 |
+| 27 | Suigu | 292 | 262 | 90% | 89.73% | 15 |
+| 28 | Taali | 1,074 | 582 | 34% | 54.19% | 20 |
+| 29 | Tahkuranna | 1,118 | 390 | 32% | 34.88% | 18 |
+| 30 | Tali | 870 | 358 | 41% | 41.15% | 15 |
+| 31 | Tammiste | 563† | 397 | 70% | 70.52% | 15 |
+| 32 | Tori | 2,361 | 1,215 | 51% | 51.46% | 25 |
+| 33 | Tõstama | 817 | 781 | 53% | 95.59% | 17 |
+| 34 | Uulu | 1,014 | 610 | 60% | 60.16% | 16 |
+| 35 | Uue-Kariste | 646 | 343 | 53% | 53.10% | 15 |
+| 36 | Uue-Vändra | 1,637 | 858 | 52% | 52.41% | 21 |
+| 37 | Vana-Kariste | 1,610 | 925 | 57% | 57.45% | 19 |
+| 38 | Vana-Vändra | 2,039 | 1,261 | 61% | 61.84% | 25 |
+| 39 | Vee | 610 | 323 | 53% | 52.95% | 15 |
+| 40 | Viluvere | 243 | 137 | 56% | 56.38% | 15 |
+| 41 | Voltveti | 1,290 | 828 | 63% | 64.19% | 16 |
+| 42 | Võlla | 1,044 | 290 | 28% | 27.78% | 16 |
+| | **Local sum** | **43,044** | **22,733** | — | — | **720** |
+| | **Published county total** | **44,278** | **22,733** | **51.33%** | **51.34%** | **720** |

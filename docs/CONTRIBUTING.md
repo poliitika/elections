@@ -350,7 +350,9 @@ In [Tartu county](EE-1923-county.md#tartu-county), the eight group entries sum t
 
 #### 1926–1927 city and borough elections
 
-The [local returns for five cities and five boroughs](EE-1926-1927-urban.md) include polls in December 1926 and January 1927. Tallinn reported 50,373 valid and 328 invalid votes. Valga’s 70.4% refers to the previous election. The two January 1927 accounts yield 66.70% and 66.91%. The two Tartu accounts differ by 108 participants. The Supreme Court reversed the annulment of Mustla’s December election on 1 April 1927. The announced March repeat poll remains unverified.
+The [local returns for seven cities and five boroughs](EE-1926-1927-urban.md) include polls in December 1926 and January 1927. Tallinn reported 50,373 valid and 328 invalid votes. Valga’s 70.4% refers to the previous election. The two January 1927 accounts yield 66.70% and 66.91%. The two Tartu accounts differ by 108 participants. The Supreme Court reversed the annulment of Mustla’s December election on 1 April 1927. The announced March repeat poll remains unverified.
+
+[Narva and Rakvere](EE-1926-1927-urban.md#narva-and-rakvere-1516-january-1927) voted on 15–16 January. Põhja Kodu reported 9,452 votes and 40 seats in Narva. In Rakvere, Päevaleht reported 3,515 valid votes and 30 seats. Review of 17 disputed papers shifted one seat. The reports leave open whether the vote totals already include those papers.
 
 #### February 1927 rural council elections
 
@@ -375,6 +377,8 @@ The [eight-county return](EE-1927-county.md) gives 192,603 participants and 138 
 The [Pärnu and Saare comparisons](EE-1927-county.md#pärnu-and-saare-regional-returns) give 15 seats in each county. In Pärnu the Labour figures explain the difference between 25,713 votes in the April press and 25,833 in the May survey. For Saare, the April press gives 32,655 eligible and 21,145 valid votes. The May survey gives 33,655 eligible and 21,269 participants.
 
 The [Tartu and Viru reports](EE-1927-county.md#tartu-and-viru-regional-returns) give separate counts of valid and invalid votes. In Tartu, 35,615 accepted and 308 invalid votes account for all 35,923 participants. In Viru, 34,473 valid and 484 invalid votes match the May survey’s 34,957 participants. *Virumaa Teataja* reported 34,958 participants on 6 April. Its group figures total 34,474 votes, one above its stated valid count.
+
+The [Petseri and Võru comparisons](EE-1927-county.md#petseri-and-võru-regional-returns) are part of the eight-county subtotal. The May survey’s group votes total 17,394 in Petseri and 23,718 in Võru. Participation exceeds these sums by 523 and 39 respectively. Both differences remain unexplained.
 
 Harju voted again on 21–22 August after the Supreme Court upheld the annulment of its March election. The [initial count](EE-1927-county.md#participation-and-review) of 26,500 valid and 124 invalid votes matches the 26,624 participants. After county review, 26,390 valid and 246 invalid votes totalled 26,636. The excess of 12 remains unexplained. The press reported ministerial approval by 23 September. The decision date remains unverified.
 

@@ -156,6 +156,79 @@ The survey includes Viru’s 413 votes under other bourgeois lists. The county f
 
 No signed approval decision, separately dated recount or appeal ruling was verified for either county. No independent press figure for the Viru electorate was verified. The invalid counts come from the press reports. No further ballots are classified from the differences.
 
+### Petseri and Võru regional returns
+
+Both counties are already in the eight-county subtotal. The March press returns for the 20–21 March 1927 county council elections precede review. Rows 1 and 8 of [Maaomavalitsus, 10 May 1927, p. 146](https://www.digar.ee/arhiiv/et/download/135807#page=14) and [p. 147](https://www.digar.ee/arhiiv/et/download/135807#page=15) give the later comparison. City, borough and rural municipal elections are separate. Group labels are abbreviated. A dash means no separate figure was reported.
+
+#### Petseri
+
+[Postimees, 23 March 1927, p. 5](https://dea.digar.ee/?a=is&oid=postimeesew19270323&type=staticpdf#page=5) reports 17,459 votes on a roll of 32,720, or 53% (53.36% calculated). Its electoral quotient of 1,164 agrees with 17,459 divided by 15 and rounded. [Dorpater Zeitung, 23 March 1927, p. 3](https://dea.digar.ee/?a=is&oid=dorpaterzeitung19270323&type=staticpdf#page=3) and [Elu, 23 March 1927, p. 1](https://dea.digar.ee/?a=d&d=eluvoruvalgapetseri19270323.1.1) give 17,459 participants, the latter with a rounded roll of 33,000. The reading in [Wõru Teataja, 24 March 1927, p. 1](https://dea.digar.ee/?a=is&oid=woruteataja19270324&type=staticpdf#page=1) is 17,549, higher by 90, also at 53%.
+
+[Kaja, 23 March 1927, p. 3](https://dea.digar.ee/?a=is&oid=kaja19270323-1&type=staticpdf#page=3) matches 14 of the 16 Postimees entries. The two missing lines account for the difference of 1,215 votes (888 and 327). The coalition’s 3,788 includes a component of 1,100 counted once. A and B distinguish two separate lines.
+
+| March group | Postimees votes | Kaja votes | Postimees seats |
+|---|---:|---:|---:|
+| Farmers’ coalition | 3,788 | 3,788 | 4 |
+| United peasants | 2,225 | 2,225 | 2 |
+| United non-partisan group | 1,013 | 1,013 | 1 |
+| Russian joint list | 721 | 721 | — |
+| Smallholders | 1,180 | 1,180 | 1 |
+| Fishers and smallholders | 304 | 304 | — |
+| Smallholders and fishers | 851 | 851 | — |
+| Settlers and fishers group | 1,794 | 1,794 | 2 |
+| Small farmers and fishers A | 888 | — | 1 |
+| Farmers and fishers | 327 | — | — |
+| Small farmers and fishers B | 127 | 127 | — |
+| Socialists | 1,927 | 1,927 | 2 |
+| Peasants | 1,760 | 1,760 | 2 |
+| Labour | 232 | 232 | — |
+| Small farmers group | 71 | 71 | — |
+| Other line | 251 | 251 | — |
+| **Sum** | **17,459** | **16,244** | **15** |
+
+[Kaja, 31 March 1927, p. 3](https://dea.digar.ee/?a=is&oid=kaja19270331-1&type=staticpdf#page=3) gives 500 annulled votes in the headline. The approximate figure in the body is uncertain between 500 and 600. The joint report on Valga and Petseri says complaints would have no effect on the results.
+
+The May survey gives 32,636 electors (84 fewer than Postimees) and 17,917 participants (458 above 17,459). It prints 54.89% turnout against 54.90% calculated. Of 69 lists submitted, 66 were accepted. The survey’s six groups cannot be matched reliably to individual March entries.
+
+| May group | Votes | Seats |
+|---|---:|---:|
+| Settlers | 1,792 | 2 |
+| Labour | 232 | — |
+| Socialists | 2,010 | 2 |
+| Other farmers | 9,676 | 8 |
+| Other bourgeois lists | 1,959 | 1 |
+| Other left | 1,725 | 2 |
+| **Sum** | **17,394** | **15** |
+
+The May sum is 65 below the Postimees total and **523 below May participation**. The difference remains unexplained. Neither figure for annulments establishes an exact invalid count. Petseri’s 1,959 votes for other bourgeois lists and Viru’s 413 give 2,372 against the printed subtotal of 1,959.
+
+#### Võru
+
+[Postimees, 23 March 1927, p. 5](https://dea.digar.ee/?a=is&oid=postimeesew19270323&type=staticpdf#page=5) described the figures as final, with 23,768 participants among 48,308 electors (49.2%). [Dorpater Zeitung, 23 March 1927, p. 3](https://dea.digar.ee/?a=is&oid=dorpaterzeitung19270323&type=staticpdf#page=3) also gives 23,768 and 15 seats. [Wõru Teataja, 24 March 1927, p. 1](https://dea.digar.ee/?a=is&oid=woruteataja19270324&type=staticpdf#page=1) supports the roll but its attendance digits are unclear. [Elu, 26 March 1927, p. 1](https://dea.digar.ee/?a=d&d=eluvoruvalgapetseri19270326.1.1) reports **23,758 participants** and 49.2%, matching the seven group figures and falling ten below Postimees.
+
+The March votes agree across Postimees, [Kaja, 23 March 1927, p. 3](https://dea.digar.ee/?a=is&oid=kaja19270323-1&type=staticpdf#page=3), [Elu, 23 March 1927, p. 1](https://dea.digar.ee/?a=d&d=eluvoruvalgapetseri19270323.1.1) and the 26 March Elu comparison. Kaja and Elu give the same seats as May. [Waba Maa, 23 March 1927, p. 4](https://dea.digar.ee/?a=is&oid=wabamaa19270323&type=staticpdf#page=4) has a competing reading of 626 for the smaller settler group. The last two rows pair different March and May labels for numerical comparison only.
+
+| Group (March / May where different) | March votes | May votes | Seats in both |
+|---|---:|---:|---:|
+| Farmers | 7,798 | 7,791 | 5 |
+| People’s Party | 2,382 | 2,378 | 1 |
+| Settlers | 2,933 | 2,903 | 2 |
+| Labour | 1,808 | 1,808 | 1 |
+| Socialists | 7,841 | 7,844 | 6 |
+| Maarahva Liit / Other farmers | 371 | 372 | — |
+| Additional settlers / Other settlers | 625 | 622 | — |
+| **Sum** | **23,758** | **23,718** | **15** |
+
+[Wõru Teataja, 31 March 1927, p. 3](https://dea.digar.ee/?a=is&oid=woruteataja19270331&type=staticpdf#page=3) reports that a county election committee confirmed the results on 29 March and annulled four further papers. The account does not identify the county clearly enough to assign the four to Võru.
+
+The May survey gives 48,099 electors (209 fewer) and 23,757 participants (11 below Postimees and one below Elu). It prints 49.2% turnout against 49.39% calculated. All 15 submitted lists were accepted. The May group sum is 40 below the March sum and **39 below May participation**. The cause of the gap is unknown.
+
+#### Reported approvals in Petseri and Võru
+
+[Päewaleht, 1 April 1927, p. 4](https://dea.digar.ee/?a=is&oid=paevalehtew19270401&type=staticpdf#page=4) pairs Petseri with Valga in the heading but with Võru in the account. [Maa, 2 April 1927, p. 5](https://dea.digar.ee/?a=is&oid=maatln19270402&type=staticpdf#page=5) also pairs Võru and Petseri. Both report approval without official protest, distinct from the complaints reported on 31 March. The early accounts conflict with the later date for Võru.
+
+[Kaja, 5 April 1927, p. 1](https://dea.digar.ee/?a=is&oid=kaja19270405-1&type=staticpdf#page=1) and [Elu, 6 April 1927, p. 4](https://dea.digar.ee/?a=d&d=eluvoruvalgapetseri19270406.1.4) date Interior Ministry approval to **31 March for Petseri** and **4 April for Võru**. [Wõru Teataja, 7 April 1927, p. 3](https://dea.digar.ee/?a=is&oid=woruteataja19270407&type=staticpdf#page=3) reports notification of approval in Võru. Signed decisions, appeal outcomes and a separate complete set of reviewed group figures between March and May remain unverified.
+
 ## Järva and Lääne March polls and court decisions
 
 ### Järva

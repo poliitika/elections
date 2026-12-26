@@ -34,6 +34,13 @@ The 1921 law sets out the use of voting slips and envelopes, rules for rejecting
 
 Calculated turnout divides participation by the reported electorate. The ten printed county percentages have an unweighted mean of 42.535%, which rounds to the printed subtotal of 42.54%. The ratio of the combined counts gives 42.75%. The arithmetic match alone does not establish how the editors calculated the subtotal. The largest differences from the printed rates are in Saaremaa, Tartumaa and the subtotal. Järvamaa and Pärnumaa also differ at the printed precision. The earlier Pärnumaa table gives the same 44,278 eligible and 22,733 participating. [Maaomavalitsus 1924 no. 8, PDF p. 14](https://www.digar.ee/arhiiv/et/download/135760#page=14) · [Maaomavalitsus, earlier Pärnumaa table, PDF p. 20](https://www.digar.ee/arhiiv/et/download/135749#page=20)
 
+The municipal rows sum exactly to both county electorates and participation totals. Giving each municipality equal weight produces two different averages depending on whether the calculation uses the displayed percentages or the unrounded ratios of participants to eligible voters.
+
+- **Saaremaa.** The [12 rows on p. 41 (PDF p. 17)](https://www.digar.ee/arhiiv/et/download/135749#page=17) total 6,664 participants out of 21,588 eligible (30.87%). The displayed percentages average 31.08% and the unrounded ratios average 30.91%. The survey prints 32%.
+- **Tartumaa.** The 63 rows on [p. 140 (PDF p. 12)](https://www.digar.ee/arhiiv/et/download/135760#page=12) and [p. 142 (PDF p. 14)](https://www.digar.ee/arhiiv/et/download/135760#page=14) total 31,498 participants out of 70,712 eligible (44.54%). The displayed percentages average 45.75% and the unrounded ratios average 45.66%. The survey prints 43.95%.
+
+Neither average explains either printed county rate. These checks compare tables within the same survey series and leave the underlying counts unchanged.
+
 ## Petserimaa
 
 The National Archives catalogue dates the Petserimaa rural council election file to **4–5 November 1923**. Two 7 December press accounts identify those polling dates and report turnout of **about 35%**. The file has no public scan link in the catalogue. The county electorate, participation count, physical ballot counts and seat total remain unverified. [National Archives, ERA.40.1.472](https://ais.ra.ee/et/description-unit/view?id=110250329216) · [Postimees, 7 December 1923, PDF p. 5](https://dea.digar.ee/?a=is&oid=postimeesew19231207&type=staticpdf#page=5) · [Wõru Teataja, 7 December 1923, PDF p. 2](https://dea.digar.ee/?a=is&oid=woruteataja19231207&type=staticpdf#page=2)

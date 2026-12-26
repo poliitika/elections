@@ -412,6 +412,8 @@ The [Võrumaa survey](EE-1927-rural.md#võrumaa-municipal-returns) gives figures
 
 The [eight-county return](EE-1927-county.md) gives 192,603 participants and 138 elected members. It excludes Järva, Lääne and Harju. For Viljandi, Sakala reported 22,344 valid votes after review, matching the eight list counts in Oma Maa. The May table’s vote figures sum to 23,060. Separate reports count 18,587 people voting in Järva and 22,832 in Lääne. The reported turnout rates and list totals vary by source. Contemporary reports say the Supreme Court upheld the March elections in Järva and Lääne.
 
+The [eleven-county comparison](EE-1927-county.md#comparison-with-1930) combines the eight-county subtotal with the March returns for Järva and Lääne and the August repeat in Harju, giving 186 seats in 1927. The 1930 survey reports 188 current seats. Its 44 figures in parentheses total 171 and probably refer to 1927. The survey gives no date for them.
+
 The [Pärnu and Saare comparisons](EE-1927-county.md#pärnu-and-saare-regional-returns) give 15 seats in each county. In Pärnu the Labour figures explain the difference between 25,713 votes in the April press and 25,833 in the May survey. For Saare, the April press gives 32,655 eligible and 21,145 valid votes. The May survey gives 33,655 eligible and 21,269 participants.
 
 The [Tartu and Viru reports](EE-1927-county.md#tartu-and-viru-regional-returns) give separate counts of valid and invalid votes. In Tartu, 35,615 accepted and 308 invalid votes account for all 35,923 participants. In Viru, 34,473 valid and 484 invalid votes match the May survey’s 34,957 participants. *Virumaa Teataja* reported 34,958 participants on 6 April. Its group figures total 34,474 votes, one above its stated valid count.

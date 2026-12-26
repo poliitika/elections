@@ -339,4 +339,34 @@ The initial 26,500 follows the printed page, where the indexed digits are unreli
 
 ### Comparison with 1930
 
-The [1930 county council note](EE-1930-county.md) describes the later return. Its source puts older seat figures in parentheses next to groups elected in 1930. For Pärnu, 2, 6, 6 and 1 agree with the March 1927 Koondus, Farmers’ Assemblies, Socialist and Labour seats. For Tartu, the four parenthetical figures of 4, 7, 9 and 4 agree with the corresponding March seats but account for 24 of 25. The 1927 table also records one Labour seat, and that group is absent from the 1930 Tartu comparison. The parentheses provide evidence for individual groups and leave earlier groups outside the comparison unaccounted for. [Maaomavalitsus, 25 March 1930, printed p. 102](https://www.digar.ee/arhiiv/et/download/135873#page=14) · [Printed p. 103](https://www.digar.ee/arhiiv/et/download/135873#page=15) · [Printed p. 104](https://www.digar.ee/arhiiv/et/download/135873#page=16) · [March 1927 return, printed pp. 146](https://www.digar.ee/arhiiv/et/download/135807#page=14) and [147](https://www.digar.ee/arhiiv/et/download/135807#page=15)
+The [1930 county survey](EE-1930-county.md) gives **188 seats** for the councils elected on 2–3 March. Its 44 numeric comparisons in parentheses add to **171**. The heading, text and notes give no year or stage for these figures. They likely refer to the 1927 cycle, but the survey does not say whether they describe the original returns, reviewed results or membership at a later date. See *Maaomavalitsus*, 25 March 1930, [p. 102](https://www.digar.ee/arhiiv/et/download/135873#page=14) (Harju and the start of Järva), [p. 103](https://www.digar.ee/arhiiv/et/download/135873#page=15) (Järva through Võru) and [p. 104](https://www.digar.ee/arhiiv/et/download/135873#page=16) (end of Võru).
+
+The **186 seats** for 1927 are assembled from three sets of returns. The eight counties in *Maaomavalitsus*, 10 May 1927, [p. 146](https://www.digar.ee/arhiiv/et/download/135807#page=14) and [p. 147](https://www.digar.ee/arhiiv/et/download/135807#page=15) account for 138. The courts left the March polls in force in [Järva](#järva) and [Lääne](#lääne), with 15 seats each in the press reports. Harju contributes 18 from the 21–22 August repeat reported in [Dorpater Zeitung, 7 September 1927, p. 2](https://dea.digar.ee/?a=is&oid=dorpaterzeitung19270907&type=staticpdf#page=2), excluding the annulled March poll. The court and approval reports above do not certify every allocation.
+
+Read **S (2)** as two Settler seats in the 1927 evidence and **S 6 (4)** as six current seats and four in parentheses in the 1930 survey. The 1927 column shows occupied groups only. Four printed dashes (–) and one absent comparison in 1930 have no numeric value. The earlier sum counts only numbers in parentheses.
+
+| County | 1927 groups (seats) | 1927 sum | 1930 groups and seats (earlier figures) | Earlier sum | 1930 sum |
+|---|---|---:|---|---:|---:|
+| Harju | F (5), S (4), L (4), P (2), Soc (1), H (1), C (1) | 18 | S 6 (4), F 6 (5), L 2 (4), Soc 2 (1), P 1 (3), C 1 (1) | 18 | 18 |
+| Järva | F (6), S (3), Soc (3), S2 (1), L (1), F2 (1) | 15 | S 4 (3), F 7 (6), Soc 3 (3), L 1 (1) | 13 | 15 |
+| Lääne | S (6), F (4), Soc (2), P+C (1), L (1), Sw (1) | 15 | S+K 5 (6), F 6 (4), Soc 2 (2), L 1 (1), C 1 (1) | 14 | 15 |
+| Petseri | S (2), Soc (2), OF (8), OB (1), OL (2) | 15 | S 6 (2), F 3 (4), Soc 2 (3), RU 3 (–), HF 1 (–) | 9 | 15 |
+| Pärnu | F (6), S (2), L (1), Soc (6) | 15 | S 2 (2), F 6 (6), Soc 5 (6), L 1 (1), P 1 (–) | 15 | 15 |
+| Saare | F (6), S (2), Soc (7) | 15 | S 3 (2), F 7 (6), Soc 5 (7) | 15 | 15 |
+| Tartu | F (7), P (4), S (4), L (1), Soc (9) | 25 | S 6 (4), F 7 (7), Soc 7 (9), P 4 (4), R 1 (–) | 24 | 25 |
+| Valga | F (4), P (1), S (1), Soc (9) | 15 | S 6 (1), F+P 5 (5), Soc 4 (9) | 15 | 15 |
+| Viljandi | F (6), S (3), L (1), Soc (5) | 15 | S 4 (3), F 6 (6), Soc 4 (5), L 1 (1) | 15 | 15 |
+| Viru | F (6), C (1), P (1), S (7), L (2), Soc (4), N (2) | 23 | S 8 (7), F 9 (6), L 3 (2), Soc 3 (4), R 1 (absent) | 19 | 24 |
+| Võru | F (5), P (1), S (2), L (1), Soc (6) | 15 | S 3 (2), F 7 (5), Soc 4 (6), P 2 (1) | 14 | 16 |
+| **Total** | | **186** | | **171** | **188** |
+
+- **S** = Settlers, **F** = Farmers’ Assemblies, **Soc** = Socialists, **L** = Labour, **P** = People’s Party, **C** = Christian People’s Party. **S2** and **F2** mark second local lists. **K** = Põllumeeste Koondus. A plus joins groups reported together.
+- **H** = farm holders, **HF** = farm holders and fishers, **Sw** = Swedish list, **R** = Russian group, **RU** = united Russian group, **N** = national minorities. **OF**, **OB** and **OL** are other farmers, other bourgeois lists and other left lists.
+
+The eight survey counties account for 126 seats in parentheses and the other three for 45. The **15-seat gap** is concentrated in Petseri (6), Viru (4), Järva (2), Lääne (1), Tartu (1) and Võru (1). Only Viru (23 to 24) and Võru (15 to 16) differ in size between the 1927 returns and the current 1930 figures.
+
+- **Järva and Lääne.** Järva’s two secondary lists have no separate headings in 1930. A closer reading of [Postimees, 27 March 1927, p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19270327&type=staticpdf#page=2) supports the uncertain 1 for F2 across a line break. Lääne’s Swedish list also lacks a heading. [Kaja, 23 March 1927, p. 3](https://dea.digar.ee/?a=is&oid=kaja19270323-1&type=staticpdf#page=3) labels one seat People’s Party, while [Postimees, 23 March 1927, p. 5](https://dea.digar.ee/?a=is&oid=postimeesew19270323&type=staticpdf#page=5) reports a joint list with Christians. The 1930 headings include S+K and a separate C.
+- **Petseri and Viru.** Petseri’s survey places eight seats under other farmers. [Postimees, 23 March 1927, p. 5](https://dea.digar.ee/?a=is&oid=postimeesew19270323&type=staticpdf#page=5) gives a farmers’ coalition four and Socialists two. Neither series establishes how the later comparison assigned four to F and three to Soc. Viru’s 1927 C, P and N seats total four. The Russian heading in 1930 has no parenthetical figure, so neither minority seat can be assigned to it from this comparison.
+- **Pärnu, Tartu and Võru.** Pärnu’s four numbers match the March seats in the same groups. Tartu’s four cover 24 of 25 seats. Tartu and Võru each had one Labour seat in May and no separate Labour heading in 1930.
+- **Harju and Valga.** Harju’s numbers for S, F and Soc fit August more closely than March. The comparison gives P three against two in the August return and has no separate H. The totals alone cannot show where the farm holders’ seat went. Valga’s joint five is consistent with four F and one P, but gives no split.
+- **Saare and Viljandi.** The figures match the occupied May groups. The 1927 notes record a Saare farmers’ alliance with Christians and combined People’s Party and Christian votes in Viljandi. Matching seat counts do not establish that lists stayed the same.

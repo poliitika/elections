@@ -1,6 +1,6 @@
 # December 1923 city and borough council elections
 
-Sources checked 2026-12-22. Additional city returns checked 26 December 2026. The gazette establishes the legal rules. The partial returns come from contemporary newspapers, including reports of counts approved by electoral authorities.
+Sources checked 2026-12-22. Additional city and borough evidence checked 26 December 2026. The gazette establishes the legal rules. The partial returns come from contemporary newspapers, including reports of counts approved by electoral authorities.
 
 ## Electoral rules
 
@@ -12,7 +12,11 @@ Article 99 of *Riigi Teataja* 123 set 1 January 1924 as the expiry date for the 
 
 ## Poll dates
 
-Tartu's announced poll was 1–2 December, and the local press published a completed count on 4 December. The 8–9 December city round included Tallinn, Valga, Viljandi, Petseri, Narva, Pärnu and Rakvere. Tapa's borough poll was 8–9 December and Mõisaküla's was 15–16 December. The cited returns for Türi, Nõmme and Sindi establish that voting occurred, with exact poll days still unverified. [Postimees, 5 October, p. 5](https://dea.digar.ee/?a=is&oid=postimeesew19231005&type=staticpdf#page=5) · [Postimees, 4 December, p. 5](https://dea.digar.ee/?a=is&oid=postimeesew19231204&type=staticpdf#page=5) · [Päevaleht, 11 December, p. 6](https://dea.digar.ee/?a=is&oid=paevalehtew19231211&type=staticpdf#page=6) · [Vaba Maa, 12 December, p. 6](https://dea.digar.ee/?a=is&oid=wabamaa19231212&type=staticpdf#page=6) · [Vaba Maa Pärnu edition, 20 December, p. 1](https://dea.digar.ee/?a=is&oid=vabamaaparnu19231220&type=staticpdf#page=1) · [Kaja, 21 December, p. 5](https://dea.digar.ee/?a=is&oid=kaja19231221-1&type=staticpdf#page=5)
+Tartu's announced poll was 1–2 December, and the local press published a completed count on 4 December. The 8–9 December city round included Tallinn, Valga, Viljandi, Petseri, Narva, Pärnu and Rakvere. Tapa's borough poll was 8–9 December and Mõisaküla's was 15–16 December. The cited returns for Türi, Kilingi-Nõmme and Sindi establish that voting occurred, with exact poll days still unverified. [Postimees, 5 October, p. 5](https://dea.digar.ee/?a=is&oid=postimeesew19231005&type=staticpdf#page=5) · [Postimees, 4 December, p. 5](https://dea.digar.ee/?a=is&oid=postimeesew19231204&type=staticpdf#page=5) · [Päevaleht, 11 December, p. 6](https://dea.digar.ee/?a=is&oid=paevalehtew19231211&type=staticpdf#page=6) · [Vaba Maa, 12 December, p. 6](https://dea.digar.ee/?a=is&oid=wabamaa19231212&type=staticpdf#page=6) · [Vaba Maa Pärnu edition, 20 December, p. 1](https://dea.digar.ee/?a=is&oid=vabamaaparnu19231220&type=staticpdf#page=1) · [Kaja, 21 December, p. 5](https://dea.digar.ee/?a=is&oid=kaja19231221-1&type=staticpdf#page=5)
+
+**Announced borough polls.** [Waba Maa, 15 December 1923, p. 9](https://dea.digar.ee/?a=is&oid=wabamaa19231215&type=staticpdf#page=9) announced **15–16 December** for Nõmme. [Vaba Maa, Pärnu edition, 14 December 1923, p. 1](https://dea.digar.ee/?a=is&oid=vabamaaparnu19231214&type=staticpdf#page=1) announced the same dates for Sindi and estimated **about 1,060 eligible citizens** there. The exact days of voting remain unconfirmed for both boroughs.
+
+[Päevaleht, 18 December 1923, p. 6](https://dea.digar.ee/?a=is&oid=paevalehtew19231218&type=staticpdf#page=6) discusses Nõmme alongside county returns. The borough figures could not be verified against the scan. [Waba Maa, 9 January 1924, p. 6](https://dea.digar.ee/?a=is&oid=wabamaa19240109&type=staticpdf#page=6) reports a council meeting. Nõmme remains outside the five boroughs with checked returns below.
 
 ## City returns
 
@@ -63,10 +67,12 @@ Both Paide and Haapsalu had completed voting by the 12 December report. The gaps
 ## Borough returns
 
 - **Tapa.** The tenants' list received 175 votes and four seats. [Vaba Maa, 12 December, p. 6](https://dea.digar.ee/?a=is&oid=wabamaa19231212&type=staticpdf#page=6)
-- **Türi.** The People's Party received 132 votes and three seats, and the socialists received 215 votes and four seats. [Vaba Maa, 12 December, p. 6](https://dea.digar.ee/?a=is&oid=wabamaa19231212&type=staticpdf#page=6)
+- **Türi.** [Waba Maa, 12 December 1923, p. 6](https://dea.digar.ee/?a=is&oid=wabamaa19231212&type=staticpdf#page=6) reports **215, 136 and 186 votes** among the list returns, in printed order with gaps. The socialists received 215 votes and four seats. The People's Party received three seats, but the earlier reading of 132 votes conflicts with a second reading of the scan. [Postimees, 13 December 1923, p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19231213&type=staticpdf#page=2) also reports the seat distribution. The polling dates remain unverified.
 - **Mõisaküla.** The Pärnu edition of Vaba Maa reported 1,250 eligible, 997 votes cast, two invalid, and about 80% turnout. The printed cast count and electorate give 79.76%. The workers' list received 169 votes and three seats. [Vaba Maa Pärnu edition, 20 December, p. 1](https://dea.digar.ee/?a=is&oid=vabamaaparnu19231220&type=staticpdf#page=1)
-- **Nõmme.** The workers' list received 211 votes and six seats, and the tenants' list received 78 votes and two seats. [Kaja, 21 December, p. 5](https://dea.digar.ee/?a=is&oid=kaja19231221-1&type=staticpdf#page=5)
-- **Sindi.** The list described as communist received 516 votes and nine seats, and the socialists received 305 votes and five seats. [Kaja, 21 December, p. 5](https://dea.digar.ee/?a=is&oid=kaja19231221-1&type=staticpdf#page=5)
+- **Kilingi-Nõmme.** The workers' list received 211 votes and six seats, and the tenants' list received 78 votes and two seats. [Kaja, 21 December 1923, p. 5](https://dea.digar.ee/?a=is&oid=kaja19231221-1&type=staticpdf#page=5) Kaja abbreviates the first part of the borough name. [Vaba Maa, Pärnu edition, 15 December 1923, p. 1](https://dea.digar.ee/?a=is&oid=vabamaaparnu19231215&type=staticpdf#page=1) and the Pärnu County coverage in [Päevaleht, 22 December 1923, p. 10](https://dea.digar.ee/?a=is&oid=paevalehtew19231222&type=staticpdf#page=10) identify Kilingi-Nõmme.
+- **Sindi.** The list described as communist received 516 votes and nine seats, and the socialists received 305 votes and five seats. [Kaja, 21 December 1923, p. 5](https://dea.digar.ee/?a=is&oid=kaja19231221-1&type=staticpdf#page=5) The third group received **127 votes and two seats**. The three entries sum to **948 list votes and 16 seats**. Kaja also reports a 16-seat council. The vote sum alone establishes neither attendance nor valid ballots. The attendance figure and a conflicting first-list reading in [Päevaleht, 22 December 1923, p. 10](https://dea.digar.ee/?a=is&oid=paevalehtew19231222&type=staticpdf#page=10) remain unverified.
+
+No approval decision or certified numerical breakdown was verified for Türi, Nõmme or Sindi.
 
 ## Court decisions in 1924
 

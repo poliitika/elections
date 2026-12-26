@@ -278,7 +278,7 @@ The [urban election survey](EE-1923-urban.md) gives partial returns for ten citi
 
 #### December 1923 county council elections
 
-The [eleven-county return](EE-1923-county.md) reports 217,064 participants, 163 lists and 182 seats. The county electorates sum to 476,763, ten above the printed total. Pärnu’s official notice covers both the ordinary 9–10 December poll and the 23–24 December poll in Karksi.
+The [eleven-county return](EE-1923-county.md) reports 217,064 participants, 163 lists and 182 seats. The county electorates sum to 476,763, ten above the printed total. Pärnu’s official notice combines the ordinary 9–10 December poll and the [23–24 December vote in Karksi precinct II](EE-1923-county.md#karksi-follow-up-poll). The county figures do not establish participation in that precinct.
 
 #### 1926–1927 city and borough elections
 

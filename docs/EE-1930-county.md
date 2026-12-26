@@ -1,6 +1,6 @@
 # March 1930 county council elections
 
-The order of 19 September 1929 set **2–3 March 1930** for the rural and county council elections. The opening-day report listed eleven counties. The joint poll used one envelope per voter, with white slips for rural councils and blue slips for county councils. Officials recorded envelopes containing slips of only one colour, separated the slips and checked validity in separate protocols. County law distinguished envelopes, invalid papers and votes credited to lists. The [rural council note](EE-1930-rural.md) covers the rural results. Sources checked 22 December 2026, with Harju, Järva, Lääne, Petseri, Pärnu, Saare, Viljandi and Viru checked on 26 December 2026. [Riigi Teataja, 27 September 1929, art. 551 point 3, PDF p. 2](https://dea.digar.ee/?a=is&oid=AKriigiteataja19290927&type=staticpdf#page=2) · [Päevaleht, 2 March 1930, article PDF p. 1](https://dea.digar.ee/?a=is&oid=paevalehtew19300302.2.4&type=logicalsectionpdf#page=1) · [Riigi Teataja, 4 October 1929, art. 558, PDF p. 2](https://dea.digar.ee/?a=is&oid=AKriigiteataja19291004&type=staticpdf#page=2) · [County election law, art. 118, §§ 46–51, PDF p. 8](https://dea.digar.ee/?a=is&oid=AKriigiteataja19261230&type=staticpdf#page=8)
+The order of 19 September 1929 set **2–3 March 1930** for the rural and county council elections. The opening-day report listed eleven counties. The joint poll used one envelope per voter, with white slips for rural councils and blue slips for county councils. Officials recorded envelopes containing slips of only one colour, separated the slips and checked validity in separate protocols. County law distinguished envelopes, invalid papers and votes credited to lists. The [rural council note](EE-1930-rural.md) covers the rural results. Sources checked 22 December 2026, with Harju, Järva, Lääne, Petseri, Pärnu, Saare, Tartu, Valga, Viljandi and Viru checked on 26 December 2026. [Riigi Teataja, 27 September 1929, art. 551 point 3, PDF p. 2](https://dea.digar.ee/?a=is&oid=AKriigiteataja19290927&type=staticpdf#page=2) · [Päevaleht, 2 March 1930, article PDF p. 1](https://dea.digar.ee/?a=is&oid=paevalehtew19300302.2.4&type=logicalsectionpdf#page=1) · [Riigi Teataja, 4 October 1929, art. 558, PDF p. 2](https://dea.digar.ee/?a=is&oid=AKriigiteataja19291004&type=staticpdf#page=2) · [County election law, art. 118, §§ 46–51, PDF p. 8](https://dea.digar.ee/?a=is&oid=AKriigiteataja19261230&type=staticpdf#page=8)
 
 ## Seats
 
@@ -29,8 +29,8 @@ The county association’s *Maaomavalitsus* no. 6, 25 March 1930, “Uute maavol
 - **Petseri.** The [18 March review](#petseri) recognized 24,667 valid votes after preliminary group sums of 24,355 and 24,662.
 - **Pärnu.** The [24 March account](#pärnu) distinguishes 34,022 participants in the joint polls from 33,400 county ballot papers (33,249 valid and 151 invalid).
 - **Saare.** The [14 March tally and 20 March review](#saare) agree on 21,844 votes. The first gives an electorate of 32,300 and the second identifies the votes as valid.
-- **Tartu.** [Postimees, 14 March 1930, PDF p. 5](https://dea.digar.ee/?a=is&oid=postimeesew19300314&type=staticpdf#page=5) reports 54,252 votes cast out of 79,045. Repeated OCR of the cropped figure gives 54,252 where the PDF text layer gives 64,252. The report does not independently establish the electoral roll or envelope attendance. The valid vote total remains unresolved because the crop reads either 53,051 or 53,081. The five successful lists account for 7 + 7 + 6 + 4 + 1 = 25 seats in the newspaper’s order. Their votes alone cannot establish the valid total.
-- **Valga.** *Postimees* prints 17,800 eligible. *Lõuna-Eesti* reports over 17,800 eligible and over 13,500 attending the county’s joint poll. [Postimees, 5 March, p. 6](https://dea.digar.ee/?a=is&oid=postimeesew19300305&type=staticpdf#page=6) · [Lõuna-Eesti, 6 March, p. 2](https://dea.digar.ee/?a=is&oid=lounaeesti19300306&type=staticpdf#page=2)
+- **Tartu.** [Partial returns](#tartu) sum to 49,553 or 52,003. Postimees on 14 March reports 54,252 votes cast. The valid count remains uncertain.
+- **Valga.** [Group votes and review](#valga) give two readings of the 15 March tally, 12,913 or 12,893. The ministry initially withheld confirmation.
 - **Viljandi.** The committee accepted [28,535 valid votes](#viljandi) after checking district returns.
 - **Viru.** The [reviewed count](#viru) accounts for 43,888 participants with 43,610 votes and 278 invalid votes.
 - **Võru.** The final return in the 11 March newspaper gives 49,295 eligible and 36,219 attending. Its 35,681 valid votes, 55 invalid votes and 483 described as empty sum to 36,219. The number of physical blue slips in the empty category remains unverified. [Võru Teataja, 11 March, p. 2](https://dea.digar.ee/?a=is&oid=woruteataja19300311&type=staticpdf#page=2)
@@ -164,6 +164,55 @@ Saaremaa Teataja on 14 March reports that the committee finished counting on Thu
 [Meie Maa, 20 March 1930, PDF 3](https://dea.digar.ee/?a=is&oid=meiemaaew19300320&type=staticpdf#page=3) reports that the committee completed its recheck and sent the records to the Interior Ministry. It gives **21,844 valid votes** and reports 67% of the electorate. The group readings remain uncertain. With 8,918 Farmers and 4,562 Settlers, 7,526 Socialists and either 843 or 848 Labour yield 21,849 or 21,854. The alternative 7,528 Socialists gives 21,851 or 21,856. None of these sums agrees with the 14 March total.
 
 [Maaomavalitsus no. 6, 25 March 1930, p. 103, PDF 15](https://www.digar.ee/arhiiv/et/download/135873#page=15) gives 3 Settlers, 7 Farmers and 5 Socialists in 1930, accounting for all 15 seats. Its **1927** comparison gives 2, 6 and 7 in that order. Meie Maa’s 21,145 votes and 64.4% also refer to the earlier election. Agreement on 21,844 establishes neither physical attendance nor zero invalid votes. Counts of county papers, envelopes, blanks and invalid votes remain unverified. Forwarding the records documents review only. A certified return, formal approval and any challenge outcome remain unverified.
+
+### Tartu
+
+The 4 March dispatch in [Waba Maa, 5 March 1930, PDF p. 3](https://dea.digar.ee/?a=is&oid=wabamaa19300305&type=staticpdf#page=3) lacked returns from three parishes and individual polling districts. [Kaja, 5 March 1930, PDF p. 1](https://dea.digar.ee/?a=is&oid=kaja19300305-1&type=staticpdf#page=1) also reports gaps. Its eight county vote figures recur in [Maaleht, 6 March 1930, PDF p. 3](https://dea.digar.ee/?a=is&oid=maalehtpre19300306&type=staticpdf#page=3). [Tartu Maaleht, 8 March 1930, PDF p. 8](https://dea.digar.ee/?a=is&oid=tartumaaleht19300308&type=staticpdf#page=8) still reports incomplete coverage and repeats 14,235, 12,900 and 7,724. The vote columns exclude the 1927 comparisons. Dashes mark groups without a seat figure in the projection.
+
+| Group | Waba Maa, 5 March | Kaja, 5 March and Maaleht, 6 March | Maaleht projected seats |
+|---|---:|---:|---:|
+| Farmers’ Assemblies | 13,500 | 14,235 | 7 |
+| Socialists | 12,500 | 12,900 | 7 |
+| Settlers | 10,600 | 11,145 | 6 |
+| People’s Party | 7,100 | 7,724 | 4 |
+| Russian smallholders | 1,932 | 1,945 | 1 |
+| Separate Russian list | 1,625 | 1,625 | — |
+| Labour | 1,553 | 1,655 | — |
+| Christians | 743 | 774 | — |
+| Calculated sum | 49,553 | 52,003 | 25 |
+
+The 49,553 sum uses the stronger readings of 12,500 and 1,932. Reading those entries as 12,300 and 1,032 instead gives 48,453. Weaker alternatives for Labour and the Christians are 1,353 and 748. The reports do not establish which districts account for the differences between columns.
+
+[Postimees, 14 March 1930, PDF p. 5](https://dea.digar.ee/?a=is&oid=postimeesew19300314&type=staticpdf#page=5) reports **54,252 votes cast** against 79,045. Both readings have stronger support than 64,252 and 79,015 respectively. The report alone does not establish the electoral roll or joint attendance. The valid count in this same 14 March item could read 53,051 or 53,081, with 53,251 and 53,551 also possible. The respective differences from 54,252 are 1,201, 1,171, 1,001 and 701. The committee could still exclude papers. None of these differences establishes an invalid count.
+
+The five winning groups in that item have 7, 7, 6, 4 and 1 seats. In that order the votes appear to be 14,367, 13,361, 11,413, 7,917 and 2,226, a conditional subtotal of 49,284. The first figure could also read 14,267, 14,967 or 14,867 and the third 11,418. The second and fourth labels are indistinct. These five entries cannot establish the valid total.
+
+[Maaomavalitsus no. 6, 25 March 1930, p. 103, PDF p. 15](https://www.digar.ee/arhiiv/et/download/135873#page=15) gives 25 seats in its 1930 column, with 6 Settlers, 7 Farmers’ Assemblies, 7 Socialists, 4 People’s Party and 1 Russian seat. The Russian heading alone does not identify which list won it.
+
+[Postimees, 3 April 1930, PDF p. 5](https://dea.digar.ee/?a=is&oid=postimeesew19300403&type=staticpdf#page=5) reports ministry confirmation by publication and announces the first sitting for 16 April. [Waba Maa, 17 April 1930, PDF p. 3](https://dea.digar.ee/?a=is&oid=wabamaa19300417&type=staticpdf#page=3) and [Kaja, 17 April 1930, PDF p. 3](https://dea.digar.ee/?a=is&oid=kaja19300417-1&type=staticpdf#page=3) report the sitting. The exact confirmation date remains unverified. The protest in [Waba Maa, 15 March 1930, PDF p. 6](https://dea.digar.ee/?a=is&oid=wabamaa19300315&type=staticpdf#page=6) concerns Viru despite the nearby Tartu coverage.
+
+### Valga
+
+The 4 March dispatch in [Waba Maa, 5 March 1930, PDF p. 3](https://dea.digar.ee/?a=is&oid=wabamaa19300305&type=staticpdf#page=3) lacks one parish. Compare the early county figures in [Kaja, 5 March 1930, PDF p. 1](https://dea.digar.ee/?a=is&oid=kaja19300305-1&type=staticpdf#page=1) and [Maaleht, 6 March 1930, PDF p. 3](https://dea.digar.ee/?a=is&oid=maalehtpre19300306&type=staticpdf#page=3) with the different series in [Postimees, 5 March 1930, PDF p. 6](https://dea.digar.ee/?a=is&oid=postimeesew19300305&type=staticpdf#page=6). The last column follows the result reported as final in [Lõuna-Eesti, 15 March 1930, PDF p. 1](https://dea.digar.ee/?a=is&oid=lounaeesti19300315&type=staticpdf#page=1), compared with [Postimees, 16 March 1930, PDF p. 6](https://dea.digar.ee/?a=is&oid=postimeesew19300316&type=staticpdf#page=6). Each column excludes earlier election comparisons.
+
+| Group | Waba Maa, 5 March | Kaja, 5 March and Maaleht, 6 March | Postimees, 5 March | Lõuna-Eesti, 15 March |
+|---|---:|---:|---:|---:|
+| Settlers | 4,815 | 5,579 | 5,563 | 5,309 |
+| Farmers’ Assemblies | 2,976 | 3,395 | 3,099 | 3,123 |
+| Socialists | 3,017 | 2,681 | 2,932 | 3,057 or 3,037 |
+| People’s Party | 910 | 1,010 | 1,139 | 1,137 |
+| Labour | 324 | 284 | 280 | 287 |
+| Calculated sum | 12,042 | 12,949 | 13,013 | 12,913 or 12,893 |
+
+Kaja’s parallel figure supports 2,681 over 2,631. The 5 March Postimees sum depends on reading 3,099 for the Farmers’ Assemblies. The alternative 3,999 is weaker. An apparent 4,500 nearby remains unexplained. The 16 March account does not resolve the Socialist digit in the 15 March report. The later sums fall 100 or 120 below 13,013, with no basis to count the differences as invalid votes.
+
+Postimees on 5 March gives 17,800 eligible. [Lõuna-Eesti, 6 March 1930, PDF p. 2](https://dea.digar.ee/?a=is&oid=lounaeesti19300306&type=staticpdf#page=2) reports **over 17,800 eligible** and **over 13,500 voting**. These bounds do not give an exact turnout rate or distinguish county papers from attendance at the joint poll.
+
+Maaleht on 6 March projected 7 Settlers, 4 Farmers’ Assemblies, 3 Socialists and 1 People’s Party seat. A 13 March dispatch in [Päevaleht, 14 March 1930, PDF p. 3](https://dea.digar.ee/?a=is&oid=paevalehtew19300314&type=staticpdf#page=3) and the 15–16 March reports give 6 Settlers, 5 joint Farmers’ Assemblies and People’s Party seats and 4 Socialists. The two groups’ 3,123 and 1,137 votes already appear separately in the last column and sum to 4,260. [Maaomavalitsus no. 6, 25 March 1930, p. 103, PDF p. 15](https://www.digar.ee/arhiiv/et/download/135873#page=15) gives the same **6, 5, 4** distribution for 1930 (15 seats). Its **1, 5, 9** in that order belongs to **1927**.
+
+[Lõuna-Eesti, 29 March 1930, PDF p. 3](https://dea.digar.ee/?a=is&oid=lounaeesti19300329&type=staticpdf#page=3) reports that the ministry reviewed the election but withheld confirmation over a calculation error in allocating a place within a list. See also [Maaleht, 1 April 1930, PDF p. 6](https://dea.digar.ee/?a=is&oid=maalehtpre19300401&type=staticpdf#page=6). [Lõuna-Eesti, 3 April 1930, PDF p. 3](https://dea.digar.ee/?a=is&oid=lounaeesti19300403&type=staticpdf#page=3) reports the Ministry of Justice and the Interior’s protest before the Tartu–Võru rahukogu. The paper expected the protest to succeed. [Lõuna-Eesti, 8 April 1930, PDF p. 3](https://dea.digar.ee/?a=is&oid=lounaeesti19300408&type=staticpdf#page=3) still reports uncertainty.
+
+[Tartu Maaleht, 17 April 1930, PDF p. 3](https://dea.digar.ee/?a=is&oid=tartumaaleht19300417&type=staticpdf#page=3) reports that the election had been recognised as lawful after court proceedings and anticipates a 26 April sitting. [Lõuna-Eesti, 19 April 1930, PDF p. 8](https://dea.digar.ee/?a=is&oid=lounaeesti19300419&type=staticpdf#page=8) reports ministry approval indirectly. [Lõuna-Eesti, 26 April 1930, PDF p. 3](https://dea.digar.ee/?a=is&oid=lounaeesti19300426&type=staticpdf#page=3) announces the sitting and [Kaja, 27 April 1930, PDF p. 3](https://dea.digar.ee/?a=is&oid=kaja19300427-1&type=staticpdf#page=3) reports that it took place on 26 April. The precise ruling and approval date remain unverified. These reports establish neither a transfer of seats between groups nor a repeat poll.
 
 ### Viljandi
 

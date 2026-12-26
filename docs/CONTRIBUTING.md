@@ -402,6 +402,8 @@ In [Järva](EE-1930-county.md#järva), two 6 March reports differ by ten Labour 
 
 The [Pärnu report](EE-1930-county.md#pärnu) of 24 March counted 34,022 participants in the joint elections and 33,400 county ballot papers, including 33,249 valid and 151 invalid. The difference of 622 remains unexplained. In [Saare](EE-1930-county.md#saare), the 14 March tally gives 21,844 votes on a roll of 32,300. The 20 March review identifies 21,844 valid votes. The invalid count remains unknown.
 
+On 14 March, Postimees reported 54,252 votes cast in [Tartu](EE-1930-county.md#tartu). The valid count remains unclear. In [Valga](EE-1930-county.md#valga), one unclear digit in the Socialist vote gives two possible totals, 12,913 and 12,893. After a ministry protest, Tartu Maaleht reported on 17 April that the election had been recognised as lawful.
+
 The [Viljandi committee](EE-1930-county.md#viljandi) accepted 28,535 valid votes after reviewing district returns. In [Viru](EE-1930-county.md#viru), the reviewed counts of 43,610 votes credited to groups and 278 invalid votes account for all 43,888 participants. The early report omitted one district. Its contribution to the increase of 1,196 participants remains unknown.
 
 #### January 1934 local elections

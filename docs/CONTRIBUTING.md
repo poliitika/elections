@@ -314,7 +314,9 @@ The ordinary rural poll was set for 4–5 November. Auvere-Joala voted on 25–2
 
 #### December 1923 city and borough elections
 
-The [urban election survey](EE-1923-urban.md) gives partial returns for thirteen cities and seven boroughs. [Tapa and Türi](EE-1923-urban.md#borough-returns) voted on 8–9 December. The six Tapa entries in *Päevaleht* sum to 799 votes and 17 seats.
+The [urban election survey](EE-1923-urban.md) gives numerical returns for thirteen cities and eight boroughs. [Kunda, Tapa and Türi](EE-1923-urban.md#borough-returns) voted on 8–9 December. Two press accounts each give Kunda 16 seats. The six Tapa entries in *Päevaleht* sum to 799 votes and 17 seats.
+
+Jõhvi borough also voted on 8–9 December. The court rejected a renewed request to annul the election on 11 January 1924. The vote and seat counts remain unverified.
 
 Paldiski voted on 8–9 December. Two press accounts each give 20 seats. Narva-Jõesuu announced the same dates, but the exact polling days remain unverified. Its four lists received 565 votes and the council had 17 seats. The difference of 15 between the list total and the reported 580 votes cast remains unexplained.
 

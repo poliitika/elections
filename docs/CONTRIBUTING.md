@@ -206,6 +206,8 @@ At the [Lääne meeting](EE-1917-county.md#lääne-county-council) on 8 July Gre
 
 At the [Tartu meeting](EE-1917-county.md#tartu-county-council), *Postimees* reported 135 Maapäev list votes and 133 county list votes plus two neutral votes. For [Viljandi](EE-1917-county.md#viljandi-county-council), *Päevaleht* reported five Maapäev seats and 15 county seats.
 
+For [Pärnu](EE-1917-county.md#pärnu-county-council), two newspapers reported 15 county seats and four Maapäev seats. The attendance figure in *Päevaleht* can be read as 73 or 78. At the [Võru meeting](EE-1917-county.md#võru-county-council), 72 electors attended. The two lists received 35 and 37 votes for the county council and 39 and 33 for Maapäev.
+
 #### City council elections in 1917
 
 [Võru](EE-1917-urban.md#võru) voted on 2 July Julian (15 July Gregorian). Its six lists received 2,540 votes and 23 seats. The list votes fall four short of the reported 2,544 participants. [Rakvere](EE-1917-urban.md#rakvere) announced voting for 16 July Julian (29 July Gregorian). The published roster lists 29 elected councillors. The actual polling date and final electoral roll remain unverified.

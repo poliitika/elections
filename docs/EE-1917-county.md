@@ -30,6 +30,12 @@ At Haapsalu on **25 June Julian / 8 July Gregorian**, **63 of 75 electors** atte
 
 *Postimees* reported a protest by the electors. The county council first sat on **1 July Julian / 14 July Gregorian**. The outcome of the protest and final seat allocations remain unverified. [Postimees, 30 June / 13 July 1917, PDF p. 3, rightmost col.](https://dea.digar.ee/?a=is&oid=postimeesew19170630&type=staticpdf#page=3) · [Päevaleht, 4 July / 17 July 1917, PDF p. 3, foot of col. 2](https://dea.digar.ee/?a=is&oid=paevalehtew19170704&type=staticpdf#page=3)
 
+## Pärnu county council
+
+The Pärnu electoral meeting took place on **24–25 June Julian / 7–8 July Gregorian**. The official gazette dates the elections to **25 June Julian / 8 July Gregorian**. In the same three-group order, *Päevaleht* and *Tallinna Teataja* report **5, 4 and 6 county seats** (15 total) and **1, 1 and 2 Maapäev seats** (4 total). Both papers list Maaliit first and the non-party group third. The second group’s label and the vote totals remain uncertain. The accounts closely parallel each other. [Eestimaa Kubermangu Teataja, 6 July / 19 July 1917, PDF p. 2, top of col. 4](https://dea.digar.ee/?a=is&oid=ekmteataja19170706&type=staticpdf#page=2) · [Päevaleht, 28 June / 11 July 1917, PDF p. 3, cols. 2–3](https://dea.digar.ee/?a=is&oid=paevalehtew19170628&type=staticpdf#page=3) · [Tallinna Teataja, 28 June / 11 July 1917, PDF p. 3, upper col. 3](https://dea.digar.ee/?a=is&oid=tallinnateataja19170628&type=staticpdf#page=3)
+
+*Päevaleht* reports **5 absent**. Its searchable text gives **73** participating electors, while fresh optical character recognition of the same page suggests **78**. These are two readings of one attendance figure. Neither establishes the total electorate or the votes cast in either ballot.
+
 ## Saare county council
 
 By **4 July Julian / 17 July Gregorian**, *Tallinna Teataja* had reported separate results for the county council and the Maapäev. *Postimees* gave the county council’s size as 15. The exact polling dates and number finally seated remain uncertain. [Tallinna Teataja, 4 July / 17 July 1917, PDF p. 3, col. 3](https://dea.digar.ee/?a=is&oid=tallinnateataja19170704&type=staticpdf#page=3) · [Postimees, 4 July / 17 July 1917, PDF p. 3, lower col. 2](https://dea.digar.ee/?a=is&oid=postimeesew19170704&type=staticpdf#page=3)
@@ -62,5 +68,16 @@ In the same group order, *Päevaleht* reports **3 and 2 seats in the Maapäev** 
 *Postimees* and *Tallinna Teataja* report a decision by the Viru electors on **24 June Julian / 7 July Gregorian** and a protest against it. The two accounts may share a dispatch. Neither establishes a completed June election. A July date mentioned in the June issue of *Päevaleht* was prospective and its exact reading is uncertain. [Postimees, 28 June / 11 July 1917, PDF p. 4, upper right column](https://dea.digar.ee/?a=is&oid=postimeesew19170628&type=staticpdf#page=4) · [Tallinna Teataja, 28 June / 11 July 1917, PDF p. 3, upper col. 2](https://dea.digar.ee/?a=is&oid=tallinnateataja19170628&type=staticpdf#page=3) · [Päevaleht, 27 June / 10 July 1917, PDF p. 3, upper col. 3](https://dea.digar.ee/?a=is&oid=paevalehtew19170627&type=staticpdf#page=3)
 
 *Päevaleht* reports that the electoral meeting in Rakvere took place on **30 July Julian / 12 August Gregorian** and describes elections at that meeting. These proceedings were separate from the Rakvere city poll and the city council’s own decisions. The report mentions the Maapäev and a further council selection, but the scope of its numerical breakdown is unclear. Attendance, votes and seats for each body remain unverified. [Päevaleht, 2 August / 15 August 1917, PDF p. 3, col. 1, about a quarter down](https://dea.digar.ee/?a=is&oid=paevalehtew19170802&type=staticpdf#page=3)
+
+## Võru county council
+
+*Wõru Teataja* dates the meeting in Võru to **24 June Julian / 7 July Gregorian** and the elections to **25 June Julian / 8 July Gregorian**. Both *Wõru Teataja* and *Postimees* report **72 electors present**. List 1 represented the landless group and list 2 Maaliit. [Wõru Teataja, 27 June / 10 July 1917, PDF p. 3, cols. 3–4](https://dea.digar.ee/?a=is&oid=woruteataja19170627&type=staticpdf#page=3) · [Postimees, 28 June / 11 July 1917, PDF p. 3, col. 1](https://dea.digar.ee/?a=is&oid=postimeesew19170628&type=staticpdf#page=3)
+
+| Ballot | Places to fill | List 1 votes | List 2 votes |
+| --- | ---: | ---: | ---: |
+| County council | 15 | 35 | 37 |
+| Maapäev | 5 | 39 | 33 |
+
+Each pair of list votes sums to 72. Attendance was reported separately. The official gazette distinguishes the two results. The seat allocation by list remains unverified. [Postimees, 10 July / 23 July 1917, PDF p. 4, upper col. 3](https://dea.digar.ee/?a=is&oid=postimeesew19170710&type=staticpdf#page=4) · [Eestimaa Kubermangu Teataja, 6 July / 19 July 1917, PDF p. 3, top of col. 4](https://dea.digar.ee/?a=is&oid=ekmteataja19170706&type=staticpdf#page=3)
 
 See the [1918–1920 county council note](EE-1918-1920-county.md) for the resumption of council business, the Temporary Government’s decision of 30 December 1918 extending council mandates and the subsequent direct-election framework.

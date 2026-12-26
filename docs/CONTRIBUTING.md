@@ -362,13 +362,15 @@ The [Pärnu and Valga survey entries](EE-1923-county.md#pärnu-and-valga-county-
 
 #### 1926–1927 city and borough elections
 
-The [local returns for eighteen cities and five boroughs](EE-1926-1927-urban.md) cover December 1926 and January 1927. The [official city notices](EE-1926-1927-urban.md#official-city-election-notices) confirm four city polls on 18–19 December, five on 8–9 January and nine on 15–16 January. Valga’s 70.4% refers to the previous election. The two January 1927 accounts yield 66.70% and 66.91%. The Supreme Court reversed the annulment of Mustla’s December election on 1 April 1927. The announced March repeat poll remains unverified.
+The [local returns for eighteen cities and five boroughs](EE-1926-1927-urban.md) cover December 1926 and January 1927. The [official city notices](EE-1926-1927-urban.md#official-city-election-notices) confirm four city polls on 18–19 December, five on 8–9 January and nine on 15–16 January. The Supreme Court reversed the annulment of Mustla’s December election on 1 April 1927. The announced March repeat poll remains unverified.
 
 In [Tallinn](EE-1926-1927-urban.md#tallinn-1516-january-1927), the 50,373 valid and 328 invalid papers total 50,701. The reported turnout of 59.9% uses the 84,679 electors who could receive voting materials. Using the original roll of 91,108 gives 55.65%.
 
 In [Tartu](EE-1926-1927-urban.md#tartu-1819-december-1926), the attendance reports of 21,048 and 21,156 differ by 108. The twelve lists total 21,048 votes in the preliminary report and 21,056 in the revision. The seat allocation changed, with 55 seats in both reports. The citywide invalid-paper count remains unknown.
 
 [Põltsamaa and Tapa](EE-1926-1927-urban.md#põltsamaa-and-tapa-1819-december-1926) each elected 15 councillors on 18–19 December 1926. In Põltsamaa the seven lists total 1,061 votes, four fewer than the reported attendance. Tapa’s tentative sum of 1,157 depends on uncertain digits. The reported annulment in Tapa concerned the council’s choice of city executive.
+
+For [Valga and Tõrva](EE-1926-1927-urban.md#valga-and-tõrva-89-january-1927), the 11 January Postimees figures give 5,392 group votes against 5,402 participants in Valga and 1,259 against 1,258 in Tõrva. Valga’s 70.4% refers to the previous election. The January 1927 accounts yield 66.70% and 66.91%. The court report on Tõrva’s February council decisions leaves the January election complaint unresolved.
 
 [Paldiski](EE-1926-1927-urban.md#paldiski-89-january-1927) voted on 8–9 January under the name Baltiski. Postimees reported 489 votes cast. The five lists total 488 votes and 15 seats under the preferred reading. The one-vote difference remains unexplained.
 

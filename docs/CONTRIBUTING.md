@@ -296,6 +296,8 @@ The May notices announced the division of four rural municipalities into eleven 
 
 The [rural council survey](EE-1923-rural.md) covers 358 municipalities in ten counties. It reports 430,695 eligible voters, 184,142 participants and 6,441 seats. These counts give 42.75% turnout. The survey prints 42.54% and gives no numerical row for Petserimaa. Newspapers reported about 35% turnout in Petserimaa separately.
 
+The [63 Tartumaa municipalities](EE-1923-rural.md#tartumaa-rural-councils) account for 1,118 seats and 31,498 participants among 70,712 eligible voters. The survey prints 43.95% turnout. Dividing the counts gives 44.54%. The press and survey figures differ for several municipalities, including Saadjärve, where *Postimees* reported 561 participants and the survey recorded 661.
+
 The ordinary rural poll was set for 4–5 November. Auvere-Joala voted on 25–26 November 1923 and again on 27–28 January 1924 after annulment. Orajõe’s replacement council met on 10 March 1924. The announced 17–18 February polling dates remain unconfirmed.
 
 #### December 1923 city and borough elections

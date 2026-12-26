@@ -6,7 +6,7 @@ Polling took place on 24–25 February 1938 in 72 of 80 constituencies. The eigh
 
 ## Constituencies 1–18
 
-The constituency tables cover 49 of the 72 constituencies that held polls. The table below gives 16 electorate figures from preliminary press reports published after polling closed. The figures were transcribed using optical character recognition (OCR). A dash marks an unverified electorate.
+The constituency tables cover 62 of the 72 constituencies that held polls. The table below gives 16 electorate figures from preliminary press reports published after polling closed. The figures were transcribed using optical character recognition (OCR). A dash marks an unverified electorate.
 
 | Constituency | Area | Eligible voters |
 |---:|---|---:|
@@ -47,6 +47,67 @@ The [legal schedule, Riigi Teataja 71, 3 September 1937, act 592, annex 1, pp. 1
 A dash marks an unverified figure. For constituency 19, *Tartumaa Teataja* gives 7,165 participants. *Teataja* and *Pärnumaa Teataja* both give 7,166. [Tartumaa Teataja, 28 February 1938, scan p. 2](https://dea.digar.ee/?a=is&oid=tartumaateataja19380228&type=staticpdf#page=2) · [Teataja, 28 February 1938, scan p. 2](https://dea.digar.ee/?a=is&oid=teatajakaja19380228&type=staticpdf#page=2) · [Pärnumaa Teataja, 1 March 1938, scan p. 2](https://dea.digar.ee/?a=is&oid=parnumaateataja19380301&type=staticpdf#page=2)
 
 For constituency 23, *Järva Teataja* gives 6,978 participants and *Teataja* gives 6,973. Both report 50 invalid papers and agree on the figures shown for constituency 24, including 24 invalid papers. In constituency 25, the reported valid votes and invalid papers add to the reported participation (6,235 + 12 = 6,247). [Järva Teataja, 28 February 1938, scan p. 2](https://dea.digar.ee/?a=is&oid=jarvateatajaew19380228&type=staticpdf#page=2) · [Teataja, 28 February 1938, scan p. 2](https://dea.digar.ee/?a=is&oid=teatajakaja19380228&type=staticpdf#page=2) · [Pärnumaa Teataja, 1 March 1938, scan p. 2](https://dea.digar.ee/?a=is&oid=parnumaateataja19380301&type=staticpdf#page=2)
+
+## Thirteen further constituencies between 20 and 42
+
+These preliminary press reports add 13 constituencies. Each counts once towards coverage, including where sources disagree. The tables distinguish eligible voters, people who attended and votes cast. None of these reports establishes the final district returns.
+
+### Electorates reported by Päewaleht
+
+| Constituency | Area | Eligible voters |
+|---:|---|---:|
+| 20 | Järvamaa (Koeru) | 7,899 |
+| 22 | Järvamaa including Türi | 8,435 |
+| 28 | Petserimaa | 8,333 |
+| 30 | Petserimaa | 8,853 |
+| 31 | Petserimaa including Petseri | 9,860 |
+| 32 | Pärnu part | 8,740 |
+| 33 | Pärnu remainder plus areas including Sindi and Mõisaküla | 8,765 |
+| 35 | Pärnumaa | 8,777 |
+| 36 | Pärnumaa | 8,924 |
+| 38 | Pärnumaa | 8,356 |
+| 39 | Saaremaa including Muhu | 7,555 |
+| 40 | Saaremaa including Leisi | 9,614 |
+| 42 | Saaremaa including Kuressaare | 8,353 |
+
+The table follows [Päewaleht, 26 February 1938, printed p. 5, PDF scan 8](https://dea.digar.ee/?a=is&oid=paevalehtew19380226&type=staticpdf#page=8) and [28 February, printed p. 5, PDF scan 6](https://dea.digar.ee/?a=is&oid=paevalehtew19380228&type=staticpdf#page=6). These are repeated reports from one paper. The 28 February text layer reads 3,765 for 33, while the scan supports 8,765. [Postimees, 26 February 1938, p. 5](https://dea.digar.ee/?a=is&oid=postimeesew19380226&type=staticpdf#page=5) may share the same source. It describes 7,899 in 20 as attendance. For 39 its text layer gives 7,555 while OCR of the cropped number gives 1,555. For 40 the scan supports the district number 40 where the text layer reads 49.
+
+The area labels follow the schedule in Riigi Teataja 71, 3 September 1937, act 592, annex 1, [p. 1361, PDF 53](https://dea.digar.ee/?a=is&oid=AKriigiteataja19370903&type=staticpdf#page=53) and [p. 1362, PDF 54](https://dea.digar.ee/?a=is&oid=AKriigiteataja19370903&type=staticpdf#page=54). Koeru is the local press label for 20.
+
+### Järvamaa reports during checking
+
+[Järva Teataja, 28 February 1938, PDF 9](https://dea.digar.ee/?a=is&oid=jarvateatajaew19380228&type=staticpdf#page=9) discusses checks against preliminary results. The participation paragraph and separate invalid-vote breakdown may reflect different stages.
+
+| Constituency | Eligible voters | Attendance | Invalid votes |
+|---:|---:|---:|---:|
+| 20 | 7,480 | 5,643 | 27 |
+| 22 | 8,397 | — | 41 |
+
+For 22, attendance reads 6,009 in the text layer and 6,000 in repeated OCR of the scan. The invalid-vote label spans a line break and one OCR pass clipped a digit of 41. [Teataja, 28 February 1938, PDF 2](https://dea.digar.ee/?a=is&oid=teatajakaja19380228&type=staticpdf#page=2) and [Pärnumaa Teataja, 1 March 1938, PDF 2](https://dea.digar.ee/?a=is&oid=parnumaateataja19380301&type=staticpdf#page=2) both report 8,396 eligible and 6,070 attending for 22. In the same reports a figure of 7,478 has an unclear meaning. The heading reads 29 in the text layer and 20 in the scan. It is excluded from both measures.
+
+### Preliminary vote breakdowns in Pärnu and Pärnumaa
+
+[Pärnumaa Teataja, 26 February 1938, PDF 10](https://dea.digar.ee/?a=is&oid=parnumaateataja19380226&type=staticpdf#page=10) prints district totals separately from polling stations. The rotated headings identify votes cast, valid votes and votes declared invalid. The two classifications add to the published votes cast in each row. Attendance remains unverified.
+
+| Constituency | Eligible voters | Votes cast | Valid votes | Invalid votes |
+|---:|---:|---:|---:|---:|
+| 32 | 8,740 | 6,825 | 6,764 | 61 |
+| 33 | 8,765 | 7,152 | 7,098 | 54 |
+| 35 | 8,777 | 6,245 | 6,191 | 54 |
+| 36 | 8,924 | 6,875 | 6,839 | 36 |
+| 38 | 8,356 | 6,815 | 6,803 | 12 |
+
+### Regional reports for Petserimaa and Saaremaa
+
+The same regional series appears on PDF page 7 of [Järva Teataja](https://dea.digar.ee/?a=is&oid=jarvateatajaew19380228&type=staticpdf#page=7), [Teataja](https://dea.digar.ee/?a=is&oid=teatajakaja19380228&type=staticpdf#page=7) and [Tartumaa Teataja](https://dea.digar.ee/?a=is&oid=tartumaateataja19380228&type=staticpdf#page=7), all 28 February 1938, and [Pärnumaa Teataja, 1 March 1938](https://dea.digar.ee/?a=is&oid=parnumaateataja19380301&type=staticpdf#page=7). For 31 the four scans support 9,880 eligible against 9,860 in the national papers. Text layers also give 9,889 and a truncated 880.
+
+| Constituency | Regional electorate | Attendance from scans | Reported turnout |
+|---:|---:|---:|---:|
+| 39 | 7,555 | 5,857 | 83.3% |
+| 40 | 9,614 | 6,383 | 66.6% |
+| 42 | 8,353 | 6,595 | 83.3% |
+
+All three reported rates disagree with the count ratios. Attendance remains provisional. For 39 some text layers give 6,857. For 40 they also give 6,983 and the incomplete reading `0383`. For 42 the alternatives include 6,503 and a fragment `650` in the text layers and 6,593 or 6,395 in some OCR passes. No counts were reconstructed from rates or subtotals.
 
 ## Additional constituency reports
 

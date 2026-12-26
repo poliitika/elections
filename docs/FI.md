@@ -1,6 +1,6 @@
 # Finland — Eduskunta elections, 1979–2023
 
-See also [Municipal elections, 1918](FI-1918-municipal.md), [Municipal elections, 1919](FI-1919-municipal.md), [Municipal elections, 1920](FI-1920-municipal.md), [Municipal elections, 1921](FI-1921-municipal.md), [Municipal elections, 1922](FI-1922-municipal.md), [Municipal elections, 1923](FI-1923-municipal.md), [Municipal elections, 1924](FI-1924-municipal.md), [Municipal elections, 1925](FI-1925-municipal.md), [Municipal elections, 1928](FI-1928-municipal.md), [Municipal elections, 1930](FI-1930-municipal.md) and [Municipal elections, 1933 and 1936](FI-1933-1936-municipal.md) for the national returns and the Helsinki and Turku polls.
+See also [Municipal elections, 1918](FI-1918-municipal.md), [Municipal elections, 1919](FI-1919-municipal.md), [Municipal elections, 1920](FI-1920-municipal.md), [Municipal elections, 1921](FI-1921-municipal.md), [Municipal elections, 1922](FI-1922-municipal.md), [Municipal elections, 1923](FI-1923-municipal.md), [Municipal elections, 1924](FI-1924-municipal.md), [Municipal elections, 1925](FI-1925-municipal.md), [Municipal elections, 1928](FI-1928-municipal.md), [Municipal elections, 1930](FI-1930-municipal.md) and [Municipal elections, 1933 and 1936](FI-1933-1936-municipal.md) for the national returns and the Helsinki and Turku polls. The guide to the [1939 municipal election postponements](FI-1939-municipal.md) covers the extension of mainland council terms through 1945 and Åland’s separate 1941 elections.
 
 ## Historical elections and terms
 

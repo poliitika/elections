@@ -1,6 +1,6 @@
 # Latvia’s municipal elections, 1928
 
-Rīgas Jūrmala voted in January, Rīga and Sabile in February. The Interior Ministry scheduled four rural contests for **25–26 February**. The rural dates remain unconfirmed at parish level. Sources checked 26 December 2026.
+Rīgas Jūrmala voted in January. Rīga, Sabile, Ķemeri and Bauska voted in February. Press reports also place the Jelgava poll in February. The Interior Ministry scheduled four rural contests for **25–26 February**. The rural dates remain unconfirmed at parish level. Sources checked 26 December 2026.
 
 ## Confirmed city polls
 
@@ -8,11 +8,31 @@ Rīgas Jūrmala voted in January, Rīga and Sabile in February. The Interior Min
 | --- | --- | --- |
 | Rīgas Jūrmala | 28–29 January | [27 February, no. 47, p. 3, third column](https://dom.lndb.lv/data/obj/file/955469.pdf#page=3). The term was three years. Eight numbered list headings (1–8) appear under elected councillors before a separate section for substitutes. |
 | Rīga | 18–19 February | [5 March, no. 52, p. 5, opening lines](https://dom.lndb.lv/data/obj/file/956547.pdf#page=5). The board completed its election work on 1 March. |
-| Sabile | 18–19 February | [10 March, no. 57, p. 4, upper left](https://dom.lndb.lv/data/obj/file/957458.pdf#page=4). The notice also mentions 21 February, after voting. |
+| Sabile | 18–19 February | [10 March, no. 57, p. 4, upper left](https://dom.lndb.lv/data/obj/file/957458.pdf#page=4). The board completed election work on 21 February. |
+| Ķemeri | 25–26 February | [7 March, no. 54, p. 3, upper right](https://dom.lndb.lv/data/obj/file/956699.pdf#page=3). |
+| Bauska | 25–26 February | [13 March, no. 59, p. 4, upper right](https://dom.lndb.lv/data/obj/file/957302.pdf#page=4). |
 
-The boards cite § 30 of the provisional rules for city council elections. The [Cities Act, 6 December 1930, no. 22, act 183, p. 439, repeal provision, item 2](https://dom.lndb.lv/data/obj/file/20953767.pdf#page=15) identifies the earlier rules as 1919 no. 125 and lists amendments through 1927 no. 52. The full amended text, franchise, reasons for the different dates and legal effect of publication in 1928 remain unverified. The March calendar and four-year term in the [1931 survey](LV-1931-municipal.md) come from the later Act.
+The boards of Rīgas Jūrmala, Rīga, Sabile and Ķemeri cite § 30 of the provisional rules for city council elections. The [Cities Act, 6 December 1930, no. 22, act 183, p. 439, repeal provision, item 2](https://dom.lndb.lv/data/obj/file/20953767.pdf#page=15) identifies the earlier rules as 1919 no. 125 and lists amendments through 1927 no. 52. The full amended text, franchise, reasons for the different dates and legal effect of publication in 1928 remain unverified. The March calendar and four-year term in the [1931 survey](LV-1931-municipal.md) come from the later Act.
 
-Vote and seat totals for Rīgas Jūrmala and Sabile remain unverified. [*Pēdējā Brīdī*, 8 March, no. 55, p. 5, lower right](https://dom.lndb.lv/data/obj/file/742116.pdf#page=5) reports on Rīga’s newly elected councillors. The numerical results below come from the municipal yearbook.
+[*Pēdējā Brīdī*, 8 March, no. 55, p. 5, lower right](https://dom.lndb.lv/data/obj/file/742116.pdf#page=5) reports on Rīga’s newly elected councillors. The [Rīga results](#rīga) come from the municipal yearbook.
+
+### Reports from other cities
+
+**Rīgas Jūrmala and Sabile.** A Rīga dispatch dated 29 January in [*Dorpater Zeitung*, 1 February, no. 26, p. 4, column 1](https://dea.digar.ee/cgi-bin/dea?a=is&oid=dorpaterzeitung19280201&type=staticpdf#page=4) reports voting in Rīgas Jūrmala on 28–29 January, referring to the previous day and the day of the dispatch. The two German seats were a forecast. In Sabile, 21 February marks completion of election work, with no evidence of a third polling day or certification. Participation, vote totals and seats won remain unverified for both cities. The sources establish no dispute, review decision or repeat poll.
+
+**Jelgava.** The same dispatch announced 11–12 February. Two reports dated Monday 13 February describe voting on Saturday and Sunday, placing the poll on **11–12 February** by calendar. [*Postimees*, 15 February, no. 45, p. 7, column 1](https://dea.digar.ee/cgi-bin/dea?a=is&oid=postimeesew19280215&type=staticpdf#page=7) and [*Waba Maa*, 15 February, p. 5, columns 2–3](https://dea.digar.ee/cgi-bin/dea?a=is&oid=wabamaa19280215&type=staticpdf#page=5) appear to share a dispatch. They give only a partial breakdown.
+
+| Measure | Previous council | Postimees | Waba Maa |
+| --- | ---: | ---: | ---: |
+| Communist seats | 11 | 4 | 4 |
+| Social Democratic seats | 9 | About 17 | At least 17 |
+| Participation | — | About 85% | About 85% (uncertain) |
+
+[*Päewaleht*, 15 February, p. 4, middle left](https://dea.digar.ee/cgi-bin/dea?a=is&oid=paevalehtew19280215&type=staticpdf#page=4) also reports 85% participation, 4 Communist seats and 17 Social Democratic seats. Three readings of the *Waba Maa* page give 85% where the text layer suggests 35%. The reports provide neither a voter count nor a register total.
+
+[*Revaler Bote*, 6 March, no. 53, p. 2, column 1](https://dea.digar.ee/cgi-bin/dea?a=is&oid=revalerboteeinzige19280306&type=staticpdf#page=2) reports that a civic bloc held 27 votes within the council. [*Dorpater Zeitung*, 24 March, no. 69, p. 2, column 1](https://dea.digar.ee/cgi-bin/dea?a=is&oid=dorpaterzeitung19280324&type=staticpdf#page=2) describes the newly elected councillors meeting on a Wednesday evening for internal elections. Six readings of the page suggest **50 councillors** against 60 in the text layer. The council size remains tentative. Neither account establishes a popular vote count or a reviewed seat allocation.
+
+**Tukums.** A 5 March dispatch in the same 6 March *Revaler Bote* (p. 2, column 1, above Jelgava) reports **247 of 4,328 votes** for German list no. 1. Repeated readings support those figures despite unclear digits. The calculated **5.71%** is the list’s vote share. The paper gives an electoral coefficient of 175 and appears to project two seats. The poll date, turnout and final allocation remain unverified.
 
 ## Rīga
 

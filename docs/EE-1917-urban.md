@@ -1,6 +1,6 @@
 # Estonian city council elections in 1917
 
-Sources checked on 23 December 2026.
+Sources checked on 23 and 26 December 2026.
 
 Section 2 of Estonia’s 4 March 1919 order refers to § 3 of the Russian Provisional Government’s city election rules of **15 April 1917 Julian (28 April Gregorian)**. The 1919 order also introduced later provisions. The original 1917 text was unavailable for this check. [Riigi Teataja, 7 March 1919, no. 14, art. 33, PDF p. 1](https://dea.digar.ee/?a=is&oid=AKriigiteataja19190307&type=staticpdf#page=1).
 
@@ -48,9 +48,17 @@ The new council first met on **11 September Julian (24 September Gregorian)**. P
 
 The city council poll took place on **23 July Julian (5 August Gregorian) 1917**. The pre-poll notice gives 23 July and the 24 July issue reports completed voting and the start of counting. The notice appeared under a Friday 21 July masthead, which corresponds to Friday 3 August Gregorian and supports the Julian reading. The National Archives dates a related voter-list file to 5–23 July. [Postimees, Pärnu edition, 21 July 1917, scan p. 1](https://dea.digar.ee/?a=is&oid=postimeesparnuva19170721&type=staticpdf#page=1) · [24 July 1917, scan p. 1](https://dea.digar.ee/?a=is&oid=postimeesparnuva19170724&type=staticpdf#page=1) · [National Archives, EAA.3569.1.262](https://ais.ra.ee/et/description-unit/view?id=200251248089).
 
-The 27 July local return reports **8,934 registered voters** (8,159 civilians and 775 military), **7,287 issued voting cards** and **6,462 participants**. The difference of 825 is the number of cardholders who did not come to vote. Participation was **72.33% of registered voters** and **88.68% of cardholders**. The seven lists received **239, 102, 2,437, 1,037, 103, 411 and 2,084 votes** in numbered order. Their **6,413** votes and the **49** votes reported invalid sum to 6,462. Other reports give different vote totals. *Postimees* on 25 July gives **6,369** and *Tallinna Teataja* on 28 July gives **6,371**. [Postimees, Pärnu edition, 27 July 1917, scan p. 1](https://dea.digar.ee/?a=is&oid=postimeesparnuva19170727&type=staticpdf#page=1) · [Postimees, 25 July 1917, p. 3](https://dea.digar.ee/?a=d&d=postimeesew19170725.2.44) · [Tallinna Teataja, 28 July 1917, p. 2](https://dea.digar.ee/?a=d&d=tallinnateataja19170728.2.49).
+The 27 July local return reports **8,934 registered voters** (8,159 civilians and 775 military), **7,287 issued voting cards** and **6,462 participants**. The difference of 825 is the number of cardholders who did not come to vote. Participation was **72.33% of registered voters** and **88.68% of cardholders**. The local list votes total **6,413**. Adding the **49** votes reported invalid gives 6,462.
 
-The local return reports 114 votes per mandate, and August coverage discusses mandate counting. The council size, final seat allocation and physical ballot-paper counts remain unverified. The National Archives catalogues a separate voter-list file and digitized minutes. The minutes link leads to the Saaga login page. [Postimees, Pärnu edition, 27 July 1917, scan p. 1](https://dea.digar.ee/?a=is&oid=postimeesparnuva19170727&type=staticpdf#page=1) · [10 August 1917, scan p. 1](https://dea.digar.ee/?a=is&oid=postimeesparnuva19170810&type=staticpdf#page=1) · [11 August 1917, scan p. 1](https://dea.digar.ee/?a=is&oid=postimeesparnuva19170811&type=staticpdf#page=1) · [National Archives, EAA.3569.1.336](https://ais.ra.ee/et/description-unit/view?id=200251248798) · [EAA.3569.1.100](https://ais.ra.ee/et/description-unit/view?id=200251247646) · [Saaga](https://www.ra.ee/dgs/_purl.php?shc=EAA.3569.1.100).
+| Report (1917) | Julian date | Gregorian date | Order | List votes | Sum |
+|---|---|---|---|---|---:|
+| [Postimees, p. 3](https://dea.digar.ee/?a=d&d=postimeesew19170725.2.44) | 25 July | 7 August | Press order | 2,069, 227, 99, 2,434, 1,029, 103, 408 | 6,369 |
+| [Postimees, Pärnu edition, scan p. 1](https://dea.digar.ee/?a=is&oid=postimeesparnuva19170727&type=staticpdf#page=1) | 27 July | 9 August | Lists 1–7 | 239, 102, 2,437, 1,037, 103, 411, 2,084 | 6,413 |
+| [Tallinna Teataja, p. 2](https://dea.digar.ee/?a=d&d=tallinnateataja19170728.2.49) | 28 July | 10 August | Lists 1–7 | 229, 99, 2,434, 1,029, 103, 408, 2,069 | 6,371 |
+
+After reordering, the 25 and 28 July reports differ only by **227 versus 229**. The 27 July local return exceeds the 28 July total by **42 votes**. The differences for lists 1–7 are 10, 3, 3, 8, 0, 3 and 15 respectively.
+
+The local return reports 114 votes per mandate, and August coverage discusses mandate counting. The authorized council size, final vote totals and seat allocation, physical ballot-paper counts and any formal challenge or ruling remain unverified. The National Archives catalogues a separate voter-list file and digitized minutes. The minutes link leads to the Saaga login page. [Postimees, Pärnu edition, 27 July 1917, scan p. 1](https://dea.digar.ee/?a=is&oid=postimeesparnuva19170727&type=staticpdf#page=1) · [10 August 1917, scan p. 1](https://dea.digar.ee/?a=is&oid=postimeesparnuva19170810&type=staticpdf#page=1) · [11 August 1917, scan p. 1](https://dea.digar.ee/?a=is&oid=postimeesparnuva19170811&type=staticpdf#page=1) · [National Archives, EAA.3569.1.336](https://ais.ra.ee/et/description-unit/view?id=200251248798) · [EAA.3569.1.100](https://ais.ra.ee/et/description-unit/view?id=200251247646) · [Saaga](https://www.ra.ee/dgs/_purl.php?shc=EAA.3569.1.100).
 
 ## Viljandi
 

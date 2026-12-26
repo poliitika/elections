@@ -220,7 +220,7 @@ The [rural council returns](EE-1917-rural.md) document 21 seats in Lihula and 19
 
 #### County councils in 1918–1920
 
-The [county council records](EE-1918-1920-county.md) document resumed sittings in Viljandi and Pärnu in November 1918. Twelve councillors attended the Pärnu sitting. The sources leave the council’s full size and any general county election in 1918–1920 unverified. The September 1920 law set out the procedure for the 1921 elections.
+The [county council records](EE-1918-1920-county.md) document resumed sittings in Viljandi and Pärnu in November 1918. Twelve councillors attended the Pärnu sitting. On 30 December 1918 the Temporary Government extended existing city, county and rural municipal council mandates until further order. The sources leave the Pärnu council’s full size and any general county election in 1918–1920 unverified. The September 1920 law set out the procedure for the 1921 elections.
 
 #### 1919 rural council elections
 

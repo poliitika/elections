@@ -6,7 +6,7 @@ The rural election law distinguished envelopes and slips. Identical duplicate sl
 
 ## County surveys
 
-The *Maaomavalitsus* tables cover the February rural poll, with May polling also recorded for [Valgamaa](#valgamaa-municipal-returns) and Petserimaa. Calculated turnout uses the attendance and electorate shown and rounds to two decimal places. The Petserimaa, [Pärnumaa](#pärnumaa-municipal-returns), [Saaremaa](#saaremaa-municipal-returns), [Tartumaa](#tartumaa-municipal-returns), [Viljandimaa](#viljandimaa-municipal-returns) and [Virumaa](#virumaa-municipal-returns) list-vote figures sum the published group tallies. For Pärnumaa, the published totals give 28,613 participants and 28,350 votes. The municipal entries give 28,713 participants and 28,370 votes. For [Järvamaa](#järvamaa-municipal-returns), the summary uses the printed 18,544 votes. The individual group entries sum to 18,814. The [Harjumaa](#harjumaa-municipal-returns), [Läänemaa](#läänemaa-municipal-returns) and Võrumaa rows exclude the boroughs included in the published surveys. Their rural turnout rates are calculated from the remaining rows. For Harjumaa, the published subtotals and footnote give 34,312 rural votes, while the [municipal entries give 34,298](#harjumaa-vote-totals). Dashes mark figures omitted from this transcription. The conflicting electorate counts for Petserimaa leave its turnout rate unresolved.
+The *Maaomavalitsus* tables cover the February rural poll, with May polling also recorded for [Valgamaa](#valgamaa-municipal-returns) and Petserimaa. Calculated turnout uses the attendance and electorate shown and rounds to two decimal places. The Petserimaa, [Pärnumaa](#pärnumaa-municipal-returns), [Saaremaa](#saaremaa-municipal-returns), [Tartumaa](#tartumaa-municipal-returns), [Viljandimaa](#viljandimaa-municipal-returns) and [Virumaa](#virumaa-municipal-returns) list-vote figures sum the published group tallies. For Pärnumaa, the published totals give 28,613 participants and 28,350 votes. The municipal entries give 28,713 participants and 28,370 votes. For [Järvamaa](#järvamaa-municipal-returns), the summary uses the printed 18,544 votes. The individual group entries sum to 18,814. The [Harjumaa](#harjumaa-municipal-returns), [Läänemaa](#läänemaa-municipal-returns) and [Võrumaa](#võrumaa-municipal-returns) rows exclude the boroughs included in the published surveys. Their rural turnout rates are calculated from the remaining rows. For Harjumaa, the published subtotals and footnote give 34,312 rural votes, while the [municipal entries give 34,298](#harjumaa-vote-totals). Dashes mark figures omitted from this transcription. The conflicting electorate counts for Petserimaa leave its turnout rate unresolved.
 
 | Survey | Municipal rows | Eligible | Attended | Printed turnout | Calculated turnout | List votes | Seats | Source, printed pages |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
@@ -1584,6 +1584,227 @@ Each cell gives **votes/seats**. Of 640 cells, 402 have neither figure and are l
 [Kaja, 14 September 1927, p. 7](https://dea.digar.ee/?a=is&oid=kaja19270914-1&type=staticpdf#page=7) associates the general round with 20–21 February and repeats the figures of 64 councils, 72,443 electors, 48,236 participants and 1,125 seats. Its People’s Party vote reads 1,876 with 42 seats. Both the survey total and the sum of B entries give **1,867** with 42 seats. The tables use the survey figures and do not assign the general dates to individual municipalities.
 
 The Tartu county council election of 20–21 March 1927 had 78,958 electors, 35,923 participants and 25 seats (*Maaomavalitsus*, 10 May 1927, [p. 146](https://www.digar.ee/arhiiv/et/download/135807#page=14) and [p. 147](https://www.digar.ee/arhiiv/et/download/135807#page=15)). The rural totals exclude that election, the Tartu city election and all borough council elections.
+
+## Võrumaa municipal returns
+
+*Maaomavalitsus*, [25 April 1927, no. 8](https://www.digar.ee/arhiiv/et/download/135811#page=1), combines **45 rural municipalities and two boroughs** in a single table. [Page 130](https://www.digar.ee/arhiiv/et/download/135811#page=14) gives the municipalities, roll, attendance, turnout, list counts and groups A–D. [Page 131](https://www.digar.ee/arhiiv/et/download/135811#page=15) continues the same rows with groups E–K and the final vote and seat columns. The row alignment continues across the extra space after Räpina (31).
+
+Only **43 rural rows** and the two boroughs have numbers. In place of figures, Kooraste (11) has a protest notice and Mõniste (22) a new-election notice. Their numerical fields are blank across both pages. No separate footnote was found that explains the differences below.
+
+| Coverage | Roll | Attendance | Printed turnout | Calculated | Lists | Votes | Council seats | Gap | Group seats |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Rows 1–47, combined | 45,341 | 30,400 | 60.5% | 67.05% | 468 | 30,246 | 758 | 154 | 767 |
+| Boroughs, rows 46–47 | 1,144 | 951 |  | 83.13% | 16 | 951 | 30 | 0 | 30 |
+| Rural, rows 1–45 | 44,197 | 29,449 |  | 66.63% | 452 | 29,295 | 728 | 154 | 737 |
+
+The overview’s rural subtotal can be obtained by subtracting Antsla and Võõpsu boroughs from the published total or by summing the 43 available rural returns with the Saru reading explained below. The survey prints 60.5% for both types of council together. The counts give 67.05% combined and 66.63% rural. No rural rate is printed. Council seats come from the final column. Group seats sum the individual entries across A–K.
+
+### Võrumaa turnout and council size
+
+Vana-Antsla (2), Uue-Antsla (3) and Võru (45) are rural returns. The table retains Kioma (9) and the reading Moisekatsi (21), where the vowel mark is uncertain. Calculated turnout is 100 × attendance divided by roll, rounded half up directly to the stated precision.
+
+At the precision printed for each row, 26 rates differ from the calculated rates. The differences exceed one percentage point in Uue-Antsla (66% printed, 58.72% calculated), Valgjärve (76.5%, 82.92%) and Antsla borough (82.5%, 81.45%). The other differences occur in rows 2, 4, 5, 10, 12, 14, 16, 18–21, 25, 27, 28, 32, 34, 36–39, 43, 44 and 47.
+
+| No. | Municipality | Roll | Attendance | Printed | Calculated | Lists | Seats | Votes | Gap |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | Aleksandri | 1,548 | 964 | 62% | 62.27% | 13 | 20 | 957 | 7 |
+| 2 | Vana-Antsla | 2,067 | 1,297 | 62% | 62.75% | 12 | 24 | 1,297 | 0 |
+| 3 | Uue-Antsla | 1,238 | 727 | 66% | 58.72% | 8 | 17 | 727 | 0 |
+| 4 | Erastvere | 1,345 | 923 | 68.5% | 68.62% | 7 | 18 | 922 | 1 |
+| 5 | Haanja | 1,835 | 966 | 52% | 52.64% | 8 | 21 | 966 | 0 |
+| 6 | Kahkva | 682 | 406 | 59.5% | 59.53% | 6 | 15 | 406 | 0 |
+| 7 | Karilatsi | 471 | 341 | 72% | 72.40% | 9 | 15 | 341 | 0 |
+| 8 | Kasaritsa | 2,021 | 1,135 | 56% | 56.16% | 16 | 23 | 1,134 | 1 |
+| 9 | Kioma | 487 | 320 | 66% | 65.71% | 9 | 15 | 320 | 0 |
+| 10 | Koiola | 1,824 | 1,144 | 62.5% | 62.72% | 16 | 22 | 1,144 | 0 |
+| 11 | Kooraste (protest) |  |  |  |  |  |  |  |  |
+| 12 | Krabi | 415 | 363 | 87.3% | 87.47% | 11 | 15 | 363 | 0 |
+| 13 | Kähri | 461 | 314 | 68% | 68.11% | 7 | 15 | 314 | 0 |
+| 14 | Kärgula | 689 | 507 | 73.5% | 73.58% | 10 | 15 | 507 | 0 |
+| 15 | Kõlleste | 891 | 682 | 76.5% | 76.54% | 12 | 15 | 682 | 0 |
+| 16 | Vana-Laitsna | 391 | 280 | 71.5% | 71.61% | 4 | 15 | 271 | 9 |
+| 17 | Lasva | 606 | 439 | 72% | 72.44% | 10 | 15 | 439 | 0 |
+| 18 | Linnamäe | 555 | 437 | 78.5% | 78.74% | 8 | 15 | 434 | 3 |
+| 19 | Loosi | 795 | 516 | 64.5% | 64.91% | 11 | 15 | 516 | 0 |
+| 20 | Misso | 1,210 | 1,011 | 83.5% | 83.55% | 10 | 18 | 1,011 | 0 |
+| 21 | Moisekatsi | 1,171 | 897 | 76.5% | 76.60% | 16 | 17 | 837 | 60 |
+| 22 | Mõniste (new election) |  |  |  |  |  |  |  |  |
+| 23 | Nursi | 715 | 445 | 62% | 62.24% | 7 | 15 | 445 | 0 |
+| 24 | Orava | 1,591 | 867 | 54.5% | 54.49% | 5 | 21 | 864 | 3 |
+| 25 | Peri | 1,436 | 887 | 61.5% | 61.77% | 20 | 19 | 878 | 9 |
+| 26 | Pindi | 674 | 371 | 55% | 55.04% | 7 | 15 | 371 | 0 |
+| 27 | Põlgaste | 645 | 407 | 63.5% | 63.10% | 6 | 15 | 407 | 0 |
+| 28 | Rogosi | 620 | 445 | 71.5% | 71.77% | 9 | 15 | 445 | 0 |
+| 29 | Vana-Roosa | 1,027 | 668 | 65% | 65.04% | 11 | 15 | 668 | 0 |
+| 30 | Vastse-Roosa | 306 | 264 | 86% | 86.27% | 13 | 15 | 264 | 0 |
+| 31 | Räpina | 2,261 | 1,478 | 65% | 65.37% | 9 | 25 | 1,464 | 14 |
+| 32 | Rõuge | 947 | 690 | 72% | 72.86% | 20 | 16 | 689 | 1 |
+| 33 | Saaluse | 899 | 543 | 60% | 60.40% | 5 | 15 | 542 | 1 |
+| 34 | Saru | 558 | 462 | 82% | 82.80% | 18 | 15 | 462 (derived) | 0 |
+| 35 | Sõmerpalu | 868 | 559 | 64% | 64.40% | 6 | 15 | 559 | 0 |
+| 36 | Timo | 627 | 388 | 61.5% | 61.88% | 9 | 15 | 388 | 0 |
+| 37 | Toolamaa | 597 | 412 | 68.5% | 69.01% | 8 | 15 | 412 | 0 |
+| 38 | Tsooru | 1,188 | 792 | 66.5% | 66.67% | 8 | 17 | 791 | 1 |
+| 39 | Urvaste | 876 | 690 | 78.7% | 78.77% | 9 | 15 | 690 | 0 |
+| 40 | Vaabina | 981 | 619 | 63% | 63.10% | 7 | 16 | 619 | 0 |
+| 41 | Valgjärve | 1,101 | 913 | 76.5% | 82.92% | 22 | 18 | 907 | 6 |
+| 42 | Vastseliina | 2,087 | 1,511 | 72% | 72.40% | 16 | 22 | 1,473 | 38 |
+| 43 | Veriora | 1,327 | 887 | 66.5% | 66.84% | 10 | 18 | 887 | 0 |
+| 44 | Viitina | 1,002 | 770 | 76.5% | 76.85% | 19 | 15 | 770 | 0 |
+| 45 | Võru | 1,162 | 712 | 61.3% | 61.27% | 5 | 16 | 712 | 0 |
+
+Only the outer digits 4 and 2 of **Saru’s vote total** (34) are clear. A 186 + B 46 + C 46 + E 89 + G 34 + H 36 + J 25 gives 462. Subtracting the other 44 readable totals from 30,246 also gives 462. The zero gap for Saru depends on this derivation. Every other readable final vote total agrees with its group entries.
+
+The gap is attendance less votes. The **154 difference remains unclassified**. Fourteen rural returns have a positive gap, including Moisekatsi (60), Vastseliina (38) and Räpina (14). The other 29 numerical rural returns and both boroughs balance. The survey gives no separate counts of invalid or blank ballots.
+
+### Boroughs excluded from the Võrumaa subtotal
+
+| No. | Municipality | Roll | Attendance | Printed | Calculated | Lists | Seats | Votes | Gap |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 46 | Antsla borough | 787 | 641 | 82.5% | 81.45% | 10 | 15 | 641 | 0 |
+| 47 | Võõpsu borough | 357 | 310 | 86.5% | 86.83% | 6 | 15 | 310 | 0 |
+
+The [urban guide](EE-1926-1927-urban.md#boroughs-in-the-võrumaa-survey) covers these two councils separately. [Võru Teataja, 11 January 1927, p. 3](https://dea.digar.ee/?a=is&oid=woruteataja19270111&type=staticpdf#page=3) reports both borough elections of 8–9 January.
+
+* **Antsla** has B 63/1, E 259/8 and H 319/6 in the survey. E’s eight seats and the other groups’ seven reproduce the earlier split. The local report gives 787 electors, 641 participants and 81.5%. Direct rounding gives 81.4% at one decimal. The survey prints 82.5%. The urban guide also records more than 700 electors and 640 participants in [Postimees, 11 January 1927, p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19270111&type=staticpdf#page=2).
+* **Võõpsu** has six lists in the survey. Only H has figures, with 310 votes and 15 seats. The earlier account reports 357 electors and 310 participants, with 86.9% turnout against the survey’s 86.5%. Its five seat figures of 5, 3, 4, 1 and 2 sum to 15. They do not establish a seat figure for a sixth list.
+
+### Võrumaa list votes and seats
+
+The local key follows the eleven pairs across the spread. List counts apply to the municipality or borough. The combined votes and printed seats cover both types of council. Row seats sum the reported group entries. The rural columns exclude the two boroughs. Both printed percentage columns cover the combined table.
+
+| Group | Description | Combined votes | Printed seats | Row seats | Rural votes | Rural row seats | Printed vote % | Printed seat % |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| A | Farmers’ Assemblies | 4,854 | 136 | 136 | 4,854 | 136 | 16.04 | 18.0 |
+| B | People’s Party | 515 | 11 | 11 | 452 | 10 | 1.72 | 1.45 |
+| C | Settlers, state tenants and smallholders’ association | 3,808 | 99 | 99 | 3,808 | 99 | 12.6 | 13.1 |
+| D | Labour Party | 89 (derived) | 3 | 3 | 89 | 3 | 0.29 | 0.39 |
+| E | Estonian Socialist Workers’ Party | 2,077 | 50 | 50 | 1,818 | 42 | 6.85 | 6.6 |
+| F | Other farmers’ lists outside the Farmers’ Assemblies | 7,962 | 198 | 198 | 7,962 | 198 | 26.2 | 26.07 |
+| G | Other settlers’ lists outside the association | 1,856 | 40 | 40 | 1,856 | 40 | 6.15 | 5.28 |
+| H | Other non-party bourgeois lists | 1,610 | 43 | 43 | 981 | 22 | 5.35 | 5.68 |
+| I | Village and community mixed lists | 996 | 21 | 21 | 996 | 21 | 3.3 | 2.78 |
+| J | Landless people and workers | 4,405 | 108 | 117 | 4,405 | 117 | 14.6 | 14.2 |
+| K | Miscellaneous mixed lists | 2,074 | 49 | 49 | 2,074 | 49 | 6.9 | 6.45 |
+|  | Total | 30,246 | 758 | 767 | 29,295 | 737 | 100.00 | 100.00 |
+
+The printed **D vote subtotal** is damaged. Nursi (23) contributes 61/2 and Rogosi (28) 28/1, giving 89 votes. The ten other legible group subtotals agree with their row sums and leave 89 of 30,246 votes. Each printed percentage column adds to 100.00%, though individual shares differ from recalculation. For example, F has 26.32% of the votes and 26.12% of the 758 seats, against 26.2% and 26.07% printed.
+
+**Rõuge (32) and group J show the same nine-seat excess.** Rõuge’s entries give 689 votes and 25 seats, including 64 votes and nine seats in J. The final column gives 16 seats. J adds to 117 seats against 108 printed. The other 44 numerical rows and ten other group seat columns agree. Retaining those readings gives 767 group seats combined and 737 rural, against 758 and 728 respectively in the final column.
+
+Each cell gives **votes/seats**. Of 517 possible pairs, 22 belong to the two notices and 286 are empty on rows with numbers. There are 187 complete pairs and 22 vote figures with an unreported seat count, marked by a dash after the slash. No zero is assumed. The last column sums reported seats across both tables. Rows 46 and 47 appear for comparison only.
+
+#### Võrumaa groups A–F
+
+| No. | Municipality | A | B | C | D | E | F |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | Aleksandri |  |  | 64/— |  |  | 563/13 |
+| 2 | Vana-Antsla |  | 92/1 | 136/2 |  | 355/7 | 414/9 |
+| 3 | Uue-Antsla | 291/8 |  | 98/2 |  | 171/4 |  |
+| 4 | Erastvere | 399/8 |  | 273/6 |  |  |  |
+| 5 | Haanja | 475/11 | 56/1 | 63/1 |  |  |  |
+| 6 | Kahkva |  |  |  |  |  | 250/10 |
+| 7 | Karilatsi |  |  |  |  |  | 154/7 |
+| 8 | Kasaritsa | 204/4 |  | 92/2 |  |  | 108/2 |
+| 9 | Kioma |  |  | 30/1 |  |  | 123/7 |
+| 10 | Koiola | 32/— |  |  |  | 382/9 | 407/9 |
+| 11 | Kooraste (protest) |  |  |  |  |  |  |
+| 12 | Krabi | 108/5 |  | 70/3 |  | 54/2 | 85/4 |
+| 13 | Kähri |  |  |  |  |  | 158/8 |
+| 14 | Kärgula | 83/3 | 47/1 |  |  | 68/2 | 114/4 |
+| 15 | Kõlleste | 295/7 | 45/1 |  |  |  |  |
+| 16 | Vana-Laitsna | 141/8 |  |  |  |  |  |
+| 17 | Lasva |  |  | 54/2 |  |  | 243/9 |
+| 18 | Linnamäe | 103/4 |  | 48/1 |  |  | 24/— |
+| 19 | Loosi |  |  | 32/1 |  |  | 258/8 |
+| 20 | Misso |  |  | 142/3 |  |  | 315/5 |
+| 21 | Moisekatsi |  |  | 65/1 |  |  | 374/8 |
+| 22 | Mõniste (new election) |  |  |  |  |  |  |
+| 23 | Nursi | 158/6 |  | 100/3 | 61/2 |  | 24/— |
+| 24 | Orava |  |  | 123/3 |  |  | 386/9 |
+| 25 | Peri |  |  |  |  |  | 646/14 |
+| 26 | Pindi | 85/4 |  | 41/2 |  |  | 40/2 |
+| 27 | Põlgaste |  |  | 179/7 |  |  | 187/7 |
+| 28 | Rogosi | 222/9 |  | 149/4 | 28/1 |  |  |
+| 29 | Vana-Roosa |  |  | 211/6 |  |  | 157/3 |
+| 30 | Vastse-Roosa |  |  | 121/8 |  |  |  |
+| 31 | Räpina |  |  | 143/2 |  |  | 595/10 |
+| 32 | Rõuge | 187/4 | 166/5 | 123/4 |  |  |  |
+| 33 | Saaluse | 177/5 |  | 205/6 |  | 91/3 | 48/1 |
+| 34 | Saru | 186/8 | 46/1 | 46/1 |  | 89/3 |  |
+| 35 | Sõmerpalu | 251/7 |  | 77/2 |  | 153/4 |  |
+| 36 | Timo | 163/7 |  | 53/2 |  |  | 123/4 |
+| 37 | Toolamaa |  |  |  |  |  | 248/10 |
+| 38 | Tsooru | 299/7 |  | 77/2 |  |  | 61/1 |
+| 39 | Urvaste |  |  |  |  |  | 297/6 |
+| 40 | Vaabina | 181/5 |  | 146/4 |  |  | 61/1 |
+| 41 | Valgjärve |  |  |  |  |  | 288/6 |
+| 42 | Vastseliina | 37/— |  | 176/3 |  | 455/8 | 756/11 |
+| 43 | Veriora | 83/1 |  | 178/4 |  |  | 375/9 |
+| 44 | Viitina | 372/8 |  | 267/6 |  |  | 80/1 |
+| 45 | Võru | 322/7 |  | 226/5 |  |  |  |
+| 46 | Antsla borough |  | 63/1 |  |  | 259/8 |  |
+| 47 | Võõpsu borough |  |  |  |  |  |  |
+
+#### Võrumaa groups G–K
+
+| No. | Municipality | G | H | I | J | K | A–K seats |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | Aleksandri | 92/2 |  |  | 177/4 | 61/1 | 20 |
+| 2 | Vana-Antsla |  | 149/3 |  | 86/1 | 65/1 | 24 |
+| 3 | Uue-Antsla |  |  |  | 136/3 | 31/— | 17 |
+| 4 | Erastvere |  | 126/2 |  | 35/— | 89/2 | 18 |
+| 5 | Haanja | 56/1 | 267/6 |  |  | 49/1 | 21 |
+| 6 | Kahkva |  |  |  | 39/1 | 117/4 | 15 |
+| 7 | Karilatsi |  |  |  | 26/1 | 161/7 | 15 |
+| 8 | Kasaritsa |  | 51/1 | 146/3 | 498/11 | 35/— | 23 |
+| 9 | Kioma | 34/— |  |  | 109/6 | 24/1 | 15 |
+| 10 | Koiola | 135/3 |  | 37/— | 30/— | 121/1 | 22 |
+| 11 | Kooraste (protest) |  |  |  |  |  |  |
+| 12 | Krabi | 26/1 |  |  | 20/— |  | 15 |
+| 13 | Kähri | 26/1 |  |  | 130/6 |  | 15 |
+| 14 | Kärgula | 11/— | 129/4 |  | 55/1 |  | 15 |
+| 15 | Kõlleste | 239/5 |  |  | 103/2 |  | 15 |
+| 16 | Vana-Laitsna |  |  |  |  | 130/7 | 15 |
+| 17 | Lasva |  |  |  | 82/3 | 60/1 | 15 |
+| 18 | Linnamäe | 138/5 |  |  | 121/5 |  | 15 |
+| 19 | Loosi | 18/— |  |  | 184/6 | 24/— | 15 |
+| 20 | Misso | 63/1 |  | 409/8 | 82/1 |  | 18 |
+| 21 | Moisekatsi | 110/1 |  | 48/1 | 162/4 | 78/2 | 17 |
+| 22 | Mõniste (new election) |  |  |  |  |  |  |
+| 23 | Nursi |  |  |  | 102/4 |  | 15 |
+| 24 | Orava |  | 75/2 |  | 280/7 |  | 21 |
+| 25 | Peri |  |  |  | 90/2 | 142/3 | 19 |
+| 26 | Pindi | 58/2 | 32/1 | 37/1 | 78/3 |  | 15 |
+| 27 | Põlgaste |  |  |  | 41/1 |  | 15 |
+| 28 | Rogosi |  |  |  | 46/1 |  | 15 |
+| 29 | Vana-Roosa | 28/— |  | 116/3 | 156/3 |  | 15 |
+| 30 | Vastse-Roosa | 23/1 |  | 43/2 | 52/3 | 25/1 | 15 |
+| 31 | Räpina |  |  | 160/3 | 566/10 |  | 25 |
+| 32 | Rõuge | 100/2 | 49/1 |  | 64/9 |  | 25 |
+| 33 | Saaluse |  |  |  |  | 21/— | 15 |
+| 34 | Saru | 34/— | 36/1 |  | 25/1 |  | 15 |
+| 35 | Sõmerpalu |  |  |  | 78/2 |  | 15 |
+| 36 | Timo |  |  |  |  | 49/2 | 15 |
+| 37 | Toolamaa | 70/2 | 46/1 |  | 48/2 |  | 15 |
+| 38 | Tsooru | 265/6 |  |  |  | 89/1 | 17 |
+| 39 | Urvaste | 221/5 |  |  | 172/4 |  | 15 |
+| 40 | Vaabina |  |  |  | 214/6 | 17/— | 16 |
+| 41 | Valgjärve | 109/2 |  |  | 146/2 | 364/8 | 18 |
+| 42 | Vastseliina |  |  |  |  | 49/— | 22 |
+| 43 | Veriora |  |  |  | 142/2 | 109/2 | 18 |
+| 44 | Viitina |  | 21/— |  | 30/— |  | 15 |
+| 45 | Võru |  |  |  |  | 164/4 | 16 |
+| 46 | Antsla borough |  | 319/6 |  |  |  | 15 |
+| 47 | Võõpsu borough |  | 310/15 |  |  |  | 15 |
+
+### Võrumaa disputes and repeat elections
+
+[Võru Teataja, 3 March 1927, p. 2](https://dea.digar.ee/?a=is&oid=woruteataja19270303&type=staticpdf#page=2) discusses the elections in Kooraste and Mõniste. [Postimees, 8 April 1927, p. 4](https://dea.digar.ee/?a=is&oid=postimeesew19270408&type=staticpdf#page=4) reports the annulments, describes problems with the lists and announces new council elections for **15–16 May**. The first day is harder to read, but a separate check supports 15 May. The April survey keeps the two notices in place of figures.
+
+[Postimees, 12 June 1927, p. 4](https://dea.digar.ee/?a=is&oid=postimeesew19270612&type=staticpdf#page=4) and [Võru Teataja, 14 June 1927, p. 3](https://dea.digar.ee/?a=d&d=woruteataja19270614.1.3) report on both municipalities after the annulments. The latter describes their municipal administrations after a second election. This supports a repeat in both places. The June accounts do not independently confirm the polling days, supply numerical returns or establish final approval. Neither repeat adds a count to the April table.
+
+The Võru county council election of 20–21 March 1927 had 48,099 electors and 23,757 participants (*Maaomavalitsus*, 10 May 1927, [p. 146](https://www.digar.ee/arhiiv/et/download/135807#page=14) and [p. 147](https://www.digar.ee/arhiiv/et/download/135807#page=15)). The rural subtotal excludes that contest, Võru city and both borough elections.
 
 ## Local returns
 

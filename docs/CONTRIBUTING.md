@@ -370,7 +370,7 @@ In [Petseri](EE-1926-1927-urban.md#petseri-1819-december-1926), Võru Teataja re
 
 #### February 1927 rural council elections
 
-The [rural council surveys](EE-1927-rural.md) cover all eleven counties. The [Läänemaa rural subtotal](EE-1927-rural.md#läänemaa-municipal-returns) excludes [Kärdla borough](EE-1926-1927-urban.md#kärdla-in-the-läänemaa-survey). The 35 rural councils account for 26,234 votes and 628 seats, and Kärdla for 576 votes and 16 seats. The Võrumaa rural subtotal excludes the boroughs of Antsla and Võõpsu. The ordinary poll took place on 20–21 February. Valgamaa includes the Sangaste rerun on 8–9 May, and the Petserimaa table also covers both months. A 4 March decision ordered new elections in Senno and Irboska. The sources do not identify which Petserimaa municipalities voted in May. The county council elections were scheduled separately for March.
+The [rural council surveys](EE-1927-rural.md) cover all eleven counties. The [Läänemaa rural subtotal](EE-1927-rural.md#läänemaa-municipal-returns) excludes [Kärdla borough](EE-1926-1927-urban.md#kärdla-in-the-läänemaa-survey). The 35 rural councils account for 26,234 votes and 628 seats, and Kärdla for 576 votes and 16 seats. The ordinary poll took place on 20–21 February. Valgamaa includes the Sangaste rerun on 8–9 May, and the Petserimaa table also covers both months. A 4 March decision ordered new elections in Senno and Irboska. The sources do not identify which Petserimaa municipalities voted in May. The county council elections were scheduled separately for March.
 
 The [43 Harjumaa rural councils](EE-1927-rural.md#harjumaa-municipal-returns) include Keila rural municipality. [Keila borough](EE-1926-1927-urban.md#keila-in-the-harjumaa-survey) is counted separately. The published group subtotals and footnote give 34,312 rural votes after deducting the borough’s 405 votes. The individual rural entries total 34,298. The difference of 14 remains unresolved.
 
@@ -389,6 +389,8 @@ The [19 Valgamaa municipalities](EE-1927-rural.md#valgamaa-municipal-returns) re
 The [38 Viljandimaa municipalities](EE-1927-rural.md#viljandimaa-municipal-returns) recorded 26,318 participants and 26,239 group votes. The difference of 79 remains unclassified. The reported seats total 659 despite six blank seat entries. Vana-Suislepa shows three lists in the municipal column and 13 across the groups, accounting for the difference between 212 and 222 lists countywide. No repeat poll was verified in rural Viljandi, Kärstna or Pajusi.
 
 The [64 Tartumaa municipalities](EE-1927-rural.md#tartumaa-municipal-returns) recorded 48,236 participants and 47,821 group votes. The gap of 415 remains unclassified. The municipal rolls total 72,408 against 72,443 printed. Luunja’s 25 group seats against 15 council seats account for the entire ten-seat excess in group E. The survey counts Kambja once. The reported schedule for a new poll does not establish that it took place.
+
+The [Võrumaa survey](EE-1927-rural.md#võrumaa-municipal-returns) gives figures for 43 of 45 rural municipalities. Kooraste and Mõniste have notices in place of counts. June reports indicate that both voted again, but the exact dates and results remain unverified. Excluding [Antsla and Võõpsu boroughs](EE-1926-1927-urban.md#boroughs-in-the-võrumaa-survey) leaves 29,449 participants and 29,295 votes. The gap of 154 remains unclassified. Rõuge’s 25 group seats against 16 council seats account for the nine-seat excess in group J.
 
 #### March 1927 county council elections
 

@@ -6,7 +6,7 @@ The rural election law distinguished envelopes and slips. Identical duplicate sl
 
 ## County surveys
 
-The *Maaomavalitsus* tables cover the February rural poll, with May polling also recorded for [Valgamaa](#valgamaa-municipal-returns) and Petserimaa. Calculated turnout uses the attendance and electorate shown and rounds to two decimal places. The Petserimaa, [Pärnumaa](#pärnumaa-municipal-returns), [Saaremaa](#saaremaa-municipal-returns), Tartumaa, Viljandimaa and [Virumaa](#virumaa-municipal-returns) list-vote figures sum the published group tallies. For Pärnumaa, the published totals give 28,613 participants and 28,350 votes. The municipal entries give 28,713 participants and 28,370 votes. For [Järvamaa](#järvamaa-municipal-returns), the summary uses the printed 18,544 votes. The individual group entries sum to 18,814. The [Harjumaa](#harjumaa-municipal-returns), [Läänemaa](#läänemaa-municipal-returns) and Võrumaa rows exclude the boroughs included in the published surveys. Their rural turnout rates are calculated from the remaining rows. For Harjumaa, the published subtotals and footnote give 34,312 rural votes, while the [municipal entries give 34,298](#harjumaa-vote-totals). Dashes mark figures omitted from this transcription. The conflicting electorate counts for Petserimaa leave its turnout rate unresolved.
+The *Maaomavalitsus* tables cover the February rural poll, with May polling also recorded for [Valgamaa](#valgamaa-municipal-returns) and Petserimaa. Calculated turnout uses the attendance and electorate shown and rounds to two decimal places. The Petserimaa, [Pärnumaa](#pärnumaa-municipal-returns), [Saaremaa](#saaremaa-municipal-returns), Tartumaa, [Viljandimaa](#viljandimaa-municipal-returns) and [Virumaa](#virumaa-municipal-returns) list-vote figures sum the published group tallies. For Pärnumaa, the published totals give 28,613 participants and 28,350 votes. The municipal entries give 28,713 participants and 28,370 votes. For [Järvamaa](#järvamaa-municipal-returns), the summary uses the printed 18,544 votes. The individual group entries sum to 18,814. The [Harjumaa](#harjumaa-municipal-returns), [Läänemaa](#läänemaa-municipal-returns) and Võrumaa rows exclude the boroughs included in the published surveys. Their rural turnout rates are calculated from the remaining rows. For Harjumaa, the published subtotals and footnote give 34,312 rural votes, while the [municipal entries give 34,298](#harjumaa-vote-totals). Dashes mark figures omitted from this transcription. The conflicting electorate counts for Petserimaa leave its turnout rate unresolved.
 
 | Survey | Municipal rows | Eligible | Attended | Printed turnout | Calculated turnout | List votes | Seats | Source, printed pages |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
@@ -1126,6 +1126,206 @@ Each pair gives votes/seats. An empty cell has no numerical entry. A dash after 
 | 40 | Viluvere |  | 45/3 | 15/1 |  | 15 |
 | 41 | Voltveti | 111/2 | 164/3 |  |  | 16 |
 | 42 | Võlla | 69/2 | 111/3 | 115/3 | 32/1 | 16 |
+
+## Viljandimaa municipal returns
+
+*Maaomavalitsus*, [10 May 1927, no. 9](https://www.digar.ee/arhiiv/et/download/135807#page=1), gives the roll, attendance, turnout, council size, list count and groups A–B on [p. 144](https://www.digar.ee/arhiiv/et/download/135807#page=12). [Page 145](https://www.digar.ee/arhiiv/et/download/135807#page=13) continues the same 38 rows with groups C–I. All 38 are rural municipalities. Each group has separate columns for lists, votes and seats.
+
+The tables expand the initials in Suure-Kõpu (11), Uue- and Vana-Põltsamaa (19–20), Uue- and Vana-Suislepa (24–25) and Uue- and Vana-Võidu (35–36). They retain the survey spellings Riidoja (21) and Tänasilma (30). Kabala (7) is distinct from [Harjumaa’s Kabala](#harjumaa-municipal-returns).
+
+### Viljandimaa turnout and council size
+
+The rolls, attendance and council sizes add to the published totals. The nine printed group vote subtotals and the 135 individual vote entries both give **26,239 votes**. The survey has no separate vote-total column.
+
+| Basis | Roll | Attendance | Printed turnout | Calculated | Lists | Seats | Group votes | Gap |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Published totals and group subtotals | 40,990 | 26,318 | 64.2% | 64.21% | 222 | 659 | 26,239 | 79 |
+| Sum of municipal rows 1–38 | 40,990 | 26,318 | | 64.21% | 212 | 659 | 26,239 | 79 |
+
+**Vana-Suislepa (25) accounts for the entire ten-list difference.** The municipal column gives 3 lists. The group columns give 4 in B, 2 in D, 4 in E, 2 in F and 1 in G, totalling 13. Across all rows the municipal counts sum to 212, while the group counts sum to the printed 222. Both readings are retained. The 905 votes and 18 reported seats in Vana-Suislepa balance.
+
+Calculated turnout is attendance divided by the roll, expressed as a percentage and rounded half up to two places. For comparison with the printed precision, rounding the original ratios directly to one place gives nine differences.
+
+| Municipality | Printed turnout | Calculated to one decimal |
+| --- | ---: | ---: |
+| Aidu | 70.0% | 70.1% |
+| Kaarli | 72.1% | 73.4% |
+| Kabala | 60.2% | 60.3% |
+| Kärstna | 80.4% | 80.3% |
+| Päri | 64.1% | 64.2% |
+| Rutikvere | 59.0% | 58.6% |
+| Uue-Suislepa | 72.4% | 69.0% |
+| Tarvastu | 62.6% | 62.7% |
+| Võisiku | 58.6% | 59.1% |
+
+Only Kaarli (553 of 753, or 73.44%) and Uue-Suislepa (398 of 577, or 68.98%) differ by more than one percentage point. The votes column below sums the group entries for each municipality. The gap is attendance less votes. Eleven rows balance. The 27 positive gaps total **79**, including 8 in Vastemõisa and 7 each in Kabala, Kõo and Vana-Põltsamaa. The survey leaves these differences unclassified.
+
+| No. | Municipality | Roll | Attendance | Printed | Calculated | Printed lists | A–I lists | Seats | Votes | Gap |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | Adavere | 737 | 466 | 63.2% | 63.23% | 5 | 5 | 15 | 466 | 0 |
+| 2 | Aidu | 748 | 524 | 70.0% | 70.05% | 4 | 4 | 15 | 524 | 0 |
+| 3 | Heimtali | 746 | 394 | 52.8% | 52.82% | 3 | 3 | 15 | 393 | 1 |
+| 4 | Holstre | 1,454 | 869 | 59.8% | 59.77% | 9 | 9 | 19 | 868 | 1 |
+| 5 | Imavere | 1,491 | 983 | 65.9% | 65.93% | 8 | 8 | 18 | 978 | 5 |
+| 6 | Kaarli | 753 | 553 | 72.1% | 73.44% | 6 | 6 | 15 | 550 | 3 |
+| 7 | Kabala | 2,000 | 1,205 | 60.2% | 60.25% | 6 | 6 | 23 | 1,198 | 7 |
+| 8 | Kurista | 689 | 496 | 72.0% | 71.99% | 8 | 8 | 15 | 496 | 0 |
+| 9 | Kärstna | 753 | 605 | 80.4% | 80.35% | 8 | 8 | 15 | 605 | 0 |
+| 10 | Kõo | 2,428 | 1,648 | 67.9% | 67.87% | 10 | 10 | 25 | 1,641 | 7 |
+| 11 | Suure-Kõpu | 1,586 | 1,039 | 65.5% | 65.51% | 3 | 3 | 20 | 1,037 | 2 |
+| 12 | Loodi | 688 | 375 | 54.5% | 54.51% | 5 | 5 | 15 | 375 | 0 |
+| 13 | Lustivere | 944 | 676 | 71.6% | 71.61% | 11 | 11 | 15 | 675 | 1 |
+| 14 | Olustvere | 1,680 | 978 | 58.2% | 58.21% | 8 | 8 | 20 | 976 | 2 |
+| 15 | Pajusi | 1,384 | 846 | 61.1% | 61.13% | 6 | 6 | 18 | 846 | 0 |
+| 16 | Puiatu | 521 | 317 | 60.8% | 60.84% | 4 | 4 | 15 | 315 | 2 |
+| 17 | Päri | 212 | 136 | 64.1% | 64.15% | 3 | 3 | 15 | 136 | 0 |
+| 18 | Pärsti | 490 | 216 | 44.1% | 44.08% | 3 | 3 | 15 | 214 | 2 |
+| 19 | Uue-Põltsamaa | 717 | 466 | 65.0% | 64.99% | 3 | 3 | 15 | 464 | 2 |
+| 20 | Vana-Põltsamaa | 2,097 | 1,363 | 65.0% | 65.00% | 14 | 14 | 24 | 1,356 | 7 |
+| 21 | Riidoja | 505 | 402 | 79.6% | 79.60% | 3 | 3 | 15 | 399 | 3 |
+| 22 | Rutikvere | 471 | 276 | 59.0% | 58.60% | 3 | 3 | 15 | 274 | 2 |
+| 23 | Soosaare | 956 | 664 | 69.5% | 69.46% | 4 | 4 | 15 | 661 | 3 |
+| 24 | Uue-Suislepa | 577 | 398 | 72.4% | 68.98% | 5 | 5 | 15 | 398 | 0 |
+| 25 | Vana-Suislepa | 1,287 | 905 | 70.3% | 70.32% | 3 | 13 | 18 | 905 | 0 |
+| 26 | Sürgavere | 1,138 | 593 | 52.1% | 52.11% | 5 | 5 | 17 | 592 | 1 |
+| 27 | Taevere | 2,172 | 1,599 | 73.6% | 73.62% | 5 | 5 | 24 | 1,595 | 4 |
+| 28 | Tarvastu | 2,177 | 1,364 | 62.6% | 62.66% | 9 | 9 | 25 | 1,362 | 2 |
+| 29 | Tuhalaane | 863 | 659 | 76.4% | 76.36% | 9 | 9 | 15 | 659 | 0 |
+| 30 | Tänasilma | 1,034 | 738 | 71.4% | 71.37% | 4 | 4 | 16 | 732 | 6 |
+| 31 | Uusna | 295 | 242 | 82.0% | 82.03% | 4 | 4 | 15 | 241 | 1 |
+| 32 | Vastemõisa | 1,579 | 935 | 59.2% | 59.21% | 2 | 2 | 20 | 927 | 8 |
+| 33 | Viiratsi | 176 | 86 | 48.9% | 48.86% | 1 | 1 | 15 | 86 | 0 |
+| 34 | Viljandi | 1,266 | 693 | 54.7% | 54.74% | 5 | 5 | 19 | 692 | 1 |
+| 35 | Uue-Võidu | 996 | 425 | 42.7% | 42.67% | 4 | 4 | 16 | 424 | 1 |
+| 36 | Vana-Võidu | 676 | 516 | 76.3% | 76.33% | 6 | 6 | 15 | 514 | 2 |
+| 37 | Võisiku | 1,870 | 1,106 | 58.6% | 59.14% | 6 | 6 | 22 | 1,104 | 2 |
+| 38 | Õisu | 834 | 562 | 67.4% | 67.39% | 7 | 7 | 15 | 561 | 1 |
+
+### Viljandimaa lists, votes and seats
+
+The letters follow the printed groups across the spread and apply only to Viljandimaa. E and F have overlapping descriptions but separate figures. G combines the Socialist Workers’ Party with other workers-only lists. The row columns sum the individual entries for each group.
+
+| Group | Description | Printed lists | Row lists | Printed votes | Row votes | Printed seats | Row seats | Printed vote % | Printed seat % |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| A | Farmers’ Assemblies | 17 | 17 | 3,167 | 3,167 | 86 | 86 | 12.09 | 13.1 |
+| B | Other farmers’ lists | 66 | 66 | 6,922 | 6,922 | 183 | 183 | 26.36 | 27.81 |
+| C | Settlers, state tenants and smallholders’ association | 30 | 30 | 2,987 | 2,987 | 80 | 80 | 11.33 | 12.1 |
+| D | Other lists of settlers, state tenants and similar groups | 26 | 26 | 2,870 | 2,870 | 76 | 76 | 10.98 | 11.5 |
+| E | Small farmers, tenants, cottagers and servants | 28 | 28 | 3,239 | 3,239 | 67 | 67 | 12.3 | 10.1 |
+| F | Workers, servants, cottagers, small farmers and others | 27 | 27 | 4,830 | 4,830 | 114 | 114 | 18.48 | 17.3 |
+| G | Socialist Workers’ Party and other workers-only lists | 16 | 16 | 1,638 | 1,638 | 42 | 42 | 6.24 | 6.4 |
+| H | Other mixed lists, including liberals, progressives and officials | 11 | 11 | 523 | 523 | 9 | 9 | 1.99 | 1.37 |
+| I | Labour Party | 1 | 1 | 63 | 63 | 2 | 2 | 0.24 | 0.32 |
+| | Sum of columns | 222 | 222 | 26,239 | 26,239 | 659 | 659 | 100.01 | 100.00 |
+
+All nine groups agree with their printed subtotals for lists, votes and seats. The printed shares add to 100.01% for votes and 100.00% for seats. Some shares differ from the counts. F has 4,830 of 26,239 votes (18.41%) and I has 2 of 659 seats (0.30%).
+
+Each entry gives **lists/votes/seats**. Empty cells have no reported figures. A dash in the third position means the seat count is unreported. This occurs in Aidu H, Holstre G, Olustvere H, Vana-Suislepa G, Sürgavere H and Vana-Võidu F. The 129 numerical seat entries match all 38 council sizes. The last column of the second table sums the reported seats across A–I.
+
+#### Viljandimaa groups A–E
+
+| No. | Municipality | A | B | C | D | E |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: |
+| 1 | Adavere |  | 3/241/7 |  | 1/162/6 |  |
+| 2 | Aidu | 1/191/6 |  | 1/67/2 |  |  |
+| 3 | Heimtali |  | 1/105/4 |  | 1/122/5 |  |
+| 4 | Holstre |  | 4/294/7 | 1/123/3 |  | 1/108/2 |
+| 5 | Imavere |  | 3/322/6 |  | 2/347/7 |  |
+| 6 | Kaarli |  | 2/150/4 |  | 2/147/4 |  |
+| 7 | Kabala |  | 2/472/9 | 1/246/5 | 1/111/2 |  |
+| 8 | Kurista |  | 4/262/8 |  | 2/85/2 |  |
+| 9 | Kärstna |  | 2/192/5 | 2/181/5 | 1/45/1 |  |
+| 10 | Kõo | 3/630/10 |  | 3/367/5 |  |  |
+| 11 | Suure-Kõpu | 1/329/6 |  |  | 1/237/5 |  |
+| 12 | Loodi |  | 1/216/9 | 1/52/2 | 1/28/1 |  |
+| 13 | Lustivere |  | 4/230/5 | 3/267/6 |  | 3/137/3 |
+| 14 | Olustvere |  | 1/310/7 | 2/103/2 |  | 4/524/11 |
+| 15 | Pajusi |  | 4/395/9 |  | 2/451/9 |  |
+| 16 | Puiatu |  | 2/103/5 | 1/137/7 |  |  |
+| 17 | Päri | 1/59/7 |  | 1/45/5 |  | 1/32/3 |
+| 18 | Pärsti | 1/99/7 | 1/17/1 |  | 1/98/7 |  |
+| 19 | Uue-Põltsamaa |  | 1/241/8 | 1/125/4 |  | 1/98/3 |
+| 20 | Vana-Põltsamaa |  | 5/457/7 | 5/368/7 | 1/119/2 | 1/108/2 |
+| 21 | Riidoja |  | 1/138/5 |  | 1/127/5 |  |
+| 22 | Rutikvere |  | 1/55/3 | 1/158/9 |  |  |
+| 23 | Soosaare |  | 1/192/4 | 1/169/4 |  | 1/50/1 |
+| 24 | Uue-Suislepa |  | 1/111/4 |  | 2/149/6 |  |
+| 25 | Vana-Suislepa |  | 4/329/7 |  | 2/130/3 | 4/210/3 |
+| 26 | Sürgavere | 1/194/6 |  | 2/209/6 |  |  |
+| 27 | Taevere | 2/568/8 |  |  |  | 3/1,027/16 |
+| 28 | Tarvastu | 3/406/8 | 1/131/2 |  | 3/387/7 | 1/96/1 |
+| 29 | Tuhalaane |  | 4/281/7 | 2/154/3 |  | 1/40/1 |
+| 30 | Tänasilma | 2/299/7 |  |  |  | 2/433/9 |
+| 31 | Uusna |  | 1/131/9 |  |  | 1/39/2 |
+| 32 | Vastemõisa | 1/306/6 |  |  |  |  |
+| 33 | Viiratsi | 1/86/15 |  |  |  |  |
+| 34 | Viljandi |  | 3/337/9 |  | 1/45/1 |  |
+| 35 | Uue-Võidu |  | 1/151/6 | 1/75/3 | 1/80/3 |  |
+| 36 | Vana-Võidu |  | 2/202/6 |  |  | 3/299/9 |
+| 37 | Võisiku |  | 4/571/12 | 1/141/2 |  |  |
+| 38 | Õisu |  | 2/286/8 |  |  | 1/38/1 |
+
+#### Viljandimaa groups F–I
+
+| No. | Municipality | F | G | H | I | A–I seats |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: |
+| 1 | Adavere |  |  |  | 1/63/2 | 15 |
+| 2 | Aidu | 1/246/7 |  | 1/20/— |  | 15 |
+| 3 | Heimtali | 1/166/6 |  |  |  | 15 |
+| 4 | Holstre | 2/322/7 | 1/21/— |  |  | 19 |
+| 5 | Imavere | 1/97/2 | 1/116/2 | 1/96/1 |  | 18 |
+| 6 | Kaarli |  | 2/253/7 |  |  | 15 |
+| 7 | Kabala | 2/369/7 |  |  |  | 23 |
+| 8 | Kurista |  | 1/86/3 | 1/63/2 |  | 15 |
+| 9 | Kärstna |  | 2/151/3 | 1/36/1 |  | 15 |
+| 10 | Kõo | 3/547/9 |  | 1/97/1 |  | 25 |
+| 11 | Suure-Kõpu | 1/471/9 |  |  |  | 20 |
+| 12 | Loodi | 1/55/2 |  | 1/24/1 |  | 15 |
+| 13 | Lustivere |  |  | 1/41/1 |  | 15 |
+| 14 | Olustvere |  |  | 1/39/— |  | 20 |
+| 15 | Pajusi |  |  |  |  | 18 |
+| 16 | Puiatu |  | 1/75/3 |  |  | 15 |
+| 17 | Päri |  |  |  |  | 15 |
+| 18 | Pärsti |  |  |  |  | 15 |
+| 19 | Uue-Põltsamaa |  |  |  |  | 15 |
+| 20 | Vana-Põltsamaa | 2/304/6 |  |  |  | 24 |
+| 21 | Riidoja | 1/134/5 |  |  |  | 15 |
+| 22 | Rutikvere | 1/61/3 |  |  |  | 15 |
+| 23 | Soosaare |  | 1/250/6 |  |  | 15 |
+| 24 | Uue-Suislepa | 2/138/5 |  |  |  | 15 |
+| 25 | Vana-Suislepa | 2/224/5 | 1/12/— |  |  | 18 |
+| 26 | Sürgavere | 1/174/5 |  | 1/15/— |  | 17 |
+| 27 | Taevere |  |  |  |  | 24 |
+| 28 | Tarvastu | 1/342/7 |  |  |  | 25 |
+| 29 | Tuhalaane | 1/135/3 |  | 1/49/1 |  | 15 |
+| 30 | Tänasilma |  |  |  |  | 16 |
+| 31 | Uusna |  | 2/71/4 |  |  | 15 |
+| 32 | Vastemõisa | 1/621/14 |  |  |  | 20 |
+| 33 | Viiratsi |  |  |  |  | 15 |
+| 34 | Viljandi | 1/310/9 |  |  |  | 19 |
+| 35 | Uue-Võidu |  | 1/118/4 |  |  | 16 |
+| 36 | Vana-Võidu | 1/13/— |  |  |  | 15 |
+| 37 | Võisiku |  | 1/392/8 |  |  | 22 |
+| 38 | Õisu | 1/101/3 | 2/93/2 | 1/43/1 |  | 15 |
+
+### Viljandimaa earlier returns and disputes
+
+[Sakala, 24 February 1927, p. 3](https://dea.digar.ee/?a=is&oid=sakalaew19270224&type=staticpdf#page=3) reported several early returns. The May survey remains the basis for the tables.
+
+| Municipality | February report | May survey |
+| --- | --- | --- |
+| Adavere | 63.2% and seats divided 7, 6 and 2 | 63.2% printed and the same seat counts |
+| Riidoja | 402 of 505 under the spelling Riidaja | 402 of 505 |
+| Pajusi | 63.2% | 61.1% printed |
+| Vana-Põltsamaa | 64.1% | 65.0% printed |
+| Viiratsi | 50% | 86 of 176, or 48.86% |
+| Tarvastu | 1,362 participants out of 2,177 | 1,364 participants out of 2,177 and 1,362 group votes |
+
+The 24 February report also raised the possibility of a new poll in rural Viljandi (34). [Sakala, 26 February, p. 5](https://dea.digar.ee/?a=is&oid=sakalaew19270226&type=staticpdf#page=5) questioned the conduct of the elections in Kaarli and Viljandi. [Sakala, 1 March, p. 3](https://dea.digar.ee/?a=is&oid=sakalaew19270301&type=staticpdf#page=3) reported a review of returns including Heimtali, Kabala and Kaarli.
+
+[Oma Maa, 8 March, p. 1](https://dea.digar.ee/?a=is&oid=omamaa19270308&type=staticpdf#page=1) reported that the review generally found the elections lawful. It distinguished one supervisory protest about counting preference votes in Kärstna from voters’ separate protests to the court. [Sakala, 29 March, p. 1](https://dea.digar.ee/?a=is&oid=sakalaew19270329&type=staticpdf#page=1) reported a complaint seeking annulment in Pajusi and discussed that outcome as a possibility. These reports do not establish an annulment or a repeat poll in any of these municipalities. The survey gives no rerun dates or explanatory footnote. Each return is counted once.
+
+Rural Viljandi recorded 693 of 1,266 attending. The [Viljandi city election](EE-1926-1927-urban.md#viljandi) took place on 15–16 January ([Oma Maa, 20 January, p. 3](https://dea.digar.ee/?a=is&oid=omamaa19270120&type=staticpdf#page=3)). Mustla borough’s December 1926 election was subject to a [31 January order for a new poll](https://dea.digar.ee/?a=is&oid=sakalaew19270201&type=staticpdf#page=1), [reversed on 1 April](https://dea.digar.ee/?a=is&oid=sakalaew19270402&type=staticpdf#page=2). Neither urban election enters the rural figures. The [20–21 March county contest](EE-1927-county.md#viljandi) appears separately in the same May issue on [p. 146](https://www.digar.ee/arhiiv/et/download/135807#page=14) and [p. 147](https://www.digar.ee/arhiiv/et/download/135807#page=15).
 
 ## Local returns
 

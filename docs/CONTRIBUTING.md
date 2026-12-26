@@ -352,11 +352,13 @@ The [Petseri and Võru county returns](EE-1923-county.md#petseri-and-võru-count
 
 #### 1926–1927 city and borough elections
 
-The [local returns for nine cities and five boroughs](EE-1926-1927-urban.md) include polls in December 1926 and January 1927. Tallinn reported 50,373 valid and 328 invalid votes. Valga’s 70.4% refers to the previous election. The two January 1927 accounts yield 66.70% and 66.91%. The two Tartu accounts differ by 108 participants. The Supreme Court reversed the annulment of Mustla’s December election on 1 April 1927. The announced March repeat poll remains unverified.
+The [local returns for eleven cities and five boroughs](EE-1926-1927-urban.md) include polls in December 1926 and January 1927. Tallinn reported 50,373 valid and 328 invalid votes. Valga’s 70.4% refers to the previous election. The two January 1927 accounts yield 66.70% and 66.91%. The two Tartu accounts differ by 108 participants. The Supreme Court reversed the annulment of Mustla’s December election on 1 April 1927. The announced March repeat poll remains unverified.
 
 [Narva and Rakvere](EE-1926-1927-urban.md#narva-and-rakvere-1516-january-1927) voted on 15–16 January. Põhja Kodu reported 9,452 votes and 40 seats in Narva. In Rakvere, Päevaleht reported 3,515 valid votes and 30 seats. Review of 17 disputed papers shifted one seat. The reports leave open whether the vote totals already include those papers.
 
 [Paide and Viljandi](EE-1926-1927-urban.md#paide-and-viljandi-1516-january-1927) also voted on 15–16 January. In Paide, Järvamaa reported 1,673 list votes and six invalid papers, accounting for all 1,679 participants. Viljandi’s press reports agree on 30 seats but differ by one seat between Labour and the Socialists. Later disputes in both cities concerned the councils’ selection of city executives.
+
+[Kuressaare](EE-1926-1927-urban.md#kuressaare-89-january-1927) and [Haapsalu](EE-1926-1927-urban.md#haapsalu-1516-january-1927) each elected 15 councillors. Kuressaare’s 1,599 valid votes and nine rejected papers account for all 1,608 participants. In Haapsalu the three press accounts give list sums of 2,032, 2,024 and 2,034. Kaja’s seat figures appear to total only 14. The reported court ruling concerned executive appointments.
 
 #### February 1927 rural council elections
 
@@ -375,6 +377,8 @@ For [42 Pärnumaa municipalities](EE-1927-rural.md#pärnumaa-municipal-returns),
 The [17 Saaremaa municipalities](EE-1927-rural.md#saaremaa-municipal-returns) reported 20,310 participants and 19,691 list votes. The difference of 619 includes 365 in Muhu-Suur and 101 in Abroka. Its cause remains unknown.
 
 The [19 Valgamaa municipalities](EE-1927-rural.md#valgamaa-municipal-returns) recorded 11,508 participants and 11,484 valid votes. The difference of 24 remains unclassified. The printed council sizes total 312 seats. The individual group entries total 313, with discrepancies in Holdre, Taheva and Tõlliste.
+
+The [38 Viljandimaa municipalities](EE-1927-rural.md#viljandimaa-municipal-returns) recorded 26,318 participants and 26,239 group votes. The difference of 79 remains unclassified. The reported seats total 659 despite six blank seat entries. Vana-Suislepa shows three lists in the municipal column and 13 across the groups, accounting for the difference between 212 and 222 lists countywide. No repeat poll was verified in rural Viljandi, Kärstna or Pajusi.
 
 #### March 1927 county council elections
 

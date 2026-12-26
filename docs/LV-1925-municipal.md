@@ -1,14 +1,41 @@
 # Latvia’s municipal elections, 1925
 
-Rīgas Jūrmala finished voting on **1 February**. Rīga voted on **28 February and 1 March**. The March county timetable and Valmiera’s April dates come from advance notices. Sources checked 26 December 2026.
+Rīgas Jūrmala finished voting on **1 February**. Bauska voted on **7–8 February**, Rīga and Kuldīga on **28 February and 1 March**, and Valmiera on **18–19 April** after a change of dates. Jelgava’s poll date remains unknown. The March county timetable comes from advance instructions. Sources checked 26 December 2026.
 
 ## Confirmed city polls
 
-The city boards reported both elections under § 30 of the provisional city election rules. All gazette citations below refer to *Valdības Vēstnesis*.
+The Rīgas Jūrmala and Rīga city boards reported their elections under § 30 of the provisional city election rules. All gazette citations below refer to *Valdības Vēstnesis*.
 
 **Rīgas Jūrmala.** The board announced a Saturday in January and Sunday 1 February 1925 ([24 December 1924, no. 293, p. 4](https://dom.lndb.lv/data/obj/file/842965.pdf#page=4)). Its [14 March 1925 notice, no. 59, p. 6, near the foot](https://dom.lndb.lv/data/obj/file/871175.pdf#page=6) confirms the closing date and a three-year term. The January numeral is unclear in both notices. The calendar places the preceding Saturday on **31 January**, so the opening date is inferred.
 
 **Rīga.** The council set the dates on 18 December 1924. The Interior Ministry’s local administration approved them on 31 December (no. 110118). The board announced voting from 09:00 to 21:00 on both days under § 9 ([23 January 1925, no. 18, p. 2, col. 4](https://dom.lndb.lv/data/obj/file/857848.pdf#page=2) and [24 January, no. 19, p. 2, col. 2](https://dom.lndb.lv/data/obj/file/858659.pdf#page=2)). The [13 March notice, no. 58, p. 7, opening lines](https://dom.lndb.lv/data/obj/file/871018.pdf#page=7) confirms the 28 February and 1 March poll. The first meeting was scheduled for 19 March ([12 March, no. 57, p. 3, col. 3](https://dom.lndb.lv/data/obj/file/870572.pdf#page=3)).
+
+**Bauska and Kuldīga.** The opening lines of the Bauska notice confirm voting on **7–8 February 1925** for a three-year term ([12 March, no. 57, p. 6, top right](https://dom.lndb.lv/data/obj/file/870572.pdf#page=6)). The Kuldīga board reported voting on **28 February and 1 March 1925** ([18 March, no. 62, p. 6, foot of col. 1](https://dom.lndb.lv/data/obj/file/870812.pdf#page=6)). Aggregate results for both cities remain unverified.
+
+## Valmiera
+
+The [9 March notice, no. 54, p. 7, middle column](https://dom.lndb.lv/data/obj/file/870728.pdf#page=7) announced the council’s 2 March decision under § 9 to hold the poll on **11–12 April 1925**. The board **withdrew those dates** in the [10 March notice, no. 55, p. 8, col. 1](https://dom.lndb.lv/data/obj/file/870421.pdf#page=8), citing the Local Government Department’s 6 March protest in the administrative division of the Rīga Regional Court.
+
+[*Revaler Bote*, 18 April 1925, p. 7, col. 1](https://dea.digar.ee/?a=d&d=revalerboteeinzige19250418.1.7) announced **18–19 April** as the new dates. The [23 April report, p. 6, middle column](https://dea.digar.ee/?a=d&d=revalerboteeinzige19250423.1.6) confirms voting on those days. The Left Socialists received **2,351 of 4,457 votes cast** and **16 of 30 seats**. Their calculated vote share was **52.75%**. The distribution of the remaining 2,106 votes and 14 seats is unknown. The register, participation, turnout and valid-paper count remain unverified.
+
+The same report compares the **previous council**, where 13 left Social Democrats and 3 trade unionists together held 16 seats. The trade-union figure is best read as 3, though some readings suggest 8.
+
+The [Saeima debate, 15 May 1925, session VIII, sitting 16, col. 602, PDF p. 332](https://dom.lndb.lv/data/obj/file/679054.pdf#page=332) records the board’s objection to the Department’s intervention. According to the debate, the board set 18–19 April without waiting for the court to decide. The dispute concerned scheduling. No judgment, § 30 publication of the result, approval, annulment or repeat poll was verified.
+
+## Jelgava
+
+[*Dorpater Zeitung*, 25 February 1925, p. 3, col. 1](https://dea.digar.ee/?a=d&d=dorpaterzeitung19250225.1.3) compares the new council with its predecessor. The date is the publication date. Both columns give seats in the newspaper’s groupings.
+
+| Group | Newly elected council | Previous council |
+| --- | ---: | ---: |
+| Social Democrats | 20 | 15 |
+| Latvian civic groups | 19 | 23 |
+| German | 7 | 8 |
+| Jewish | 3 | 3 |
+| Russian | 1 | 1 |
+| **Calculated total** | **50** | **50** |
+
+[*Revaler Bote*, 25 February 1925, p. 6, right column](https://dea.digar.ee/?a=d&d=revalerboteeinzige19250225.1.6) supports the new figures. Repeated readings support 19 new Latvian civic seats and 15 previous Social Democratic seats where the archive text suggests 16 in each case. The reports may share a source.
 
 ## Rīga
 
@@ -75,8 +102,6 @@ The [1919 provisional rules, no. 125, § 5](https://dom.lndb.lv/data/obj/file/15
 
 The 30 September 1924 amendments under constitutional article 81 appeared on [3 October 1924, no. 225, p. 1, cols. 1–3](https://dom.lndb.lv/data/obj/file/837567.pdf#page=1). Under § 1 the general franchise covered Latvian citizens of either sex, regardless of nationality or religion, aged at least 21 with eight weeks or more of city residence by polling day. §§ 7–9 required the council to schedule a Saturday and Sunday poll at least ten days before the outgoing term expired. Voting ran concurrently in one or more precincts from 09:00 to 21:00 both days. § 17 allowed voters to submit one list and alter it, including substitutions from other lists. § 22 addressed lists shorter than their proportional entitlement and referred to § 19. Eligibility exceptions and seat calculations have not been independently reconstructed.
 
-## Scheduled elections
-
-**Valmiera city.** A 2 March decision scheduled voting for **11–12 April 1925** ([9 March, no. 54, p. 7](https://dom.lndb.lv/data/obj/file/870728.pdf#page=7) and [10 March, no. 55, p. 8](https://dom.lndb.lv/data/obj/file/870421.pdf#page=8)). Actual voting remains unconfirmed.
+## Scheduled county elections
 
 **Madona and Jaunlatgale counties.** The 13 February instruction no. 101229 under § 27 ([14 February 1925, no. 36, p. 1, col. 3](https://dom.lndb.lv/data/obj/file/868582.pdf#page=1), items 1–3) set **2 March** for list submission, **16 March** for election and **23 March** for counting. This timetable for county self-government bodies confirms neither actual voting nor a direct county board result. It supplies no national rural calendar or dates for parish council or audit commission polls.

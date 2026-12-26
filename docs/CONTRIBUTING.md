@@ -274,7 +274,7 @@ The ordinary rural poll was set for 4–5 November. Auvere-Joala’s poll was sc
 
 #### December 1923 city and borough elections
 
-The [urban election survey](EE-1923-urban.md) gives partial returns for four cities and five boroughs. In 1924 the Supreme Court reversed the annulment of Tallinn’s December poll and upheld the annulment of Petseri’s. The final Tallinn list totals after review and any replacement poll in Petseri remain unverified.
+The [urban election survey](EE-1923-urban.md) gives partial returns for seven cities and five boroughs. The seven include Narva, Pärnu and Rakvere, checked on 26 December 2026. Petseri appears separately in the court evidence. In 1924 the Supreme Court reversed the annulment of Tallinn’s December poll and upheld the annulment of Petseri’s. The final Tallinn list totals after review and any replacement poll in Petseri remain unverified.
 
 #### December 1923 county council elections
 

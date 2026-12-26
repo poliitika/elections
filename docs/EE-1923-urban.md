@@ -16,8 +16,35 @@ Tartu's announced poll was 1–2 December, and the local press published a compl
 
 ## City returns
 
-- **Tallinn.** Postimees estimated turnout at about 60% while counting was in progress. Its 11 December account credited the leading workers' list, described as communist, with 16,743 votes and 35 seats in the early allocation. Kaja reported an approved December return for 100 council seats. The January and March court decisions are recorded separately below. [Postimees, 10 December, p. 3](https://dea.digar.ee/?a=is&oid=postimeesew19231210&type=staticpdf#page=3) · [Postimees, 11 December, p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19231211&type=staticpdf#page=2) · [Kaja, 15 December, p. 5](https://dea.digar.ee/?a=is&oid=kaja19231215-1&type=staticpdf#page=5)
+- **Tallinn.** Postimees estimated turnout at about 60% while counting was in progress. Its 11 December account credited the leading workers' list, described as communist, with 16,743 votes and 35 seats in the early allocation. Treat 16,743 and 35 as provisional press readings. The scan leaves the vote figure uncertain, and [Waba Maa, 11 December 1923, p. 1](https://dea.digar.ee/?a=is&oid=wabamaa19231211&type=staticpdf#page=1) gives 16,752 for list 1. Kaja reported an approved December return for 100 council seats. The January and March court decisions are recorded separately below. [Postimees, 10 December, p. 3](https://dea.digar.ee/?a=is&oid=postimeesew19231210&type=staticpdf#page=3) · [Postimees, 11 December, p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19231211&type=staticpdf#page=2) · [Kaja, 15 December, p. 5](https://dea.digar.ee/?a=is&oid=kaja19231215-1&type=staticpdf#page=5)
 - **Tartu.** Päevaleht reported turnout of **22,945 (54%)** for the December 1923 poll. Vaba Maa independently reported **22,945 votes** for that poll. Päevaleht gave **66%** as a retrospective figure for the earlier city poll. The contemporaneous 1921 figures are recorded in the [1921 source note](EE-1921-urban.md). Postimees reported 12 seats for the People's Party, nine each for tenants and property owners, and five for the list it described as communist. The seat figures cover only these lists. An exact current electorate and separate valid and invalid totals remain unverified. [Päevaleht, 5 December, p. 8](https://dea.digar.ee/?a=is&oid=paevalehtew19231205&type=staticpdf#page=8) · [Vaba Maa, 5 December, scan p. 10](https://dea.digar.ee/?a=is&oid=wabamaa19231205&type=staticpdf#page=10) · [Postimees, 5 December, p. 5](https://dea.digar.ee/?a=is&oid=postimeesew19231205&type=staticpdf#page=5)
+
+**Tallinn and Tartu list votes, checked 26 December 2026.** The columns follow each city's own list order in [Waba Maa, 11 December 1923, p. 1](https://dea.digar.ee/?a=is&oid=wabamaa19231211&type=staticpdf#page=1) for Tallinn and [Waba Maa, 5 December 1923, p. 10](https://dea.digar.ee/?a=is&oid=wabamaa19231205&type=staticpdf#page=10) for Tartu. A dash means the reading is uncertain or the list number falls outside that city's return.
+
+| List | Tallinn | Tartu |
+| ---: | ---: | ---: |
+| 1 | 16,752 | 3,419 |
+| 2 | 3,541 | 2,033 |
+| 3 | 3,706 | 337 |
+| 4 | 4,620 | 5,393 |
+| 5 | 198 | 3,126 |
+| 6 | 4,465 | 1,048 |
+| 7 | 1,362 | 4,224 |
+| 8 | 4,105 | 320 |
+| 9 | 6,395 | 155 |
+| 10 | 804 | 311 |
+| 11 | 552 | 2,041 |
+| 12 | 1,082 | 373 |
+| 13 | 2,161 | 165 |
+| 14 | — | — |
+| 15 | 111 | — |
+| 16 | — | — |
+| **Checked votes** | **49,854** | **22,945** |
+
+[Päevaleht, 10 December 1923, p. 1](https://dea.digar.ee/?a=is&oid=paevalehtew19231210&type=staticpdf#page=1) gives Tallinn's roll as 85,591. Waba Maa gives 85,000 and reports 50,303 votes. The 14 checked lists total 49,854. The difference remains unallocated because lists 14 and 16 could not be verified.
+
+[Postimees, 4 December 1923, p. 5](https://dea.digar.ee/?a=is&oid=postimeesew19231204&type=staticpdf#page=5) reports over 42,000 on Tartu's roll and 22,945 participants. Its table gives 166 for list 9 against Waba Maa's 155. The 13 Waba Maa figures sum to 22,945. Agreement with participation alone does not establish ballot validity.
+
 - **Valga.** Koit reported 5,906 eligible, 4,322 votes cast, 31 invalid, and 72% participation. Postimees reported about 73%. Dividing the printed votes cast by the printed electorate gives 73.18%. [Koit, 13 December, p. 5](https://dea.digar.ee/?a=is&oid=koitepl19231213&type=staticpdf#page=5) · [Postimees, 11 December, p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19231211&type=staticpdf#page=2)
 - **Viljandi.** Postimees reported 4,690 participants on 10 December. Päevaleht and Koit later reported 4,687 and 60% turnout. Their list figures include the socialists with 754 votes and five seats and the German list with 411 votes and two seats. [Postimees, 10 December, p. 3](https://dea.digar.ee/?a=is&oid=postimeesew19231210&type=staticpdf#page=3) · [Päevaleht, 12 December, p. 8](https://dea.digar.ee/?a=is&oid=paevalehtew19231212&type=staticpdf#page=8) · [Koit, 13 December, p. 5](https://dea.digar.ee/?a=is&oid=koitepl19231213&type=staticpdf#page=5)
 

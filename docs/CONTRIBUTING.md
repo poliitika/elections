@@ -252,13 +252,13 @@ The [Paldiski roster](EE-1921-urban.md#additional-city-rosters) lists 20 council
 
 For [Nõmme borough](EE-1921-urban.md#nõmme), *Vaba Maa* reported 40 seats across five lists on 15 February. Their 1,234 votes leave 22 of the reported 1,256 votes unexplained. A later notice announced six lists for 26–27 February. Whether that poll took place remains unverified.
 
-#### February 1921 county council elections
+#### February and April 1921 county council elections
 
-The [county council returns](EE-1921-county.md) cover part of the 27–28 February poll. Official rosters confirm 18 seats in Harju and 15 in Lääne. On 5 April, *Tallinna Teataja* reported a final Harju tally of 31,220 votes across seven groups. The [partial Lääne returns](EE-1921-county.md#harju-and-lääne) published on 3 March sum to 21,927 votes. Reports disagree on whether 73 or 74 districts had reported. Published election notices also give the seats filled in Järva, Pärnu, Saare, Viljandi and Võru.
+The [county council returns](EE-1921-county.md) cover all eleven counties, with gaps in the vote counts. Official rosters confirm 18 seats in Harju and 15 in Lääne. On 5 April, *Tallinna Teataja* reported a final Harju tally of 31,220 votes across seven groups. The [partial Lääne returns](EE-1921-county.md#harju-and-lääne) published on 3 March sum to 21,927 votes. Reports disagree on whether 73 or 74 districts had reported. Published election notices also give the seats filled in Järva, Pärnu, Saare, Viljandi and Võru.
 
 For [Saare](EE-1921-county.md#saare), *Saaremaa* reported 30,720 electors and 20,759 votes, including 158 invalid. The remaining 20,601 votes match the six list counts in *Meie Maa*. The lists won 15 seats in total. The scan of *Kaja* agrees with *Saaremaa*, though its searchable text misreads both the vote total and the invalid count.
 
-Valga’s notice scheduled voting for 24–25 April and specified 15 seats. Two newspapers reported a Valga council sitting on 13 June. Actual poll dates and results for Valga and Petseri and the national totals remain unverified.
+*Riigi Teataja* confirms that Petseri voted on 27–28 February and Valga on 24–25 April. Valga’s result was confirmed on 4 May. Contemporary newspapers report 15 seats in each county. In Valga, the eight vote counts in *Rajalane* sum to 9,979, matching its reported number of voters. Petseri’s vote count and national totals remain unverified.
 
 The [1922 council decisions and appeals](EE-1921-county.md#1922-council-decisions-and-appeals) concern appointments and rural boundaries in Petseri and fiscal matters in Valga. The reports cannot be reliably matched to the complaints listed in the archive catalogue.
 

@@ -6,13 +6,18 @@ The **County Council Election Act**, adopted on 6 September 1920 and published o
 
 ## Later notices
 
-**Valga’s** county government notice, dated 2 March and published 15 March, scheduled a poll for **24–25 April** and authorized **15 seats**. The 8 March press account expressly places Valga outside the February poll. **Petseri** appears separately in the 2 March press, which mentions later polling in April. The actual poll and resulting return for each county remain unverified. [Valga notice, Riigi Teataja, 15 March, PDF p. 4](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210315&type=staticpdf#page=4) · [Waba Maa, 8 March, p. 2](https://dea.digar.ee/?a=is&oid=wabamaa19210308&type=staticpdf#page=2) · [Kaja, 2 March, p. 1](https://dea.digar.ee/?a=is&oid=kaja19210302-1&type=staticpdf#page=1)
+**Valga’s** county government notice, dated 2 March and published 15 March, scheduled a poll for **24–25 April** and authorized **15 seats**. The 8 March press account expressly places Valga outside the February poll. **Petseri** appears separately in the 2 March press, which mentions later polling in April. [Valga notice, Riigi Teataja, 15 March, PDF p. 4](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210315&type=staticpdf#page=4) · [Waba Maa, 8 March, p. 2](https://dea.digar.ee/?a=is&oid=wabamaa19210308&type=staticpdf#page=2) · [Kaja, 2 March, p. 1](https://dea.digar.ee/?a=is&oid=kaja19210302-1&type=staticpdf#page=1)
+
+The retrospective headings in *Riigi Teataja* establish the county polling dates. The vote and seat figures for Petseri and Valga come from press reports of the county elections. City and rural municipal elections, appointments and council meetings are separate events.
+
+- **Petseri** voted on **27–28 February 1921** for the 1921–1923 term. The retrospective heading in [Riigi Teataja, 11 April 1921, p. 148 (PDF p. 4)](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210411&type=staticpdf#page=4) settles the conflict with the 2 March report of an April poll. No second county poll in April has been verified. [Wõru Teataja, 14 April, p. 3](https://dea.digar.ee/?a=d&d=woruteataja19210414.1.3) also reports that voting was complete. The [22 March confirmation report in Waba Maa, p. 3](https://dea.digar.ee/?a=d&d=wabamaa19210322.1.3) concerns the **city** council. The county approval date remains unverified.
+- **Valga** voted as scheduled on **24–25 April 1921**. The local government affairs authority confirmed the election on **4 May** (no. 1553) for a term ending on 1 January 1924. The election notice appeared in [Riigi Teataja, 19 May 1921, p. 232 (PDF p. 4)](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210519&type=staticpdf#page=4).
 
 ### Evidence of council activity
 
 Sources checked on 23 December 2026.
 
-**Valga.** The National Archives dates the election file to 1921 and lists 23 May 1921 as the start of the county council minutes. A separate correspondence file covers both county and rural council elections. The 6 June issue of *Postimees* prints 23 June in a passage about a council meeting, so it cannot corroborate the 23 May catalogue date. Two contemporary reports document the council electing county-government officers at its 13 June sitting and refer to an earlier sitting. The 24–25 April schedule above remains the published plan. [Election file ERA.40.1.400](https://ais.ra.ee/et/description-unit/view?id=110250328240) · [Minutes ERA.3171.1.10](https://ais.ra.ee/et/description-unit/view?id=110250335285) · [Correspondence ERA.3171.1.99](https://ais.ra.ee/et/description-unit/view?id=110250335988) · [Postimees, 6 June, PDF p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19210606&type=staticpdf#page=2) · [Postimees, 16 June, PDF p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19210616&type=staticpdf#page=2) · [Tallinna Teataja, 17 June, PDF p. 2](https://dea.digar.ee/?a=is&oid=tallinnateataja19210617&type=staticpdf#page=2)
+**Valga.** The National Archives dates the election file to 1921 and lists 23 May 1921 as the start of the county council minutes. A separate correspondence file covers both county and rural council elections. The 6 June issue of *Postimees* prints 23 June in a passage about a council meeting, so it cannot corroborate the 23 May catalogue date. Two contemporary reports document the council electing county-government officers at its 13 June sitting and refer to an earlier sitting. [Election file ERA.40.1.400](https://ais.ra.ee/et/description-unit/view?id=110250328240) · [Minutes ERA.3171.1.10](https://ais.ra.ee/et/description-unit/view?id=110250335285) · [Correspondence ERA.3171.1.99](https://ais.ra.ee/et/description-unit/view?id=110250335988) · [Postimees, 6 June, PDF p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19210606&type=staticpdf#page=2) · [Postimees, 16 June, PDF p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19210616&type=staticpdf#page=2) · [Tallinna Teataja, 17 June, PDF p. 2](https://dea.digar.ee/?a=is&oid=tallinnateataja19210617&type=staticpdf#page=2)
 
 **Petseri.** The National Archives dates the file on the election and elected council members to 16–22 March 1921. The catalogue gives no polling date. The county council minutes are catalogued for 21 February–2 October 1921, and the first sitting of the elected council remains unidentified. The October and December gazette rules distinguish county council delegates from other representatives and govern their selection at council meetings. [Election file ERA.40.1.396](https://ais.ra.ee/et/description-unit/view?id=110250328224) · [Minutes ERA.4893.1.9](https://ais.ra.ee/et/description-unit/view?id=110100585396) · [Riigi Teataja, 13 October, item 172 §3, PDF p. 5](https://dea.digar.ee/?a=is&oid=AKriigiteataja19211013&type=staticpdf#page=5) · [Riigi Teataja, 20 December, regulation dated 12 December, PDF pp. 3–4](https://dea.digar.ee/?a=is&oid=AKriigiteataja19211220&type=staticpdf#page=3)
 
@@ -22,11 +27,11 @@ Sources checked on 23 December 2026.
 
 **Valga.** The gazette cites a **14 October 1922** county council resolution on fiscal arrangements. A February press account describes a Valga appeal concerning the county budget and taxation. Its connection to the catalogue entry for a complaint over a lower-court decision remains unverified. [Riigi Teataja, 28 November, PDF p. 2](https://dea.digar.ee/?a=is&oid=AKriigiteataja19221128&type=staticpdf#page=2) · [Waba Maa, 4 February, PDF p. 3](https://dea.digar.ee/?a=is&oid=wabamaa19220204&type=staticpdf#page=3)
 
-The National Archives dates the Petseri election complaint files ERA.1356.2.893 and ERA.1356.2.896 to **1922–1923** and **1922**, respectively, and the Valga council complaint file to **1922–1923**. These catalogue dates describe the files. The press reports do not establish which cases the files cover. The outcomes of these catalogued complaints, any 1921 annulments or repeat polls, and the actual county council voting dates, filled seats and returns for Petseri and Valga remain unverified. [Petseri ERA.1356.2.893](https://ais.ra.ee/et/description-unit/view?id=110100562952) · [Petseri ERA.1356.2.896](https://ais.ra.ee/et/description-unit/view?id=110100562977) · [Valga ERA.1356.2.983](https://ais.ra.ee/et/description-unit/view?id=110100566206)
+The National Archives dates the Petseri election complaint files ERA.1356.2.893 and ERA.1356.2.896 to **1922–1923** and **1922**, respectively, and the Valga council complaint file to **1922–1923**. These catalogue dates describe the files. The press reports do not establish which cases the files cover. The outcomes of these catalogued complaints and any 1921 annulments or repeat polls remain unverified. [Petseri ERA.1356.2.893](https://ais.ra.ee/et/description-unit/view?id=110100562952) · [Petseri ERA.1356.2.896](https://ais.ra.ee/et/description-unit/view?id=110100562977) · [Valga ERA.1356.2.983](https://ais.ra.ee/et/description-unit/view?id=110100566206)
 
 ## Aggregate observations
 
-The table covers ten counties. A dash indicates an unverified or inapplicable figure. Separate counts of participants and physical ballot papers remain unverified. “List votes” sums individual list figures. “Reported votes” gives the totals printed for Harju and Saare. Rows from different sources or stages must be read separately.
+The table covers all eleven counties. A dash indicates an unverified or inapplicable figure. Only Valga has a separately reported participant count. Physical ballot paper counts remain unverified across all eleven counties. “List votes” sums individual list figures. “Reported votes” gives the totals printed for Harju and Saare. Rows from different sources or stages must be read separately.
 
 | County | Observation | Groups | List votes | Reported votes | Reported invalid | Elected seats | Authorized seats | Source |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
@@ -35,6 +40,7 @@ The table covers ten counties. A dash indicates an unverified or inapplicable fi
 | Järva | Official elected roster | 5 | — | — | — | 15 | — | [Riigi Teataja, 22 April, printed p. 180](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210422&type=staticpdf#page=4) |
 | Lääne | Partial press return by list | 5 | 21,927 | — | — | — | — | [Päevaleht, 3 March 1921, p. 4](https://dea.digar.ee/?a=is&oid=paevalehtew19210303&type=staticpdf#page=4) |
 | Lääne | Official elected roster | 5 | — | — | — | 15 | — | [Riigi Teataja, 13 April 1921, printed p. 156, PDF p. 8](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210413&type=staticpdf#page=8) |
+| Petseri | Press seat allocation | 3 | — | — | — | 15 | — | [Dorpater Nachrichten, 9 March, p. 1](https://dea.digar.ee/?a=d&d=dorpaternachrichten19210309.2.2) |
 | Pärnu | Official elected roster | — | — | — | — | 17 | — | [Riigi Teataja, 10 May, printed p. 224](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210510&type=staticpdf#page=4) |
 | Saare | Reported list return | 6 | 20,601 | — | — | 15 | — | [Meie Maa, 5 March, p. 1](https://dea.digar.ee/?a=is&oid=meiemaaew19210305&type=staticpdf#page=1) |
 | Saare | Electoral committee roster | — | — | — | — | 15 | — | [Saaremaa, 23 March, p. 4](https://dea.digar.ee/?a=is&oid=saaremaa19210323&type=staticpdf#page=4) |
@@ -42,6 +48,8 @@ The table covers ten counties. A dash indicates an unverified or inapplicable fi
 | Saare | 1923 retrospective on the 1921 poll | — | — | 20,759 | — | — | — | [Saaremaa, 12 December 1923, p. 1](https://dea.digar.ee/?a=is&oid=saaremaa19231212&type=staticpdf#page=1) |
 | Tartu | Reported seat allocation | — | — | — | — | 25 | — | [Postimees, 11 March, p. 5](https://dea.digar.ee/?a=is&oid=postimeesew19210311&type=staticpdf#page=5) |
 | Valga | Scheduled poll and seat authorization | — | — | — | — | — | 15 | [Riigi Teataja, 15 March, PDF p. 4](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210315&type=staticpdf#page=4) |
+| Valga | List returns and 9,979 reported participants | 8 | 9,979 | — | — | — | — | [Rajalane, 3 May, p. 1](https://dea.digar.ee/?a=d&d=rajalane19210503.1.1) |
+| Valga | Final press seat allocation | 5 | — | — | — | 15 | — | [Postimees, 3 May, p. 3](https://dea.digar.ee/?a=d&d=postimeesew19210503.2.14) |
 | Viljandi | Reported list return | — | 27,494 | — | — | 15 | — | [Kaja, 4 March, p. 1](https://dea.digar.ee/?a=is&oid=kaja19210304-1&type=staticpdf#page=1) |
 | Viljandi | Official elected roster | — | — | — | — | 15 | — | [Riigi Teataja, 2 August, PDF p. 4](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210802&type=staticpdf#page=4) |
 | Viru | Reported final list return | 6 | 31,377 | — | — | 22 | — | [Päevaleht, 6 March, article PDF p. 3](https://dea.digar.ee/?a=is&oid=paevalehtew19210306.2.15&type=logicalsectionpdf#page=3) |
@@ -125,6 +133,30 @@ On 4 March, *Päevaleht* gave 20,601 alongside a roll of 30,732 and reported 7,7
 
 A complete district reconciliation, a separate count of participants or physical ballot papers, turnout and any recount or boundary change remain unverified. The National Archives catalogues identify a Saare election file and a separate county council file. Public scans of these files were not located. [ERA.40.1.398](https://ais.ra.ee/et/description-unit/view?id=110250328236) · [ERA.40.1.624](https://ais.ra.ee/et/description-unit/view?id=110250329680)
 
+### Petseri and Valga
+
+Sources checked 26 December 2026.
+
+**Petseri.** [Waba Maa, 4 March 1921, p. 3](https://dea.digar.ee/?a=d&d=wabamaa19210304.1.3) reports **10 seats for the Labour Party** and **5 for the other groups**. The latter comprise **4 non-party seats** and **1 farmers’ seat**. [Revaler Bote, 5 March, p. 2](https://dea.digar.ee/?a=d&d=revalerboteeinzige19210305.1.2) gives the same split, and [Dorpater Nachrichten, 9 March, p. 1](https://dea.digar.ee/?a=d&d=dorpaternachrichten19210309.2.2) prints the **15-seat** total. The county electorate, participation and vote counts remain unverified.
+
+**Valga.** [Postimees, 26 April 1921, p. 3](https://dea.digar.ee/?a=d&d=postimeesew19210426.2.13) and [27 April, p. 2](https://dea.digar.ee/?a=d&d=postimeesew19210427.2.13) give partial returns. The table pairs the vote figures in [Rajalane, 3 May, p. 1](https://dea.digar.ee/?a=d&d=rajalane19210503.1.1) with the final seat allocation reported by [Postimees, 3 May, p. 3](https://dea.digar.ee/?a=d&d=postimeesew19210503.2.14) using broad group labels. Both reports preceded the 4 May confirmation.
+
+| Valga group | List votes | Seats reported |
+|---|---:|---:|
+| Land tenants | 791 | 1 |
+| Social Democrats | 3,363 | 6 |
+| Independent Socialists | 1,107 | 1 |
+| Farmers | 3,454 | 6 |
+| Unverified label, vote row 5 | 54 | — |
+| Unverified label, vote row 6 | 76 | — |
+| Labour Party | 160 | — |
+| People’s Party | 974 | 1 |
+| **Calculated sum** | **9,979** | **15** |
+
+Rows 5 and 6 refer to positions in the vote report. The group labels and official list numbers for those rows remain unverified. A dash in the seats column means the five-group seat report gives no separate entry for that group.
+
+*Rajalane* reports **9,979 participants**. The eight list figures sum to **9,979 votes**. This agreement does not establish a valid ballot total or zero invalid ballots. [Tallinna Teataja, 6 May, p. 2](https://dea.digar.ee/?a=d&d=tallinnateataja19210506.2.8) gives turnout as **about 60%**. [Rajalane, 3 May, p. 4](https://dea.digar.ee/?a=d&d=rajalane19210503.1.4) carries a similar account. The exact electoral roll remains unverified.
+
 ## Comparison with 1923
 
-The [December 1923 county council election](EE-1923-county.md) has a consolidated return for all eleven counties, including Valga and Petseri. The early 1921 coverage has a different territorial scope, with Valga outside the February poll. The 1923 retrospective on Saare covers that county alone, and the 1923 consolidated table’s **14,283 Saare participants** is a participation count with a separate reporting basis. A complete official 1921 national aggregate, comparable national paper totals and consistent boundaries within Saare remain unverified. [Waba Maa, 8 March 1921, p. 2](https://dea.digar.ee/?a=is&oid=wabamaa19210308&type=staticpdf#page=2) · [Saaremaa, 12 December 1923, p. 1](https://dea.digar.ee/?a=is&oid=saaremaa19231212&type=staticpdf#page=1) · [Maaomavalitsus, February 1924, printed p. 40](https://www.digar.ee/arhiiv/et/download/135752#page=20)
+The [December 1923 county council election](EE-1923-county.md) has a consolidated return for all eleven counties, including Valga and Petseri. The 1921 table also covers all eleven, with vote or participation figures for only some counties. Petseri voted in the ordinary February round and Valga in April. The 1923 retrospective on Saare covers that county alone, and the 1923 consolidated table’s **14,283 Saare participants** is a participation count with a separate reporting basis. A complete official 1921 national aggregate, comparable national paper totals and consistent boundaries within Saare remain unverified. [Waba Maa, 8 March 1921, p. 2](https://dea.digar.ee/?a=is&oid=wabamaa19210308&type=staticpdf#page=2) · [Saaremaa, 12 December 1923, p. 1](https://dea.digar.ee/?a=is&oid=saaremaa19231212&type=staticpdf#page=1) · [Maaomavalitsus, February 1924, printed p. 40](https://www.digar.ee/arhiiv/et/download/135752#page=20)

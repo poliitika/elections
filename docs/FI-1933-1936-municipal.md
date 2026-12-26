@@ -8,7 +8,7 @@ The 1938 yearbook omitted **Kiuruvesi and Kittilä** from its 1936 figures. Both
 
 The [Municipal Election Act of 27 November 1917, §§1–2](https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1917/108-051) set 4 December as the opening day and allowed a council to extend voting to the next day. Each municipality formed one constituency, which could contain several polling areas. The 21 February 1925 amendment dispensed with polling where only one list was approved (notes to yearbook tables 257 and 261 below).
 
-**Åland.** The [January 1935](https://otos.stat.fi/bitstreams/f444552d-cac7-4f85-b470-d7c00d9c299f/download#page=37) and [July 1937](https://otos.stat.fi/bitstreams/16f36ffb-f423-4aaf-9051-4c4220657978/download#page=37) issues of Tilastokatsauksia (p. 37 in each) place the island elections in 1934 and December 1937 respectively. Mariehamn voted on **4 December 1934**, according to Åland, [1 December, p. 1](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1811152?page=1) and [5 December, p. 2](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1811151?page=2). [Hufvudstadsbladet, 6 December 1937, p. 7](https://digi.kansalliskirjasto.fi/sanomalehti/binding/2214084?page=7) reports voting on Saturday, **4 December 1937**. These reports do not establish a common date for all island municipalities. Åland’s separate legal provisions remain unverified.
+**Åland.** The [January 1935](https://otos.stat.fi/bitstreams/f444552d-cac7-4f85-b470-d7c00d9c299f/download#page=37) and [July 1937](https://otos.stat.fi/bitstreams/16f36ffb-f423-4aaf-9051-4c4220657978/download#page=37) issues of Tilastokatsauksia (p. 37 in each) place the island elections in 1934 and December 1937 respectively. The January survey also lacked a return for Kökar. The island dates and local results are discussed below.
 
 The [Finlex amendment history](https://www.finlex.fi/fi/lainsaadanto/1917/108-051) lists three intervening acts. Suomen Virallinen Lehti dates the acts. Maalaiskunta describes selected procedural changes. These checks cover only the provisions cited.
 
@@ -75,6 +75,60 @@ Revised turnout is **946,392 ÷ 1,970,177 = 48.04%** (published as 48.0%). The t
 [Rovaniemi, 27 October 1938, p. 2](https://digi.kansalliskirjasto.fi/sanomalehti/binding/2083726?page=2) reports agreement on one list for the fresh election. Its [6 December report, p. 1](https://digi.kansalliskirjasto.fi/sanomalehti/binding/2082836?page=1) confirms that the list took all 11 seats without a poll. **5 December 1938** was the board’s declaration date ([Pohjolan Sanomat, 6 December, p. 2](https://digi.kansalliskirjasto.fi/sanomalehti/binding/2076944?page=2)). The original electorate and paper totals and the new council’s party split remain unverified.
 
 Both municipal accounts rely on contemporary press reports. The court decisions and certified municipal returns have not been independently checked.
+
+## Åland’s municipal elections in 1934 and 1937
+
+The Åland rows in tables 257 and 261 above belong to **1934 and 1937**, a year after the corresponding mainland elections. They already count toward the national totals. The local reports cover municipal councils only. The Landsting elections were separate.
+
+### Regional law and timing
+
+Åland adopted the Finnish municipal election amendments of 21 February 1925 through a regional law of **14 July 1925**. The islands also had separate municipal laws for rural municipalities (21 August 1930) and Mariehamn (15 December 1931). The regional executive identifies these laws retrospectively in [bill 1/1941, PDF pp. 3–4](https://dokument.lagtinget.ax/tidigare_handlingar/fr_1_1941.pdf#page=3) and [bill 3/1940, 30 January 1940, PDF pp. 1 and 3](https://dokument.lagtinget.ax/tidigare_handlingar/fr_3_1940.pdf#page=3). The latter’s timetable for 1940 cannot establish polling days in the earlier cycles.
+
+The [1925 proposal, bill 16, PDF p. 19](https://dokument.lagtinget.ax/tidigare_handlingar/fr_16_1925.pdf#page=19) describes a board declaring candidates elected on a single approved list. A nomination report alone cannot establish that declaration. When an election could not take place in time, § 47 allowed the regional executive to set a new date. The [Law Committee, 20 February 1929, PDF pp. 2–3](https://dokument.lagtinget.ax/tidigare_handlingar/lu_2_1929.pdf#page=2) and [Grand Committee, 21 February 1929, PDF p. 1](https://dokument.lagtinget.ax/tidigare_handlingar/stu_2_1929.pdf#page=1) considered continued service pending the election and the case where no list arrived by the new deadline.
+
+[Bill 3/1940, PDF p. 2](https://dokument.lagtinget.ax/tidigare_handlingar/fr_3_1940.pdf#page=2) dates the § 47 amendment to **31 August 1929**. See also [bill 1/1941, draft § 47, PDF pp. 33–34](https://dokument.lagtinget.ax/tidigare_handlingar/fr_1_1941.pdf#page=33). The bills and committee reports document the legislative history. They do not establish that every proposed clause took effect. The Brändö report below describes the procedure in practice.
+
+### Mariehamn
+
+The central election board set **noon on 5 November** as the list filing deadline in both years and announced **15 seats** each time. See Åland, [31 October 1934, p. 1](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1811207?page=1) and [23 October 1937, p. 1](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1958027?page=1). Mariehamn voted on **4 December 1934**, according to Åland, [1 December, p. 1](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1811152?page=1) and [5 December, p. 2](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1811151?page=2). [Hufvudstadsbladet, 6 December 1937, p. 7](https://digi.kansalliskirjasto.fi/sanomalehti/binding/2214084?page=7) reports voting on Saturday, **4 December 1937**. These dates do not establish a common polling day in every island municipality.
+
+- **1934.** The press reported 319 participants, nine lists and 31 candidates. Six members returned and nine were newly elected ([Åbo Underrättelser, 8 December, p. 3](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1720453?page=3)). The board notice dated 5 December gives the 1935–37 term ([Åland, 8 December, p. 1](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1811150?page=1)).
+- **1937.** The poll drew 298 of 1,410 eligible voters (21.13%, calculated). Seven members were newly elected. The board notice dated 5 December gives the 1938–40 term (Åland, [4 December, p. 2](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1958101?page=2) and 8 December, [p. 1](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1958100?page=1) and [p. 2](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1958100?page=2)).
+
+### Rural returns in 1934
+
+Åland reported single nominations in Geta, Lumparland, Eckerö and Hammarland on [7 November, p. 2](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1811186?page=2). Its [14 November report, p. 2](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1811167?page=2) described a single filing in Brändö and anticipated a declaration. The [8 December survey, p. 2](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1811150?page=2) and [12 December follow-up, p. 2](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1811149?page=2) distinguish several outcomes.
+
+- **Participation.** Finström reported 76, Saltvik 214, Lemland 155 and Föglö 349. The follow-up supplied 209 for Vårdö. Jomala had about 60. The paper described weak participation in Sund without a reliable figure. Kumlinge’s polling status remains unresolved.
+- **Single lists.** Hammarland, Eckerö and Sottunga reported single-list results. The first survey lacked full information for Geta, Lumparland and Vårdö. The follow-up reported an election in Geta after its single filing. No final declaration was verified for Lumparland or Brändö.
+- **Kökar.** The early statistical survey lacked a return. A [2 January 1935 report in Åland, p. 2](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1811298?page=2) gives a new election date of **18 February 1935**. Completion and participation remain unverified.
+
+The yearbook reports polling in **9 of 16** units. Including Mariehamn, the six exact counts sum to **1,322**, leaving **471** of the yearbook’s 1,793 participants outside that subtotal. The sum excludes the Jomala estimate and an unclear additional figure on 12 December. The difference cannot be allocated to individual municipalities.
+
+### Municipal returns in 1937
+
+Åland’s [6 November report, p. 2](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1958013?page=2) counted nominations, including three lists in Finström and one in Eckerö. Its 8 December survey ([p. 2](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1958100?page=2) and [p. 3](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1958100?page=3)) gives ten participation counts, four single-list outcomes and two places without an ordinary poll. This matches the yearbook’s **10 of 16** polling units. The table includes Mariehamn once. A dash means no eligible count was verified here.
+
+| Municipality | Participants | Eligible where reported | Åland, 8 December 1937 |
+|---|---:|---:|---|
+| Mariehamn | 298 | 1,410 | p. 2 |
+| Jomala | 377 | — | p. 2 |
+| Vårdö | 105 | — | p. 2 |
+| Finström | 134 | — | p. 2 |
+| Lemland | 186 | — | p. 2 |
+| Saltvik | 324 | — | p. 2 |
+| Hammarland | 148 | about 1,000 | p. 3 |
+| Sund | 188 | 1,045 | p. 3 |
+| Föglö | 270 | — | p. 3 |
+| Kumlinge | 201 | — | p. 3 |
+
+The ten counts sum to **2,231**, or **9 fewer** than the yearbook’s 2,240 participants. The survey separately mentions four rejected papers in Finström. [Hufvudstadsbladet, 8 December 1937, p. 5](https://digi.kansalliskirjasto.fi/sanomalehti/binding/2213479?page=5) gives **130 for Finström and 140 for Hammarland**, compared with 134 and 148 above. The discrepancies remain unresolved. Neither the nine-person gap nor the earlier difference of 471 establishes rejected papers.
+
+- **Geta, Eckerö, Lumparland and Sottunga** each had a single-list result. No turnout is assigned.
+- **Brändö** had no lists for the ordinary poll. Åland reported on [20 November 1937, p. 2](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1958106?page=2) that the regional executive set **7 January 1938** under § 47. The [29 January report, p. 2](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1959770?page=2) refers to the board result at the council’s first meeting of the year on 14 January. It leaves the method, completion date and participation open.
+- **Kökar** also had no ordinary poll. The [8 January 1938 report in Åland, p. 2](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1959789?page=2) records no initial list, a new date of **14 January 1938** and one subsequent list. The report predates that date. No final declaration was verified.
+
+Subtracting the polling columns from the island totals leaves 7 units and 4,490 eligible outside the polling figures in 1934, and 6 units and 3,171 eligible in 1937. Those differences alone cannot identify single lists, delayed elections or missing returns. See the [1939 postponements and Åland’s next municipal elections](FI-1939-municipal.md) for the later cycle.
 
 ## Helsinki
 

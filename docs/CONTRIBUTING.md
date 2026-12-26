@@ -286,7 +286,7 @@ The [local returns for five cities and three boroughs](EE-1926-1927-urban.md) in
 
 #### February 1927 rural council elections
 
-The [rural council surveys](EE-1927-rural.md) cover all eleven counties. The Võrumaa rural subtotal excludes the boroughs of Antsla and Võõpsu. The ordinary poll took place on 20–21 February. Valgamaa includes the Sangaste rerun on 8–9 May, and the Petserimaa table also covers both months. The county council elections were scheduled separately for March.
+The [rural council surveys](EE-1927-rural.md) cover all eleven counties. The Võrumaa rural subtotal excludes the boroughs of Antsla and Võõpsu. The ordinary poll took place on 20–21 February. Valgamaa includes the Sangaste rerun on 8–9 May, and the Petserimaa table also covers both months. A 4 March decision ordered new elections in Senno and Irboska. The sources do not identify which Petserimaa municipalities voted in May. The county council elections were scheduled separately for March.
 
 #### March 1927 county council elections
 

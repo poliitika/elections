@@ -200,6 +200,8 @@ The [official timetable, PDF p. 3](https://www.valimised.ee/sites/default/files/
 
 The [1917 election rules](EE-1917-county.md) provided for separate votes at county electoral meetings to choose county councillors and rural representatives to Maapäev. The [Järva report](EE-1917-county.md#järva-county-council) gives 41 votes and describes seven councillors elected from list 1 and four from list 2. The same page can be read as 23 or 28 votes for list 1, alongside 13 for list 2. The first figure remains uncertain.
 
+Three newspapers report that 97 electors attended the [Harju meeting](EE-1917-county.md#harju-county-council) in Tallinn on 7–8 July Gregorian. *Postimees* gives 103 electors in all and dates both elections to 8 July. For [Viru](EE-1917-county.md#viru-county-council), *Päevaleht* reports election proceedings in Rakvere on 12 August Gregorian after a dispute at the earlier meeting. Separate ballot totals remain unverified for both counties.
+
 #### City council elections in 1917
 
 [Võru](EE-1917-urban.md#võru) voted on 2 July Julian (15 July Gregorian). Its six lists received 2,540 votes and 23 seats. The list votes fall four short of the reported 2,544 participants. [Rakvere](EE-1917-urban.md#rakvere) announced voting for 16 July Julian (29 July Gregorian). The published roster lists 29 elected councillors. The actual polling date and final electoral roll remain unverified.

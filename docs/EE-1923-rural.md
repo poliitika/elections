@@ -32,9 +32,13 @@ The 1921 law sets out the use of voting slips and envelopes, rules for rejecting
 | Võrumaa | 46 | 42,930 | 20,840 | 48.5% | 48.54% | 732 |
 | Printed ten-county subtotal | 358 | 430,695 | 184,142 | 42.54% | 42.75% | 6,441 |
 
+The ten counties account for **358 municipal entries**. Of these, 355 have numerical returns and three in Võrumaa are marked annulled. Petserimaa is outside this subtotal.
+
+The 355 numerical returns sum to **184,140 participants** and **6,441 seats**. The two-person difference from the county subtotal comes from [Valgamaa](#valgamaa-rural-councils). The 354 readable electorate counts sum to **427,971**. The remaining 2,724 comprise the differences in [Pärnumaa](#pärnumaa-rural-councils) (1,234) and [Virumaa](#virumaa-rural-councils) (10), plus the 1,480 implied for [Orava in Võrumaa](#võrumaa-rural-councils).
+
 Calculated turnout divides participation by the reported electorate. The ten printed county percentages have an unweighted mean of 42.535%, which rounds to the printed subtotal of 42.54%. The ratio of the combined counts gives 42.75%. The arithmetic match alone does not establish how the editors calculated the subtotal. The largest differences from the printed rates are in Saaremaa, Tartumaa and the subtotal. Järvamaa and Pärnumaa also differ at the printed precision. The earlier Pärnumaa table gives the same 44,278 eligible and 22,733 participating. [Maaomavalitsus 1924 no. 8, PDF p. 14](https://www.digar.ee/arhiiv/et/download/135760#page=14) · [Maaomavalitsus, earlier Pärnumaa table, PDF p. 20](https://www.digar.ee/arhiiv/et/download/135749#page=20)
 
-The municipal rows sum exactly to both county electorates and participation totals. Giving each municipality equal weight produces two different averages depending on whether the calculation uses the displayed percentages or the unrounded ratios of participants to eligible voters.
+In Saaremaa and Tartumaa the municipal rows sum exactly to the county electorates and participation totals. Giving each municipality equal weight produces two different averages depending on whether the calculation uses the displayed percentages or the unrounded ratios of participants to eligible voters.
 
 - **Saaremaa.** The [12 rows on p. 41 (PDF p. 17)](https://www.digar.ee/arhiiv/et/download/135749#page=17) total 6,664 participants out of 21,588 eligible (30.87%). The displayed percentages average 31.08% and the unrounded ratios average 30.91%. The survey prints 32%.
 - **Tartumaa.** The 63 rows on [p. 140 (PDF p. 12)](https://www.digar.ee/arhiiv/et/download/135760#page=12) and [p. 142 (PDF p. 14)](https://www.digar.ee/arhiiv/et/download/135760#page=14) total 31,498 participants out of 70,712 eligible (44.54%). The displayed percentages average 45.75% and the unrounded ratios average 45.66%. The survey prints 43.95%.
@@ -49,7 +53,7 @@ Vaba Maa reported **16 candidate lists in Petseri rural municipality** and **27 
 
 ## Local returns
 
-The Orajõe reports are followed by municipal tables for [Tartumaa](#tartumaa-rural-councils), [Saaremaa](#saaremaa-rural-councils), [Pärnumaa](#pärnumaa-rural-councils), [Järvamaa](#järvamaa-rural-councils), [Valgamaa](#valgamaa-rural-councils), [Läänemaa](#läänemaa-rural-councils), [Viljandimaa](#viljandimaa-rural-councils), [Harjumaa](#harjumaa-rural-councils) and [Virumaa](#virumaa-rural-councils).
+The Orajõe reports are followed by municipal tables for [Tartumaa](#tartumaa-rural-councils), [Saaremaa](#saaremaa-rural-councils), [Pärnumaa](#pärnumaa-rural-councils), [Järvamaa](#järvamaa-rural-councils), [Valgamaa](#valgamaa-rural-councils), [Läänemaa](#läänemaa-rural-councils), [Viljandimaa](#viljandimaa-rural-councils), [Harjumaa](#harjumaa-rural-councils), [Virumaa](#virumaa-rural-councils) and [Võrumaa](#võrumaa-rural-councils).
 
 The Pärnu edition of *Postimees* reported that Orajõe’s **4–5 November** poll was annulled. Its 15 January issue published **17–18 February 1924** as the dates set for the replacement election, and *Pärnumaa Teataja* reported the same schedule on 13 February. The 3 April issue of *Pärnumaa Teataja* refers to a council meeting and decision. [Postimees, Pärnu edition, 8 January 1924, PDF p. 1](https://dea.digar.ee/?a=is&oid=postimeesparnuva19240108&type=staticpdf#page=1) · [15 January 1924, PDF p. 1](https://dea.digar.ee/?a=is&oid=postimeesparnuva19240115&type=staticpdf#page=1) · [Pärnumaa Teataja, 13 February 1924, PDF p. 4](https://dea.digar.ee/?a=is&oid=parnumaateataja19240213&type=staticpdf#page=4) · [3 April 1924, PDF p. 4](https://dea.digar.ee/?a=is&oid=parnumaateataja19240403&type=staticpdf#page=4)
 
@@ -483,3 +487,71 @@ Orajõe’s row 18 reproduces the survey figures. As the [local reports](#local-
 | 39 | Voka | 1,276 | 667 | 52.2% | 52.27% | 19† |
 | | **Row sum** | **63,013** | **23,971** | — | **38.04%** | **809** |
 | | **Published county total** | **63,023** | **23,971** | **38.0%** | **38.04%** | **809** |
+
+### Võrumaa rural councils
+
+*Maaomavalitsus* 1924 no. 6 gives participation on [p. 110](https://www.digar.ee/arhiiv/et/download/135753#page=14) and council seats and annulments on [p. 111](https://www.digar.ee/arhiiv/et/download/135753#page=15). The 43 numerical returns sum to 20,840 participants and 732 seats. Dashes across all five fields mark the annulled elections in Lasva, Saru and Veriora. Row 45 covers Võru rural municipality, separate from the city election.
+
+Orava’s tens digit is illegible. If the printed electorate of 42,930 includes only these 43 returns, subtracting the other 42 electorates (41,450) would imply 1,480 eligible and 53.72% turnout. The table leaves that calculation open.
+
+[Postimees, 10 November 1923, p. 2, cols. 4–5](https://dea.digar.ee/?a=is&oid=postimeesew19231110&type=staticpdf#page=2) gives these **initial returns** for the three polls later annulled. They are excluded from the survey sums.
+
+| Municipality | Eligible | Participants | Reported turnout | Calculated turnout |
+| --- | ---: | ---: | ---: | ---: |
+| Lasva | 674 | 412 | 61% | 61.13% |
+| Saru | 557 | 320 | 57% | 57.45% |
+| Veriora | 1,302 | 695 | 53% | 53.38% |
+
+[Postimees, 28 November 1923, p. 2, col. 4](https://dea.digar.ee/?a=is&oid=postimeesew19231128&type=staticpdf#page=2) reports protests in Veriora and Lasva. The survey records all three annulments. Repeat dates and results remain unverified. A separate protest in Rogosi leaves its survey entry unchanged.
+
+The 10 November report agrees with the survey on participation in Antsla-Vastse, Krabi, Meeksi and Vaabina. Its Krootuse figures match Kõlleste’s 613 of 882 and 70%, but the locality identification remains uncertain. The Saaluse press count is unclear.
+
+| Row | Municipality | Eligible | Participants | Printed turnout | Calculated turnout | Seats |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: |
+| 1 | Aleksandri | 1,424 | 559 | 39% | 39.26% | 22 |
+| 2 | Antsla-Vana | 1,969 | 802 | 41% | 40.73% | 25 |
+| 3 | Antsla-Vastse | 1,239 | 341 | 28% | 27.52% | 18 |
+| 4 | Erastvere | 1,297 | 686 | 52% | 52.89% | 18 |
+| 5 | Haanja | 1,846 | 712 | 39% | 38.57% | 21 |
+| 6 | Kahkva | 684 | 209 | 31% | 30.56% | 15 |
+| 7 | Karilatsi | 429 | 275 | 64% | 64.10% | 15 |
+| 8 | Kasaritsa | 1,920 | 843 | 44% | 43.91% | 23 |
+| 9 | Kioma | 454 | 246 | 54% | 54.19% | 15 |
+| 10 | Koiola | 1,612 | 770 | 47% | 47.77% | 22 |
+| 11 | Kooraste | 990 | 600 | 61% | 60.61% | 17 |
+| 12 | Krabi | 400 | 282 | 71% | 70.50% | 15 |
+| 13 | Kõlleste | 882 | 613 | 70% | 69.50% | 15 |
+| 14 | Kähri | 460 | 235 | 50% | 51.09% | 15 |
+| 15 | Kärgula | 636 | 303 | 48% | 47.64% | 15 |
+| 16 | Lasva (annulled) | — | — | — | — | — |
+| 17 | Laitsina-Vana | 329 | 180 | 54% | 54.71% | 15 |
+| 18 | Linnamäe | 520 | 271 | 52% | 52.12% | 15 |
+| 19 | Loosi | 748 | 459 | 61% | 61.36% | 15 |
+| 20 | Meeksi | 1,343 | 850 | 64% | 63.29% | 19 |
+| 21 | Misso | 1,183 | 892 | 76% | 75.40% | 18 |
+| 22 | Moisekatsi | 910 | 610 | 67% | 67.03% | 15 |
+| 23 | Mõniste | 979 | 635 | 65% | 64.86% | 15 |
+| 24 | Nursi | 769 | 187 | 24% | 24.32% | 15 |
+| 25 | Orava | 1,4?0 | 795 | 54% | — | 21 |
+| 26 | Peri | 1,315 | 263 | 20% | 20.00% | 19 |
+| 27 | Pindi | 666 | 195 | 30% | 29.28% | 15 |
+| 28 | Põlgaste | 637 | 368 | 59% | 57.77% | 15 |
+| 29 | Rogosi | 566 | 303 | 54% | 53.53% | 15 |
+| 30 | Roosa-Vana | 932 | 556 | 60% | 59.66% | 15 |
+| 31 | Roosa-Vastse | 270 | 166 | 62% | 61.48% | 15 |
+| 32 | Räpina | 2,025 | 949 | 46% | 46.86% | 25 |
+| 33 | Rõuge | 917 | 482 | 52% | 52.56% | 15 |
+| 34 | Saru (annulled) | — | — | — | — | — |
+| 35 | Saaluse | 848 | 365 | 43% | 43.04% | 15 |
+| 36 | Sõmerpalu | 880 | 490 | 56% | 55.68% | 15 |
+| 37 | Timmo | 579 | 275 | 47% | 47.50% | 15 |
+| 38 | Toolamaa | 609 | 272 | 45% | 44.66% | 15 |
+| 39 | Urvaste | 868 | 216 | 25% | 24.88% | 15 |
+| 40 | Valgjärve | 1,062 | 619 | 58% | 58.29% | 17 |
+| 41 | Vastseliina | 2,043 | 825 | 40% | 40.38% | 22 |
+| 42 | Vaabina | 924 | 397 | 43% | 42.97% | 16 |
+| 43 | Veriora (annulled) | — | — | — | — | — |
+| 44 | Viitina | 984 | 627 | 64% | 63.72% | 16 |
+| 45 | Võru | 1,170 | 488 | 42% | 41.71% | 16 |
+| 46 | Zooru | 1,132 | 629 | 56% | 55.57% | 17 |
+| | **Published county total** | **42,930** | **20,840** | **48.5%** | **48.54%** | **732** |

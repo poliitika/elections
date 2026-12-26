@@ -30,26 +30,52 @@ A search of *Maaomavalitsus* for March–December 1924 found no correction to th
 
 ## National results by group
 
-*Maaomavalitsus*, no. 2, February 1924, prints the first three groups on [p. 40](https://www.digar.ee/arhiiv/et/download/135752#page=20) and the remaining eight on [p. 41](https://www.digar.ee/arhiiv/et/download/135752#page=21). The English labels are abbreviated. “Other groups” identifies column 10 by position because its heading is unclear.
+*Maaomavalitsus*, no. 2, February 1924, prints the first three groups on [p. 40](https://www.digar.ee/arhiiv/et/download/135752#page=20) and the remaining eight on [p. 41](https://www.digar.ee/arhiiv/et/download/135752#page=21). The English labels are abbreviated.
 
-| Column | Group | Votes | Seats |
-| ---: | --- | ---: | ---: |
-| 1 | Farmers | 75,394 | 71 |
-| 2 | Settlers, state tenants and smallholders | 14,010 | 9 |
-| 3 | National liberals and demobilised soldiers | 1,117 | |
-| 4 | Estonian People’s Party | 10,470 | 6 |
-| 5 | Union of Settlers and Tenants | 25,169 | 21 |
-| 6 | Christian People’s Party | 5,354 | 4 |
-| 7 | Social Democrats and independent socialists | 28,955 | 29 |
-| 8 | Working People’s United Front | 22,934 (tentative) | 17 |
-| 9 | Labour Party | 15,446 | 10 |
-| 10 | Other groups | 11,818 | 11 |
-| 11 | National minorities | 4,520 | 4 |
+The survey warns on [p. 39](https://www.digar.ee/arhiiv/et/download/135752#page=19) that similar list names can make classification uncertain. It discusses settler and state-tenant lists and joint Labour lists in Harju, Järva and Pärnu. **Other groups** is short for groups under various names (column 10), including the Petseri grouping with nine seats. The 125 votes mentioned for [Valga](#valga) on p. 39 are a separate example. The column sum uses Valga’s entry on p. 41, read as 175 despite a damaged middle digit.
 
-The ten numeric seat entries sum to **182**. Column 3 has a blank seat cell. Two vote columns on [p. 41](https://www.digar.ee/arhiiv/et/download/135752#page=21) prevent a reliable national vote total.
+**Nine of eleven vote columns agree.** The difference below is the county vote sum minus the national entry. Two vote columns on [p. 41](https://www.digar.ee/arhiiv/et/download/135752#page=21) prevent a reliable national vote total. The sums use the preferred reading of column 8. A dash preserves a blank, including the absence of seat figures throughout column 3.
 
-- **Column 6.** The county entries sum to 5,900 (1,564 + 2,239 + 816 + 735 + 546). The difference from the printed 5,354 equals Viru’s 546 votes. The reason is unknown.
-- **Column 8.** The damaged hundreds digit looks most like 9, but 5 is also possible. The county entries sum to 22,884, which differs from both 22,934 and 22,534.
+| Column | Group | Printed votes | County vote sum | Difference | Printed seats | County seat sum | Printed share |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | Farmers | 75,394 | 75,394 | 0 | 71 | 71 | 35% |
+| 2 | Settlers, state tenants and smallholders | 14,010 | 14,010 | 0 | 9 | 9 | 6.5% |
+| 3 | National liberals and demobilised soldiers | 1,117 | 1,117 | 0 | — | — | 0.5% |
+| 4 | Estonian People’s Party | 10,470 | 10,470 | 0 | 6 | 6 | 4.7% |
+| 5 | Union of Settlers and Tenants | 25,169 | 25,169 | 0 | 21 | 21 | 11.7% |
+| 6 | Christian People’s Party | 5,354 | 5,900 | +546 | 4 | 4 | 2.5% |
+| 7 | Social Democrats and independent socialists | 28,955 | 28,955 | 0 | 29 | 29 | 13.4% |
+| 8 | Working People’s United Front | 22,934 (tentative) | 22,884 | -50 | 17 | 17 | 10.6% |
+| 9 | Labour Party | 15,446 | 15,446 | 0 | 10 | 10 | 7.6% |
+| 10 | Other groups | 11,818 | 11,818 | 0 | 11 | 11 | 5.5% |
+| 11 | National minorities | 4,520 | 4,520 | 0 | 4 | 4 | 2% |
+|  | **Sums** | **215,187** | **215,683** | **+496** | **182** | **182** | **100%** |
+
+- **Column 6.** Harju 1,564 + Lääne 2,239 + Saare 816 + Tartu 735 = 5,354, the printed national figure. [Viru’s 546](#viru) brings the county sum to 5,900. The reason for the difference is unknown.
+- **Column 8.** The damaged hundreds digit resembles the 9s in Saare’s 949 more closely than a 5. With **22,934**, the county sum of 22,884 is 50 lower. Across all groups the counties exceed the national entries by **496** (+546 − 50). With **22,534**, the county sum is 350 higher, the national entries sum to **214,787** and the overall difference rises to **896**. The 217,064 participants exceed the two national sums by 1,877 and 2,277 respectively. Both readings leave 17 seats in column 8.
+
+The printed shares total 100% but cannot all come from rounding to the nearest tenth on one vote base. For 10,470 People’s Party votes to represent 4.7%, the base would have to exceed 220,421 votes. Labour’s 15,446 at 7.6% would require fewer than 204,583. Using 215,683 for comparison, both 22,884 and 22,934 round to 10.6%. The percentages cannot settle the damaged digit.
+
+### County group sums and participation
+
+Here the difference is participants minus the sum of group votes. Printed seats give the council size. Group seats sum the seat entries in that county’s row.
+
+| County | Participants | Group votes | Difference | Printed seats | Group seats |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Harju | 25,341 | 25,259 | +82 | 18 | 18 |
+| Järva | 15,571 | 15,395 | +176 | 15 | 15 |
+| Lääne | 20,639 | 20,386 | +253 | 15 | 15 |
+| Petseri | 14,100 | 13,763 | +337 | 15 | 15 |
+| Pärnu | 20,939 | 20,884 | +55 | 15 | 15 |
+| Saare | 14,283 | 14,206 | +77 | 15 | 15 |
+| Tartu | 30,609 | 30,509 | +100 | 23 | 23 |
+| Valga | 8,951 | 8,901 | +50 | 15 | 15 |
+| Viljandi | 19,124 | 21,775 | -2,651 | 15 | 17 |
+| Viru | 27,048 | 26,888 | +160 | 21 | 21 |
+| Võru | 20,459 | 17,717 | +2,742 | 15 | 13 |
+| **Sum** | **217,064** | **215,683** | **+1,381** | **182** | **182** |
+
+The survey places **2,679 Labour votes and two seats** on [Viljandi’s row](#viljandi), above Viru, and leaves [Võru’s entry](#võru) blank. The 13.9% below 2,679 matches neither 14.01% of Viljandi’s participants nor 13.09% of Võru’s. The national Labour totals cannot resolve the placement. With the figures as printed, the two counties have 39,492 group votes, 39,583 participants and 30 seats together. Their combined gap of 91 and the other nine counties’ 1,290 account for **1,381**. These differences do not establish counts of invalid papers.
 
 ## Tartu county
 
@@ -62,7 +88,14 @@ The ten numeric seat entries sum to **182**. Column 3 has a blank seat cell. Two
 
 Press list numbers and group columns use different numbering. Each pair counts once. Neither final press report establishes official confirmation or a corrected electorate.
 
-The February table’s eight vote entries sum to **30,509** (8,360 + 888 + 5,129 + 4,367 + 735 + 5,549 + 4,757 + 724). With 70,602 eligible voters, that sum gives the printed **43.21%**. The printed **30,609 participants** give **43.35%**. This match does not establish which numerator the publication used. The group sum is 100 below the participant count and 80 above the January vote report. Both differences remain unclassified.
+In row 7 of the February survey, **888** falls under [group 2](#national-results-by-group), with 2.9% below it. Group 3 is blank. The final digit of the participant count resembles the 9 in Valga’s 2,339, supporting 30,609 over the weaker reading of 30,605.
+
+| Tartu | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | Sum |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Votes | 8,360 | 888 | — | 5,129 | 4,367 | 735 | 5,549 | 4,757 | 724 | — | — | 30,509 |
+| Seats | 7 | — | — | 4 | 3 | — | 5 | 4 | — | — | — | 23 |
+
+With 70,602 eligible voters, that sum gives the printed **43.21%**. The printed **30,609 participants** give **43.35%**. This match does not establish which numerator the publication used. The group sum is 100 below the participant count and 80 above the January vote report. Both differences remain unclassified.
 
 ## Petseri and Võru county returns
 

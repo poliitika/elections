@@ -346,6 +346,8 @@ According to [press reports of the 1924 court decisions](EE-1923-urban.md#court-
 
 The [eleven-county return](EE-1923-county.md) reports 217,064 participants, 163 lists and 182 seats. The county electorates sum to 476,763, ten above the printed total. Pärnu’s official notice combines the ordinary 9–10 December poll and the [23–24 December vote in Karksi precinct II](EE-1923-county.md#karksi-follow-up-poll). On 29 December, *Vaba Maa* (Pärnu) reported 247 votes in the precinct. No separate participant count was verified.
 
+In the [national comparison](EE-1923-county.md#national-results-by-group), nine of eleven vote columns agree. The county entries total 215,683 votes. The national entries sum to 215,187 or 214,787 depending on a damaged digit in column 8. Both calculations give 182 seats. The [gap of 1,381 between participation and county group votes](EE-1923-county.md#county-group-sums-and-participation) remains unclassified.
+
 In [Tartu county](EE-1923-county.md#tartu-county), the eight group entries sum to 30,509 votes. Dividing by 70,602 eligible voters reproduces the printed 43.21%. The reported 30,609 participants give 43.35%. The source leaves the difference of 100 unexplained.
 
 The [Petseri and Võru county returns](EE-1923-county.md#petseri-and-võru-county-returns) show separate discrepancies. Petseri’s survey entries total 13,763 votes, 337 below participation. In Võru, Wõru Teataja reported 20,396 counted votes and 63 invalid papers. Its 14 lines total 20,296. The 2,679 votes and two seats that the press attributed to Labour in Võru appear on the Viljandi row in the survey.

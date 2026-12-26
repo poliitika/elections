@@ -314,13 +314,15 @@ The ordinary rural poll was set for 4–5 November. Auvere-Joala voted on 25–2
 
 #### December 1923 city and borough elections
 
-The [urban election survey](EE-1923-urban.md) gives numerical returns for thirteen cities and eight boroughs. [Kunda, Tapa and Türi](EE-1923-urban.md#borough-returns) voted on 8–9 December. Two press accounts each give Kunda 16 seats. The six Tapa entries in *Päevaleht* sum to 799 votes and 17 seats.
+The [urban election survey](EE-1923-urban.md) gives numerical returns for thirteen cities and ten boroughs. [Kunda, Tapa and Türi](EE-1923-urban.md#borough-returns) voted on 8–9 December. Two press accounts each give Kunda 16 seats. The six Tapa entries in *Päevaleht* sum to 799 votes and 17 seats.
 
 Jõhvi borough also voted on 8–9 December. The court rejected a renewed request to annul the election on 11 January 1924. The vote and seat counts remain unverified.
 
 Paldiski voted on 8–9 December. Two press accounts each give 20 seats. Narva-Jõesuu announced the same dates, but the exact polling days remain unverified. Its four lists received 565 votes and the council had 17 seats. The difference of 15 between the list total and the reported 580 votes cast remains unexplained.
 
 Mõisaküla, Kilingi-Nõmme, Nõmme near Tallinn and Sindi voted on 15–16 December. *Päevaleht*’s eight Mõisaküla entries sum to 994 votes and 16 seats. The Pärnu edition of *Vaba Maa* reported 997 votes cast and two invalid, leaving a difference of one vote. The press reported 566 participants in Kilingi-Nõmme and 954 in Sindi. In Nõmme near Tallinn, *Dorpater Nachrichten* reported 1,709 votes cast. Its figures reconcile to 1,695 list votes, one empty envelope and 13 invalid papers.
+
+Antsla and Võõpsu held their borough elections on 15–16 December. *Postimees* reported 74% turnout in Antsla and 90% in Võõpsu. Its figures total 15 seats in each borough.
 
 [Võru city](EE-1923-urban.md#city-returns) voted on 8–9 December. The list votes in *Võrumaa* sum to 2,537 and those in *Dorpater Nachrichten* to 2,568. The first sum is 11 below the reported 2,548 votes cast and the second is 20 above.
 

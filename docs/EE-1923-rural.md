@@ -49,7 +49,7 @@ Vaba Maa reported **16 candidate lists in Petseri rural municipality** and **27 
 
 ## Local returns
 
-The Orajõe reports are followed by municipal tables for [Tartumaa](#tartumaa-rural-councils), [Saaremaa](#saaremaa-rural-councils), [Pärnumaa](#pärnumaa-rural-councils), [Järvamaa](#järvamaa-rural-councils), [Valgamaa](#valgamaa-rural-councils), [Läänemaa](#läänemaa-rural-councils) and [Viljandimaa](#viljandimaa-rural-councils).
+The Orajõe reports are followed by municipal tables for [Tartumaa](#tartumaa-rural-councils), [Saaremaa](#saaremaa-rural-councils), [Pärnumaa](#pärnumaa-rural-councils), [Järvamaa](#järvamaa-rural-councils), [Valgamaa](#valgamaa-rural-councils), [Läänemaa](#läänemaa-rural-councils), [Viljandimaa](#viljandimaa-rural-councils), [Harjumaa](#harjumaa-rural-councils) and [Virumaa](#virumaa-rural-councils).
 
 The Pärnu edition of *Postimees* reported that Orajõe’s **4–5 November** poll was annulled. Its 15 January issue published **17–18 February 1924** as the dates set for the replacement election, and *Pärnumaa Teataja* reported the same schedule on 13 February. The 3 April issue of *Pärnumaa Teataja* refers to a council meeting and decision. [Postimees, Pärnu edition, 8 January 1924, PDF p. 1](https://dea.digar.ee/?a=is&oid=postimeesparnuva19240108&type=staticpdf#page=1) · [15 January 1924, PDF p. 1](https://dea.digar.ee/?a=is&oid=postimeesparnuva19240115&type=staticpdf#page=1) · [Pärnumaa Teataja, 13 February 1924, PDF p. 4](https://dea.digar.ee/?a=is&oid=parnumaateataja19240213&type=staticpdf#page=4) · [3 April 1924, PDF p. 4](https://dea.digar.ee/?a=is&oid=parnumaateataja19240403&type=staticpdf#page=4)
 
@@ -372,3 +372,114 @@ Orajõe’s row 18 reproduces the survey figures. As the [local reports](#local-
 | 37 | Võisiku | 2,409 | 782 | 32.5% | 32.46% | 25 |
 | 38 | Õisu | 832 | 333 | 40.0% | 40.02% | 15 |
 | | **Viljandimaa** | **41,649** | **18,169** | **43.6%** | **43.62%** | **656** |
+
+### Harjumaa rural councils
+
+*Maaomavalitsus* 1924 no. 6 gives participation on [p. 106](https://www.digar.ee/arhiiv/et/download/135753#page=10) and council seats in the final column on [p. 107](https://www.digar.ee/arhiiv/et/download/135753#page=11). All 43 rows sum to the published totals. Järvakandi’s printed 60.0% differs from the 60.80% calculated from 605 of 995.
+
+**†** Koiu (probably Kaiu) is distinct from Kiiu in row 14. The label Pakri is provisional, as is the faint final digit of Naissaare’s printed 58.1%.
+
+[Kaja, 7 November 1923, p. 3, col. 2](https://dea.digar.ee/?a=is&oid=kaja19231107-1&type=staticpdf#page=3) gives Raasiku’s lists 7, 3, 3 and 4 seats, matching the survey’s 17. The nearby Keila account is preliminary.
+
+| Row | Municipality | Eligible | Participants | Printed turnout | Calculated turnout | Seats |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: |
+| 1 | Alavere | 824 | 402 | 48.7% | 48.79% | 15 |
+| 2 | Anija | 1,136 | 619 | 54.4% | 54.49% | 18 |
+| 3 | Hageri | 1,525 | 784 | 51.4% | 51.41% | 20 |
+| 4 | Harku | 1,872 | 424 | 22.6% | 22.65% | 22 |
+| 5 | Ingliste | 678 | 431 | 63.5% | 63.57% | 15 |
+| 6 | Juuru | 1,700 | 740 | 43.5% | 43.53% | 22 |
+| 7 | Järvakandi | 995 | 605 | 60.0% | 60.80% | 16 |
+| 8 | Jõelehtme | 1,431 | 571 | 39.9% | 39.90% | 21 |
+| 9 | Kabala | 474 | 269 | 56.7% | 56.75% | 15 |
+| 10 | Koiu† | 981 | 515 | 52.4% | 52.50% | 16 |
+| 11 | Kehtna | 1,286 | 579 | 45.0% | 45.02% | 17 |
+| 12 | Keila | 3,178 | 578 | 18.2% | 18.19% | 25 |
+| 13 | Kernu | 1,025 | 353 | 34.4% | 34.44% | 15 |
+| 14 | Kiiu | 888 | 233 | 26.2% | 26.24% | 15 |
+| 15 | Kloostri | 2,966 | 1,078 | 36.3% | 36.35% | 25 |
+| 16 | Kodasu | 757 | 482 | 63.6% | 63.67% | 15 |
+| 17 | Kohila | 2,085 | 1,109 | 53.1% | 53.19% | 25 |
+| 18 | Kolga | 2,572 | 883 | 34.3% | 34.33% | 25 |
+| 19 | Kuimetsa | 636 | 316 | 49.6% | 49.69% | 15 |
+| 20 | Kuivajõe | 1,484 | 613 | 41.3% | 41.31% | 20 |
+| 21 | Kurna | 887 | 266 | 29.9% | 29.99% | 15 |
+| 22 | Kõnnu | 2,281 | 773 | 33.8% | 33.89% | 25 |
+| 23 | Laitse | 488 | 261 | 53.4% | 53.48% | 15 |
+| 24 | Nabala | 546 | 311 | 56.9% | 56.96% | 15 |
+| 25 | Naissaare | 198 | 115 | 58.1%† | 58.08% | 15 |
+| 26 | Nehatu | 1,349 | 427 | 31.6% | 31.65% | 20 |
+| 27 | Nõva | 637 | 464 | 72.8% | 72.84% | 15 |
+| 28 | Pakri† | 240 | 130 | 54.1% | 54.17% | 15 |
+| 29 | Peningi | 1,411 | 702 | 49.7% | 49.75% | 19 |
+| 30 | Prangli | 298 | 40 | 13.4% | 13.42% | 15 |
+| 31 | Raasiku | 1,192 | 406 | 34.0% | 34.06% | 17 |
+| 32 | Rae | 2,145 | 361 | 16.8% | 16.83% | 25 |
+| 33 | Raiküla | 925 | 467 | 50.4% | 50.49% | 15 |
+| 34 | Rapla | 3,410 | 1,632 | 47.8% | 47.86% | 25 |
+| 35 | Ravila | 1,179 | 648 | 54.9% | 54.96% | 18 |
+| 36 | Riisepere | 1,564 | 569 | 36.3% | 36.38% | 22 |
+| 37 | Saku | 431 | 159 | 36.8% | 36.89% | 15 |
+| 38 | Saue | 1,483 | 542 | 36.5% | 36.55% | 19 |
+| 39 | Triigi | 1,948 | 881 | 45.2% | 45.23% | 23 |
+| 40 | Varbola | 1,086 | 392 | 36.0% | 36.10% | 16 |
+| 41 | Vihterpalu | 615 | 155 | 25.3% | 25.20% | 15 |
+| 42 | Viimsi | 1,065 | 370 | 34.7% | 34.74% | 16 |
+| 43 | Vääna | 815 | 289 | 35.4% | 35.46% | 15 |
+| | **Harjumaa** | **54,686** | **21,944** | **40.1%** | **40.13%** | **787** |
+
+### Virumaa rural councils
+
+*Maaomavalitsus* 1924 no. 1 gives participation on [p. 10](https://www.digar.ee/arhiiv/et/download/135755#page=10) and council seats in the final column on [p. 11](https://www.digar.ee/arhiiv/et/download/135755#page=11). The 39 electorates sum to **63,013**, ten below the published **63,023**. The difference remains unallocated. Both denominators give 38.04% turnout. Participants and seats reconcile. The separate Auvere-Joala election and repeat described above fall outside these 39 rows.
+
+**†** Provisional electorate readings are Järve 2,596 (also read as 2,506), Skarjatina 1,853 (also 1,653) and Vao 3,161 (also 3,141). Skarjatina’s spelling and the first digit of Sõmeru’s printed 9.6% are uncertain. Illuka’s seat count reads 18 or possibly 16. Vohnja’s 16 and Voka’s 19 are also provisional.
+
+[Kaja, 7 November 1923, p. 3, cols. 2–3](https://dea.digar.ee/?a=is&oid=kaja19231107-1&type=staticpdf#page=3) reports the following list allocations in report order.
+
+- Järve’s 15 and 10 seats match the survey’s 25. The paper gives **523 of 2,600** (20.12%) and the survey **532 of 2,596** (20.49% calculated, 20.2% printed).
+- Aaspere (10 + 4 + 2 + 7 = 23), Porkuni (14 + 7 = 21) and Maidla (6 + 3 + 2 + 5 + 4 = 20) also match on seats. The paper reports turnout of 30%, 34% and 40% respectively, compared with 25.98%, 35.47% and 41.87% calculated from the survey.
+- Mäetaguse’s 15 and 5 seats match the survey’s 20.
+
+| Row | Municipality | Eligible | Participants | Printed turnout | Calculated turnout | Seats |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: |
+| 1 | Aaspere | 1,986 | 516 | 25.9% | 25.98% | 23 |
+| 2 | Avanduse | 1,701 | 687 | 40.3% | 40.39% | 22 |
+| 3 | Erra | 481 | 131 | 28.9% | 27.23% | 15 |
+| 4 | Haljala | 1,283 | 593 | 46.2% | 46.22% | 18 |
+| 5 | Iisaku | 1,836 | 870 | 47.3% | 47.39% | 23 |
+| 6 | Illuka | 1,254 | 539 | 42.9% | 42.98% | 18† |
+| 7 | Järve | 2,596† | 532 | 20.2% | 20.49% | 25 |
+| 8 | Jõhvi | 1,766 | 456 | 25.8% | 25.82% | 22 |
+| 9 | Kalvi | 2,200 | 1,028 | 46.7% | 46.73% | 25 |
+| 10 | Kohtla | 814 | 327 | 40.1% | 40.17% | 16 |
+| 11 | Kose | 734 | 223 | 30.3% | 30.38% | 15 |
+| 12 | Kunda-Malla | 1,515 | 661 | 43.6% | 43.63% | 19 |
+| 13 | Küti | 2,039 | 781 | 38.3% | 38.30% | 25 |
+| 14 | Maidla | 1,433 | 600 | 41.8% | 41.87% | 20 |
+| 15 | Mäetaguse | 1,561 | 1,007 | 63.8% | 64.51% | 20 |
+| 16 | Naroova | 1,647 | 842 | 51.1% | 51.12% | 21 |
+| 17 | Paasvere | 1,956 | 615 | 32.4% | 31.44% | 23 |
+| 18 | Pada | 1,745 | 772 | 44.2% | 44.24% | 23 |
+| 19 | Palmse | 1,850 | 829 | 44.8% | 44.81% | 24 |
+| 20 | Peetri | 1,366 | 482 | 35.2% | 35.29% | 18 |
+| 21 | Porkuni | 1,610 | 571 | 35.4% | 35.47% | 21 |
+| 22 | Püssi | 2,307 | 916 | 39.7% | 39.71% | 25 |
+| 23 | Rakvere | 1,740 | 342 | 19.6% | 19.66% | 18 |
+| 24 | Roela | 1,385 | 568 | 41.0% | 41.01% | 18 |
+| 25 | Rägavere | 1,946 | 726 | 37.3% | 37.31% | 23 |
+| 26 | Saksi | 785 | 357 | 44.3% | 45.48% | 15 |
+| 27 | Salla | 1,853 | 913 | 49.2% | 49.27% | 23 |
+| 28 | Skarjatina† | 1,853† | 673 | 36.1% | 36.32% | 25 |
+| 29 | Sõmeru | 2,107 | 204 | 9.6%† | 9.68% | 25 |
+| 30 | Tudulinna | 1,100 | 526 | 47.8% | 47.82% | 17 |
+| 31 | Undla | 2,356 | 703 | 29.8% | 29.84% | 25 |
+| 32 | Vaivara | 1,599 | 151 | 9.4% | 9.44% | 23 |
+| 33 | Vao | 3,161† | 1,194 | 37.7% | 37.77% | 25 |
+| 34 | Varangu | 1,137 | 398 | 35.0% | 35.00% | 18 |
+| 35 | Vasknarva | 1,665 | 1,171 | 70.3% | 70.33% | 23 |
+| 36 | Venevere | 595 | 311 | 52.2% | 52.27% | 15 |
+| 37 | Vihula | 1,630 | 580 | 35.5% | 35.58% | 20 |
+| 38 | Vohnja | 1,145 | 509 | 44.4% | 44.45% | 16† |
+| 39 | Voka | 1,276 | 667 | 52.2% | 52.27% | 19† |
+| | **Row sum** | **63,013** | **23,971** | — | **38.04%** | **809** |
+| | **Published county total** | **63,023** | **23,971** | **38.0%** | **38.04%** | **809** |

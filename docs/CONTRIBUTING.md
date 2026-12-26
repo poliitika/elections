@@ -306,6 +306,8 @@ The [20 Järvamaa rows](EE-1923-rural.md#järvamaa-rural-councils) match the cou
 
 The [35 Läänemaa rows](EE-1923-rural.md#läänemaa-rural-councils) total 17,668 participants and 632 seats. The [38 Viljandimaa rows](EE-1923-rural.md#viljandimaa-rural-councils) total 18,169 participants and 656 seats. With the provisional readings, both counties match the published totals. The list votes reported by *Sakala* fall short of the survey’s participant counts by five in Sürgavere and ten in Tuhalaane. Neither difference has a verified explanation.
 
+The [43 Harjumaa rows](EE-1923-rural.md#harjumaa-rural-councils) match the published totals of 54,686 eligible voters, 21,944 participants and 787 seats. The [39 Virumaa rows](EE-1923-rural.md#virumaa-rural-councils) account for 23,971 participants and 809 seats. Their electorate totals 63,013, ten fewer than the published 63,023. Both figures give 38.04% turnout.
+
 The ordinary rural poll was set for 4–5 November. Auvere-Joala voted on 25–26 November 1923 and again on 27–28 January 1924 after annulment. Orajõe’s replacement council met on 10 March 1924. The announced 17–18 February polling dates remain unconfirmed.
 
 #### December 1923 city and borough elections

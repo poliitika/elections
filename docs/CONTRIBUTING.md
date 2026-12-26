@@ -264,7 +264,7 @@ The [rural council reports](EE-1921-rural.md) cover the ordinary 19–20 June po
 
 #### August 1922 rural council elections in Petserimaa
 
-The May notices announced the division of four rural municipalities into eleven and proposed elections on 12–13 August. [Reports of the completed poll](EE-1921-rural.md#petserimaas-1922-reorganization) give 13–14 August 1922. Newspapers reported turnout for ten municipalities. Countywide turnout remains unknown because the electorate and participant counts are missing.
+The May notices announced the division of four rural municipalities into eleven and proposed elections on 12–13 August. [Reports of the completed poll](EE-1921-rural.md#petserimaas-1922-reorganization) give 13–14 August 1922. Newspapers reported turnout for ten municipalities. Laura’s reported 50% applies to the annulled August poll. A July 1923 report describes the replacement council, though the exact polling dates remain uncertain. Countywide turnout remains unknown because the electorate and participant counts are missing.
 
 #### November 1923 rural council elections
 

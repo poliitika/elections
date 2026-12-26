@@ -290,7 +290,7 @@ The [rural council surveys](EE-1927-rural.md) cover all eleven counties. The Võ
 
 #### March 1927 county council elections
 
-The [eight-county return](EE-1927-county.md) gives 192,603 participants and 138 elected members. It excludes Järva, Lääne and Harju. Separate reports count 18,587 people voting in Järva and 22,832 in Lääne. The reported turnout rates and list totals vary by source. Contemporary reports say the Supreme Court upheld the March elections in Järva and Lääne. Harju voted again in August.
+The [eight-county return](EE-1927-county.md) gives 192,603 participants and 138 elected members. It excludes Järva, Lääne and Harju. For Viljandi, Sakala reported 22,344 valid votes after review, matching the eight list counts in Oma Maa. The May table’s vote figures sum to 23,060. Separate reports count 18,587 people voting in Järva and 22,832 in Lääne. The reported turnout rates and list totals vary by source. Contemporary reports say the Supreme Court upheld the March elections in Järva and Lääne. Harju voted again in August.
 
 #### 1929–1930 city and borough elections
 

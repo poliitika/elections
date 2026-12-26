@@ -40,6 +40,24 @@ The calculated column adds only the numeric vote cells printed for the eight cou
 
 Valga’s numeric list votes sum to 10,719 against 10,426 participants. Viljandi’s sum to 23,060 against 22,400 participants. The source footnotes list groupings in Saare and Viljandi. The differences between these vote sums and participation, and between the three printed group subtotals and their numeric cells, remain unresolved. Raw and invalid ballot counts remain unverified. [Maaomavalitsus, 10 May 1927, printed p. 146](https://www.digar.ee/arhiiv/et/download/135807#page=14) · [Printed p. 147](https://www.digar.ee/arhiiv/et/download/135807#page=15)
 
+### Viljandi and Valga in the regional returns
+
+The notes spanning [Maaomavalitsus, 10 May 1927, p. 146](https://www.digar.ee/arhiiv/et/download/135807#page=14) and [p. 147](https://www.digar.ee/arhiiv/et/download/135807#page=15) distinguish two arrangements. Saare farmers joined the Christian People’s list. That note applies only to Saare. In Viljandi the People’s Party column includes the Christian People’s Party votes. The notes give no adjustment to either county’s printed figures.
+
+#### Viljandi
+
+[Sakala, 31 March, PDF p. 3](https://dea.digar.ee/?a=is&oid=sakalaew19270331&type=staticpdf#page=3) reports **22,344 votes accepted as valid after review**. The gross count is unclear. The eight list figures in [Oma Maa, 31 March, PDF p. 3](https://dea.digar.ee/?a=is&oid=omamaa19270331&type=staticpdf#page=3) also sum to 22,344. Both papers may have used the same committee report.
+
+The March and May figures agree for farmers (8,262), the combined People’s and Christian lists (716), settlers (4,501), Labour (1,644), socialists (6,066) and workers (383). Oma Maa reports two further smallholder and worker groups with 618 and 154 votes. Their sum of 772 differs from the May table’s 1,488 for other left-wing lists by 716. That difference matches the combined list count. The footnote does not explain the difference or establish how the other lists were grouped. The May sum remains 23,060.
+
+Oma Maa gives the same roll of 42,051 as the May table. Its participation sentence gives **22,339**, while the components read 11,666 and 10,734. They sum to the May participation figure of 22,400. Cropped OCR also gave 11,665 for the first component. The paper reports 61 votes initially rejected by local commissions. The number restored on review is uncertain, with 5 in page OCR and 3 in cropped readings. Neither the final rejected count nor a corrected participation figure follows from these readings.
+
+#### Valga
+
+The May figures are 2,710 for farmers, 1,017 in the People’s Party column, 844 for settlers, 218 for Labour and 5,930 for socialists. [Lõuna-Eesti, 30 March, PDF p. 1](https://dea.digar.ee/?a=is&oid=lounaeesti19270330&type=staticpdf#page=1) gives **5,630** for socialists in two places, supported by numeric crops. Its farmers’ figure appears to be 2,770, but the OCR merges neighbouring text and isolated crops did not confirm it. The other three readings agree with May. The tentative March figures sum to 10,479. This is an arithmetic check only. The May sum of 10,719 and participation of 10,426 remain separate.
+
+Earlier comparisons in [Lõuna-Eesti, 23 March, PDF p. 1](https://dea.digar.ee/?a=is&oid=lounaeesti19270323&type=staticpdf#page=1) and [Päevaleht, 24 March, PDF p. 7](https://dea.digar.ee/?a=is&oid=paevalehtew19270324&type=staticpdf#page=7) give preliminary readings of 2,511 for farmers, 1,013 for the People’s list and 847 for settlers. The first paper also gives 219 for Labour. Its socialist figure reads 5,828 in page OCR, while a crop and Päevaleht support 5,628. These early figures do not resolve the later discrepancy or establish a valid or invalid ballot count.
+
 ## Järva and Lääne March polls and court decisions
 
 ### Järva

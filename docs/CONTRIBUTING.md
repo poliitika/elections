@@ -302,7 +302,9 @@ The ordinary rural poll was set for 4–5 November. Auvere-Joala voted on 25–2
 
 #### December 1923 city and borough elections
 
-The [urban election survey](EE-1923-urban.md) gives partial returns for ten cities and five boroughs. Kilingi-Nõmme accounts for the reported 211 and 78 votes. Nõmme has a separate polling announcement. Kuressaare reported 1,538 valid and 22 invalid votes out of 1,560 cast. The Paide and Haapsalu list counts are incomplete. Petseri appears separately in the court evidence. In 1924 the Supreme Court reversed the annulment of Tallinn’s December poll and upheld the annulment of Petseri’s. The final Tallinn list totals after review and any replacement poll in Petseri remain unverified.
+The [urban election survey](EE-1923-urban.md) gives partial returns for ten cities and five boroughs. Kilingi-Nõmme accounts for the reported 211 and 78 votes. Nõmme has a separate polling announcement. Kuressaare reported 1,538 valid and 22 invalid votes out of 1,560 cast. Paide and Haapsalu voted on 8–9 December. The press figures sum to 1,583 votes and 20 seats for Paide and 1,999 votes and 29 seats for Haapsalu. The Haapsalu list total is 12 below the reported 2,011 participants.
+
+Petseri appears separately in the court evidence. In 1924 the Supreme Court reversed the annulment of Tallinn’s December poll and upheld the annulment of Petseri’s. The final Tallinn list totals after review and any replacement poll in Petseri remain unverified.
 
 #### December 1923 county council elections
 

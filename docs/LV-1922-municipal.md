@@ -13,7 +13,43 @@ The opening lines of these *Valdības Vēstnesis* notices report the elections u
 | Kuldīga | **12 March 1922** | [30 March 1922, no. 73, p. 4](https://dom.lndb.lv/data/obj/file/815073.pdf#page=4) |
 | Rīga | **12 March 1922** | [6 April 1922, no. 79, p. 4](https://dom.lndb.lv/data/obj/file/815428.pdf#page=4) |
 
-The January notice for Limbaži reports the previous December’s election. Vote and seat totals for Limbaži, Bauska and Kuldīga remain unverified.
+The January notice for Limbaži reports the previous December’s election. For Bauska, participation, votes and seats remain unverified.
+
+## City results in the press
+
+The newspapers group seats by political or community affiliation. Only the Tukums report below gives list numbers. The gazette notices establish poll dates without confirming these figures.
+
+### Limbaži and Valmiera
+
+[*Dorpater Nachrichten*, 8 December 1921, no. 276, p. 2, right column](https://dea.digar.ee/?a=d&d=dorpaternachrichten19211208.1.2) compares the new councils with their predecessors. The exact poll date for Valmiera remains unknown.
+
+| City | Newly elected council | Previous council |
+| --- | --- | --- |
+| Limbaži | 8 civic, 7 left (15 seats) | 7 civic, 8 left (15 seats) |
+| Valmiera | 16 Social Democratic, 14 civic (30 seats) | 19 Social Democratic, 11 civic (30 seats) |
+
+The Limbaži civic total includes the one seat singled out in the report. The 57% and 43% comparison concerns a national election. [*Revaler Bote*, 9 December 1921, p. 2, middle column](https://dea.digar.ee/?a=d&d=revalerboteeinzige19211209.1.2) also gives the left 7 of 15 seats in Limbaži and the civic group 14 of 30 in Valmiera. Repeated readings support 15 for Limbaži where the archive text suggests 18.
+
+### Kuldīga and Kandava
+
+[*Dorpater Nachrichten*, 22 March 1922, no. 66, p. 2, right column](https://dea.digar.ee/?a=d&d=dorpaternachrichten19220322.1.2) reports that both cities voted on **12 March 1922**.
+
+- **Kuldīga** elected **30 councillors**. The report gives 5 seats to the German group, 3 to the Jewish group, 7 to Social Democrats, 6 to trade unionists, 8 to the united Latvian civic parties and 1 to livestock owners. It groups the previous council’s 30 seats differently, with 6 German, 3 Jewish, 16 Social Democratic and 5 Latvian civic seats. The similar account in [*Revaler Bote*, 21 March 1922, no. 65, p. 2, right column](https://dea.digar.ee/?a=d&d=revalerboteeinzige19220321.1.2) has ambiguous digits, including 3 or 8 for the Jewish group. Both series here follow the clearer 22 March report.
+- **Kandava** had **12 seats** by addition. Democrats won 5, the Farmers’ Union and nonpartisans together won 5, and Social Democrats and trade unionists together won 2. The report gives no split within either pair.
+
+[*Revaler Bote*, 24 March 1922, no. 68, p. 8, fourth column](https://dea.digar.ee/?a=d&d=revalerboteeinzige19220324.1.8) reports **573 votes** for Kuldīga’s German list. Its 5 seats are included in the 30 above. The paper explains why roughly 3 seats had been expected, citing estimates of about 4,000 eligible electors overall and just over 400 German electors. The register, participation and other lists’ votes remain unverified.
+
+### Tukums
+
+According to [*Dorpater Nachrichten*, 23 March 1922, no. 67, p. 4, first column](https://dea.digar.ee/?a=d&d=dorpaternachrichten19220323.1.4), lists **1–8** won **0, 3, 4, 10, 2, 3, 3, 0 seats** respectively, totalling **25**. The exact poll date remains unknown. The two newspapers disagree on participation.
+
+| Report | Electors | Participants | Calculated turnout |
+| --- | ---: | ---: | ---: |
+| *Dorpater Nachrichten*, 23 March | 3,782 | 3,016 | 79.75% |
+| [*Revaler Bote*, 24 March 1922, no. 68, p. 8, fourth column, above Kuldīga](https://dea.digar.ee/?a=d&d=revalerboteeinzige19220324.1.8), provisional reading | 3,872 | 3,116 | 80.48% |
+| Same item, alternative reading from the archive text | 3,872 | 3,118 | 80.53% |
+
+The later report gives 90 more electors and either 100 or 102 more participants. The difference remains unexplained. No review decision, annulment or repeat poll was verified for the cities in these press reports.
 
 ## Rīga
 

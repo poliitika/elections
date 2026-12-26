@@ -350,11 +350,13 @@ In [Tartu county](EE-1923-county.md#tartu-county), the eight group entries sum t
 
 #### 1926–1927 city and borough elections
 
-The [local returns for five cities and four boroughs](EE-1926-1927-urban.md) include polls in December 1926 and January 1927. Tallinn reported 50,373 valid and 328 invalid votes. Valga’s 70.4% refers to the previous election. The two January 1927 accounts yield 66.70% and 66.91%. The two Tartu accounts differ by 108 participants. The Supreme Court reversed the annulment of Mustla’s December election on 1 April 1927. The announced March repeat poll remains unverified.
+The [local returns for five cities and five boroughs](EE-1926-1927-urban.md) include polls in December 1926 and January 1927. Tallinn reported 50,373 valid and 328 invalid votes. Valga’s 70.4% refers to the previous election. The two January 1927 accounts yield 66.70% and 66.91%. The two Tartu accounts differ by 108 participants. The Supreme Court reversed the annulment of Mustla’s December election on 1 April 1927. The announced March repeat poll remains unverified.
 
 #### February 1927 rural council elections
 
 The [rural council surveys](EE-1927-rural.md) cover all eleven counties. The [Läänemaa rural subtotal](EE-1927-rural.md#läänemaa-municipal-returns) excludes [Kärdla borough](EE-1926-1927-urban.md#kärdla-in-the-läänemaa-survey). The 35 rural councils account for 26,234 votes and 628 seats, and Kärdla for 576 votes and 16 seats. The Võrumaa rural subtotal excludes the boroughs of Antsla and Võõpsu. The ordinary poll took place on 20–21 February. Valgamaa includes the Sangaste rerun on 8–9 May, and the Petserimaa table also covers both months. A 4 March decision ordered new elections in Senno and Irboska. The sources do not identify which Petserimaa municipalities voted in May. The county council elections were scheduled separately for March.
+
+The [43 Harjumaa rural councils](EE-1927-rural.md#harjumaa-municipal-returns) include Keila rural municipality. [Keila borough](EE-1926-1927-urban.md#keila-in-the-harjumaa-survey) is counted separately. The published group subtotals and footnote give 34,312 rural votes after deducting the borough’s 405 votes. The individual rural entries total 34,298. The difference of 14 remains unresolved.
 
 In [Järvamaa](EE-1927-rural.md#järvamaa-municipal-returns), the survey gives 18,626 participants and 18,544 votes. The difference of 82 remains unclassified. Individual group entries sum to 18,814 votes. They fall 30 short of the printed total in Esna and exceed it by 300 in Lehtse.
 
@@ -383,6 +385,8 @@ The [city and borough returns](EE-1929-1930-urban.md) cover a staggered election
 The [rural election note](EE-1930-rural.md) covers attendance in six Valgamaa municipalities and rural council results in Paatsalu, Taebla, Are, Laimjala, Torgu and Kaarma-Suurvald. It also covers Naissaare, Küti, Sõmeru, rural Rakvere, Kaarli, Taevere and Roela. The Vesneri count covers one of three polling stations. Sõmeru’s list votes exceed reported attendance by 19. The Väinjärve seat figures are tentative and incomplete. At the joint poll on 2–3 March, voters used one envelope for white rural council slips and blue county council slips. An envelope could contain just one colour. Keep attendance and the two slip counts separate. The [county council returns](EE-1930-county.md) give seat allocations for all eleven counties, totalling 188 seats, and reported vote or attendance figures for all eleven.
 
 For [Harju](EE-1930-county.md#harju), the 11 March press figures provisionally sum to 37,315 or 37,310 votes. The 27 March report in *Kaja* says the ministry raised no objection to the Harju election. It covers only that county. The [Petseri committee](EE-1930-county.md#petseri) recognized 24,667 valid votes on 18 March. The press reported well over 100 invalidated votes without an exact count.
+
+The [Pärnu report](EE-1930-county.md#pärnu) of 24 March counted 34,022 participants in the joint elections and 33,400 county ballot papers, including 33,249 valid and 151 invalid. The difference of 622 remains unexplained. In [Saare](EE-1930-county.md#saare), the 14 March tally gives 21,844 votes on a roll of 32,300. The 20 March review identifies 21,844 valid votes. The invalid count remains unknown.
 
 The [Viljandi committee](EE-1930-county.md#viljandi) accepted 28,535 valid votes after reviewing district returns. In [Viru](EE-1930-county.md#viru), the reviewed counts of 43,610 votes credited to groups and 278 invalid votes account for all 43,888 participants. The early report omitted one district. Its contribution to the increase of 1,196 participants remains unknown.
 

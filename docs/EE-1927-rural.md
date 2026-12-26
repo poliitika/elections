@@ -6,11 +6,11 @@ The rural election law distinguished envelopes and slips. Identical duplicate sl
 
 ## County surveys
 
-The *Maaomavalitsus* tables cover the February rural poll, with May polling also recorded for [Valgamaa](#valgamaa-municipal-returns) and Petserimaa. Calculated turnout uses the attendance and electorate shown and rounds to two decimal places. The Petserimaa, Pärnumaa, [Saaremaa](#saaremaa-municipal-returns), Tartumaa and Viljandimaa list-vote figures sum the published group tallies. For [Järvamaa](#järvamaa-municipal-returns), the summary uses the printed 18,544 votes. The individual group entries sum to 18,814. The [Läänemaa](#läänemaa-municipal-returns) and Võrumaa rows exclude the boroughs included in the published surveys. Their rural turnout rates are calculated from the remaining rows. Dashes mark figures omitted from this transcription. The conflicting electorate counts for Petserimaa leave its turnout rate unresolved.
+The *Maaomavalitsus* tables cover the February rural poll, with May polling also recorded for [Valgamaa](#valgamaa-municipal-returns) and Petserimaa. Calculated turnout uses the attendance and electorate shown and rounds to two decimal places. The Petserimaa, Pärnumaa, [Saaremaa](#saaremaa-municipal-returns), Tartumaa and Viljandimaa list-vote figures sum the published group tallies. For [Järvamaa](#järvamaa-municipal-returns), the summary uses the printed 18,544 votes. The individual group entries sum to 18,814. The [Harjumaa](#harjumaa-municipal-returns), [Läänemaa](#läänemaa-municipal-returns) and Võrumaa rows exclude the boroughs included in the published surveys. Their rural turnout rates are calculated from the remaining rows. For Harjumaa, the published subtotals and footnote give 34,312 rural votes, while the [municipal entries give 34,298](#harjumaa-vote-totals). Dashes mark figures omitted from this transcription. The conflicting electorate counts for Petserimaa leave its turnout rate unresolved.
 
 | Survey | Municipal rows | Eligible | Attended | Printed turnout | Calculated turnout | List votes | Seats | Source, printed pages |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
-| Harjumaa | 44 | 55,956 | 34,960 | 62.4% | 62.48% | — | 801 | 10 April, [108](https://www.digar.ee/arhiiv/et/download/135817#page=8)–[109](https://www.digar.ee/arhiiv/et/download/135817#page=9) |
+| Harjumaa, derived rural subtotal | 43 | 55,353 | 34,554 | — | 62.42% | 34,312 | 786 | 10 April, [108](https://www.digar.ee/arhiiv/et/download/135817#page=8)–[109](https://www.digar.ee/arhiiv/et/download/135817#page=9) |
 | Virumaa | 40 | 65,119 | 39,491 | 60.95% | 60.64% | — | 825 | 10 April, [110](https://www.digar.ee/arhiiv/et/download/135817#page=10)–[111](https://www.digar.ee/arhiiv/et/download/135817#page=11) |
 | Läänemaa, derived rural subtotal | 35 | 44,380 | 26,467 | — | 59.64% | 26,234 | 628 | 10 June, [164](https://www.digar.ee/arhiiv/et/download/135805#page=16)–[165](https://www.digar.ee/arhiiv/et/download/135805#page=17) |
 | Valgamaa, including the Sangaste rerun | 19 | 16,992 | 11,508 | 67% | 67.73% | 11,484 | 312 | 10 June, [166](https://www.digar.ee/arhiiv/et/download/135805#page=18)–[167](https://www.digar.ee/arhiiv/et/download/135805#page=19) |
@@ -45,6 +45,205 @@ In Pärnumaa, [Pärnu Päevaleht, 8 March 1927, p. 1](https://dea.digar.ee/?a=is
 The AIS catalogue gives file dates of 25 February–7 March 1927 for [Kaelase, ERA.1097.1.733](https://ais.ra.ee/et/description-unit/view?id=110100542509) and 28 February–23 May 1927 for [Penuja, ERA.1097.1.744](https://ais.ra.ee/et/description-unit/view?id=110100542535). The file dates do not establish when the courts ruled or when residents voted. As of 26 December 2026, the scope and dates of both rulings and the exact polling days remain unverified. No source checked confirms a proposed or completed replacement poll, new results or certification in either parish.
 
 Võrumaa's printed 47-row total combines rural and borough councils. Its 45,341 eligible, 30,400 attending, 30,246 list votes and 758 seats include Antsla alev (787 eligible, 641 attending, 641 list votes and 15 seats) and Võõpsu alev (357 eligible, 310 attending, 310 list votes and 15 seats). The rural subtotal deducts these two borough rows. The combined counts give 67.05% turnout, compared with the printed 60.5%. [Electorate and attendance, p. 130](https://www.digar.ee/arhiiv/et/download/135811#page=14) · [Votes and seats, p. 131](https://www.digar.ee/arhiiv/et/download/135811#page=15)
+
+## Harjumaa municipal returns
+
+*Maaomavalitsus*, 10 April 1927, no. 7, combines **43 rural councils and one borough**. [Page 108](https://www.digar.ee/arhiiv/et/download/135817#page=8) gives the rolls, attendance, turnout, list counts and groups A–D. [Page 109](https://www.digar.ee/arhiiv/et/download/135817#page=9) continues with groups E–K and the printed council sizes. The rural subtotal retains **Keila rural municipality (row 12)** and excludes [Keila borough (row 44)](EE-1926-1927-urban.md#keila-in-the-harjumaa-survey). The survey does not establish a borough polling date or approval.
+
+The [Harju county election](EE-1927-county.md) of 20–21 March and its 21–22 August rerun are separate from these returns. See [Kaja, 2 June 1927](https://dea.digar.ee/?a=d&d=kaja19270602-1.2.19) on the annulment and [Dorpater Zeitung, 24 August 1927, p. 3](https://dea.digar.ee/?a=is&oid=dorpaterzeitung19270824&type=staticpdf#page=3) on the rerun.
+
+### Harjumaa turnout and council size
+
+The municipal rolls, attendance and printed council sizes reproduce the survey totals. The printed 285 lists exceed the sum of the municipal list counts by ten. Subtracting the borough’s three lists leaves the same discrepancy.
+
+| Coverage | Roll | Attendance | Printed turnout | Calculated | Lists from subtotal | Lists from rows | Seats |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Published survey, rows 1–44 | 55,956 | 34,960 | 62.4% | 62.48% | 285 | 275 | 801 |
+| Keila alev, row 44 | 603 | 406 | 67.4% | 67.33% | 3 | 3 | 15 |
+| Derived rural subtotal, rows 1–43 | 55,353 | 34,554 | — | 62.42% | 282 | 272 | 786 |
+
+The printed and calculated rates differ most in Keila rural municipality, where 1,344 participants out of 2,759 give 48.71% against 63.1% printed. Kõnnu gives 49.20% against 44.3% printed and Ingliste 71.93% against 74.7%. The tables retain the original figures and survey spellings.
+
+There is no separate municipal vote total in the survey. The votes below sum each row’s group entries. The gap subtracts those votes from attendance. Hageri (45) and Juuru (29) have the largest positive gaps. In Järvakandi the displayed votes total 729 against 712 attending, so the gap is **−17**. The reading of 58 votes and one seat in K is provisional. The causes of the differences remain unclassified.
+
+| No. | Municipality | Roll | Attendance | Printed | Calculated | Lists | Printed seats | Votes | Gap |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | Alavere | 841 | 420 | 49.9% | 49.94% | 6 | 15 | 420 | 0 |
+| 2 | Anija | 1,129 | 752 | 66.6% | 66.61% | 4 | 18 | 749 | 3 |
+| 3 | Hageri | 1,526 | 1,140 | 74.6% | 74.71% | 12 | 20 | 1,095 | 45 |
+| 4 | Harku | 1,855 | 1,062 | 57.2% | 57.25% | 8 | 22 | 1,057 | 5 |
+| 5 | Ingliste | 709 | 510 | 74.7% | 71.93% | 8 | 15 | 510 | 0 |
+| 6 | Juuru | 1,804 | 1,252 | 69.4% | 69.40% | 5 | 22 | 1,223 | 29 |
+| 7 | Järvakandi | 1,073 | 712 | 65.4% | 66.36% | 7 | 16 | 729 | −17 |
+| 8 | Jõelehtme | 1,445 | 913 | 61.7% | 63.18% | 7 | 21 | 907 | 6 |
+| 9 | Kaiu | 898 | 615 | 68.4% | 68.49% | 3 | 16 | 605 | 10 |
+| 10 | Kabala | 483 | 341 | 70.6% | 70.60% | 2 | 15 | 337 | 4 |
+| 11 | Kehtna | 1,351 | 1,026 | 75.9% | 75.94% | 10 | 17 | 1,026 | 0 |
+| 12 | Keila | 2,759 | 1,344 | 63.1% | 48.71% | 4 | 25 | 1,334 | 10 |
+| 13 | Kiiu | 945 | 570 | 60.3% | 60.32% | 10 | 16 | 570 | 0 |
+| 14 | Kernu | 1,060 | 670 | 63.2% | 63.21% | 8 | 16 | 670 | 0 |
+| 15 | Kloostri | 2,933 | 2,031 | 69.2% | 69.25% | 7 | 25 | 2,010 | 21 |
+| 16 | Kodasoo | 738 | 616 | 83.4% | 83.47% | 4 | 15 | 615 | 1 |
+| 17 | Kohila | 2,194 | 1,604 | 73.1% | 73.11% | 9 | 25 | 1,590 | 14 |
+| 18 | Kuimetsa | 650 | 442 | 68% | 68.00% | 8 | 15 | 440 | 2 |
+| 19 | Kolga | 2,715 | 1,055 | 38.7% | 38.86% | 4 | 25 | 1,046 | 9 |
+| 20 | Kuivajõe | 841 | 568 | 67.5% | 67.54% | 3 | 15 | 567 | 1 |
+| 21 | Kurna | 1,037 | 571 | 55.2% | 55.06% | 6 | 15 | 557 | 14 |
+| 22 | Kõnnu | 2,264 | 1,114 | 44.3% | 49.20% | 8 | 25 | 1,110 | 4 |
+| 23 | Laitse | 491 | 396 | 80.7% | 80.65% | 7 | 15 | 387 | 9 |
+| 24 | Nabala | 593 | 413 | 69.6% | 69.65% | 7 | 15 | 413 | 0 |
+| 25 | Nehatu | 1,334 | 825 | 61.8% | 61.84% | 5 | 20 | 823 | 2 |
+| 26 | Nõva | 639 | 433 | 67.7% | 67.76% | 3 | 15 | 433 | 0 |
+| 27 | Pakri | 256 | 216 | 84.3% | 84.38% | 1 | 15 | 216 | 0 |
+| 28 | Pranglisaarte | 232 | 180 | 77.5% | 77.59% | 2 | 15 | 180 | 0 |
+| 29 | Peningi | 1,431 | 1,021 | 71.3% | 71.35% | 9 | 19 | 1,015 | 6 |
+| 30 | Raasiku | 1,257 | 754 | 59.9% | 59.98% | 6 | 17 | 746 | 8 |
+| 31 | Rae | 2,181 | 1,332 | 61.1% | 61.07% | 15 | 25 | 1,321 | 11 |
+| 32 | Raiküla | 911 | 648 | 71.1% | 71.13% | 6 | 15 | 642 | 6 |
+| 33 | Rapla | 3,563 | 2,081 | 58.1% | 58.41% | 19 | 25 | 2,067 | 14 |
+| 34 | Ravila | 1,263 | 874 | 69.1% | 69.20% | 7 | 18 | 873 | 1 |
+| 35 | Riisepere | 1,550 | 1,041 | 67.1% | 67.16% | 5 | 22 | 1,037 | 4 |
+| 36 | Saue | 1,487 | 1,009 | 67.8% | 67.85% | 6 | 20 | 1,006 | 3 |
+| 37 | Saku | 479 | 136 | 28.3% | 28.39% | 1 | 15 | 132 | 4 |
+| 38 | Triigi | 2,004 | 1,117 | 55.7% | 55.74% | 5 | 23 | 1,112 | 5 |
+| 39 | Tuhala | 670 | 424 | 63.2% | 63.28% | 4 | 15 | 423 | 1 |
+| 40 | Varbola | 1,012 | 699 | 69.1% | 69.07% | 5 | 16 | 691 | 8 |
+| 41 | Viimsi | 1,255 | 865 | 68.9% | 68.92% | 7 | 17 | 860 | 5 |
+| 42 | Vihterpalu | 532 | 241 | 45.3% | 45.30% | 3 | 15 | 239 | 2 |
+| 43 | Vääna | 963 | 521 | 54.1% | 54.10% | 6 | 15 | 515 | 6 |
+| 44 | Keila alev | 603 | 406 | 67.4% | 67.33% | 3 | 15 | 405 | 1 |
+
+### Harjumaa vote totals
+
+The overview uses **34,312 rural votes** derived from the published group subtotals and the footnote. The individual municipal entries give **34,298**. Both calculations deduct the borough’s 405 votes. The borough accounts for one participant more than its listed votes.
+
+| Basis | Full votes | Full gap | Rural votes | Rural gap |
+| --- | ---: | ---: | ---: | ---: |
+| Printed group subtotals plus the footnote | 34,717 | 243 | 34,312 | 242 |
+| Municipal entries | 34,703 | 257 | 34,298 | 256 |
+
+The footnote across pp. 108–109 identifies the Christian People’s Party figures within H in Kuimetsa (48 votes and one seat) and Nehatu (230 votes and six seats). Together these **278 votes and seven seats** explain why H totals 2,598 votes and 65 seats in the rows against 2,320 and 58 in the printed subtotal. Adding the footnote once to the printed group subtotals of 34,439 votes and 794 seats gives 34,717 votes and 801 seats. The municipal entries already include both lists.
+
+### Harjumaa list votes and seats
+
+A–K follow the printed columns of the full survey. Groups D, G and J have no numerical entries. Blank cells preserve the absence of a figure. The row sums below include Keila borough.
+
+| Group | Description | Printed votes | Row votes | Printed seats | Row seats |
+| --- | --- | ---: | ---: | ---: | ---: |
+| A | Farmers’ Assemblies | 928 | 928 | 43 | 43 |
+| B | People’s Party | 29 | 29 | 1 | 1 |
+| C | Settlers, state tenants and smallholders’ association | 8,474 | 8,474 | 188 | 189 |
+| D | Labour Party | | | | |
+| E | Estonian Socialist Workers’ Party | 142 | 142 | 5 | 5 |
+| F | Other farmers’ lists | 11,422 | 11,422 | 256 | 256 |
+| G | Other settlers’ lists | | | | |
+| H | Other non-party bourgeois lists | 2,320 | 2,598 | 58 | 65 |
+| I | Other socialist groups | 1,614 | 1,614 | 28 | 28 |
+| J | Village and community mixed lists | | | | |
+| K | Miscellaneous mixed lists | 9,510 | 9,496 | 215 | 214 |
+| | Sum of columns | 34,439 | 34,703 | 794 | 801 |
+
+The remaining vote difference is in K, where the entries fall 14 votes and one seat short of the printed subtotal. C exceeds its printed subtotal by one seat. The individual group seats total 801, matching the council sizes overall. Jõelehtme has 20 group seats against 21 printed, while Rae has 26 against 25 printed. The other 42 rows agree. The evidence leaves these discrepancies unresolved.
+
+Each populated group cell gives **votes/seats**. The last column of the second table sums the displayed seats across all 11 groups.
+
+#### Harjumaa groups A–F
+
+| No. | Municipality | A | B | C | D | E | F |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | Alavere |  | 29/1 | 146/5 |  |  | 212/8 |
+| 2 | Anija |  |  | 293/7 |  |  | 300/7 |
+| 3 | Hageri |  |  | 260/5 |  |  | 307/5 |
+| 4 | Harku |  |  |  |  |  |  |
+| 5 | Ingliste |  |  | 80/2 |  |  | 239/7 |
+| 6 | Juuru |  |  | 402/7 |  |  | 453/8 |
+| 7 | Järvakandi |  |  |  |  |  | 176/3 |
+| 8 | Jõelehtme |  |  | 37/1 |  |  |  |
+| 9 | Kaiu |  |  | 193/5 |  |  | 412/11 |
+| 10 | Kabala |  |  | 167/7 |  |  | 170/8 |
+| 11 | Kehtna | 180/3 |  | 239/5 |  |  | 319/5 |
+| 12 | Keila |  |  | 410/8 |  |  | 687/13 |
+| 13 | Kiiu |  |  | 150/4 |  |  | 255/8 |
+| 14 | Kernu | 91/2 |  | 198/5 |  |  |  |
+| 15 | Kloostri |  |  | 624/8 |  |  | 1,080/14 |
+| 16 | Kodasoo |  |  | 71/1 |  |  |  |
+| 17 | Kohila | 64/1 |  | 553/9 |  |  | 332/5 |
+| 18 | Kuimetsa |  |  | 167/5 |  |  | 114/5 |
+| 19 | Kolga |  |  | 280/7 |  |  | 369/9 |
+| 20 | Kuivajõe |  |  | 283/7 |  |  | 284/8 |
+| 21 | Kurna |  |  | 192/5 |  |  | 79/2 |
+| 22 | Kõnnu |  |  | 242/6 |  |  | 265/6 |
+| 23 | Laitse |  |  |  |  |  | 154/7 |
+| 24 | Nabala |  |  | 56/2 |  |  | 217/8 |
+| 25 | Nehatu |  |  | 251/6 |  |  | 132/3 |
+| 26 | Nõva |  |  |  |  |  | 179/6 |
+| 27 | Pakri |  |  |  |  |  |  |
+| 28 | Pranglisaarte |  |  |  |  |  | 144/12 |
+| 29 | Peningi |  |  | 274/5 |  |  | 510/9 |
+| 30 | Raasiku |  |  | 372/9 |  |  | 229/6 |
+| 31 | Rae |  |  | 398/9 |  |  | 596/11 |
+| 32 | Raiküla |  |  | 108/2 |  |  | 254/6 |
+| 33 | Rapla |  |  | 145/2 |  |  | 1,019/12 |
+| 34 | Ravila |  |  |  |  |  | 317/6 |
+| 35 | Riisepere |  |  | 181/4 |  |  | 604/13 |
+| 36 | Saue |  |  | 451/9 |  |  | 369/8 |
+| 37 | Saku | 132/15 |  |  |  |  |  |
+| 38 | Triigi |  |  | 364/7 |  |  | 379/8 |
+| 39 | Tuhala |  |  | 267/9 |  |  | 156/6 |
+| 40 | Varbola | 312/8 |  | 309/7 |  |  |  |
+| 41 | Viimsi |  |  |  |  |  |  |
+| 42 | Vihterpalu | 149/14 |  |  |  |  |  |
+| 43 | Vääna |  |  | 311/9 |  |  | 110/3 |
+| 44 | Keila alev |  |  |  |  | 142/5 |  |
+
+#### Harjumaa groups G–K
+
+| No. | Municipality | G | H | I | J | K | A–K seats |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | Alavere |  | 33/1 |  |  |  | 15 |
+| 2 | Anija |  |  | 156/4 |  |  | 18 |
+| 3 | Hageri |  |  | 111/2 |  | 417/8 | 20 |
+| 4 | Harku |  |  | 207/4 |  | 850/18 | 22 |
+| 5 | Ingliste |  |  |  |  | 191/6 | 15 |
+| 6 | Juuru |  |  |  |  | 368/7 | 22 |
+| 7 | Järvakandi |  | 495/12 |  |  | 58/1 | 16 |
+| 8 | Jõelehtme |  |  |  |  | 870/19 | 20 |
+| 9 | Kaiu |  |  |  |  |  | 16 |
+| 10 | Kabala |  |  |  |  |  | 15 |
+| 11 | Kehtna |  | 176/2 | 112/2 |  |  | 17 |
+| 12 | Keila |  |  | 237/4 |  |  | 25 |
+| 13 | Kiiu |  |  |  |  | 165/4 | 16 |
+| 14 | Kernu |  | 42/1 |  |  | 339/8 | 16 |
+| 15 | Kloostri |  |  |  |  | 306/3 | 25 |
+| 16 | Kodasoo |  | 544/14 |  |  |  | 15 |
+| 17 | Kohila |  |  | 556/9 |  | 85/1 | 25 |
+| 18 | Kuimetsa |  | 48/1 |  |  | 111/4 | 15 |
+| 19 | Kolga |  | 397/9 |  |  |  | 25 |
+| 20 | Kuivajõe |  |  |  |  |  | 15 |
+| 21 | Kurna |  |  |  |  | 286/8 | 15 |
+| 22 | Kõnnu |  | 324/8 |  |  | 279/5 | 25 |
+| 23 | Laitse |  |  |  |  | 233/8 | 15 |
+| 24 | Nabala |  |  |  |  | 140/5 | 15 |
+| 25 | Nehatu |  | 230/6 |  |  | 210/5 | 20 |
+| 26 | Nõva |  |  |  |  | 254/9 | 15 |
+| 27 | Pakri |  |  |  |  | 216/15 | 15 |
+| 28 | Pranglisaarte |  |  |  |  | 36/3 | 15 |
+| 29 | Peningi |  |  |  |  | 231/5 | 19 |
+| 30 | Raasiku |  |  | 145/2 |  |  | 17 |
+| 31 | Rae |  |  |  |  | 327/6 | 26 |
+| 32 | Raiküla |  | 46/1 |  |  | 234/6 | 15 |
+| 33 | Rapla |  |  |  |  | 903/11 | 25 |
+| 34 | Ravila |  |  |  |  | 556/12 | 18 |
+| 35 | Riisepere |  |  |  |  | 252/5 | 22 |
+| 36 | Saue |  |  |  |  | 186/3 | 20 |
+| 37 | Saku |  |  |  |  |  | 15 |
+| 38 | Triigi |  |  |  |  | 369/8 | 23 |
+| 39 | Tuhala |  |  |  |  |  | 15 |
+| 40 | Varbola |  |  |  |  | 70/1 | 16 |
+| 41 | Viimsi |  |  |  |  | 860/17 | 17 |
+| 42 | Vihterpalu |  |  | 90/1 |  |  | 15 |
+| 43 | Vääna |  |  |  |  | 94/3 | 15 |
+| 44 | Keila alev |  | 263/10 |  |  |  | 15 |
 
 ## Läänemaa municipal returns
 

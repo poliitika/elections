@@ -97,4 +97,30 @@ Subtracting reported invalid papers leaves 23,624 − 1,436 = **22,188**. This e
 
 The [9 December 1930 instructions, no. 448, pp. 3–4](https://dom.lndb.lv/data/obj/file/6720050.pdf#page=3) scheduled separate parish council, audit commission and county board elections. The [10 March report, p. 1](https://dom.lndb.lv/data/obj/file/14466989.pdf#page=1) confirms rural voting on both days. The [April bulletin, no. 4, county board tables](https://www.digitalabiblioteka.lv/?id=A46231234) records the same dates. Its Rīga and Liepāja rows cover counties and must be kept separate from city and parish returns.
 
-[*Kurzemes Ziņas*, 6 March, no. 10, p. 3](https://dom.lndb.lv/data/obj/file/11918265.pdf#page=3) reports parish results. [*Latgales Ziņas*, 3 April, no. 14, p. 2](https://dom.lndb.lv/data/obj/file/9185496.pdf#page=2) reports annulments. Individual parish polling dates, repeat elections and national rural totals remain unverified.
+### Parish participation and council seats
+
+For **Kalvene** in Aizpute county, [*Kurzemes Ziņas*, 6 March, no. 10, p. 3, first column](https://dom.lndb.lv/data/obj/file/11918265.pdf#page=3) reports 758 participants among 1,300 eligible voters. That gives **58.31%**, 1.69 percentage points below the paper's estimate of 60%. These figures measure participation. They establish neither valid ballot counts nor list votes.
+
+| Kalvene list | Provisional council seats | Basis |
+| ---: | ---: | --- |
+| 1 | 3 | Press report |
+| 2 | 7 | Press report |
+| 3 | 3 | Calculation only, 7 previous seats − 4 lost |
+| 4 | 5 | Press report |
+
+The **provisional sum of 18 seats** depends on the calculation for list 3. The statutory council size, commission tally and audit commission result remain unverified.
+
+The [10 March ministry report, no. 470, p. 1, first column](https://dom.lndb.lv/data/obj/file/14466989.pdf#page=1) gives **90% or more** participation in some unnamed parishes of **Valmiera county**. This figure cannot establish countywide turnout or separate rates for each office.
+
+### Parish council annulments
+
+- **Durbe.** A Liepāja rural justice of the peace annulled the Durbe parish council election on **26 March**, according to [*Iekšlietu Ministrijas Vēstnesis*, 31 March, no. 476, p. 2, first column](https://dom.lndb.lv/data/obj/file/7217114.pdf#page=2).
+- **Demene.** [*Latgales Ziņas*, 3 April, no. 14, p. 2, columns 3–4](https://dom.lndb.lv/data/obj/file/9185496.pdf#page=2) reports that the Grīva court annulled the entire Demene parish council election in Ilūkste county. The decision date remains unverified.
+
+### Complaints and county matters
+
+The same 3 April report describes irregularities in **Pilskalne, Laucesa and Bebrene** and a court complaint about the **Svente** parish council election. The available evidence does not establish a full council annulment in any of these four parishes.
+
+The notice immediately above the Durbe item on 31 March concerns a challenge to the **Rīga county board** election. It mentions parish election commissions but establishes no parish council annulment. The outcome of the challenge remains unverified.
+
+A selective check of [*Latgales Ziņas*, 10 April, no. 15](https://dom.lndb.lv/data/obj/file/6353806.pdf#page=1), the [2 June ministry bulletin, no. 489](https://dom.lndb.lv/data/obj/file/12907997.pdf#page=1) and issues of *Valdības Vēstnesis* from [27 March](https://dom.lndb.lv/data/obj/file/1051761.pdf#page=1) to [17 April](https://dom.lndb.lv/data/obj/file/1053547.pdf#page=1) did not establish whether either parish voted again. Individual parish polling dates, repeat poll dates and results, and national rural totals remain unverified.

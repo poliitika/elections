@@ -49,9 +49,49 @@ A dash means the report gives no separate figure for that group.
 
 [Saaremaa Teataja, 18 March 1930, PDF p. 1](https://dea.digar.ee/?a=is&oid=saaremaateataja19300318&type=staticpdf#page=1) gives the Torgu split in the first column and Kaarma-Suurvald in the second. For Torgu, three of four OCR passes read 25 seats and one read 20. The report gives **2,287 eligible and 1,458 attending** the joint poll. A separate figure of **1,411** appears to refer to valid municipal votes, but the validity label breaks across lines and remains uncertain. These figures do not establish counts of white municipal slips, blue county slips or invalid papers.
 
-## Väinjärve in Järvamaa
+## Järvamaa
 
-[Järvamaa, 8 March 1930, PDF p. 4](https://dea.digar.ee/?a=is&oid=jarvamaa19300308&type=staticpdf#page=4) gives a **tentative partial split** of 14 seats for farmers, 6 for settlers and 3 for socialists. Some OCR passes read 8 for settlers or included an adjacent stroke after 14. The independent list’s result is unclear, so the council size remains open. The separate figures of 13, 6 and 4 describe the previous council.
+[Järva Teataja, 6 March 1930, PDF p. 4](https://dea.digar.ee/?a=is&oid=jarvateatajaew19300306&type=staticpdf#page=4) reports these rural council votes for 2–3 March. The columns follow the order within each parish. The sums exclude the blue county ballot results on the same page.
+
+| Parish | First | Second | Third | Fourth | Sum |
+|---|---|---|---|---|---:|
+| Väinjärve | Farmers’ Assemblies 995 | Koondus 472 | Unclear 204 | Socialists 251 | 1,922 |
+| Esna | Farmers’ Assemblies 660 | Koondus 510 | Settlers and Workers 146 | Workers 143 | 1,459 |
+| Vahastu | Farmers’ Assemblies 115 | Koondus 92 | Workers 25 | Unclear 44 | 276 |
+| Nõmküla | Farmers 465 | Koondus 278 | People’s Party 194 | Socialists 159 | 1,096 |
+
+For **Väinjärve**, the text layer and focused digit checks favour 995. Weaker readings of 998 or 999 on the same page would give 1,925 or 1,926. For **Esna**, repeated digit checks support 510 where the text layer is damaged. The 146 belongs to a single combined entry.
+
+**Nõmküla** is a tentative reading of the locality heading. The report gives 1,106 voting out of 1,804 eligible and prints 62%. The figures yield 61.31%. The four entries total 1,096, leaving **10 unclassified**.
+
+### Väinjärve in Järvamaa
+
+[Järvamaa, 8 March 1930, PDF p. 4](https://dea.digar.ee/?a=is&oid=jarvamaa19300308&type=staticpdf#page=4) gives the following seat comparison. The 14 follows the Farmers’ Assemblies label across a line break. The text immediately after 14 is unclear. Focused digit checks favour 6 over the earlier reading of 8 for Settlers. A further list is described as seatless, but its label is unclear.
+
+| Council | Farmers’ Assemblies | Settlers | Socialists | Three entries summed |
+|---|---:|---:|---:|---:|
+| Current | 14 | 6 | 3 | 23 |
+| Previous | 13 | 6 | 4 | 23 |
+
+The 6 March report gives the Farmers’ Assemblies an absolute majority. The preferred reading gives them 995 of 1,922 listed votes (51.77%). [Järvamaa, 15 April 1930, PDF p. 4](https://dea.digar.ee/?a=is&oid=jarvamaa19300415&type=staticpdf#page=4) also describes a Farmers’ majority during executive selection. Neither the 6 March nor the 15 April report independently confirms the full seat series. The two sums of 23 do not establish statutory council size. The evidence does not link the 204 votes to the seatless list or establish that Koondus and Settlers are the same entry.
+
+### Other seats and participation
+
+- **Esna.** On 6 March the Farmers’ Assemblies had 11 reported seats against 6 in the previous council. [Järva Teataja, 18 March 1930, PDF p. 4](https://dea.digar.ee/?a=is&oid=jarvateatajaew19300318&type=staticpdf#page=4) reports a calculation error and raises the current figure to 12. The remaining distribution is unresolved.
+- **Anna and Kirna.** The 8 March report gives Anna Settlers 6 seats. Its 60% appears to describe new council members. [Järva Teataja, 15 March 1930, PDF p. 4](https://dea.digar.ee/?a=is&oid=jarvateatajaew19300315&type=staticpdf#page=4) corrects the Anna Farmers’ figure from 6 to 7. [Järva Teataja, 25 March 1930, PDF p. 4](https://dea.digar.ee/?a=is&oid=jarvateatajaew19300325&type=staticpdf#page=4) gives Kirna Farmers 6 in place of 5. The superseded figures of 6 and 5 both refer to the current term.
+- **Koigi.** The 8 March account reports participation of 70.24% against 65% previously, 11 Settlers against 10 and one independent farmer in each council. The current Assemblies entry appears to be 9. Other digits, including the previous Assemblies figure, remain uncertain.
+
+[Järvamaa, 4 March 1930, PDF p. 4](https://dea.digar.ee/?a=is&oid=jarvamaa19300304&type=staticpdf#page=4) gives **first-day district figures** for 2 March. One Anna district reported 182 voting out of 349 eligible and one Mäo district 117 out of 172. Neither figure covers the whole parish over both days. Attendance at the joint polls cannot establish counts of white parish slips, blue county slips or envelopes.
+
+### Järvamaa election review
+
+[Järva Teataja, 27 March 1930, PDF p. 4](https://dea.digar.ee/?a=is&oid=jarvateatajaew19300327&type=staticpdf#page=4) reports county approval of election materials for 17 rural councils. That aggregate alone does not establish approval of any particular return above.
+
+- **Esna.** [Järva Teataja, 20 March 1930, PDF p. 4](https://dea.digar.ee/?a=is&oid=jarvateatajaew19300320&type=staticpdf#page=4) reports a challenge seeking annulment. On 27 March the paper described the complaint as premature and the deadline as now past. [Järva Teataja, 12 April 1930, PDF p. 4](https://dea.digar.ee/?a=is&oid=jarvateatajaew19300412&type=staticpdf#page=4) subsequently reported proceedings before the Järva-Jaani court, which requested the election materials.
+- **Kuksema.** The calculation was still in dispute on 27 March. The 12 April report records a county administration protest concerning the parish committee. [Järva Teataja, 29 April 1930, PDF p. 4](https://dea.digar.ee/?a=is&oid=jarvateatajaew19300429&type=staticpdf#page=4) reports that the calculation was corrected and the protest withdrawn, without giving a revised seat distribution.
+- **Liigvalla.** [Järvamaa, 22 March 1930, PDF p. 4](https://dea.digar.ee/?a=is&oid=jarvamaa19300322&type=staticpdf#page=4) reports a complaint against the parish election. The 25 and 27 March reports describe hearing arrangements. [Järva Teataja, 8 April 1930, PDF p. 4](https://dea.digar.ee/?a=is&oid=jarvateatajaew19300408&type=staticpdf#page=4) reports that the Väike-Maarja court dismissed the protest. On 29 April the paper said the complaint was to come before the Supreme Court.
+
+[Järva Teataja, 6 May 1930, PDF p. 4](https://dea.digar.ee/?a=is&oid=jarvateatajaew19300506&type=staticpdf#page=4) and [Järva Teataja, 13 May 1930, PDF p. 4](https://dea.digar.ee/?a=is&oid=jarvateatajaew19300513&type=staticpdf#page=4) cover council meetings and executive selection. The March–June issues checked establish neither a repeat parish poll for these localities nor a final ruling for Esna or Liigvalla.
 
 ## Harjumaa and Virumaa municipal returns
 

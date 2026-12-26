@@ -294,7 +294,7 @@ The [eight-county return](EE-1927-county.md) gives 192,603 participants and 138 
 
 #### 1929–1930 city and borough elections
 
-The [city and borough returns](EE-1929-1930-urban.md) cover a staggered election cycle. Tartu, Pärnu and Valga reported results in December 1929. Petseri, Tapa and Mustla voted on 14–15 December 1929. Tallinn, Nõmme and Türi voted on 18–19 January 1930. Antsla held a new poll on 22–23 February after its January result was annulled. Keep the two Antsla polls separate. Voters chose one list and could underline one candidate on it. The ranked ballot squares used in 1934 came later.
+The [city and borough returns](EE-1929-1930-urban.md) cover a staggered election cycle. Tartu, Pärnu and Valga reported results in December 1929. Petseri, Tapa and Mustla voted on 14–15 December 1929. Tallinn, Nõmme and Türi voted on 18–19 January 1930. The court annulled Antsla’s 4–5 January poll on 22 January. On 10 March it upheld the 22–23 February repeat poll. Voters chose one list and could underline one candidate on it. The ranked ballot squares used in 1934 came later.
 
 #### March 1930 rural and county council elections
 

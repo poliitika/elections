@@ -266,6 +266,8 @@ The [county council returns](EE-1921-county.md) cover all eleven counties, with 
 
 The [Järva and Võru](EE-1921-county.md#järva-and-võru) press returns sum to 18,282 votes and 15 seats in Järva and 24,842 votes and 16 seats in Võru. The Interior Ministry approved Järva’s result on 26 March. *Riigi Teataja* records that the transfer of territory to Valga reduced Võru’s council from 18 seats to 16. Võru’s approval date remains unverified.
 
+Both [Pärnu and Tartu](EE-1921-county.md#pärnu-and-tartu) voted on 27–28 February. Two Pärnu reports give 26,457 participants and 77 invalid votes but disagree on the list totals. In Tartu, the reported 42,060 participants exceed the sum of the eight list counts by 186. The reports leave that difference unexplained.
+
 For [Saare](EE-1921-county.md#saare), *Saaremaa* reported 30,720 electors and 20,759 votes, including 158 invalid. The remaining 20,601 votes match the six list counts in *Meie Maa*. The lists won 15 seats in total. The scan of *Kaja* agrees with *Saaremaa*, though its searchable text misreads both the vote total and the invalid count.
 
 *Riigi Teataja* confirms that Petseri voted on 27–28 February and Valga on 24–25 April. Valga’s result was confirmed on 4 May. Contemporary newspapers report 15 seats in each county. In Valga, the eight vote counts in *Rajalane* sum to 9,979, matching its reported number of voters. Petseri’s vote count and national totals remain unverified.

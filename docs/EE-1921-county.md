@@ -31,7 +31,7 @@ The National Archives dates the Petseri election complaint files ERA.1356.2.893 
 
 ## Aggregate observations
 
-The table covers all eleven counties. A dash indicates an unverified or inapplicable figure. Only Valga has a separately reported participant count. Physical ballot paper counts remain unverified across all eleven counties. “List votes” gives the sum of the individual list figures or, for Järva, the press group figures. “Reported votes” gives the totals printed for Harju and Saare. Rows from different sources or stages must be read separately.
+The table covers all eleven counties. A dash indicates an unverified or inapplicable figure. Pärnu, Tartu and Valga have separately reported participant counts. These appear in the observation column. Alternative reports of one poll must be read separately. Physical ballot paper counts remain unverified across all eleven counties. “List votes” gives the sum of the individual list figures or, for Järva, the press group figures. “Reported votes” gives the totals printed for Harju and Saare and the partial total for Pärnu. Rows from different sources or stages must be read separately.
 
 | County | Observation | Groups | List votes | Reported votes | Reported invalid | Elected seats | Authorized seats | Source |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
@@ -43,11 +43,17 @@ The table covers all eleven counties. A dash indicates an unverified or inapplic
 | Lääne | Official elected roster | 5 | — | — | — | 15 | — | [Riigi Teataja, 13 April 1921, printed p. 156, PDF p. 8](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210413&type=staticpdf#page=8) |
 | Petseri | Press seat allocation | 3 | — | — | — | 15 | — | [Dorpater Nachrichten, 9 March, p. 1](https://dea.digar.ee/?a=d&d=dorpaternachrichten19210309.2.2) |
 | Pärnu | Official elected roster | — | — | — | — | 17 | — | [Riigi Teataja, 10 May, printed p. 224](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210510&type=staticpdf#page=4) |
+| Pärnu | Partial returns from rural municipalities | 6 | 11,983 | 11,983 | — | — | — | [Tallinna Teataja, 4 March, p. 4](https://dea.digar.ee/?a=d&d=tallinnateataja19210304.1.4) |
+| Pärnu | Early press report described as final | 6 | 26,807 | — | — | — | — | [Päevaleht, 5 March, p. 5](https://dea.digar.ee/?a=d&d=paevalehtew19210305.1.5) |
+| Pärnu | Final press report, 26,457 participants | 6 | 26,457 | — | 77 | — | — | [Waba Maa, 8 March, p. 3](https://dea.digar.ee/?a=d&d=wabamaa19210308.1.3) |
+| Pärnu | Final press report, 26,457 participants | 6 | 26,448 | — | 77 | 17 | — | [Dorpater Nachrichten, 9 March, p. 1](https://dea.digar.ee/?a=d&d=dorpaternachrichten19210309.1.1) |
 | Saare | Reported list return | 6 | 20,601 | — | — | 15 | — | [Meie Maa, 5 March, p. 1](https://dea.digar.ee/?a=is&oid=meiemaaew19210305&type=staticpdf#page=1) |
 | Saare | Electoral committee roster | — | — | — | — | 15 | — | [Saaremaa, 23 March, p. 4](https://dea.digar.ee/?a=is&oid=saaremaa19210323&type=staticpdf#page=4) |
 | Saare | Reported votes and invalids | — | — | 20,759 | 158 | — | — | [Saaremaa, 5 March 1921, PDF p. 1](https://dea.digar.ee/?a=is&oid=saaremaa19210305&type=staticpdf#page=1) · [Kaja, 20 March 1921, article PDF p. 1](https://dea.digar.ee/?a=is&oid=kaja19210320-1.2.39&type=logicalsectionpdf#page=1) |
 | Saare | 1923 retrospective on the 1921 poll | — | — | 20,759 | — | — | — | [Saaremaa, 12 December 1923, p. 1](https://dea.digar.ee/?a=is&oid=saaremaa19231212&type=staticpdf#page=1) |
 | Tartu | Reported seat allocation | — | — | — | — | 25 | — | [Postimees, 11 March, p. 5](https://dea.digar.ee/?a=is&oid=postimeesew19210311&type=staticpdf#page=5) |
+| Tartu | Alternative list return, lists 7 and 8 combined | 7 | 41,880 | — | — | — | — | [Waba Maa, 11 March, p. 6](https://dea.digar.ee/?a=d&d=wabamaa19210311.1.6) |
+| Tartu | Final press return, 42,060 participants, lists 7 and 8 combined | 7 | 41,874 | — | — | 25 | — | [Postimees, 11 March, p. 2](https://dea.digar.ee/?a=d&d=postimeesew19210311.1.2) and [Päevaleht, 13 March, p. 4](https://dea.digar.ee/?a=d&d=paevalehtew19210313.1.4) |
 | Valga | Scheduled poll and seat authorization | — | — | — | — | — | 15 | [Riigi Teataja, 15 March, PDF p. 4](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210315&type=staticpdf#page=4) |
 | Valga | List returns and 9,979 reported participants | 8 | 9,979 | — | — | — | — | [Rajalane, 3 May, p. 1](https://dea.digar.ee/?a=d&d=rajalane19210503.1.1) |
 | Valga | Final press seat allocation | 5 | — | — | — | 15 | — | [Postimees, 3 May, p. 3](https://dea.digar.ee/?a=d&d=postimeesew19210503.2.14) |
@@ -146,6 +152,56 @@ The two Labour entries sum to **4,307** within the 10 March return. The scope of
 
 Both vote sums are calculated from the press entries. A separately printed vote total, electorate, turnout and counts of valid and invalid ballots remain unverified for each county.
 
+### Pärnu and Tartu
+
+Sources checked 26 December 2026.
+
+Both counties voted on **27–28 February 1921**. The official notices in [Riigi Teataja, 10 May 1921, printed p. 224, PDF p. 4](https://dea.digar.ee/?a=is&oid=AKriigiteataja19210510&type=staticpdf#page=4) cite section 62 of the election law for Pärnu and the 1921–1923 term for Tartu. **10 May** was the publication date. Separate approval dates and decisions on any challenges remain unverified. The tables below use press returns. A dash in the seats column means the paper gives no separate seat entry.
+
+#### Pärnu
+
+[Tallinna Teataja, 4 March, p. 4](https://dea.digar.ee/?a=d&d=tallinnateataja19210304.1.4) still lacked returns from some rural municipalities. Its six figures in print order sum to the reported **11,983** (5,303 + 2,205 + 1,538 + 1,426 + 1,148 + 363).
+
+Three subsequent reports each presented a different final tally. The 9 March allocation accounts for all **17 seats**.
+
+| Group | [Päevaleht, 5 March, p. 5](https://dea.digar.ee/?a=d&d=paevalehtew19210305.1.5) | [Waba Maa, 8 March, p. 3](https://dea.digar.ee/?a=d&d=wabamaa19210308.1.3) | [Dorpater Nachrichten, 9 March, p. 1](https://dea.digar.ee/?a=d&d=dorpaternachrichten19210309.1.1) | Seats |
+|---|---:|---:|---:|---:|
+| Farmers | 11,738 | 11,379 | 11,370 | 8 |
+| Independent Socialists | 5,241 | 5,240 | 5,240 | 4 |
+| Social Democrats | 3,677 | 3,678 | 3,678 | 2 |
+| Labour Party | 3,337 | 3,339 | 3,339 | 2 |
+| Agricultural workers | 1,894 | 1,895 | 1,895 | 1 |
+| People’s Party | 920 | 926 | 926 | — |
+| **Calculated sum** | **26,807** | **26,457** | **26,448** | **17** |
+
+The 5 March column uses the indexed page because the issue PDF was unavailable. [Kaja, 5 March, p. 1](https://dea.digar.ee/?a=d&d=kaja19210305-1.1.1) has an apparent total of **23,807**. Its list figures could not be reconciled with that reading.
+
+Both later accounts report **26,457 participants** and **77 invalid votes**. *Waba Maa* gives **48.14%** turnout and *Dorpater Nachrichten* **48.41%**. The exact roll remains unknown. The nine-vote difference between their list sums comes from the farmers’ figure. Adding 77 to those sums gives 26,534 and 26,525 respectively. Neither matches participation, so the treatment of the invalid votes remains unresolved.
+
+#### Tartu
+
+[Postimees, 2 March, p. 3](https://dea.digar.ee/?a=d&d=postimeesew19210302.1.3) covered only **23 rural municipalities**. The final reports in [Postimees, 11 March, p. 2](https://dea.digar.ee/?a=d&d=postimeesew19210311.1.2) and [Päevaleht, 13 March, p. 4](https://dea.digar.ee/?a=d&d=paevalehtew19210313.1.4) give **42,060 participants** out of **70,783 eligible voters**. Both print **59%** turnout (calculated **59.42%**).
+
+| List | Group | Votes | Seats |
+|---|---|---:|---:|
+| 1 | Independent Socialists | 8,364 | 5 |
+| 2 | Social Democrats | 7,617 | 5 |
+| 3 | Labour Party | 2,427 | 1 |
+| 4 | Peipsi area list | 2,286 | 1 |
+| 5 | Farmers | 12,658 | 8 |
+| 6 | Christian People’s Party | 1,227 | — |
+| 7 and 8 | People’s Party | 4,584 + 2,711 = 7,295 | 5 jointly |
+| **Calculated sum** | | **41,874** | **25** |
+
+The table follows *Päevaleht* where individual digits in the indexed *Postimees* report are unclear. It counts the joint **7,295** once. The seats sum to the **25** reported by [Postimees, 11 March, p. 5](https://dea.digar.ee/?a=d&d=postimeesew19210311.1.5). The split of the five joint seats remains unknown. Participation exceeds these list votes by **186**. No verified source classifies the difference as invalid ballots.
+
+- [Waba Maa, 11 March, p. 6](https://dea.digar.ee/?a=d&d=wabamaa19210311.1.6) gives **2,437** for list 3 and **7,291** jointly for lists 7 and 8. Its seven entries sum to **41,880**.
+- [Kaja, 13 March, p. 3](https://dea.digar.ee/?a=d&d=kaja19210313-1.1.3) gives **12,728** for the farmers and an apparent roll of **72,749**. Its participation components sum to **42,060** (21,692 + 20,368). The separate total has conflicting readings of 41,907 and 41,997. Neither reading supports a verified alternative turnout rate.
+
+#### Council meetings and review
+
+The county returns exclude city and rural council elections. The reports in *Päevaleht* on [20 March, p. 3](https://dea.digar.ee/?a=d&d=paevalehtew19210320.1.3) and [5 April, p. 3](https://dea.digar.ee/?a=d&d=paevalehtew19210405.1.3) concern first council meetings in Pärnu and Tartu respectively. References to the Viljandi–Pärnu court in [Päevaleht, 17 March, p. 5](https://dea.digar.ee/?a=d&d=paevalehtew19210317.1.5) and [Tallinna Teataja, 23 June, p. 3](https://dea.digar.ee/?a=d&d=tallinnateataja19210623.1.3) concern Viljandi. They do not establish a decision on the Pärnu county poll.
+
 ### Saare
 
 The election committee’s roster, dated 21 March 1921 in Kuressaare, confirms polling on **27–28 February 1921**. On 5 March, *Meie Maa* attributed the six list counts to the committee tally. The December 1923 retrospective on the 1921 election repeats the six vote and seat pairs and the reported vote total of 20,759. It records zero seats for list 1. [Saaremaa, 23 March 1921, PDF p. 4](https://dea.digar.ee/?a=is&oid=saaremaa19210323&type=staticpdf#page=4) · [Meie Maa, 23 March 1921, PDF p. 4](https://dea.digar.ee/?a=is&oid=meiemaaew19210323&type=staticpdf#page=4) · [Meie Maa, 5 March 1921, PDF p. 1](https://dea.digar.ee/?a=is&oid=meiemaaew19210305&type=staticpdf#page=1) · [Saaremaa, 12 December 1923, PDF p. 1](https://dea.digar.ee/?a=is&oid=saaremaa19231212&type=staticpdf#page=1)
@@ -205,4 +261,4 @@ Rows 5 and 6 refer to positions in the vote report. The group labels and officia
 
 ## Comparison with 1923
 
-The [December 1923 county council election](EE-1923-county.md) has a consolidated return for all eleven counties, including Valga and Petseri. The 1921 table also covers all eleven, with vote or participation figures for only some counties. Petseri voted in the ordinary February round and Valga in April. The 1923 retrospective on Saare covers that county alone, and the 1923 consolidated table’s **14,283 Saare participants** is a participation count with a separate reporting basis. A complete official 1921 national aggregate, comparable national paper totals and consistent boundaries within Saare remain unverified. [Waba Maa, 8 March 1921, p. 2](https://dea.digar.ee/?a=is&oid=wabamaa19210308&type=staticpdf#page=2) · [Saaremaa, 12 December 1923, p. 1](https://dea.digar.ee/?a=is&oid=saaremaa19231212&type=staticpdf#page=1) · [Maaomavalitsus, February 1924, printed p. 40](https://www.digar.ee/arhiiv/et/download/135752#page=20)
+The [December 1923 county council election](EE-1923-county.md) has a consolidated return for all eleven counties, including Valga and Petseri. The 1921 table also covers all eleven counties. Only Pärnu, Tartu and Valga have separate participant figures, and the press accounts for Pärnu and Tartu disagree on some totals. Petseri voted in the ordinary February round and Valga in April. The 1923 retrospective on Saare covers that county alone, and the 1923 consolidated table’s **14,283 Saare participants** is a participation count with a separate reporting basis. A complete official 1921 national aggregate, comparable national paper totals and consistent boundaries within Saare remain unverified. [Waba Maa, 8 March 1921, p. 2](https://dea.digar.ee/?a=is&oid=wabamaa19210308&type=staticpdf#page=2) · [Saaremaa, 12 December 1923, p. 1](https://dea.digar.ee/?a=is&oid=saaremaa19231212&type=staticpdf#page=1) · [Maaomavalitsus, February 1924, printed p. 40](https://www.digar.ee/arhiiv/et/download/135752#page=20)

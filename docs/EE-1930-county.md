@@ -1,6 +1,6 @@
 # March 1930 county council elections
 
-The order of 19 September 1929 set **2–3 March 1930** for the rural and county council elections. The opening-day report listed eleven counties. The joint poll used one envelope per voter, with white slips for rural councils and blue slips for county councils. Officials recorded envelopes containing slips of only one colour, separated the slips and checked validity in separate protocols. County law distinguished envelopes, invalid papers and votes credited to lists. The [rural council note](EE-1930-rural.md) covers the rural results. Sources checked 22 December 2026, with Harju, Petseri, Pärnu, Saare, Viljandi and Viru checked on 26 December 2026. [Riigi Teataja, 27 September 1929, art. 551 point 3, PDF p. 2](https://dea.digar.ee/?a=is&oid=AKriigiteataja19290927&type=staticpdf#page=2) · [Päevaleht, 2 March 1930, article PDF p. 1](https://dea.digar.ee/?a=is&oid=paevalehtew19300302.2.4&type=logicalsectionpdf#page=1) · [Riigi Teataja, 4 October 1929, art. 558, PDF p. 2](https://dea.digar.ee/?a=is&oid=AKriigiteataja19291004&type=staticpdf#page=2) · [County election law, art. 118, §§ 46–51, PDF p. 8](https://dea.digar.ee/?a=is&oid=AKriigiteataja19261230&type=staticpdf#page=8)
+The order of 19 September 1929 set **2–3 March 1930** for the rural and county council elections. The opening-day report listed eleven counties. The joint poll used one envelope per voter, with white slips for rural councils and blue slips for county councils. Officials recorded envelopes containing slips of only one colour, separated the slips and checked validity in separate protocols. County law distinguished envelopes, invalid papers and votes credited to lists. The [rural council note](EE-1930-rural.md) covers the rural results. Sources checked 22 December 2026, with Harju, Järva, Lääne, Petseri, Pärnu, Saare, Viljandi and Viru checked on 26 December 2026. [Riigi Teataja, 27 September 1929, art. 551 point 3, PDF p. 2](https://dea.digar.ee/?a=is&oid=AKriigiteataja19290927&type=staticpdf#page=2) · [Päevaleht, 2 March 1930, article PDF p. 1](https://dea.digar.ee/?a=is&oid=paevalehtew19300302.2.4&type=logicalsectionpdf#page=1) · [Riigi Teataja, 4 October 1929, art. 558, PDF p. 2](https://dea.digar.ee/?a=is&oid=AKriigiteataja19291004&type=staticpdf#page=2) · [County election law, art. 118, §§ 46–51, PDF p. 8](https://dea.digar.ee/?a=is&oid=AKriigiteataja19261230&type=staticpdf#page=8)
 
 ## Seats
 
@@ -24,8 +24,8 @@ The county association’s *Maaomavalitsus* no. 6, 25 March 1930, “Uute maavol
 ## County vote and attendance reports
 
 - **Harju.** The [6 March count of 37,129 votes](#harju) lacked one district. Two readings of the 11 March figures give provisional sums of 37,315 and 37,310.
-- **Järva.** [Postimees, 5 March 1930, PDF 3](https://dea.digar.ee/?a=is&oid=postimeesew19300305&type=staticpdf#page=3) reports **over 20,000** participants among 31,000 eligible voters. The text layer reads 20,009, but repeated OCR of the number gives 20,000 after the qualifier. [Järvamaa, 6 March 1930, PDF 1](https://dea.digar.ee/?a=is&oid=jarvamaa19300306&type=staticpdf#page=1) gives an uncertain county vote total. OCR readings include 21,408 and 21,405. The figure of 16,560 refers to the previous election. [Järvamaa, 22 March 1930, PDF 4](https://dea.digar.ee/?a=is&oid=jarvamaa19300322&type=staticpdf#page=4) describes the seat allocation as final and gives 1,166 as the electoral divisor. The distribution matches the 4, 7, 3 and 1 seats above.
-- **Lääne.** The newspaper’s final comparison gives six current group tallies (10,334, 5,876, 4,842, 4,725, 1,850 and 1,996), which sum to 29,623. [Pärnumaa Teataja, 6 March, p. 3](https://dea.digar.ee/?a=is&oid=parnumaateataja19300306&type=staticpdf#page=3)
+- **Järva.** The [6 March group returns](#järva) sum to 21,402 in Järvamaa and 21,392 in Järva Teataja. The difference lies in the Labour vote.
+- **Lääne.** The [5 March summary and geographic table](#lääne) give 29,493 and 29,502 votes respectively. The later press tally sums to 29,623.
 - **Petseri.** The [18 March review](#petseri) recognized 24,667 valid votes after preliminary group sums of 24,355 and 24,662.
 - **Pärnu.** The [24 March account](#pärnu) distinguishes 34,022 participants in the joint polls from 33,400 county ballot papers (33,249 valid and 151 invalid).
 - **Saare.** The [14 March tally and 20 March review](#saare) agree on 21,844 votes. The first gives an electorate of 32,300 and the second identifies the votes as valid.
@@ -56,6 +56,53 @@ The 11 March scan favours 12,595 for Settlers and 11,215 for Farmers, though the
 [Maaomavalitsus, no. 6, 25 March 1930, p. 102, PDF p. 14](https://www.digar.ee/arhiiv/et/download/135873#page=14) gives all **18 seats** in its own order. Settlers and Farmers had 6 each, Labour and Socialists 2 each, and the People’s and Christian People’s parties 1 each. This agrees with the preliminary seat reports.
 
 [Maaleht, 25 March 1930, p. 8](https://dea.digar.ee/?a=is&oid=maalehtpre19300325&type=staticpdf#page=8) distinguishes the pending county election from local approvals. [Kaja, 26 March 1930, p. 3](https://dea.digar.ee/?a=is&oid=kaja19300326-1&type=staticpdf#page=3) still reports ministry review. [Maaleht, 27 March 1930, p. 5](https://dea.digar.ee/?a=is&oid=maalehtpre19300327&type=staticpdf#page=5) dates the Justice and Interior Ministry’s written notice to Harju county government to **25 March**. [Waba Maa, 27 March 1930, p. 6](https://dea.digar.ee/?a=is&oid=wabamaa19300327&type=staticpdf#page=6) reports receipt on Tuesday, consistent with that date. [Kaja, 27 March 1930, p. 7](https://dea.digar.ee/?a=is&oid=kaja19300327-1&type=staticpdf#page=7) identifies the **2–3 March Harju county election** as the vote the ministry would not protest. The press described this non-objection as approval. The reports neither date a signed decision nor certify a particular vote count.
+
+### Järva
+
+[Postimees, 5 March 1930, PDF 3](https://dea.digar.ee/?a=is&oid=postimeesew19300305&type=staticpdf#page=3) reports over 20,000 participants out of 31,000 eligible. The text layer reads 20,009, but three focused OCR checks support the 20,000 threshold. The Farmers’ Assemblies figure reads 9,011 there against 8,011 in Waba Maa’s 4 March dispatch, which still lacks returns from some districts.
+
+| County votes | Farmers’ Assemblies | Settlers | Socialists | Labour | Other groups in each paper’s order | Sum |
+|---|---:|---:|---:|---:|---|---:|
+| [Waba Maa, 5 March 1930, PDF 3](https://dea.digar.ee/?a=is&oid=wabamaa19300305&type=staticpdf#page=3) | 8,011 | 5,031 | 3,367 | 2,108 | 717, 614, 379 | 20,227 |
+| [Järvamaa, 6 March 1930, PDF 1](https://dea.digar.ee/?a=is&oid=jarvamaa19300306&type=staticpdf#page=1) | 8,591 | 5,242 | 3,538 | 2,114 | 753, 760, 404 | **21,402** |
+| [Järva Teataja, 6 March 1930, PDF 4](https://dea.digar.ee/?a=is&oid=jarvateatajaew19300306&type=staticpdf#page=4) | 8,591 | 5,242 | 3,538 | 2,104 | 753, 760, 404 | **21,392** |
+
+Waba Maa’s last three entries are a separate farmers group, the People’s Party and another group. Their correspondence with the later entries is uncertain. Järvamaa reports 25 lists in seven groups. The 753, 760 and 404 entries occupy positions 3, 5 and 7 in its table.
+
+Järvamaa’s headline and group sum both give **21,402**. They outweigh the competing body readings of 21,408 and 21,405. Six subtotals reconcile with their component votes. Labour’s 1,125 + 340 + 326 + 323 gives 2,114. Some components of the printed Farmers’ Assemblies subtotal are unclear. Järva Teataja’s text layer suggests 780 in place of 760, which would give 21,412. Separate checks favour 760. The 1,175 increase from 20,227 to 21,402 cannot be assigned to specific districts. The 16,560 comparison belongs to **1927**.
+
+Waba Maa projected 7 Farmers’ Assemblies, 4 Settlers, 3 Socialists and 1 Labour seat. [Järvamaa, 22 March 1930, PDF 4](https://dea.digar.ee/?a=is&oid=jarvamaa19300322&type=staticpdf#page=4) reports the same allocation after the final calculation, with a divisor of **1,166**. [Maaomavalitsus no. 6, 25 March 1930, p. 102, PDF 14](https://www.digar.ee/arhiiv/et/download/135873#page=14) and [the continuation, p. 103, PDF 15](https://www.digar.ee/arhiiv/et/download/135873#page=15) give 4 Settlers, 7 Farmers’ Assemblies, 3 Socialists and 1 Labour seat, totalling 15. The complaints reported alongside the 22 March figures concern parish elections.
+
+[Järvamaa, 29 March 1930, PDF 4](https://dea.digar.ee/?a=is&oid=jarvamaa19300329&type=staticpdf#page=4) announces a county election committee meeting for **31 March** to review the final materials before forwarding them to the Ministry of Justice and the Interior. Completion and a ministry ruling remain unverified. The ministry’s non-objection in [Järva Teataja, 29 March 1930, PDF 1](https://dea.digar.ee/?a=is&oid=jarvateatajaew19300329&type=staticpdf#page=1) concerns **Harju**. [Järvamaa, 15 April 1930, PDF 4](https://dea.digar.ee/?a=is&oid=jarvamaa19300415&type=staticpdf#page=4) announces Järva’s first sitting for 17 April. [Järvamaa, 24 April 1930, PDF 4](https://dea.digar.ee/?a=is&oid=jarvamaa19300424&type=staticpdf#page=4) reports council business at that meeting. Neither report establishes certification.
+
+### Lääne
+
+The institutional seat comparison combines Koondus and Põllumeeste Koondus while keeping the Farmers’ Assemblies separate. The papers use varying Christian and People’s Party labels for a single column.
+
+| County votes | Farmers’ Assemblies | Koondus | Põllumeeste Koondus | Socialists | Christian / People’s | Labour | Sum |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Waba Maa, 5 March 1930, PDF 3](https://dea.digar.ee/?a=is&oid=wabamaa19300305&type=staticpdf#page=3), incomplete | 5,297 | 3,950 | 2,803 | 3,616 | 2,260 | 1,466 | 19,392 |
+| [Postimees, 5 March 1930, PDF 3](https://dea.digar.ee/?a=is&oid=postimeesew19300305&type=staticpdf#page=3) | 5,297 | 3,950 | 2,803 | 3,616 | 2,260 | 1,460 | 19,386 |
+| [Lääne Elu, 5 March 1930, PDF 1](https://dea.digar.ee/?a=is&oid=laaneeluew19300305&type=staticpdf#page=1), summary | 10,284 | 5,859 | 4,804 | 4,707 | 1,845 | 1,994 | **29,493** |
+| [Kaja, 6 March 1930, PDF 3](https://dea.digar.ee/?a=is&oid=kaja19300306-1&type=staticpdf#page=3), reported final | 10,334 | 5,876 | 4,842 | 4,725 | 1,850 | 1,996 | **29,623** |
+
+Postimees on 5 March has a text-layer reading of 3,803, which would give 20,386. Focused checks support 2,803 in both papers. Lääne Elu lacks one small district. Its combined coalition vote of 10,663 (5,859 + 4,804) also appears in [Maaleht, 6 March 1930, PDF 3](https://dea.digar.ee/?a=is&oid=maalehtpre19300306&type=staticpdf#page=3). Lääne Elu’s geographic table uses a different column order.
+
+| County votes by location, 5 March | Koondus | Põllumeeste Koondus | Farmers’ Assemblies | Christian / People’s | Socialists | Labour | Sum |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 34 rural rows | 5,855 | 4,797 | 10,266 | 1,795 | 4,486 | 1,740 | 28,939 |
+| Kärdla borough | 14 | 7 | 18 | 49 | 221 | 254 | 563 |
+| Calculated total | 5,869 | 4,804 | 10,284 | 1,844 | 4,707 | 1,994 | **29,502** |
+
+The geographic sum includes Kärdla once and exceeds the summary by nine. Koondus has ten more votes and the Christian / People’s column one fewer. The cause remains unclear. These rows cover county votes by location and exclude the separate parish and borough council elections.
+
+[Pärnumaa Teataja, 6 March 1930, PDF 3](https://dea.digar.ee/?a=is&oid=parnumaateataja19300306&type=staticpdf#page=3) and [Järva Teataja, 6 March 1930, PDF 3](https://dea.digar.ee/?a=is&oid=jarvateatajaew19300306&type=staticpdf#page=3) agree with Kaja’s 29,623 after excluding the previous-election comparisons. The two coalitions now sum to 10,718. The reports do not establish how much of the 130 increase over 29,493 came from the missing district. [Postimees, 6 March 1930, PDF 5](https://dea.digar.ee/?a=is&oid=postimeesew19300306&type=staticpdf#page=5) has a text-layer reading of 4,812 for Põllumeeste Koondus and a corresponding sum of 29,593. Other readings include 4,842 for that entry, 1,830 for 1,850 and 1,998 or 1,908 for 1,996.
+
+Waba Maa projected 4, 3, 2, 3, 2 and 1 seats in the first table’s order. Kaja’s later allocation gives the Farmers’ Assemblies 6, both coalitions together 5, Socialists 2, Christians and the People’s Party 1 and Labour 1. [Lääne Elu, 15 March 1930, PDF 1](https://dea.digar.ee/?a=is&oid=laaneeluew19300315&type=staticpdf#page=1) reports that the committee’s final review left the seat distribution unchanged. That account supplies no verified revision of the group counts. [Maaomavalitsus no. 6, 25 March 1930, p. 103, PDF 15](https://www.digar.ee/arhiiv/et/download/135873#page=15) agrees on 15 seats, listing the combined coalitions first and Labour before the Christian People’s Party.
+
+[Lääne Elu, 29 March 1930, PDF 2](https://dea.digar.ee/?a=is&oid=laaneeluew19300329&type=staticpdf#page=2) reports under an approval heading that the Ministry of Justice and the Interior had written to say it would raise no objection. This establishes non-objection by **29 March**. [Lääne Elu, 9 April 1930, PDF 1](https://dea.digar.ee/?a=is&oid=laaneeluew19300409&type=staticpdf#page=1) places the ministry notice on the first sitting’s agenda. [Lääne Elu, 16 April 1930, PDF 1](https://dea.digar.ee/?a=is&oid=laaneeluew19300416&type=staticpdf#page=1) reports the notice concerning approval of the county election. The ensuing ballot dispute concerns the council chair. The exact ministry decision date and certification of the vote totals remain unverified.
+
+For **Järva and Lääne**, no county-election appeal outcome was verified. The group sums do not establish final electorates, joint attendance, county papers issued or returned, valid or invalid totals, blank slips or envelope counts.
 
 ### Petseri
 

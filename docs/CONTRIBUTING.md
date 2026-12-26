@@ -392,6 +392,8 @@ The [rural election note](EE-1930-rural.md) covers attendance in six Valgamaa mu
 
 For [Harju](EE-1930-county.md#harju), the 11 March press figures provisionally sum to 37,315 or 37,310 votes. The 27 March report in *Kaja* says the ministry raised no objection to the Harju election. It covers only that county. The [Petseri committee](EE-1930-county.md#petseri) recognized 24,667 valid votes on 18 March. The press reported well over 100 invalidated votes without an exact count.
 
+In [Järva](EE-1930-county.md#järva), two 6 March reports differ by ten Labour votes. Järvamaa’s headline and group sum agree at 21,402. Järva Teataja’s figures sum to 21,392. In [Lääne](EE-1930-county.md#lääne), the 5 March summary gives 29,493 and the geographic breakdown totals 29,502 including Kärdla. The 6 March press figures sum to 29,623.
+
 The [Pärnu report](EE-1930-county.md#pärnu) of 24 March counted 34,022 participants in the joint elections and 33,400 county ballot papers, including 33,249 valid and 151 invalid. The difference of 622 remains unexplained. In [Saare](EE-1930-county.md#saare), the 14 March tally gives 21,844 votes on a roll of 32,300. The 20 March review identifies 21,844 valid votes. The invalid count remains unknown.
 
 The [Viljandi committee](EE-1930-county.md#viljandi) accepted 28,535 valid votes after reviewing district returns. In [Viru](EE-1930-county.md#viru), the reviewed counts of 43,610 votes credited to groups and 278 invalid votes account for all 43,888 participants. The early report omitted one district. Its contribution to the increase of 1,196 participants remains unknown.

@@ -1,6 +1,8 @@
 # Latvia’s municipal elections, 1928
 
-Rīgas Jūrmala voted in January. Rīga, Sabile, Ķemeri and Bauska voted in February. Press reports also place the Jelgava poll in February. The Interior Ministry scheduled four rural contests for **25–26 February**. The rural dates remain unconfirmed at parish level. Sources checked 26 December 2026.
+Rīgas Jūrmala voted in January. Rīga, Sabile, Ķemeri and Bauska voted in February. Press reports also place the Jelgava poll in February. The [Jēkabpils](#jēkabpils) city board scheduled **24–25 March**. Local reporting supports those dates. The [Krustpils](#krustpils) city poll remains undated.
+
+The Interior Ministry scheduled four rural contests for **25–26 February**. The rural dates remain unconfirmed at parish level. Sources checked 26 December 2026.
 
 ## Confirmed city polls
 
@@ -33,6 +35,45 @@ The boards of Rīgas Jūrmala, Rīga, Sabile and Ķemeri cite § 30 of the provi
 [*Revaler Bote*, 6 March, no. 53, p. 2, column 1](https://dea.digar.ee/cgi-bin/dea?a=is&oid=revalerboteeinzige19280306&type=staticpdf#page=2) reports that a civic bloc held 27 votes within the council. [*Dorpater Zeitung*, 24 March, no. 69, p. 2, column 1](https://dea.digar.ee/cgi-bin/dea?a=is&oid=dorpaterzeitung19280324&type=staticpdf#page=2) describes the newly elected councillors meeting on a Wednesday evening for internal elections. Six readings of the page suggest **50 councillors** against 60 in the text layer. The council size remains tentative. Neither account establishes a popular vote count or a reviewed seat allocation.
 
 **Tukums.** A 5 March dispatch in the same 6 March *Revaler Bote* (p. 2, column 1, above Jelgava) reports **247 of 4,328 votes** for German list no. 1. Repeated readings support those figures despite unclear digits. The calculated **5.71%** is the list’s vote share. The paper gives an electoral coefficient of 175 and appears to project two seats. The poll date, turnout and final allocation remain unverified.
+
+## Jēkabpils and Krustpils
+
+### Jēkabpils
+
+The city board scheduled polling for **24–25 March 1928**, from **09:00 to 21:00** at its premises, to elect **20 councillors for three years**. [*Jēkabpils Vēstnesis*, 10 February 1928, no. 6, p. 2, col. 3](https://periodika.lv/periodika2-viewer/document/pdf?issue=946322#page=2) reports the announcement. The weekly reported **11 lists filed** in its [2 March 1928 issue, no. 9, p. 3, col. 2](https://periodika.lv/periodika2-viewer/document/pdf?issue=909700#page=3) and repeated the polling dates on [16 March 1928, no. 11, p. 1, heading and col. 1](https://periodika.lv/periodika2-viewer/document/pdf?issue=975817#page=1). The subsequent result supports polling that weekend. No board notice after the poll was found confirming both days.
+
+[*Jēkabpils Vēstnesis*, 30 March 1928, no. 13, p. 3, cols. 2–3](https://periodika.lv/periodika2-viewer/document/pdf?issue=800227#page=3) reports **2,691 participants out of 3,250 eligible**, giving **82.8%** by calculation. The heading gives no city name. The 11 numbered lists match the local filings and the seat counts add up to the announced 20. The weekly’s discussion of the new Jēkabpils council on [5 April 1928, no. 14, p. 1, col. 1](https://periodika.lv/periodika2-viewer/document/pdf?issue=1018133#page=1) also supports the attribution.
+
+| Local list | List papers | New seats | Outgoing seats |
+| ---: | ---: | ---: | ---: |
+| 1 | 418 | 3 | 4 |
+| 2 | 108 | 1 | 0 |
+| 3 | 304 | 2 | 0 |
+| 4 | 635 | 4 | 4 |
+| 5 | 268 | 2 | 2 |
+| 6 | 262 | 2 | 2 |
+| 7 | 54 | 1 | 0 |
+| 8 | 352 | 3 | 5 |
+| 9 | 90 | 1 | 0 |
+| 10 | 176 | 1 | 1 |
+| 11 | 13 | 0 | 2 |
+| **Total** | **2,680** | **20** | **20** |
+
+The table uses the aggregate figures at the top of column 2 and excludes the individual votes below and in column 3. Ten lists won seats. The paper puts outgoing seats in parentheses. It does not establish that list numbers carried over between elections. The text layer omits the number beside 262 papers between lists 5 and 7. Three of four readings of the scan give list 6.
+
+The difference of **2,691 − 2,680 = 11** remains unclassified. Separate totals for valid and invalid papers remain unverified. [*Jēkabpils Ziņas*, 1 April 1931, no. 13, p. 3, col. 1](https://periodika.lv/periodika2-viewer/document/pdf?issue=938349#page=3) compares 3,083 participants in 1931 with **2,671 in 1928**. That is 20 below the contemporary participation figure and nine below the sum of list papers. The text layers and four readings at different scales of each scan support the conflicting figures. See the [1931 comparison](LV-1931-municipal.md#jēkabpils).
+
+[*Jēkabpils Vēstnesis*, 11 May 1928, no. 18, p. 1, heading and col. 1](https://periodika.lv/periodika2-viewer/document/pdf?issue=837261#page=1) reports **18 councillors present** at a council meeting. This attendance figure leaves the 20-seat result unchanged.
+
+### Krustpils
+
+[*Jēkabpils Vēstnesis*, 13 January 1928, no. 2, p. 2, cols. 3–4](https://periodika.lv/periodika2-viewer/document/pdf?issue=872111#page=2) concerns **Krustpils parish** elections. The [9 November 1928 issue, no. 44, p. 3, col. 2](https://periodika.lv/periodika2-viewer/document/pdf?issue=1052934#page=3) describes a **city council meeting on 1 November**. Neither establishes when the city voted.
+
+Below the Jēkabpils figures on the same 1 April 1931 page, the [Krustpils comparison](LV-1931-municipal.md#krustpils) gives **1,924 participants** at the previous election. Four readings support the number. The year remains unverified. No direct city return was found for this cycle to establish polling days, lists, electorate, participation, valid or invalid papers, or seats.
+
+### Official notices and review
+
+The search for city election notices in *Valdības Vēstnesis* covered **141 issues**, nos. 3–143, from 4 January to 30 June 1928. No. 1 was outside the search and the 3 January file was unavailable. Text recognition errors and unusual headings may have hidden notices. For both cities, completion of election work, official publication of results and certification remain unverified. The search established no challenge, review decision or repeat poll.
 
 ## Rīga
 

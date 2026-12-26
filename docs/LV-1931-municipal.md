@@ -196,13 +196,15 @@ The two cities held separate elections on **28–29 March 1931**. The city board
 
 ### Jēkabpils
 
-The 1 April report gives **3,083 participants**, up from **2,671 in 1928**, and **21 invalid papers** in 1931. The preferred list readings sum to 3,083 − 21 = **3,062**. A closer reading supports 178 for list 1. The alternatives are 92 for list 3, 195 for list 8 and 179 for list 12. The sum alone cannot settle the readings. Lists 3 and 8 give the same combined figure with 94 and 193 as with 92 and 195.
+The 1 April report gives **3,083 participants** and **21 invalid papers** in 1931. Its comparison gives **2,671 participants in 1928**, 20 fewer than the **2,691** reported in the [contemporary Jēkabpils return](LV-1928-municipal.md#jēkabpils). The discrepancy remains unresolved.
+
+The preferred list readings sum to 3,083 − 21 = **3,062**. A closer reading supports 178 for list 1. The alternatives are 92 for list 3, 195 for list 8 and 179 for list 12. The sum alone cannot settle the readings. Lists 3 and 8 give the same combined figure with 94 and 193 as with 92 and 195.
 
 [Jēkabpils Ziņas, 9 April 1931, no. 14, p. 1, right column](https://periodika.lv/periodika2-viewer/document/pdf?issue=757446#page=1) groups the 30 seats as **17 right and 13 left**. It links **list 21** to **295 voters and three representatives**. The list number is unrelated to the 21 invalid papers. A complete reviewed allocation, a turnout rate and a decision on any local challenge remain unverified.
 
 ### Krustpils
 
-The 1 April report gives **1,947 papers**, **three invalid** and **92% participation**. Its figure of **1,924** counts participants at the previous election. The exact electoral rolls of both cities remain unverified.
+The 1 April report gives **1,947 papers**, **three invalid** and **92% participation**. Its figure of **1,924** counts participants at the previous election. The [Krustpils evidence for the 1928 cycle](LV-1928-municipal.md#krustpils) does not establish the year of that election. The exact electoral rolls of both cities remain unverified.
 
 The preferred readings sum to 1,947 − 3 = **1,944**. List 5 reads 83 or 88. The last figure for list 19 is unclear in the archive text, with readings of 301 and 801. Only 83 and 301 together reconcile the reported figures. Both remain provisional.
 

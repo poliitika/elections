@@ -1,8 +1,39 @@
 # Estonia · 1938 Riigivolikogu election
 
-Sources checked on 23 December 2026.
+Sources checked on 23 and 26 December 2026.
 
 Polling took place on 24–25 February 1938 in 72 of 80 constituencies. The eight unopposed constituencies (34, 37, 41, 55, 60, 61, 63 and 79) held no poll. Contemporary accounts give 640,060 eligible electors in the contested constituencies and about 727,000 across all 80. The 28 February report gives 446,147 valid papers. The 4 April account gives 446,142 participants and also uses that figure for votes. The 21 April account repeats the participation figure. The published figures leave the national attendance and paper counts unreconciled. [Päevaleht, 28 February 1938, p. 5](https://dea.digar.ee/?a=d&d=paevalehtew19380228.2.20) · [Elu, 4 April 1938, scan p. 5](https://dea.digar.ee/?a=d&d=eluvoruvalgapetseri19380404.1.5) · [Uus Eesti, 21 April 1938, p. 1](https://dea.digar.ee/?a=d&d=uuseesti19380421.2.2) · [Full election context](CONTRIBUTING.md#1938-riigivolikogu)
+
+## Constituencies 1–18
+
+The constituency tables cover 49 of the 72 constituencies that held polls. The table below gives 16 electorate figures from preliminary press reports published after polling closed. The figures were transcribed using optical character recognition (OCR). A dash marks an unverified electorate.
+
+| Constituency | Area | Eligible voters |
+|---:|---|---:|
+| 1 | Tallinn | 10,521 |
+| 2 | Tallinn | 10,119 |
+| 3 | Tallinn | 8,115 |
+| 4 | Tallinn | 8,910 |
+| 5 | Tallinn | 8,623 |
+| 6 | Tallinn | 7,532 |
+| 7 | Tallinn | — |
+| 8 | Tallinn | 10,601 |
+| 9 | Tallinn | 7,456 |
+| 10 | Tallinn | 10,428 |
+| 11 | Tallinn + Nõmme | 8,493 |
+| 12 | Nõmme | 9,877 |
+| 13 | Harjumaa, including Paldiski | 9,098 |
+| 14 | Harjumaa, including Keila | 9,266 |
+| 15 | Harjumaa, including Rapla | — |
+| 16 | Harjumaa, including Ravila | 9,133 |
+| 17 | Harjumaa, including Anija | 7,407 |
+| 18 | Harjumaa, including Viimsi | 9,672 |
+
+The 16 readings have support in both [Postimees, 26 February 1938, p. 5](https://dea.digar.ee/?a=is&oid=postimeesew19380226&type=staticpdf#page=5) and Päewaleht, printed p. 5 on both [26 February 1938, PDF scan 8](https://dea.digar.ee/?a=is&oid=paevalehtew19380226&type=staticpdf#page=8) and [28 February 1938, PDF scan 6](https://dea.digar.ee/?a=is&oid=paevalehtew19380228&type=staticpdf#page=6). Both Päewaleht text layers place the figures on PDF page 5. The two issues repeat one newspaper’s report, and both newspapers may have used the same dispatch. For 7 and 15, Postimees OCR reads 753 and 1,037 respectively, while Päewaleht reads 7,513 and 10,037. Neither short reading has been expanded.
+
+[Waba Maa, 25 February 1938, p. 1](https://dea.digar.ee/?a=is&oid=wabamaa19380225&type=staticpdf#page=1) gives first-day electorates of 9,628 for 5, 7,542 for 6, 10,609 for 8 and 8,497 for 11. All four differ from the later reports. The first-day station figures also conflict with the district totals in 6 and 8. For 9, the first-day figure belongs to polling station 16. The reading for 6 is especially uncertain. OCR of the 26 February Päewaleht scan gives 7,582, while Postimees and the 28 February Päewaleht scan support 7,532. No turnout rate or city total was used to resolve a discrepancy.
+
+The [legal schedule, Riigi Teataja 71, 3 September 1937, act 592, annex 1, pp. 1356–1360](https://dea.digar.ee/?a=is&oid=AKriigiteataja19370903&type=staticpdf#page=48) defines the constituencies. The area labels above are abbreviated. [Page 1360](https://dea.digar.ee/?a=is&oid=AKriigiteataja19370903&type=staticpdf#page=52) assigns parts of Tallinn and Nõmme to 11 and the rest of Nõmme to 12. The city totals below remain separate.
 
 ## Constituencies 19, 23–25
 

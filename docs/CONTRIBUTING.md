@@ -226,7 +226,7 @@ Tartu voted on 20 August Julian (2 September Gregorian). The [published results]
 
 #### Rural council elections in 1917
 
-The [rural council returns](EE-1917-rural.md) document 21 seats in Lihula and 19 in Audru on 27 August Julian (9 September Gregorian). Laiuse elected 23 councillors on 3 September Julian (16 September Gregorian). These three local polls elected municipal councils. The earlier rural delegate elections formed part of the separate county and Maapäev election process.
+The [rural council returns](EE-1917-rural.md) document 102 seats across five municipalities. Lihula and Haanja each elected 21 councillors and Audru elected 19 on 27 August Julian (9 September Gregorian). Laiuse elected 23 on 3 September Julian (16 September Gregorian). *Postimees* reported 18 seats in Imavere, whose polling date remains unverified. The earlier rural delegate elections formed part of the separate county and Maapäev election process.
 
 #### County councils in 1918–1920
 
@@ -241,6 +241,8 @@ The [rural council records](EE-1919-rural.md) document polling in Kuremaa and Ka
 The [municipal election reports](EE-1919-urban.md) give polling dates for eleven cities. Four voted on 18 May. The official rosters list 29 elected councillors in Haapsalu, 20 in Paide and 35 in Kuressaare. Tartu’s eight list counts sum to 17,539 valid votes. Pärnu’s five lists total 5,749 votes, with 58 invalid votes reported separately.
 
 Tallinn, Rakvere, Võru, Pärnu and Narva voted on 25 May. For Tallinn, the ten list counts reconciled across three newspapers sum to 25,286, matching the May 1919 total in *Päevaleht*. Its 1921 comparison gives 29,190 votes. The reason for the difference remains unverified.
+
+For [Narva](EE-1919-urban.md#narva-valga-and-petseri), the list counts in three Estonian newspapers sum to 6,198 votes. *Dorpater Zeitung* reported 6,193 votes cast, but its three entries total 6,213. The official roster confirms 45 seats. A certified vote count remains unverified.
 
 The official rosters record 29 seats in Rakvere, 23 in Võru, 56 in Pärnu and 45 in Narva. Viljandi voted on 1 June. Its official roster and *Sakala* agree on the allocation of 28 seats. Press accounts disagree on the vote count for list 1.
 

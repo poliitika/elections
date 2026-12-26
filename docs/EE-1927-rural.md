@@ -6,12 +6,12 @@ The rural election law distinguished envelopes and slips. Identical duplicate sl
 
 ## County surveys
 
-The *Maaomavalitsus* tables cover the February rural poll, with May polling also recorded for [Valgamaa](#valgamaa-municipal-returns) and Petserimaa. Calculated turnout uses the attendance and electorate shown and rounds to two decimal places. The Petserimaa, Pärnumaa, [Saaremaa](#saaremaa-municipal-returns), Tartumaa and Viljandimaa list-vote figures sum the published group tallies. For [Järvamaa](#järvamaa-municipal-returns), the summary uses the printed 18,544 votes. The individual group entries sum to 18,814. The [Harjumaa](#harjumaa-municipal-returns), [Läänemaa](#läänemaa-municipal-returns) and Võrumaa rows exclude the boroughs included in the published surveys. Their rural turnout rates are calculated from the remaining rows. For Harjumaa, the published subtotals and footnote give 34,312 rural votes, while the [municipal entries give 34,298](#harjumaa-vote-totals). Dashes mark figures omitted from this transcription. The conflicting electorate counts for Petserimaa leave its turnout rate unresolved.
+The *Maaomavalitsus* tables cover the February rural poll, with May polling also recorded for [Valgamaa](#valgamaa-municipal-returns) and Petserimaa. Calculated turnout uses the attendance and electorate shown and rounds to two decimal places. The Petserimaa, Pärnumaa, [Saaremaa](#saaremaa-municipal-returns), Tartumaa, Viljandimaa and [Virumaa](#virumaa-municipal-returns) list-vote figures sum the published group tallies. For [Järvamaa](#järvamaa-municipal-returns), the summary uses the printed 18,544 votes. The individual group entries sum to 18,814. The [Harjumaa](#harjumaa-municipal-returns), [Läänemaa](#läänemaa-municipal-returns) and Võrumaa rows exclude the boroughs included in the published surveys. Their rural turnout rates are calculated from the remaining rows. For Harjumaa, the published subtotals and footnote give 34,312 rural votes, while the [municipal entries give 34,298](#harjumaa-vote-totals). Dashes mark figures omitted from this transcription. The conflicting electorate counts for Petserimaa leave its turnout rate unresolved.
 
 | Survey | Municipal rows | Eligible | Attended | Printed turnout | Calculated turnout | List votes | Seats | Source, printed pages |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
 | Harjumaa, derived rural subtotal | 43 | 55,353 | 34,554 | — | 62.42% | 34,312 | 786 | 10 April, [108](https://www.digar.ee/arhiiv/et/download/135817#page=8)–[109](https://www.digar.ee/arhiiv/et/download/135817#page=9) |
-| Virumaa | 40 | 65,119 | 39,491 | 60.95% | 60.64% | — | 825 | 10 April, [110](https://www.digar.ee/arhiiv/et/download/135817#page=10)–[111](https://www.digar.ee/arhiiv/et/download/135817#page=11) |
+| Virumaa | 40 | 65,119 | 39,491 | 60.95% | 60.64% | 39,127 | 825 | 10 April, [110](https://www.digar.ee/arhiiv/et/download/135817#page=10)–[111](https://www.digar.ee/arhiiv/et/download/135817#page=11) |
 | Läänemaa, derived rural subtotal | 35 | 44,380 | 26,467 | — | 59.64% | 26,234 | 628 | 10 June, [164](https://www.digar.ee/arhiiv/et/download/135805#page=16)–[165](https://www.digar.ee/arhiiv/et/download/135805#page=17) |
 | Valgamaa, including the Sangaste rerun | 19 | 16,992 | 11,508 | 67% | 67.73% | 11,484 | 312 | 10 June, [166](https://www.digar.ee/arhiiv/et/download/135805#page=18)–[167](https://www.digar.ee/arhiiv/et/download/135805#page=19) |
 | Järvamaa | 20 | 31,180 | 18,626 | 59.73% | 59.74% | 18,544 | 402 | 25 October, [296](https://www.digar.ee/arhiiv/et/download/135808#page=10)–[297](https://www.digar.ee/arhiiv/et/download/135808#page=11) |
@@ -244,6 +244,183 @@ Each populated group cell gives **votes/seats**. The last column of the second t
 | 42 | Vihterpalu |  |  | 90/1 |  |  | 15 |
 | 43 | Vääna |  |  |  |  | 94/3 | 15 |
 | 44 | Keila alev |  | 263/10 |  |  |  | 15 |
+
+## Virumaa municipal returns
+
+*Maaomavalitsus*, 10 April 1927, no. 7, gives all 40 rural councils on one spread. [Page 110](https://www.digar.ee/arhiiv/et/download/135817#page=10) gives the roll, attendance, turnout, list count and groups A–D. [Page 111](https://www.digar.ee/arhiiv/et/download/135817#page=11) continues with groups E–K and the size of each council. No row carries a borough designation. The 40 rows include Jõhvi (9), Kunda-Malla (13), Narva (17) and Rakvere (24).
+
+These returns cover the February rural council cycle. The table gives no individual polling or approval dates. The 20–21 March county council election is separate.
+
+### Virumaa turnout and council size
+
+The municipal rows give 27 fewer eligible voters and 30 more participants than the printed totals. Both sets of counts are retained. The list counts and council sizes agree with the printed totals.
+
+| Basis | Roll | Attendance | Printed turnout | Calculated | Lists | Seats | Group votes | Gap |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Published totals | 65,119 | 39,491 | 60.95% | 60.64% | 340 | 825 | 39,127 | 364 |
+| Sum of rows 1–40 | 65,092 | 39,521 | | 60.72% | 340 | 825 | 39,127 | 394 |
+
+Calculated turnout is attendance divided by the roll, expressed as a percentage and rounded half up to two places. Five printed rates differ from the calculation by at least one percentage point. They are Kohtla (11), Paasvere (18), Saksi (27), Vaivara (33) and Venevere (37).
+
+The survey gives no separate municipal vote total. The votes column adds the group entries for each municipality. The 149 entries and the 11 printed group subtotals both give **39,127 votes**. The gap is attendance less group votes. It totals 364 using printed attendance and 394 using the municipal rows. Four rows balance and 36 have positive gaps, the largest in Saksi (564 attending and 499 votes). The survey leaves these differences unclassified.
+
+| No. | Municipality | Roll | Attendance | Printed | Calculated | Lists | Printed seats | Votes | Gap |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | Aaspere | 1,963 | 1,037 | 53% | 52.83% | 6 | 24 | 1,033 | 4 |
+| 2 | Auvere-Joala | 1,061 | 859 | 80% | 80.96% | 7 | 16 | 858 | 1 |
+| 3 | Avanduse | 1,784 | 845 | 47.37% | 47.37% | 10 | 21 | 845 | 0 |
+| 4 | Haljala | 1,259 | 742 | 59% | 58.94% | 14 | 19 | 738 | 4 |
+| 5 | Erra | 567 | 262 | 46% | 46.21% | 2 | 15 | 261 | 1 |
+| 6 | Iisaku | 1,839 | 1,283 | 69.76% | 69.77% | 13 | 23 | 1,272 | 11 |
+| 7 | Illuka | 1,232 | 816 | 66% | 66.23% | 9 | 18 | 814 | 2 |
+| 8 | Järve | 2,870 | 1,911 | 66.58% | 66.59% | 12 | 25 | 1,909 | 2 |
+| 9 | Jõhvi | 1,703 | 1,000 | 59% | 58.72% | 4 | 22 | 995 | 5 |
+| 10 | Kalvi | 2,252 | 1,475 | 65% | 65.50% | 9 | 25 | 1,457 | 18 |
+| 11 | Kohtla | 883 | 421 | 50% | 47.68% | 7 | 16 | 413 | 8 |
+| 12 | Kose | 738 | 483 | 65.44% | 65.45% | 9 | 15 | 458 | 25 |
+| 13 | Kunda-Malla | 1,347 | 899 | 66.74% | 66.74% | 6 | 19 | 899 | 0 |
+| 14 | Küti | 1,966 | 1,067 | 54% | 54.27% | 12 | 24 | 1,063 | 4 |
+| 15 | Maidla | 1,431 | 792 | 55.3% | 55.35% | 5 | 21 | 787 | 5 |
+| 16 | Mäetaguse | 1,792 | 1,141 | 63.67% | 63.67% | 10 | 21 | 1,139 | 2 |
+| 17 | Narva | 1,722 | 1,384 | 80.37% | 80.37% | 16 | 21 | 1,344 | 40 |
+| 18 | Paasvere | 1,999 | 1,051 | 51.07% | 52.58% | 10 | 23 | 1,021 | 30 |
+| 19 | Pada | 1,802 | 1,162 | 64% | 64.48% | 4 | 23 | 1,157 | 5 |
+| 20 | Palmse | 1,977 | 1,263 | 63.5% | 63.88% | 7 | 24 | 1,256 | 7 |
+| 21 | Peetri | 1,287 | 752 | 58% | 58.43% | 11 | 17 | 748 | 4 |
+| 22 | Porkuni | 1,712 | 1,084 | 63.31% | 63.32% | 11 | 22 | 1,073 | 11 |
+| 23 | Püssi | 2,734 | 1,447 | 52.9% | 52.93% | 17 | 25 | 1,431 | 16 |
+| 24 | Rakvere | 1,499 | 713 | 47% | 47.57% | 6 | 18 | 707 | 6 |
+| 25 | Roela | 1,451 | 908 | 62.57% | 62.58% | 13 | 19 | 904 | 4 |
+| 26 | Rägavere | 1,990 | 1,184 | 59.5% | 59.50% | 15 | 23 | 1,175 | 9 |
+| 27 | Saksi | 797 | 564 | 63% | 70.77% | 5 | 15 | 499 | 65 |
+| 28 | Salla | 1,930 | 1,150 | 59% | 59.59% | 9 | 23 | 1,145 | 5 |
+| 29 | Skarjätina | 1,876 | 1,413 | 75.31% | 75.32% | 17 | 25 | 1,390 | 23 |
+| 30 | Sõmeru | 2,015 | 609 | 30.29% | 30.22% | 3 | 23 | 599 | 10 |
+| 31 | Tudulinna | 1,104 | 628 | 56.9% | 56.88% | 7 | 17 | 628 | 0 |
+| 32 | Undla | 2,345 | 1,427 | 60.8% | 60.85% | 8 | 25 | 1,419 | 8 |
+| 33 | Vaivara | 1,661 | 1,025 | 64% | 61.71% | 5 | 22 | 987 | 38 |
+| 34 | Vao | 3,148 | 1,716 | 54.5% | 54.51% | 3 | 25 | 1,712 | 4 |
+| 35 | Varangu | 1,111 | 775 | 70% | 69.76% | 5 | 18 | 772 | 3 |
+| 36 | Vasknarva | 1,650 | 1,328 | 80% | 80.48% | 9 | 23 | 1,326 | 2 |
+| 37 | Venevere | 547 | 339 | 66% | 61.97% | 5 | 15 | 339 | 0 |
+| 38 | Vihula | 1,582 | 981 | 62% | 62.01% | 5 | 20 | 975 | 6 |
+| 39 | Vohnja | 1,135 | 636 | 56% | 56.04% | 6 | 16 | 635 | 1 |
+| 40 | Voka | 1,331 | 949 | 71.2% | 71.30% | 8 | 19 | 944 | 5 |
+
+### Virumaa list votes and seats
+
+The letters follow the printed pairs across the two pages and apply only to Virumaa. The survey counts 340 lists across these 11 groups. Row votes and row seats sum the individual entries in each group. The last two columns preserve the printed shares.
+
+| Group | Description | Printed votes | Row votes | Printed seats | Row seats | Printed vote % | Printed seat % |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| A | Farmers’ Assemblies | 2,994 | 2,994 | 71 | 71 | 7.74 | 8.5 |
+| B | People’s Party | 91 | 91 | 2 | 2 | 0.23 | 0.24 |
+| C | Settlers, state tenants and smallholders’ association | 6,478 | 6,478 | 138 | 138 | 16.5 | 16.73 |
+| D | Labour Party | 830 | 830 | 17 | 17 | 2.13 | 2.06 |
+| E | Estonian Socialist Workers’ Party | 393 | 393 | 8 | 8 | 1.0 | 0.97 |
+| F | Other farmers’ lists | 8,617 | 8,617 | 184 | 184 | 22.0 | 22.3 |
+| G | Other settlers’ lists | 3,603 | 3,603 | 87 | 87 | 9.24 | 10.5 |
+| H | Other non-party bourgeois lists | 899 | 899 | 18 | 18 | 2.28 | 2.28 |
+| I | Landless people and workers | 5,244 | 5,244 | 104 | 104 | 13.4 | 12.6 |
+| J | Village and community lists | 7,306 | 7,306 | 130 | 130 | 18.62 | 15.82 |
+| K | Miscellaneous mixed lists | 2,672 | 2,672 | 66 | 72 | 6.86 | 8.0 |
+| | Sum of columns | 39,127 | 39,127 | 825 | 831 | 100 | 100 |
+
+Each set of printed shares adds to 100%. Some shares differ from the counts. A has 7.65% of votes and 8.61% of seats using 39,127 votes and 825 seats as denominators. H has 2.30% and 2.18% on the same basis. The compressed seat subtotal for D on p. 110 reads as 17, consistent with the individual entries and the printed 2.06%.
+
+The 143 individual seat figures sum to **831**, six above both the printed seat total and the sum of council sizes. Only Peetri (21) differs by row. Its F, I and K entries give 5 + 9 + 9 = 23 seats against 17 printed. Only K differs by column, with 72 seats against 66 printed. These are two views of the same six-seat excess. Both 9s are retained. The discrepancy remains unresolved.
+
+Each pair gives votes/seats. An empty cell has no numerical entry. A dash after the slash marks an unreported seat count. Six such entries occur in Haljala (I and J), Peetri (G), Püssi (J) and Undla (B and K). The final column adds the reported seats across A–K.
+
+#### Virumaa groups A–F
+
+| No. | Municipality | A | B | C | D | E | F |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | Aaspere | 313/7 |  | 420/11 | 130/3 |  | 99/2 |
+| 2 | Auvere-Joala |  |  |  |  |  |  |
+| 3 | Avanduse |  |  | 68/2 |  | 155/3 | 370/9 |
+| 4 | Haljala | 313/9 |  | 262/8 |  |  | 55/1 |
+| 5 | Erra |  |  |  |  |  |  |
+| 6 | Iisaku | 101/2 |  |  |  |  | 142/3 |
+| 7 | Illuka |  |  | 126/3 |  |  | 323/7 |
+| 8 | Järve |  |  | 247/2 |  |  | 473/9 |
+| 9 | Jõhvi |  |  | 249/6 |  |  | 562/13 |
+| 10 | Kalvi | 245/4 |  | 325/6 | 222/4 |  | 185/3 |
+| 11 | Kohtla |  |  | 35/1 |  |  |  |
+| 12 | Kose |  |  |  |  |  |  |
+| 13 | Kunda-Malla |  |  | 105/2 |  |  | 449/10 |
+| 14 | Küti | 406/10 |  | 487/11 |  |  |  |
+| 15 | Maidla |  |  | 173/5 |  |  | 358/9 |
+| 16 | Mäetaguse |  |  | 301/6 |  |  |  |
+| 17 | Narva |  |  |  |  |  |  |
+| 18 | Paasvere | 225/6 |  | 396/10 |  |  | 72/1 |
+| 19 | Pada |  |  |  |  |  | 409/8 |
+| 20 | Palmse | 108/2 |  |  |  |  | 175/3 |
+| 21 | Peetri |  |  |  |  |  | 174/5 |
+| 22 | Porkuni |  |  | 406/8 |  |  | 667/14 |
+| 23 | Püssi |  |  |  | 85/1 |  | 556/9 |
+| 24 | Rakvere |  |  |  |  |  | 144/4 |
+| 25 | Roela |  |  | 184/4 | 115/3 |  | 325/7 |
+| 26 | Rägavere |  |  | 209/4 |  |  | 561/11 |
+| 27 | Saksi |  |  | 77/2 |  |  | 240/8 |
+| 28 | Salla | 373/8 |  | 385/8 |  |  | 64/1 |
+| 29 | Skarjätina |  |  |  |  |  | 57/1 |
+| 30 | Sõmeru | 283/11 |  |  |  |  |  |
+| 31 | Tudulinna |  |  |  |  |  | 345/9 |
+| 32 | Undla | 521/10 | 39/— | 622/12 |  |  |  |
+| 33 | Vaivara |  |  | 164/3 | 278/6 |  | 246/6 |
+| 34 | Vao |  |  | 640/9 |  |  | 603/9 |
+| 35 | Varangu | 106/2 |  | 283/7 |  |  |  |
+| 36 | Vasknarva |  |  |  |  |  |  |
+| 37 | Venevere |  | 52/2 |  |  |  | 77/3 |
+| 38 | Vihula |  |  |  |  |  | 209/4 |
+| 39 | Vohnja |  |  | 314/8 |  |  | 182/5 |
+| 40 | Voka |  |  |  |  | 238/5 | 495/10 |
+
+#### Virumaa groups G–K
+
+| No. | Municipality | G | H | I | J | K | A–K seats |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | Aaspere |  |  | 71/1 |  |  | 24 |
+| 2 | Auvere-Joala |  | 590/12 |  | 268/4 |  | 16 |
+| 3 | Avanduse | 141/4 |  |  | 111/3 |  | 21 |
+| 4 | Haljala | 63/1 |  | 18/— | 27/— |  | 19 |
+| 5 | Erra |  |  |  | 25/1 | 236/14 | 15 |
+| 6 | Iisaku | 193/3 |  | 267/5 | 202/3 | 367/7 | 23 |
+| 7 | Illuka | 266/6 |  |  | 99/2 |  | 18 |
+| 8 | Järve |  |  | 351/3 | 838/11 |  | 25 |
+| 9 | Jõhvi | 104/2 |  |  |  | 80/1 | 22 |
+| 10 | Kalvi |  |  | 381/7 |  | 99/1 | 25 |
+| 11 | Kohtla | 315/13 |  | 63/2 |  |  | 16 |
+| 12 | Kose |  |  |  | 410/13 | 48/2 | 15 |
+| 13 | Kunda-Malla |  |  | 345/7 |  |  | 19 |
+| 14 | Küti |  |  | 68/1 |  | 102/2 | 24 |
+| 15 | Maidla |  |  | 256/7 |  |  | 21 |
+| 16 | Mäetaguse |  |  |  | 838/15 |  | 21 |
+| 17 | Narva |  |  |  | 1,344/21 |  | 21 |
+| 18 | Paasvere | 66/1 |  | 115/3 |  | 147/2 | 23 |
+| 19 | Pada | 279/6 |  | 469/9 |  |  | 23 |
+| 20 | Palmse | 593/12 | 309/6 |  |  | 71/1 | 24 |
+| 21 | Peetri | 28/— |  | 379/9 |  | 167/9 | 23 |
+| 22 | Porkuni |  |  |  |  |  | 22 |
+| 23 | Püssi | 302/5 |  | 470/10 | 18/— |  | 25 |
+| 24 | Rakvere | 283/6 |  |  |  | 280/8 | 18 |
+| 25 | Roela |  |  | 89/1 | 191/4 |  | 19 |
+| 26 | Rägavere |  |  |  |  | 405/8 | 23 |
+| 27 | Saksi |  |  | 137/4 | 45/1 |  | 15 |
+| 28 | Salla |  |  | 273/5 |  | 50/1 | 23 |
+| 29 | Skarjätina |  |  |  | 1,333/24 |  | 25 |
+| 30 | Sõmeru | 162/6 |  |  |  | 154/6 | 23 |
+| 31 | Tudulinna | 144/4 |  | 71/2 | 68/2 |  | 17 |
+| 32 | Undla |  |  | 134/2 | 61/1 | 42/— | 25 |
+| 33 | Vaivara |  |  |  |  | 299/7 | 22 |
+| 34 | Vao |  |  | 469/7 |  |  | 25 |
+| 35 | Varangu |  |  | 383/9 |  |  | 18 |
+| 36 | Vasknarva |  |  |  | 1,326/23 |  | 23 |
+| 37 | Venevere | 118/6 |  | 51/2 |  | 41/2 | 15 |
+| 38 | Vihula | 298/7 |  | 384/8 |  | 84/1 | 20 |
+| 39 | Vohnja | 139/3 |  |  |  |  | 16 |
+| 40 | Voka | 109/2 |  |  | 102/2 |  | 19 |
 
 ## Läänemaa municipal returns
 

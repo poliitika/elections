@@ -358,6 +358,8 @@ The [rural council surveys](EE-1927-rural.md) cover all eleven counties. The [L�
 
 The [43 Harjumaa rural councils](EE-1927-rural.md#harjumaa-municipal-returns) include Keila rural municipality. [Keila borough](EE-1926-1927-urban.md#keila-in-the-harjumaa-survey) is counted separately. The published group subtotals and footnote give 34,312 rural votes after deducting the borough’s 405 votes. The individual rural entries total 34,298. The difference of 14 remains unresolved.
 
+The [40 Virumaa rural councils](EE-1927-rural.md#virumaa-municipal-returns) recorded 39,127 group votes. Published attendance exceeds this by 364 and the sum of local attendance figures by 394. Both differences remain unclassified. The six extra seats in Peetri and in group K represent the same discrepancy.
+
 In [Järvamaa](EE-1927-rural.md#järvamaa-municipal-returns), the survey gives 18,626 participants and 18,544 votes. The difference of 82 remains unclassified. Individual group entries sum to 18,814 votes. They fall 30 short of the printed total in Esna and exceed it by 300 in Lehtse.
 
 The [eleven Petserimaa rolls](EE-1927-rural.md#petserimaa-municipal-returns) total 34,666 against 32,666 printed. Attendance exceeds the 17,753 list votes by 154. The farmers’ and mixed groups differ from their printed totals by 1,926 votes and 22 seats in opposite directions.

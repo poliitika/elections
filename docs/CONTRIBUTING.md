@@ -350,11 +350,11 @@ In [Tartu county](EE-1923-county.md#tartu-county), the eight group entries sum t
 
 #### 1926–1927 city and borough elections
 
-The [local returns for five cities and three boroughs](EE-1926-1927-urban.md) include polls in December 1926 and January 1927. Tallinn reported 50,373 valid and 328 invalid votes. Valga’s 70.4% refers to the previous election. The two January 1927 accounts yield 66.70% and 66.91%. The two Tartu accounts differ by 108 participants. The Supreme Court reversed the annulment of Mustla’s December election on 1 April 1927. The announced March repeat poll remains unverified.
+The [local returns for five cities and four boroughs](EE-1926-1927-urban.md) include polls in December 1926 and January 1927. Tallinn reported 50,373 valid and 328 invalid votes. Valga’s 70.4% refers to the previous election. The two January 1927 accounts yield 66.70% and 66.91%. The two Tartu accounts differ by 108 participants. The Supreme Court reversed the annulment of Mustla’s December election on 1 April 1927. The announced March repeat poll remains unverified.
 
 #### February 1927 rural council elections
 
-The [rural council surveys](EE-1927-rural.md) cover all eleven counties. The Võrumaa rural subtotal excludes the boroughs of Antsla and Võõpsu. The ordinary poll took place on 20–21 February. Valgamaa includes the Sangaste rerun on 8–9 May, and the Petserimaa table also covers both months. A 4 March decision ordered new elections in Senno and Irboska. The sources do not identify which Petserimaa municipalities voted in May. The county council elections were scheduled separately for March.
+The [rural council surveys](EE-1927-rural.md) cover all eleven counties. The [Läänemaa rural subtotal](EE-1927-rural.md#läänemaa-municipal-returns) excludes [Kärdla borough](EE-1926-1927-urban.md#kärdla-in-the-läänemaa-survey). The 35 rural councils account for 26,234 votes and 628 seats, and Kärdla for 576 votes and 16 seats. The Võrumaa rural subtotal excludes the boroughs of Antsla and Võõpsu. The ordinary poll took place on 20–21 February. Valgamaa includes the Sangaste rerun on 8–9 May, and the Petserimaa table also covers both months. A 4 March decision ordered new elections in Senno and Irboska. The sources do not identify which Petserimaa municipalities voted in May. The county council elections were scheduled separately for March.
 
 In [Järvamaa](EE-1927-rural.md#järvamaa-municipal-returns), the survey gives 18,626 participants and 18,544 votes. The difference of 82 remains unclassified. Individual group entries sum to 18,814 votes. They fall 30 short of the printed total in Esna and exceed it by 300 in Lehtse.
 

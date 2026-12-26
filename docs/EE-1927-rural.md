@@ -6,13 +6,13 @@ The rural election law distinguished envelopes and slips. Identical duplicate sl
 
 ## County surveys
 
-The *Maaomavalitsus* tables cover the February rural poll, with May polling also recorded for [Valgamaa](#valgamaa-municipal-returns) and Petserimaa. Calculated turnout uses the attendance and electorate shown and rounds to two decimal places. The Petserimaa, Pärnumaa, [Saaremaa](#saaremaa-municipal-returns), Tartumaa and Viljandimaa list-vote figures sum the published group tallies. For [Järvamaa](#järvamaa-municipal-returns), the summary uses the printed 18,544 votes. The individual group entries sum to 18,814. The Võrumaa row is derived from the mixed survey as described below. Dashes mark figures omitted from this transcription. The conflicting electorate counts for Petserimaa leave its turnout rate unresolved.
+The *Maaomavalitsus* tables cover the February rural poll, with May polling also recorded for [Valgamaa](#valgamaa-municipal-returns) and Petserimaa. Calculated turnout uses the attendance and electorate shown and rounds to two decimal places. The Petserimaa, Pärnumaa, [Saaremaa](#saaremaa-municipal-returns), Tartumaa and Viljandimaa list-vote figures sum the published group tallies. For [Järvamaa](#järvamaa-municipal-returns), the summary uses the printed 18,544 votes. The individual group entries sum to 18,814. The [Läänemaa](#läänemaa-municipal-returns) and Võrumaa rows exclude the boroughs included in the published surveys. Their rural turnout rates are calculated from the remaining rows. Dashes mark figures omitted from this transcription. The conflicting electorate counts for Petserimaa leave its turnout rate unresolved.
 
 | Survey | Municipal rows | Eligible | Attended | Printed turnout | Calculated turnout | List votes | Seats | Source, printed pages |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
 | Harjumaa | 44 | 55,956 | 34,960 | 62.4% | 62.48% | — | 801 | 10 April, [108](https://www.digar.ee/arhiiv/et/download/135817#page=8)–[109](https://www.digar.ee/arhiiv/et/download/135817#page=9) |
 | Virumaa | 40 | 65,119 | 39,491 | 60.95% | 60.64% | — | 825 | 10 April, [110](https://www.digar.ee/arhiiv/et/download/135817#page=10)–[111](https://www.digar.ee/arhiiv/et/download/135817#page=11) |
-| Läänemaa | 36 | 45,346 | 27,052 | 59.65% | 59.66% | 26,810 | 644 | 10 June, [164](https://www.digar.ee/arhiiv/et/download/135805#page=16)–[165](https://www.digar.ee/arhiiv/et/download/135805#page=17) |
+| Läänemaa, derived rural subtotal | 35 | 44,380 | 26,467 | — | 59.64% | 26,234 | 628 | 10 June, [164](https://www.digar.ee/arhiiv/et/download/135805#page=16)–[165](https://www.digar.ee/arhiiv/et/download/135805#page=17) |
 | Valgamaa, including the Sangaste rerun | 19 | 16,992 | 11,508 | 67% | 67.73% | 11,484 | 312 | 10 June, [166](https://www.digar.ee/arhiiv/et/download/135805#page=18)–[167](https://www.digar.ee/arhiiv/et/download/135805#page=19) |
 | Järvamaa | 20 | 31,180 | 18,626 | 59.73% | 59.74% | 18,544 | 402 | 25 October, [296](https://www.digar.ee/arhiiv/et/download/135808#page=10)–[297](https://www.digar.ee/arhiiv/et/download/135808#page=11) |
 | Saaremaa | 17 | 32,485 | 20,310 | — | 62.52% | 19,691 | 368 | 25 October, [298](https://www.digar.ee/arhiiv/et/download/135808#page=12)–[299](https://www.digar.ee/arhiiv/et/download/135808#page=13) |
@@ -28,7 +28,7 @@ Among the rural rows with printed turnout, the largest differences are 0.31 perc
 
 The printed totals give **60.64%** (39,491 attending out of 65,119 eligible). Summing the 40 rows gives **60.72%** (39,521 out of 65,092), with 30 more attending and 27 fewer eligible. The count differences remain unresolved. For Sõmeru (row 30), [Virumaa Teataja, 26 February, PDF p. 1](https://dea.digar.ee/?a=is&oid=virumaavana19270226&type=staticpdf#page=1) also reports 609 attending out of 2,015 eligible. That gives 30.22%, while the survey prints 30.29%.
 
-Attendance exceeds list votes by 242 in Läänemaa, 82 in Järvamaa, 263 in Pärnumaa, 415 in Tartumaa, 79 in Viljandimaa and 154 in the derived rural subtotal for Võrumaa. These differences remain unassigned. [Läänemaa, pp. 164–165](https://www.digar.ee/arhiiv/et/download/135805#page=16) · [Järvamaa, pp. 296–297](https://www.digar.ee/arhiiv/et/download/135808#page=10) · [Pärnumaa, pp. 260–261](https://www.digar.ee/arhiiv/et/download/135819#page=6) · [Tartumaa, pp. 248–249](https://www.digar.ee/arhiiv/et/download/135818#page=10) · [Viljandimaa, pp. 144–145](https://www.digar.ee/arhiiv/et/download/135807#page=12) · [Võrumaa, pp. 130–131](https://www.digar.ee/arhiiv/et/download/135811#page=14)
+Attendance exceeds list votes by 233 in the rural municipalities of Läänemaa, 82 in Järvamaa, 263 in Pärnumaa, 415 in Tartumaa, 79 in Viljandimaa and 154 in the derived rural subtotal for Võrumaa. These differences remain unassigned. [Läänemaa, pp. 164–165](https://www.digar.ee/arhiiv/et/download/135805#page=16) · [Järvamaa, pp. 296–297](https://www.digar.ee/arhiiv/et/download/135808#page=10) · [Pärnumaa, pp. 260–261](https://www.digar.ee/arhiiv/et/download/135819#page=6) · [Tartumaa, pp. 248–249](https://www.digar.ee/arhiiv/et/download/135818#page=10) · [Viljandimaa, pp. 144–145](https://www.digar.ee/arhiiv/et/download/135807#page=12) · [Võrumaa, pp. 130–131](https://www.digar.ee/arhiiv/et/download/135811#page=14)
 
 Petserimaa's table names **20–21 February and 8–9 May**. Its 11 electorate entries sum to **34,666**, 2,000 above the printed **32,666**. Row 5 prints 4,994. The attendance entries sum to the printed 17,907. The table leaves the May municipalities and separate totals for each poll unresolved. [Petserimaa, p. 298](https://www.digar.ee/arhiiv/et/download/135808#page=12) · [p. 299](https://www.digar.ee/arhiiv/et/download/135808#page=13) See the [municipal returns and group totals](#petserimaa-municipal-returns).
 
@@ -45,6 +45,167 @@ In Pärnumaa, [Pärnu Päevaleht, 8 March 1927, p. 1](https://dea.digar.ee/?a=is
 The AIS catalogue gives file dates of 25 February–7 March 1927 for [Kaelase, ERA.1097.1.733](https://ais.ra.ee/et/description-unit/view?id=110100542509) and 28 February–23 May 1927 for [Penuja, ERA.1097.1.744](https://ais.ra.ee/et/description-unit/view?id=110100542535). The file dates do not establish when the courts ruled or when residents voted. As of 26 December 2026, the scope and dates of both rulings and the exact polling days remain unverified. No source checked confirms a proposed or completed replacement poll, new results or certification in either parish.
 
 Võrumaa's printed 47-row total combines rural and borough councils. Its 45,341 eligible, 30,400 attending, 30,246 list votes and 758 seats include Antsla alev (787 eligible, 641 attending, 641 list votes and 15 seats) and Võõpsu alev (357 eligible, 310 attending, 310 list votes and 15 seats). The rural subtotal deducts these two borough rows. The combined counts give 67.05% turnout, compared with the printed 60.5%. [Electorate and attendance, p. 130](https://www.digar.ee/arhiiv/et/download/135811#page=14) · [Votes and seats, p. 131](https://www.digar.ee/arhiiv/et/download/135811#page=15)
+
+## Läänemaa municipal returns
+
+*Maaomavalitsus*, 10 June 1927, no. 10, combines **35 rural municipalities and one borough**. [Page 164](https://www.digar.ee/arhiiv/et/download/135805#page=16) gives the rolls, attendance, turnout, list counts and groups A–D. [Page 165](https://www.digar.ee/arhiiv/et/download/135805#page=17) continues with groups E–L and the printed municipal vote and seat totals. The [Kärdla borough return](EE-1926-1927-urban.md#kärdla-in-the-läänemaa-survey) is row 36. Subtracting it from the published totals gives the rural figures used in the overview. The survey does not establish individual polling dates or approval. The 20–21 March county elections are separate.
+
+| Coverage | Roll | Attendance | Printed turnout | Calculated | Lists | Votes | Seats | Gap |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Published survey, rows 1–36 | 45,346 | 27,052 | 59.65% | 59.66% | 234 | 26,810 | 644 | 242 |
+| Kärdla alev, row 36 | 966 | 585 | 60% | 60.56% | 4 | 576 | 16 | 9 |
+| Derived rural subtotal, rows 1–35 | 44,380 | 26,467 | — | 59.64% | 230 | 26,234 | 628 | 233 |
+
+### Läänemaa turnout and council size
+
+The gap is attendance less printed list votes. The published figures give a difference of **242**, comprising **233** in the rural municipalities and **9** in Kärdla. Kalju and Vigala have matching attendance and vote totals. The largest differences are in Emmaste (25), Taebla (19), Palivere (18) and Passlepa (17). The cause remains unclassified.
+
+The tables follow survey order and retain the spellings Haimra, Keina, Kolovere, Kõrgesaare and Rikholdi. The last row in each municipal table is the borough.
+
+| No. | Municipality | Roll | Attendance | Printed | Calculated | Lists | Seats | Votes | Gap |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | Asuküla | 1,292 | 795 | 61% | 61.53% | 4 | 17 | 791 | 4 |
+| 2 | Emmaste | 2,333 | 1,623 | 69% | 69.57% | 19 | 25 | 1,598 | 25 |
+| 3 | Haimra | 1,316 | 703 | 53% | 53.42% | 3 | 18 | 695 | 8 |
+| 4 | Jõgisoo | 727 | 402 | 55% | 55.30% | 5 | 15 | 401 | 1 |
+| 5 | Kalju | 458 | 285 | 62% | 62.23% | 4 | 15 | 285 | 0 |
+| 6 | Keina | 2,524 | 1,709 | 67% | 67.71% | 15 | 25 | 1,698 | 11 |
+| 7 | Kirbla | 1,495 | 599 | 40% | 40.07% | 8 | 19 | 593 | 6 |
+| 8 | Kolovere | 809 | 497 | 61% | 61.43% | 3 | 15 | 494 | 3 |
+| 9 | Kõrgesaare | 2,026 | 1,231 | 60% | 60.76% | 7 | 24 | 1,228 | 3 |
+| 10 | Lihula | 1,911 | 1,050 | 55% | 54.95% | 7 | 21 | 1,049 | 1 |
+| 11 | Luiste | 778 | 613 | 78% | 78.79% | 5 | 15 | 610 | 3 |
+| 12 | Martna | 1,534 | 791 | 51% | 51.56% | 2 | 19 | 778 | 13 |
+| 13 | Lähtru | 669 | 449 | 67% | 67.12% | 3 | 15 | 447 | 2 |
+| 14 | Massu | 1,738 | 821 | 47% | 47.24% | 4 | 21 | 815 | 6 |
+| 15 | Märjamaa | 1,913 | 847 | 44% | 44.28% | 9 | 18 | 838 | 9 |
+| 16 | Oru | 1,303 | 777 | 59% | 59.63% | 2 | 18 | 770 | 7 |
+| 17 | Paadremaa | 952 | 553 | 58% | 58.09% | 5 | 15 | 550 | 3 |
+| 18 | Paatsalu | 1,392 | 672 | 48% | 48.28% | 6 | 19 | 669 | 3 |
+| 19 | Palivere | 786 | 588 | 74% | 74.81% | 6 | 15 | 570 | 18 |
+| 20 | Passlepa | 915 | 485 | 53% | 53.01% | 14 | 15 | 468 | 17 |
+| 21 | Piirsalu | 1,060 | 687 | 64% | 64.81% | 5 | 15 | 679 | 8 |
+| 22 | Rikholdi | 904 | 769 | 85% | 85.07% | 4 | 15 | 765 | 4 |
+| 23 | Saulepi | 1,442 | 704 | 48% | 48.82% | 4 | 18 | 701 | 3 |
+| 24 | Sinalepa | 1,181 | 879 | 74% | 74.43% | 12 | 17 | 870 | 9 |
+| 25 | Sipa | 376 | 223 | 59% | 59.31% | 4 | 15 | 218 | 5 |
+| 26 | Sooniste | 457 | 285 | 62% | 62.36% | 3 | 15 | 281 | 4 |
+| 27 | Sutlepa | 696 | 443 | 63% | 63.65% | 6 | 15 | 435 | 8 |
+| 28 | Suuremõisa | 2,263 | 1,310 | 57% | 57.89% | 9 | 25 | 1,308 | 2 |
+| 29 | Taebla | 911 | 548 | 60% | 60.15% | 3 | 15 | 529 | 19 |
+| 30 | Vaikna | 900 | 545 | 60% | 60.56% | 7 | 15 | 541 | 4 |
+| 31 | Velise | 2,150 | 1,194 | 55% | 55.53% | 4 | 24 | 1,181 | 13 |
+| 32 | Veltsa | 838 | 612 | 73% | 73.03% | 7 | 15 | 611 | 1 |
+| 33 | Vigala | 2,043 | 1,097 | 53% | 53.70% | 13 | 25 | 1,097 | 0 |
+| 34 | Vormsi | 1,593 | 1,278 | 80% | 80.23% | 14 | 20 | 1,272 | 6 |
+| 35 | Võnnu | 695 | 403 | 57% | 57.99% | 4 | 15 | 399 | 4 |
+| 36 | Kärdla alev | 966 | 585 | 60% | 60.56% | 4 | 16 | 576 | 9 |
+
+### Läänemaa list votes and seats
+
+A–L follow the columns of the full 36-row survey. The municipal entries add to the printed vote and seat totals in every row and every populated group. Group B has no numerical entries. Group H includes all 576 votes and 16 seats reported for Kärdla.
+
+| Group | Description | Printed votes | Row votes | Printed seats | Row seats |
+| --- | --- | ---: | ---: | ---: | ---: |
+| A | Farmers’ Assemblies | 3,613 | 3,613 | 95 | 95 |
+| B | People’s Party | | | | |
+| C | Settlers, state tenants and smallholders’ association | 3,226 | 3,226 | 84 | 84 |
+| D | Labour Party | 520 | 520 | 12 | 12 |
+| E | Estonian Socialist Workers’ Party | 158 | 158 | 3 | 3 |
+| F | Other farmers’ lists | 6,398 | 6,398 | 149 | 149 |
+| G | Other settlers’ lists | 3,164 | 3,164 | 70 | 70 |
+| H | Other non-party bourgeois lists | 3,795 | 3,795 | 107 | 107 |
+| I | Landless people and workers | 671 | 671 | 15 | 15 |
+| J | Village and community lists | 4,470 | 4,470 | 93 | 93 |
+| K | Miscellaneous mixed lists | 688 | 688 | 14 | 14 |
+| L | Christian People’s Party | 107 | 107 | 2 | 2 |
+| | Total | 26,810 | 26,810 | 644 | 644 |
+
+The vote shares printed on p. 165 are 2.13% for I and 17.41% for J. Dividing their respective 671 and 4,470 votes by 26,810 gives **2.50%** and **16.67%**. The tables retain the reported counts.
+
+Each populated group cell gives **votes/seats**. A blank cell indicates no numerical entry. A dash after the slash marks a missing seat figure for Kalju (F), Keina (K), Märjamaa (H) or Vormsi (G). In group J, the entries of 435 votes and 15 seats and 802 votes and 12 seats belong to Sutlepa and Vormsi respectively.
+
+#### Läänemaa groups A–F
+
+| No. | Municipality | A | B | C | D | E | F |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | Asuküla | 182/4 |  |  |  |  | 92/2 |
+| 2 | Emmaste |  |  |  |  |  |  |
+| 3 | Haimra | 322/8 |  | 373/10 |  |  |  |
+| 4 | Jõgisoo | 210/8 |  | 125/5 |  |  |  |
+| 5 | Kalju |  |  |  |  |  | 16/— |
+| 6 | Keina |  |  |  | 138/2 | 158/3 | 609/9 |
+| 7 | Kirbla |  |  | 135/4 |  |  | 264/9 |
+| 8 | Kolovere | 214/6 |  |  |  |  |  |
+| 9 | Kõrgesaare |  |  |  |  |  | 369/8 |
+| 10 | Lihula |  |  |  |  |  | 418/8 |
+| 11 | Luiste |  |  |  |  |  | 117/3 |
+| 12 | Martna | 522/13 |  | 256/6 |  |  |  |
+| 13 | Lähtru |  |  |  |  |  | 181/6 |
+| 14 | Massu | 353/9 |  | 239/6 | 223/6 |  |  |
+| 15 | Märjamaa |  |  | 157/3 |  |  | 491/12 |
+| 16 | Oru | 483/11 |  | 287/7 |  |  |  |
+| 17 | Paadremaa |  |  |  |  |  | 288/8 |
+| 18 | Paatsalu |  |  | 256/8 |  |  | 194/6 |
+| 19 | Palivere |  |  | 210/6 |  |  | 360/9 |
+| 20 | Passlepa |  |  |  |  |  |  |
+| 21 | Piirsalu | 51/1 |  | 190/4 |  |  | 170/4 |
+| 22 | Rikholdi |  |  |  | 89/2 |  | 373/8 |
+| 23 | Saulepi |  |  | 168/4 |  |  | 354/10 |
+| 24 | Sinalepa |  |  |  |  |  | 476/9 |
+| 25 | Sipa |  |  |  |  |  |  |
+| 26 | Sooniste | 145/8 |  |  |  |  |  |
+| 27 | Sutlepa |  |  |  |  |  |  |
+| 28 | Suuremõisa | 320/7 |  |  |  |  |  |
+| 29 | Taebla |  |  |  |  |  | 419/12 |
+| 30 | Vaikna | 139/4 |  |  |  |  | 80/2 |
+| 31 | Velise | 479/10 |  | 358/8 |  |  | 132/2 |
+| 32 | Veltsa |  |  |  | 70/2 |  | 393/9 |
+| 33 | Vigala | 75/1 |  | 334/8 |  |  | 355/8 |
+| 34 | Vormsi |  |  |  |  |  | 247/5 |
+| 35 | Võnnu | 118/5 |  | 138/5 |  |  |  |
+| 36 | Kärdla alev |  |  |  |  |  |  |
+
+#### Läänemaa groups G–L
+
+| No. | Municipality | G | H | I | J | K | L |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | Asuküla | 474/10 |  |  |  |  | 43/1 |
+| 2 | Emmaste |  |  |  | 1,598/25 |  |  |
+| 3 | Haimra |  |  |  |  |  |  |
+| 4 | Jõgisoo |  | 66/2 |  |  |  |  |
+| 5 | Kalju | 59/3 | 210/12 |  |  |  |  |
+| 6 | Keina | 461/7 | 283/4 |  |  | 49/— |  |
+| 7 | Kirbla |  | 58/2 |  | 136/4 |  |  |
+| 8 | Kolovere | 153/5 | 127/4 |  |  |  |  |
+| 9 | Kõrgesaare | 126/2 | 416/9 |  |  | 317/5 |  |
+| 10 | Lihula | 276/6 |  |  | 355/7 |  |  |
+| 11 | Luiste | 84/2 |  |  | 409/10 |  |  |
+| 12 | Martna |  |  |  |  |  |  |
+| 13 | Lähtru | 115/4 | 151/5 |  |  |  |  |
+| 14 | Massu |  |  |  |  |  |  |
+| 15 | Märjamaa | 71/1 | 36/— | 83/2 |  |  |  |
+| 16 | Oru |  |  |  |  |  |  |
+| 17 | Paadremaa | 128/3 | 134/4 |  |  |  |  |
+| 18 | Paatsalu |  | 127/3 |  | 92/2 |  |  |
+| 19 | Palivere |  |  |  |  |  |  |
+| 20 | Passlepa |  |  |  | 468/15 |  |  |
+| 21 | Piirsalu |  | 204/5 |  |  |  | 64/1 |
+| 22 | Rikholdi | 128/2 |  |  | 175/3 |  |  |
+| 23 | Saulepi |  |  | 179/4 |  |  |  |
+| 24 | Sinalepa | 298/6 | 50/1 | 46/1 |  |  |  |
+| 25 | Sipa |  | 218/15 |  |  |  |  |
+| 26 | Sooniste | 85/5 |  | 51/2 |  |  |  |
+| 27 | Sutlepa |  |  |  | 435/15 |  |  |
+| 28 | Suuremõisa | 451/8 | 537/10 |  |  |  |  |
+| 29 | Taebla | 110/3 |  |  |  |  |  |
+| 30 | Vaikna |  |  |  |  | 322/9 |  |
+| 31 | Velise |  |  | 212/4 |  |  |  |
+| 32 | Veltsa | 111/3 |  | 37/1 |  |  |  |
+| 33 | Vigala |  | 270/7 | 63/1 |  |  |  |
+| 34 | Vormsi | 34/— | 189/3 |  | 802/12 |  |  |
+| 35 | Võnnu |  | 143/5 |  |  |  |  |
+| 36 | Kärdla alev |  | 576/16 |  |  |  |  |
 
 ## Valgamaa municipal returns
 

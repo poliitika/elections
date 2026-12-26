@@ -298,7 +298,7 @@ The [city and borough returns](EE-1929-1930-urban.md) cover a staggered election
 
 #### March 1930 rural and county council elections
 
-The [rural election note](EE-1930-rural.md) covers attendance in six Valgamaa municipalities and rural council results in Paatsalu, Taebla, Are, Laimjala, Torgu and Kaarma-Suurvald. It also covers Naissaare, Küti, Sõmeru and rural Rakvere. Sõmeru’s list votes exceed reported attendance by 19. The Väinjärve seat figures are tentative and incomplete. At the joint poll on 2–3 March, voters used one envelope for white rural council slips and blue county council slips. An envelope could contain just one colour. Keep attendance and the two slip counts separate. The [county council returns](EE-1930-county.md) give seat allocations for all eleven counties, totalling 188 seats, and reported vote or attendance figures for all eleven.
+The [rural election note](EE-1930-rural.md) covers attendance in six Valgamaa municipalities and rural council results in Paatsalu, Taebla, Are, Laimjala, Torgu and Kaarma-Suurvald. It also covers Naissaare, Küti, Sõmeru, rural Rakvere, Kaarli, Taevere and Roela. The Vesneri count covers one of three polling stations. Sõmeru’s list votes exceed reported attendance by 19. The Väinjärve seat figures are tentative and incomplete. At the joint poll on 2–3 March, voters used one envelope for white rural council slips and blue county council slips. An envelope could contain just one colour. Keep attendance and the two slip counts separate. The [county council returns](EE-1930-county.md) give seat allocations for all eleven counties, totalling 188 seats, and reported vote or attendance figures for all eleven.
 
 #### January 1934 local elections
 

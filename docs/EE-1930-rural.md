@@ -68,3 +68,12 @@ These press accounts give list figures in publication order. The attendance figu
 ### Arithmetic checks
 
 The reported seat splits sum to 15 for Naissaare, 25 for Küti and provisionally 23 for Sõmeru using the 7 reading. **Sõmeru’s list figures sum to 1,128, exceeding attendance by 19.** The discrepancy remains unresolved. The sum is an arithmetic check only. No independent publication has been verified for these seat or vote figures, and their final status is unknown.
+
+## Viljandimaa and Tartumaa municipal returns
+
+Checked 26 December 2026. The sums below use the municipal lists in newspaper order. They exclude blue county ballots and do not measure attendance at the joint poll.
+
+- **Kaarli, Viljandimaa.** [Sakala, 11 March 1930, PDF p. 5](https://dea.digar.ee/?a=is&oid=sakalaew19300311&type=staticpdf#page=5) reports 212, 160, 137 and 157 votes for four lists, with 5, 4, 3 and 3 seats respectively. The lists total 666 votes and 15 seats.
+- **Taevere, Viljandimaa.** [Sakala, 8 March 1930, PDF p. 4](https://dea.digar.ee/?a=is&oid=sakalaew19300308&type=staticpdf#page=4) reports 9 + 5 + 10 + 1 = 25 seats. The 10 seats cover two groups together. Their individual shares remain unknown.
+- **Roela, Tartumaa.** [Postimees, 4 March 1930, PDF p. 3](https://dea.digar.ee/?a=is&oid=postimeesew19300304&type=staticpdf#page=3) lists 157 + 229 + 185 + 160 = 731 municipal votes. The joint poll had 1,068 eligible voters. The participation percentage is uncertain. OCR of the cropped figure suggests 68%, while the PDF text layer reads 63%.
+- **Vesneri, Tartumaa.** [Postimees, 4 March 1930, PDF p. 3](https://dea.digar.ee/?a=is&oid=postimeesew19300304&type=staticpdf#page=3) reports 80 + 41 + 33 = 154 municipal votes for **one of three polling stations**. The report does not establish a municipality-wide total.

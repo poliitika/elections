@@ -34,22 +34,26 @@ For list 1, *Tallinna Teataja* and *Vaba Maa* support **1,020**, while *Päevale
 
 ## Haapsalu, Paide and Kuressaare
 
-List numbers are local to each city. The votes are contemporary press readings. The seats count elected councillors in the official rosters, excluding alternates. Participation and ballot-paper counts remain unverified.
+List numbers are local to each city. The votes are contemporary press readings. The seats count elected councillors in the official rosters, excluding alternates. Separate attendance counts remain unverified.
 
 | List | Haapsalu votes | Haapsalu seats | Paide votes | Paide seats | Kuressaare votes | Kuressaare seats |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | 271 | 5 | 64 (tentative) | 1 | 194 | 6 |
+| 1 | 271 | 5 | 64 | 1 | 194 | 6 |
 | 2 | 399 | 8 | 60 | 1 | 291 | 8 |
 | 3 | 595 (unresolved) | 5 | 375 | 6 | 240 | 7 |
 | 4 | 60 | 1 | 210 | 4 | 137 | 4 |
-| 5 | 506 | 10 | 190 | 3 | 332 | 10 |
+| 5 | 506 | 10 | 196 | 3 | 332 | 10 |
 | 6 | — | — | 270 | 5 | — | — |
 
 **Haapsalu.** *Postimees* dates the poll to 18 May. The roster compiled on 19 May records **29 seats**. The *Postimees* scan reads **595** for list 3, which received five seats. The five readings total **1,831**, or **357** more than the **1,474 votes cast** reported by [Dorpater Zeitung, 22 May 1919, p. 2](https://dea.digar.ee/?a=is&oid=dorpaterzeitung19190522&type=staticpdf#page=2). That paper also gives **506** without a verified list number. *Sakala* reports **1,406 voters**. The coverage of the two measures and the correct vote count for list 3 remain unresolved. [Postimees, 21 May 1919, p. 3](https://dea.digar.ee/?a=is&oid=postimeesew19190521&type=staticpdf#page=3) · [Riigi Teataja, 13 June 1919, printed p. 294, scan p. 6](https://dea.digar.ee/?a=is&oid=AKriigiteataja19190613&type=staticpdf#page=6) · [Sakala, 26 May 1919, p. 2](https://dea.digar.ee/?a=is&oid=sakalaew19190526&type=staticpdf#page=2)
 
-**Paide.** The 28 May notice dates the poll to 18 May, cites the Provisional Government’s 4 March order published as article 33 and records **20 seats**. The press readings for lists 2–6 add to **1,105**. The first digit of the list 1 reading **64** is uncertain. Including that reading would give **1,169**. [Riigi Teataja, 7 March 1919, art. 33, scan p. 1](https://dea.digar.ee/?a=is&oid=AKriigiteataja19190307&type=staticpdf#page=1) · [Riigi Teataja, 13 June 1919, printed p. 293, scan p. 5](https://dea.digar.ee/?a=is&oid=AKriigiteataja19190613&type=staticpdf#page=5) · [Riigi Teataja, 13 June 1919, printed p. 294, scan p. 6](https://dea.digar.ee/?a=is&oid=AKriigiteataja19190613&type=staticpdf#page=6) · [Postimees, 21 May 1919, p. 3](https://dea.digar.ee/?a=is&oid=postimeesew19190521&type=staticpdf#page=3) · [Sakala, 26 May 1919, p. 2](https://dea.digar.ee/?a=is&oid=sakalaew19190526&type=staticpdf#page=2)
+**Paide.** The 28 May notice dates the poll to 18 May, cites the Provisional Government’s 4 March order published as article 33 and records **20 seats**. [Postimees, Pärnu edition, 22 May 1919, p. 1](https://dea.digar.ee/?a=is&oid=postimeesparnuva19190522&type=staticpdf#page=1) gives the six figures in the table, which sum to **1,175**. [Tallinna Teataja, 20 May, p. 1](https://dea.digar.ee/?a=is&oid=tallinnateataja19190520&type=staticpdf#page=1) and [Sakala, 21 May, p. 1](https://dea.digar.ee/?a=is&oid=sakalaew19190521&type=staticpdf#page=1) also support **64** for list 1 and **196** for list 5. The first digit of 64 is unclear in the national *Postimees* of 21 May. Its text layer gives **190** for list 5, yielding the earlier sum of **1,169**, but the scan supports 196. No official correction has been verified. [Riigi Teataja, 7 March 1919, art. 33, scan p. 1](https://dea.digar.ee/?a=is&oid=AKriigiteataja19190307&type=staticpdf#page=1) · [Riigi Teataja, 13 June 1919, printed p. 293, scan p. 5](https://dea.digar.ee/?a=is&oid=AKriigiteataja19190613&type=staticpdf#page=5) · [Riigi Teataja, 13 June 1919, printed p. 294, scan p. 6](https://dea.digar.ee/?a=is&oid=AKriigiteataja19190613&type=staticpdf#page=6) · [Postimees, 21 May 1919, p. 3](https://dea.digar.ee/?a=is&oid=postimeesew19190521&type=staticpdf#page=3) · [Sakala, 26 May 1919, p. 2](https://dea.digar.ee/?a=is&oid=sakalaew19190526&type=staticpdf#page=2)
 
 **Kuressaare.** The official notice and *Päevaleht* date the poll to 18 May. The roster records **35 seats**. The five list vote counts printed by *Sakala* and *Postimees* add to **1,194**. [Riigi Teataja, 20 August 1919, printed p. 442, scan p. 2](https://dea.digar.ee/?a=is&oid=AKriigiteataja19190820&type=staticpdf#page=2) · [Päevaleht, 31 May 1919, p. 2](https://dea.digar.ee/?a=is&oid=paevalehtew19190531&type=staticpdf#page=2) · [Sakala, 26 May 1919, p. 2](https://dea.digar.ee/?a=is&oid=sakalaew19190526&type=staticpdf#page=2) · [Postimees, 21 May 1919, p. 3](https://dea.digar.ee/?a=is&oid=postimeesew19190521&type=staticpdf#page=3)
+
+[Meie Maa, 21 May 1919, p. 2](https://dea.digar.ee/?a=is&oid=meiemaaew19190521&type=staticpdf#page=2) reports **1,870 registered voters**, **1,201 votes cast** and **nine invalid votes**. Subtraction gives the paper's **1,192**, two below the list sum. Votes cast divided by the register give **64.22%** by calculation. Neither vote total establishes individual attendance.
+
+[Tallinna Teataja, 20 May, p. 1](https://dea.digar.ee/?a=is&oid=tallinnateataja19190520&type=staticpdf#page=1), [Vaba Maa, 20 May, p. 1](https://dea.digar.ee/?a=is&oid=wabamaa19190520&type=staticpdf#page=1) and [Dorpater Zeitung, 22 May, p. 2](https://dea.digar.ee/?a=is&oid=dorpaterzeitung19190522&type=staticpdf#page=2) give **332, 291, 240, 194 and 137** in descending vote order. These figures match the table by value. Publication order does not establish list numbers, and the two-vote difference remains unresolved.
 
 ## Viljandi, Rakvere, Võru and Pärnu
 

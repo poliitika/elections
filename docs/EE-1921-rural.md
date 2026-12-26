@@ -10,12 +10,19 @@ The rural council election law, *Wallanõukogude walimisseadus*, was passed on *
 
 | Reporting unit | Published observation | Source |
 | --- | --- | --- |
-| Puurmani rural municipality | 594 votes | [Postimees, 22 June 1921, PDF p. 3](https://dea.digar.ee/?a=is&oid=postimeesew19210622&type=staticpdf#page=3) |
+| Nõo | Preliminary participation of about 30%. The reporting cutoff and final rate remain unknown. | [Postimees, 21 June 1921, issue PDF p. 3, col. 1](https://dea.digar.ee/?a=is&oid=postimeesew19210621&type=staticpdf#page=3) |
+| Puurmani | 594 votes, reported as about 40% of the electorate | [Postimees, 22 June 1921, issue PDF p. 3, col. 2](https://dea.digar.ee/?a=is&oid=postimeesew19210622&type=staticpdf#page=3) |
 | Kudina, Tartu county | 1,900 electors, 1,080 participants, ten submitted lists and 23 council members. The exact polling dates and list allocations remain unverified. | [Postimees, 23 June 1921, p. 3, col. 1](https://dea.digar.ee/?a=is&oid=postimeesew19210623&type=staticpdf#page=3) |
-| Rõngu rural municipality | 66% participation and 18 council seats | [Postimees, 23 June 1921, PDF p. 3](https://dea.digar.ee/?a=is&oid=postimeesew19210623&type=staticpdf#page=3) |
-| Võrumaa | About 50% participation in the county’s rural elections | [Postimees, 2 July 1921, PDF p. 7](https://dea.digar.ee/?a=is&oid=postimeesew19210702&type=staticpdf#page=7) |
+| Rõngu | About 65% participation, two lists and 18 council seats | [Postimees, 23 June 1921, issue PDF p. 3, col. 2](https://dea.digar.ee/?a=is&oid=postimeesew19210623&type=staticpdf#page=3) |
+| Võrumaa rural municipalities | *Postimees* estimated about 50% participation. *Wõru Teataja* described it as slightly over 50% and reported 23,418 participants among 40,931 eligible voters. | [Postimees, 2 July 1921, issue PDF p. 7, col. 2](https://dea.digar.ee/?a=is&oid=postimeesew19210702&type=staticpdf#page=7) · [Wõru Teataja, 2 July 1921, issue PDF p. 2, col. 1](https://dea.digar.ee/?a=is&oid=woruteataja19210702&type=staticpdf#page=2) |
+| Viitina and Rõuge | 19 competing lists in Viitina and 13 in Rõuge | [Wõru Teataja, 2 July 1921, issue PDF p. 2, col. 1](https://dea.digar.ee/?a=is&oid=woruteataja19210702&type=staticpdf#page=2) |
+| Meeksi | A 10–8 seat split, giving 18 council seats | [Wõru Teataja, 7 July 1921, issue PDF p. 3, col. 2](https://dea.digar.ee/?a=is&oid=woruteataja19210707&type=staticpdf#page=3) |
 
-Puurmani’s report gives a vote total. Participant and physical ballot counts remain unverified. The electorate and participant counts behind the reported percentages for Rõngu and Võrumaa also remain unverified. The catalogue entries for Virumaa’s rural result files provide no public scan links. The ten-county survey covers the later election cycle and has no 1921 rows. National totals and the number of councils elected without polling remain unverified for 1921. [National Archives, ERA.26.2.497](https://ais.ra.ee/et/description-unit/view?id=110100599258) · [ERA.26.2.563](https://ais.ra.ee/et/description-unit/view?id=110100600358) · [Maaomavalitsus 1924 no. 8, p. 142 (PDF p. 14)](https://www.digar.ee/arhiiv/et/download/135760#page=14) · [p. 143 (PDF p. 15)](https://www.digar.ee/arhiiv/et/download/135760#page=15) · [1923 rural council elections](EE-1923-rural.md)
+The Võrumaa counts give **57.21%** participation across the rural municipalities. The difference from the published estimates remains unexplained. The reports give no verified total of valid votes.
+
+For Rõngu, repeated readings of the printed percentage at the top of column 2 support **about 65%**. The seat split remains unknown. Exact electorate and participant counts remain unverified for Rõngu and Puurmani. The number of physical ballot papers in Puurmani is also unknown. The reports do not establish the exact polling days in each municipality.
+
+The catalogue entries for Virumaa’s rural result files provide no public scan links. The ten-county survey covers the later election cycle and has no 1921 rows. National totals and the number of councils elected without polling remain unverified for 1921. [National Archives, ERA.26.2.497](https://ais.ra.ee/et/description-unit/view?id=110100599258) · [ERA.26.2.563](https://ais.ra.ee/et/description-unit/view?id=110100600358) · [Maaomavalitsus 1924 no. 8, p. 142 (PDF p. 14)](https://www.digar.ee/arhiiv/et/download/135760#page=14) · [p. 143 (PDF p. 15)](https://www.digar.ee/arhiiv/et/download/135760#page=15) · [1923 rural council elections](EE-1923-rural.md)
 
 ### Saare rural councils
 

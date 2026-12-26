@@ -240,7 +240,9 @@ The temporary rules for Petserimaa allowed appointments. The archive catalogue d
 
 #### 1919 city elections
 
-The [municipal election reports](EE-1919-urban.md) give polling dates for eleven cities. Four voted on 18 May. The official rosters list 29 elected councillors in Haapsalu, 20 in Paide and 35 in Kuressaare. Tartu’s eight list counts sum to 17,539 valid votes. In Pärnu, the five lists total 5,749 votes. Adding the 58 reported invalid votes gives 5,807, which exceeds the 26 May report by 95.
+The [municipal election reports](EE-1919-urban.md) give polling dates for eleven cities. Four voted on 18 May. The official rosters list 29 elected councillors in Haapsalu, 20 in Paide and 35 in Kuressaare. The [Paide list counts](EE-1919-urban.md#haapsalu-paide-and-kuressaare) sum to 1,175 votes. In Kuressaare, the lists total 1,194 votes, two more than the 1,192 left after subtracting nine invalid votes from the 1,201 reported cast.
+
+Tartu’s eight list counts sum to 17,539 valid votes. In Pärnu, the five lists total 5,749 votes. Adding the 58 reported invalid votes gives 5,807, which exceeds the 26 May report by 95.
 
 Tallinn, Rakvere, Võru, Pärnu and Narva voted on 25 May. For Tallinn, the ten list counts reconciled across three newspapers sum to 25,286, matching the May 1919 total in *Päevaleht*. Its 1921 comparison gives 29,190 votes. The reason for the difference remains unverified.
 
@@ -282,7 +284,7 @@ The [1922 council decisions and appeals](EE-1921-county.md#1922-council-decision
 
 #### June 1921 rural council elections
 
-The [rural council reports](EE-1921-rural.md) cover the ordinary 19–20 June poll, local results and September repeat polls in Virumaa. Petserimaa postponed its June elections.
+The [rural council reports](EE-1921-rural.md) cover the ordinary 19–20 June poll, local results and September repeat polls in Virumaa. Petserimaa postponed its June elections. The [Võrumaa figures](EE-1921-rural.md#local-returns) in *Wõru Teataja* give 23,418 participants among 40,931 eligible voters (57.21%). The same paper described participation as slightly over 50%.
 
 For [Saare’s rural councils](EE-1921-rural.md#saare-rural-councils), *Meie Maa* reported 30,428 electors, 13,457 votes cast, 103 candidate lists and 374 councillors. The number of participants remains unverified. In Kudina, *Postimees* reported 1,080 participants among 1,900 electors.
 

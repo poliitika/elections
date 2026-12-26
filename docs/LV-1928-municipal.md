@@ -75,4 +75,18 @@ The Interior Ministry’s instructions of 19 December 1927, published in [*Vald�
 - The **county board** and **county audit commission** appear in point 2 of the county instructions, columns 1–2. The preamble cites § 47 of the county election law, 1927 no. 249.
 - The **parish council** and **parish audit commission** appear in point 1 of the parish instructions, column 3. The preamble cites § 43 of the parish council election law and § 52 of the parish self-government law. [Page 3, first column](https://dom.lndb.lv/data/obj/file/923492.pdf#page=3) distinguishes preparations on 18 February from the voting weekend.
 
-The [20 February issue, no. 41, p. 2, fourth column](https://dom.lndb.lv/data/obj/file/954832.pdf#page=2) repeats the schedule for all four contests. [*Pēdējā Brīdī*, 3 March, no. 51, p. 5](https://dom.lndb.lv/data/obj/file/729407.pdf#page=5) discusses the election in Annas parish, Valka county. Actual local polling dates, turnout, allocations, annulments, repeat polls and national rural totals remain unverified.
+The [20 February 1928 issue, no. 41, p. 2, col. 4](https://dom.lndb.lv/data/obj/file/954832.pdf#page=2) repeats the schedule for all four contests. Under [parish point 18, 28 December 1927, p. 3, col. 2](https://dom.lndb.lv/data/obj/file/923492.pdf#page=3), a single commission could start counting after 20:00 on 26 February once everyone present had voted. In parishes with several precincts, the commissions were to count jointly after delivery of the papers, due by 09:00 on 27 February.
+
+The [7 March 1928 issue, no. 54, p. 1, col. 3, points 1–3 and 7–9](https://dom.lndb.lv/data/obj/file/956699.pdf#page=1) distinguishes the first parish council meeting, the parish board handover due by 31 March and the audit commission’s separate duties. For counties, [9 March 1928, no. 56, p. 1, col. 1, point 1](https://dom.lndb.lv/data/obj/file/956107.pdf#page=1) applies county instructions 10 and 12 (28 December, p. 2, col. 3). The deadline for completing election work was 7 March and the first county board meeting was due 14 days later, by 21 March.
+
+### Reported counts and disputes
+
+**Vidriži parish, Rīga county.** [*Pēdējā Brīdī*, 8 March 1928, no. 55, p. 8, cols. 1–2](https://dom.lndb.lv/data/obj/file/742116.pdf#page=8) reports discrepancies in the election records. Column 2 gives two calculations for the **parish audit commission**. The first count gave all three seats to list 4. A check of the papers indicated two seats for list 4 and one for list 1. Neither calculation establishes a certified allocation or the parish council result.
+
+The same report says the Rīga county election commission decided to annul the **Vidriži parish self-government elections** as unlawful and refer the records to a justice of the peace. No cancellation of the county contests, court ruling or repeat poll has been verified.
+
+**Annas parish, Valka county.** [*Pēdējā Brīdī*, 3 March 1928, no. 51, p. 5, col. 4](https://dom.lndb.lv/data/obj/file/729407.pdf#page=5) discusses papers received by eligible residents and unused lists. It gives no totals for electors, participants, ballots or seats.
+
+**County boards.** [The 3 March issue, p. 8, cols. 1–2](https://dom.lndb.lv/data/obj/file/729407.pdf#page=8) reports that the left trade union group won representation in Talsi county. Its seat count is unclear and part of the Valka county result was still unsettled. With returns from all parishes, the **Rīga county** commission began its final count on **2 March**, the day before publication. The Rīga city poll was a separate election.
+
+Actual parish polling dates, turnout, valid papers, credited votes, county audit commission results and national rural totals remain unverified.

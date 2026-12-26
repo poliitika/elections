@@ -8,6 +8,8 @@ The [Cities Act, 6 December 1930, no. 22, act 183, §§ 70–79, pp. 435–436](
 
 Voters could submit one list unchanged or alter it using entries from other lists. A single paper could therefore contribute votes to several lists. The city commission combined precinct returns and allocated seats using the votes credited to each list, a citywide quota and fractional remainders. Lists could agree to pool remainders. [Act §§ 85–101, pp. 437–438](https://dom.lndb.lv/data/obj/file/20953767.pdf#page=13) · [Interior Ministry instructions, 20 January 1931, no. 457, p. 3, points 18 and 20–21](https://dom.lndb.lv/data/obj/file/3581118.pdf#page=3)
 
+Under [§ 106, p. 439](https://dom.lndb.lv/data/obj/file/20953767.pdf#page=15), the city board had five days from receipt of the result to publish it in *Valdības Vēstnesis*. The election took effect on publication. The date on a board notice does not establish when the board received the result.
+
 ## Rīga
 
 The [10 March ministry report, no. 470, p. 1](https://dom.lndb.lv/data/obj/file/14466989.pdf#page=1) counted 37 lists submitted. The April bulletin and the municipal yearbook cover 38. The difference remains unexplained. The [18 February schedule, *Latvijas Kareivis*, no. 39, p. 3](https://dom.lndb.lv/data/obj/file/4840417.pdf#page=3) and yearbook table 241 both show 34 precincts.
@@ -54,7 +56,40 @@ The April bulletin and table 240 agree on **149,363 unchanged + 71,629 altered =
 
 The [10 March report, p. 1](https://dom.lndb.lv/data/obj/file/14466989.pdf#page=1) announced five precincts. The [31 March return, p. 1](https://dom.lndb.lv/data/obj/file/7217114.pdf#page=1) gives **34,029 participants and 87.2% turnout**. Dividing by 80 gives 425.36 participants per seat, close to the reported 425 votes per seat. This comparison cannot establish the statutory quota. The exact roll, list votes, envelope totals and valid and invalid paper counts remain unverified.
 
-Under [§§ 107–109, p. 439](https://dom.lndb.lv/data/obj/file/20953767.pdf#page=15), courts could review election complaints. The [2 June ministry report, no. 489, p. 2](https://dom.lndb.lv/data/obj/file/12907997.pdf#page=2) confirms 80 seats and reports that the regional court reduced one list from six seats to five, transferring one seat to another list. The council voted 43–31 to appeal. The ministry considered the resolution unlawful and cited a requirement of 54 votes, two thirds of 80 rounded up. The court decision date, appeal outcome and final allocation remain unverified.
+The city board dated its notice 20 April. The election took effect on **23 April**, when *Valdības Vēstnesis*, no. 89, published it. As published, **21 of 24 lists won seats**. [PDF p. 7](https://dom.lndb.lv/data/obj/file/1053092.pdf#page=7) gives the poll dates and 19 list headings. [PDF p. 8](https://dom.lndb.lv/data/obj/file/1053092.pdf#page=8) adds lists 23 and 24 and identifies lists 8, 10 and 20 as winning no seats. The signed commission tally remains unverified.
+
+The [2 June ministry report, no. 489, p. 2](https://dom.lndb.lv/data/obj/file/12907997.pdf#page=2) confirms 80 seats and reports that the regional court reduced one list from six seats to five, transferring one seat to another list. The council voted **43–31** to appeal. The ministry considered the resolution unlawful and noted that the council had failed to add the motion to its agenda. Under [§ 22, p. 427](https://dom.lndb.lv/data/obj/file/20953767.pdf#page=3), the **54-vote threshold** (two thirds of the full council, rounded up) applied specifically to adding business to the agenda. The report establishes no general threshold for appeals.
+
+[Sections 107–109, p. 439](https://dom.lndb.lv/data/obj/file/20953767.pdf#page=15) allowed judicial review. Under § 111 on the same page, judgments on the election of individual councillors were enforceable without waiting for the appeal period to expire or the Senate to decide an appeal. The judgment date, affected list numbers, enforcement, filing or outcome of any appeal and final seat allocation remain unverified.
+
+## Daugavpils
+
+The city board's § 106 notice in *Valdības Vēstnesis*, no. 85, confirms the [28–29 March poll, PDF p. 7](https://dom.lndb.lv/data/obj/file/1053421.pdf#page=7). The board [dated the notice 16 April, PDF p. 8](https://dom.lndb.lv/data/obj/file/1053421.pdf#page=8). The election took effect on publication, **18 April**. The notice identifies those elected but does not certify the earlier press figures below.
+
+### Votes and seats by list as reported in the press
+
+[*Latgales Ziņas*, 3 April, no. 14, p. 1, columns 1–2](https://dom.lndb.lv/data/obj/file/9185496.pdf#page=1) reports about **25,980 eligible voters**, 23,624 submitted list papers and 1,436 invalid papers. Submitted papers divided by the estimated electorate give about 90.9%. No independent voter or envelope count confirms turnout.
+
+The 27 numeric rows sum to **21,218 votes and 60 seats**. Of these, 22 show seats won and five show zero. List 19 has text in place of figures, so both counts are unknown.
+
+| List | Votes | Seats | List | Votes | Seats |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | 1,808 | 5 | 15 | 237 | 1 |
+| 2 | 106 | 0 | 16 | 216 | 1 |
+| 3 | 2,154 | 6 | 17 | 286 | 1 |
+| 4 | 441 | 1 | 18 | 124 | 0 |
+| 5 | 994 | 3 | 19 | Unknown | Unknown |
+| 6 | 718 | 2 | 20 | 223 | 1 |
+| 7 | 617 | 2 | 21 | 1,204 | 3 |
+| 8 | 590 | 2 | 22 | 917 | 3 |
+| 9 | 343 | 1 | 23 | 248 | 1 |
+| 10 | 308 | 1 | 24 | 1,367 | 4 |
+| 11 | 2,848 | 8 | 25 | 44 | 0 |
+| 12 | 3,570 | 10 | 26 | 487 | 1 |
+| 13 | 97 | 0 | 27 | 320 | 1 |
+| 14 | 869 | 2 | 28 | 82 | 0 |
+
+Subtracting reported invalid papers leaves 23,624 − 1,436 = **22,188**. This exceeds the sum of reported list votes by **970**. Papers and credited votes are distinct measures under §§ 85–101. The difference remains unexplained and establishes neither missing ballots nor a total for list 19. The newspaper gives 353 votes per seat. The numeric rows yield 21,218 ÷ 60 = 353.63, with no verified commission calculation.
 
 ## Rural parishes and counties
 

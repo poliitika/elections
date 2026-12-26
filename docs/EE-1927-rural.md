@@ -6,7 +6,7 @@ The rural election law distinguished envelopes and slips. Identical duplicate sl
 
 ## County surveys
 
-The *Maaomavalitsus* tables cover the February rural poll, with May polling also recorded for Valgamaa and Petserimaa. Calculated turnout uses the attendance and electorate shown and rounds to two decimal places. The Petserimaa, Pärnumaa, Tartumaa and Viljandimaa list-vote figures sum the published group tallies. The Võrumaa row is derived from the mixed survey as described below. Dashes mark figures omitted from this transcription. The conflicting electorate counts for Petserimaa leave its turnout rate unresolved.
+The *Maaomavalitsus* tables cover the February rural poll, with May polling also recorded for Valgamaa and Petserimaa. Calculated turnout uses the attendance and electorate shown and rounds to two decimal places. The Petserimaa, Pärnumaa, [Saaremaa](#saaremaa-municipal-returns), Tartumaa and Viljandimaa list-vote figures sum the published group tallies. The Võrumaa row is derived from the mixed survey as described below. Dashes mark figures omitted from this transcription. The conflicting electorate counts for Petserimaa leave its turnout rate unresolved.
 
 | Survey | Municipal rows | Eligible | Attended | Printed turnout | Calculated turnout | List votes | Seats | Source, printed pages |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
@@ -15,7 +15,7 @@ The *Maaomavalitsus* tables cover the February rural poll, with May polling also
 | Läänemaa | 36 | 45,346 | 27,052 | 59.65% | 59.66% | 26,810 | 644 | 10 June, [164](https://www.digar.ee/arhiiv/et/download/135805#page=16)–[165](https://www.digar.ee/arhiiv/et/download/135805#page=17) |
 | Valgamaa, including the Sangaste rerun | 19 | 16,992 | 11,508 | 67% | 67.73% | — | 312 | 10 June, [166](https://www.digar.ee/arhiiv/et/download/135805#page=18)–[167](https://www.digar.ee/arhiiv/et/download/135805#page=19) |
 | Järvamaa | 20 | 31,180 | 18,626 | 59.73% | 59.74% | 18,544 | 402 | 25 October, [296](https://www.digar.ee/arhiiv/et/download/135808#page=10)–[297](https://www.digar.ee/arhiiv/et/download/135808#page=11) |
-| Saaremaa | 17 | 32,485 | 20,310 | — | 62.52% | — | 368 | 25 October, [298](https://www.digar.ee/arhiiv/et/download/135808#page=12)–[299](https://www.digar.ee/arhiiv/et/download/135808#page=13) |
+| Saaremaa | 17 | 32,485 | 20,310 | — | 62.52% | 19,691 | 368 | 25 October, [298](https://www.digar.ee/arhiiv/et/download/135808#page=12)–[299](https://www.digar.ee/arhiiv/et/download/135808#page=13) |
 | Petserimaa, February and May | 11 | 32,666 | 17,907 | — | — | 17,753 | 272 | 25 October, [298](https://www.digar.ee/arhiiv/et/download/135808#page=12)–[299](https://www.digar.ee/arhiiv/et/download/135808#page=13) |
 | Pärnumaa | 42 | 44,754 | 28,613 | 63.9% | 63.93% | 28,350 | 722 | 25 September, [260](https://www.digar.ee/arhiiv/et/download/135819#page=6)–[261](https://www.digar.ee/arhiiv/et/download/135819#page=7) |
 | Tartumaa | 64 | 72,443 | 48,236 | 66.5% | 66.58% | 47,821 | 1,125 | 10 September, [246](https://www.digar.ee/arhiiv/et/download/135818#page=8)–[249](https://www.digar.ee/arhiiv/et/download/135818#page=11) |
@@ -45,6 +45,74 @@ In Pärnumaa, [Pärnu Päevaleht, 8 March 1927, p. 1](https://dea.digar.ee/?a=is
 The AIS catalogue gives file dates of 25 February–7 March 1927 for [Kaelase, ERA.1097.1.733](https://ais.ra.ee/et/description-unit/view?id=110100542509) and 28 February–23 May 1927 for [Penuja, ERA.1097.1.744](https://ais.ra.ee/et/description-unit/view?id=110100542535). The file dates do not establish when the courts ruled or when residents voted. As of 26 December 2026, the scope and dates of both rulings and the exact polling days remain unverified. No source checked confirms a proposed or completed replacement poll, new results or certification in either parish.
 
 Võrumaa's printed 47-row total combines rural and borough councils. Its 45,341 eligible, 30,400 attending, 30,246 list votes and 758 seats include Antsla alev (787 eligible, 641 attending, 641 list votes and 15 seats) and Võõpsu alev (357 eligible, 310 attending, 310 list votes and 15 seats). The rural subtotal deducts these two borough rows. The combined counts give 67.05% turnout, compared with the printed 60.5%. [Electorate and attendance, p. 130](https://www.digar.ee/arhiiv/et/download/135811#page=14) · [Votes and seats, p. 131](https://www.digar.ee/arhiiv/et/download/135811#page=15)
+
+## Saaremaa municipal returns
+
+The upper table in *Maaomavalitsus*, 25 October 1927, no. 16, covers the February rural council elections. The March county council elections are separate. [Page 298](https://www.digar.ee/arhiiv/et/download/135808#page=12) gives the municipalities in survey order, turnout, list counts and groups A–E. [Page 299](https://www.digar.ee/arhiiv/et/download/135808#page=13) continues the rows with groups F–M and council sizes. The survey does not establish polling dates or approval for individual municipalities.
+
+### Saaremaa turnout and council size
+
+The 17 rows reproduce the totals of 32,485 eligible voters, 20,310 participants, 153 lists and 368 seats. Combined turnout calculates to 62.52%. No combined percentage is legible in the turnout column. The printed rates retain their precision, including Kogola’s 68.10%. The apparent spellings Abroka, Lümmada, Hellama and Kogola are provisional.
+
+| No. | Municipality | Roll | Attendance | Printed | Calculated | Lists | Seats |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | Kaarma-Suur | 2,327 | 1,556 | 60% | 66.87% | 6 | 25 |
+| 2 | Abroka | 1,434 | 949 | 60.6% | 66.18% | 2 | 20 |
+| 3 | Torgu | 2,094 | 1,324 | 63.2% | 63.23% | 6 | 25 |
+| 4 | Lümmada | 2,162 | 1,325 | 62% | 61.29% | 7 | 25 |
+| 5 | Kihelkonna | 2,282 | 1,408 | 65% | 61.70% | 16 | 25 |
+| 6 | Mustjala | 1,955 | 1,485 | 76% | 75.96% | 12 | 23 |
+| 7 | Kärla | 1,997 | 1,303 | 65.2% | 65.25% | 14 | 23 |
+| 8 | Loona | 1,652 | 891 | 53% | 53.93% | 4 | 18 |
+| 9 | Leisi | 1,788 | 1,188 | 66.3% | 66.44% | 19 | 21 |
+| 10 | Pärsama | 1,761 | 957 | 60% | 54.34% | 7 | 20 |
+| 11 | Maasi | 1,433 | 985 | 69.15% | 68.74% | 11 | 19 |
+| 12 | Uuemõisa | 1,803 | 1,010 | 56% | 56.02% | 3 | 20 |
+| 13 | Hellama | 1,850 | 1,054 | 65% | 56.97% | 17 | 21 |
+| 14 | Muhu-Suur | 1,878 | 1,139 | 60.7% | 60.65% | 5 | 16 |
+| 15 | Laimjala | 1,284 | 746 | 58% | 58.10% | 5 | 17 |
+| 16 | Kogola | 2,336 | 1,591 | 68.10% | 68.11% | 10 | 25 |
+| 17 | Pihtla | 2,449 | 1,399 | 57.12% | 57.13% | 9 | 25 |
+
+The largest turnout discrepancies are in Hellama (65% printed against 56.97% calculated), Kaarma-Suur (60% against 66.87%), Pärsama (60% against 54.34%) and Abroka (60.6% against 66.18%). The counts and rates are transcribed independently.
+
+### Saaremaa list votes and seats
+
+The letters follow the 13 pairs of columns from left to right in **Saaremaa only**. Six pairs contain figures. Each group’s municipal sums agree with its published totals. The other seven pairs (B, D and F–J) have no numerical entries. They are omitted below, and blank cells within the six groups likewise indicate unreported figures.
+
+| Group | Description | Votes | Seats |
+| --- | --- | ---: | ---: |
+| A | Farmers’ Assemblies | 1,082 | 20 |
+| C | Settlers, state tenants and smallholders’ association | 542 | 7 |
+| E | Estonian Socialist Workers’ Party | 203 | 4 |
+| K | Other bourgeois groupings | 7,388 | 136 |
+| L | Other socialist groupings | 4,737 | 93 |
+| M | Miscellaneous mixed lists | 5,739 | 108 |
+| | Total | 19,691 | 368 |
+
+Each populated group cell gives **votes/seats**. The last column subtracts the displayed votes from attendance. Each row’s seats add to the council size above.
+
+| No. | Municipality | A | C | E | K | L | M | List votes | Difference |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | Kaarma-Suur |  |  |  | 1,078/17 | 473/8 |  | 1,551 | 5 |
+| 2 | Abroka |  |  |  | 329/7 | 519/13 |  | 848 | 101 |
+| 3 | Torgu |  |  |  | 688/12 | 607/13 |  | 1,295 | 29 |
+| 4 | Lümmada |  | 138/3 |  | 534/11 | 469/9 | 166/2 | 1,307 | 18 |
+| 5 | Kihelkonna |  |  |  |  |  | 1,382/25 | 1,382 | 26 |
+| 6 | Mustjala |  |  |  | 643/10 | 836/13 |  | 1,479 | 6 |
+| 7 | Kärla |  |  | 203/4 | 806/16 |  | 279/3 | 1,288 | 15 |
+| 8 | Loona | 244/5 |  |  | 355/7 | 286/6 |  | 885 | 6 |
+| 9 | Leisi |  | 404/4 |  | 74/2 |  | 703/15 | 1,181 | 7 |
+| 10 | Pärsama |  |  |  |  | 435/9 | 518/11 | 953 | 4 |
+| 11 | Maasi |  |  |  |  |  | 984/19 | 984 | 1 |
+| 12 | Uuemõisa |  |  |  | 667/13 | 331/7 |  | 998 | 12 |
+| 13 | Hellama |  |  |  | 209/4 | 534/10 | 303/7 | 1,046 | 8 |
+| 14 | Muhu-Suur |  |  |  | 592/12 | 182/4 |  | 774 | 365 |
+| 15 | Laimjala | 305/7 |  |  |  |  | 430/10 | 735 | 11 |
+| 16 | Kogola | 533/8 |  |  | 991/16 | 65/1 |  | 1,589 | 2 |
+| 17 | Pihtla |  |  |  | 422/9 |  | 974/16 | 1,396 | 3 |
+
+Attendance exceeds the 19,691 listed votes by **619** across the 17 municipalities. Muhu-Suur accounts for 365 (1,139 attending and 774 votes) and Abroka for 101 (949 attending and 848 votes). The survey figures leave the differences unclassified.
 
 ## Petserimaa municipal returns
 

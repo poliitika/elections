@@ -202,6 +202,8 @@ The [1917 election rules](EE-1917-county.md) provided for separate votes at coun
 
 Three newspapers report that 97 electors attended the [Harju meeting](EE-1917-county.md#harju-county-council) in Tallinn on 7–8 July Gregorian. *Postimees* gives 103 electors in all and dates both elections to 8 July. For [Viru](EE-1917-county.md#viru-county-council), *Päevaleht* reports election proceedings in Rakvere on 12 August Gregorian after a dispute at the earlier meeting. Separate ballot totals remain unverified for both counties.
 
+At the [Tartu meeting](EE-1917-county.md#tartu-county-council), *Postimees* reported 135 Maapäev list votes and 133 county list votes plus two neutral votes. For [Viljandi](EE-1917-county.md#viljandi-county-council), *Päevaleht* reported five Maapäev seats and 15 county seats.
+
 #### City council elections in 1917
 
 [Võru](EE-1917-urban.md#võru) voted on 2 July Julian (15 July Gregorian). Its six lists received 2,540 votes and 23 seats. The list votes fall four short of the reported 2,544 participants. [Rakvere](EE-1917-urban.md#rakvere) announced voting for 16 July Julian (29 July Gregorian). The published roster lists 29 elected councillors. The actual polling date and final electoral roll remain unverified.
@@ -252,7 +254,7 @@ Paide and Pärnu voted on 5–6 February, electing 20 and 56 councillors respect
 
 The [Paldiski roster](EE-1921-urban.md#additional-city-rosters) lists 20 councillors elected on 19–20 February. The four Paldiski lists total 469 votes, matching the 483 votes cast less 14 invalid papers reported by *Päevaleht*. [Haapsalu](EE-1921-urban.md#haapsalu) held a repeat poll on 23–24 April after the annulment of the 26–27 February election. The April list counts sum to 1,802 votes and the official roster lists 29 elected councillors.
 
-For [Nõmme borough](EE-1921-urban.md#nõmme), *Vaba Maa* reported 40 seats across five lists on 15 February. Their 1,234 votes leave 22 of the reported 1,256 votes unexplained. A later notice announced six lists for 26–27 February. Whether that poll took place remains unverified.
+[Nõmme borough](EE-1921-urban.md#nõmme) voted on 13–14 February. The five lists total 1,234 votes in *Vaba Maa* and 1,264 in *Päevaleht* and *Kaja*. Both series give 40 seats. Neither sum matches the reported 1,256 votes. The [six-list notice for 26–27 February](EE-1921-urban.md#borough-polls) concerned Kilingi-Nõmme, where the polling dates remain unverified.
 
 #### February and April 1921 county council elections
 

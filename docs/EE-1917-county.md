@@ -24,6 +24,25 @@ For the **11 county council seats**, the paper reports that the meeting declared
 
 The report gives **41 votes** in the county ballot and **13** for list 2. For list 1, the PDF’s searchable text gives **23**, while fresh optical character recognition of the same page suggests **28**. The last digit is ambiguous. The two readings give totals of **36** and **41** respectively. Agreement with the reported total cannot settle the digit, and repeated recognition of one scan provides no independent confirmation. The five-vote difference under the first reading does not establish any invalid votes. [Päevaleht, 30 June / 13 July 1917, masthead, PDF p. 1](https://dea.digar.ee/?a=is&oid=paevalehtew19170630&type=staticpdf#page=1) · [Järva report, 30 June / 13 July 1917, PDF p. 2, lower part of column 4](https://dea.digar.ee/?a=is&oid=paevalehtew19170630&type=staticpdf#page=2)
 
+## Tartu county council
+
+The Tartu electoral meeting ran from **24 to 25 June Julian / 7 to 8 July Gregorian**. *Postimees* dates the elections to **25 June Julian / 8 July Gregorian** and reports the following results. [Postimees, 26 June / 9 July 1917, PDF p. 2, col. 5](https://dea.digar.ee/?a=is&oid=postimeesew19170626&type=staticpdf#page=2) · [Postimees, 26 June / 9 July 1917, PDF p. 3, cols. 1–3](https://dea.digar.ee/?a=is&oid=postimeesew19170626&type=staticpdf#page=3)
+
+| Ballot | Places to fill | List 1 votes | List 2 votes | Separately reported neutral votes |
+| --- | ---: | ---: | ---: | ---: |
+| Maapäev | 7 | 68 | 67 | Unreported |
+| County council | 15 | 71 | 62 | 2 |
+
+The Maapäev list votes sum to **135**. The county lists received **133** votes between them, with two further votes described as neutral, bringing the reported total to **135**. The report gives no basis for classifying those two as invalid. Attendance and the seats awarded to each list remain unverified. The official gazette records the two elections separately. [Eestimaa Kubermangu Teataja, 13 July / 26 July 1917, PDF p. 2, lower col. 4](https://dea.digar.ee/?a=is&oid=ekmteataja19170713&type=staticpdf#page=2)
+
+*Tallinna Teataja* repeats the figures and cites the local account. *Wõru Teataja* agrees on the county figures, but its searchable text gives **63 and 67** for the Maapäev. A fresh reading by optical character recognition suggests **68** for the first list and is unstable for the second. The table follows the clearer *Postimees* account. Neither the repeated report nor the matching totals independently confirms the disputed digit. [Tallinna Teataja, 28 June / 11 July 1917, PDF p. 3, lower col. 3](https://dea.digar.ee/?a=is&oid=tallinnateataja19170628&type=staticpdf#page=3) · [Wõru Teataja, 4 July / 17 July 1917, PDF p. 4, col. 1, above Viljandi](https://dea.digar.ee/?a=is&oid=woruteataja19170704&type=staticpdf#page=4)
+
+## Viljandi county council
+
+The official gazette dates the Viljandi elections to **24–25 June Julian / 7–8 July Gregorian**. The day of each ballot remains uncertain. *Päevaleht* describes both elections together and reports **52 electors supporting the landless group and 30 supporting Maaliit**. The 82 supporters are a single reported breakdown. It establishes neither meeting attendance nor separate ballot paper totals. [Eestimaa Kubermangu Teataja, 6 July / 19 July 1917, PDF p. 3, upper left](https://dea.digar.ee/?a=is&oid=ekmteataja19170706&type=staticpdf#page=3) · [Päevaleht, 29 June / 12 July 1917, PDF p. 3, col. 2](https://dea.digar.ee/?a=is&oid=paevalehtew19170629&type=staticpdf#page=3)
+
+In the same group order, *Päevaleht* reports **3 and 2 seats in the Maapäev** and **10 and 5 seats on the county council**, giving 5 and 15 seats respectively. *Postimees* also gives 15 county places but appears to distinguish more groups. The two-group allocation follows *Päevaleht* alone. In *Wõru Teataja*, the Viljandi report begins below the Tartu figures. [Postimees, 29 June / 12 July 1917, PDF p. 2, lower col. 3](https://dea.digar.ee/?a=is&oid=postimeesew19170629&type=staticpdf#page=2) · [Wõru Teataja, 4 July / 17 July 1917, PDF p. 4, col. 1, below Tartu](https://dea.digar.ee/?a=is&oid=woruteataja19170704&type=staticpdf#page=4)
+
 ## Viru county council
 
 *Postimees* and *Tallinna Teataja* report a decision by the Viru electors on **24 June Julian / 7 July Gregorian** and a protest against it. The two accounts may share a dispatch. Neither establishes a completed June election. A July date mentioned in the June issue of *Päevaleht* was prospective and its exact reading is uncertain. [Postimees, 28 June / 11 July 1917, PDF p. 4, upper right column](https://dea.digar.ee/?a=is&oid=postimeesew19170628&type=staticpdf#page=4) · [Tallinna Teataja, 28 June / 11 July 1917, PDF p. 3, upper col. 2](https://dea.digar.ee/?a=is&oid=tallinnateataja19170628&type=staticpdf#page=3) · [Päevaleht, 27 June / 10 July 1917, PDF p. 3, upper col. 3](https://dea.digar.ee/?a=is&oid=paevalehtew19170627&type=staticpdf#page=3)

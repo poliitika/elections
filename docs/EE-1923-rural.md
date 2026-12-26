@@ -26,7 +26,7 @@ The 1921 law sets out the use of voting slips and envelopes, rules for rejecting
 | Võrumaa | 46 | 42,930 | 20,840 | 48.5% | 48.54% | 732 |
 | Printed ten-county subtotal | 358 | 430,695 | 184,142 | 42.54% | 42.75% | 6,441 |
 
-Calculated turnout divides participation by the reported electorate. The largest differences from the printed rates are in Saaremaa, Tartumaa and the subtotal. Järvamaa and Pärnumaa also differ at the printed precision. The earlier Pärnumaa table gives the same 44,278 eligible and 22,733 participating. [Maaomavalitsus 1924 no. 8, PDF p. 14](https://www.digar.ee/arhiiv/et/download/135760#page=14) · [Maaomavalitsus, earlier Pärnumaa table, PDF p. 20](https://www.digar.ee/arhiiv/et/download/135749#page=20)
+Calculated turnout divides participation by the reported electorate. The ten printed county percentages have an unweighted mean of 42.535%, which rounds to the printed subtotal of 42.54%. The ratio of the combined counts gives 42.75%. The arithmetic match alone does not establish how the editors calculated the subtotal. The largest differences from the printed rates are in Saaremaa, Tartumaa and the subtotal. Järvamaa and Pärnumaa also differ at the printed precision. The earlier Pärnumaa table gives the same 44,278 eligible and 22,733 participating. [Maaomavalitsus 1924 no. 8, PDF p. 14](https://www.digar.ee/arhiiv/et/download/135760#page=14) · [Maaomavalitsus, earlier Pärnumaa table, PDF p. 20](https://www.digar.ee/arhiiv/et/download/135749#page=20)
 
 ## Petserimaa
 

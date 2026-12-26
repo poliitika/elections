@@ -6,7 +6,7 @@ Polling took place on 24–25 February 1938 in 72 of 80 constituencies. The eigh
 
 ## Constituencies 1–18
 
-The tables give partial figures for 63 of the 72 constituencies that held polls. The national press table below gives 16 electorate readings from OCR of preliminary reports published after polling closed. A dash marks an electorate that the two national papers do not corroborate. The separate Tallinn report adds coverage for 7 and further figures for 6. Each constituency counts once.
+The tables give partial figures for 67 of the 72 constituencies that held polls. The national press table below gives 16 electorate readings from OCR of preliminary reports published after polling closed. A dash marks an electorate that the two national papers do not corroborate. The separate Tallinn report adds coverage for 7 and further figures for 6. Each constituency counts once.
 
 | Constituency | Area | Eligible voters |
 |---:|---|---:|
@@ -172,6 +172,23 @@ These 19 contested constituencies have preliminary figures published on 28 Febru
 | **Total** | **—** | **64,563** | **64,103** |
 
 The scan leaves constituency 69's electorate figure uncertain. The reported participants and valid votes differ by 460 in aggregate. The report gives no separate invalid-paper counts for these constituencies. [Virumaa Teataja, 28 February 1938, scan p. 1](https://dea.digar.ee/?a=is&oid=virumaavana19380228&type=staticpdf#page=1)
+
+## Provisional electorate figures for districts 75–77 and 80
+
+Checked 26 December 2026. OCR of the cropped numbers agrees in [Postimees, 26 February 1938, p. 5](https://dea.digar.ee/?a=is&oid=postimeesew19380226&type=staticpdf#page=5) and [Päewaleht, 28 February 1938, printed p. 5, PDF p. 6](https://dea.digar.ee/?a=is&oid=paevalehtew19380228&type=staticpdf#page=6). These four districts count toward partial coverage. The newspapers may repeat the same returns. Their agreement does not establish final figures. In Päewaleht, the readings for 75 and 77 rely on row order because the district numbers are unclear.
+
+| District | Provisional electorate |
+| ---: | ---: |
+| 75 | 8,772 |
+| 76 | 8,748 |
+| 77 | 8,887 |
+| 80 | 7,358 |
+
+For district 80, some Päewaleht crops gave conflicting readings. The higher-resolution crop and Postimees agree on 7,358.
+
+### Research leads excluded from coverage
+
+The same Päewaleht table suggests 8,340 for district 59, 8,058 for 62, 8,791 for 64 and 8,421 for 78. District 59 also relies on row order. For district 64, only the Postimees PDF text layer supports the reading in the second paper. The numeric crop was inconclusive.
 
 ## Tallinn and Nõmme
 

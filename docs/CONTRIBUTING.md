@@ -294,11 +294,11 @@ The [eight-county return](EE-1927-county.md) gives 192,603 participants and 138 
 
 #### 1929–1930 city and borough elections
 
-The [city and borough returns](EE-1929-1930-urban.md) cover a staggered election cycle. Tartu, Pärnu and Valga reported results in December 1929. Tallinn voted on 18–19 January 1930. Antsla held a new poll on 22–23 February after its January result was annulled. Keep the two Antsla polls separate. Voters chose one list and could underline one candidate on it. The ranked ballot squares used in 1934 came later.
+The [city and borough returns](EE-1929-1930-urban.md) cover a staggered election cycle. Tartu, Pärnu and Valga reported results in December 1929. Petseri, Tapa and Mustla voted on 14–15 December 1929. Tallinn, Nõmme and Türi voted on 18–19 January 1930. Antsla held a new poll on 22–23 February after its January result was annulled. Keep the two Antsla polls separate. Voters chose one list and could underline one candidate on it. The ranked ballot squares used in 1934 came later.
 
 #### March 1930 rural and county council elections
 
-The [rural election note](EE-1930-rural.md) covers attendance in six Valgamaa municipalities and rural council results in Paatsalu, Taebla, Are, Laimjala, Torgu and Kaarma-Suurvald. The Väinjärve seat figures are tentative and incomplete. At the joint poll on 2–3 March, voters used one envelope for white rural council slips and blue county council slips. An envelope could contain just one colour. Keep attendance and the two slip counts separate. The [county council returns](EE-1930-county.md) give seat allocations for all eleven counties, totalling 188 seats, and vote or attendance figures for nine counties.
+The [rural election note](EE-1930-rural.md) covers attendance in six Valgamaa municipalities and rural council results in Paatsalu, Taebla, Are, Laimjala, Torgu and Kaarma-Suurvald. The Väinjärve seat figures are tentative and incomplete. At the joint poll on 2–3 March, voters used one envelope for white rural council slips and blue county council slips. An envelope could contain just one colour. Keep attendance and the two slip counts separate. The [county council returns](EE-1930-county.md) give seat allocations for all eleven counties, totalling 188 seats, and reported vote or attendance figures for all eleven.
 
 #### January 1934 local elections
 

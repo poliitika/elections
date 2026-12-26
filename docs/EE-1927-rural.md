@@ -6,7 +6,7 @@ The rural election law distinguished envelopes and slips. Identical duplicate sl
 
 ## County surveys
 
-The *Maaomavalitsus* tables cover the February rural poll, with May polling also recorded for [Valgamaa](#valgamaa-municipal-returns) and Petserimaa. Calculated turnout uses the attendance and electorate shown and rounds to two decimal places. The Petserimaa, [Pärnumaa](#pärnumaa-municipal-returns), [Saaremaa](#saaremaa-municipal-returns), Tartumaa, [Viljandimaa](#viljandimaa-municipal-returns) and [Virumaa](#virumaa-municipal-returns) list-vote figures sum the published group tallies. For Pärnumaa, the published totals give 28,613 participants and 28,350 votes. The municipal entries give 28,713 participants and 28,370 votes. For [Järvamaa](#järvamaa-municipal-returns), the summary uses the printed 18,544 votes. The individual group entries sum to 18,814. The [Harjumaa](#harjumaa-municipal-returns), [Läänemaa](#läänemaa-municipal-returns) and Võrumaa rows exclude the boroughs included in the published surveys. Their rural turnout rates are calculated from the remaining rows. For Harjumaa, the published subtotals and footnote give 34,312 rural votes, while the [municipal entries give 34,298](#harjumaa-vote-totals). Dashes mark figures omitted from this transcription. The conflicting electorate counts for Petserimaa leave its turnout rate unresolved.
+The *Maaomavalitsus* tables cover the February rural poll, with May polling also recorded for [Valgamaa](#valgamaa-municipal-returns) and Petserimaa. Calculated turnout uses the attendance and electorate shown and rounds to two decimal places. The Petserimaa, [Pärnumaa](#pärnumaa-municipal-returns), [Saaremaa](#saaremaa-municipal-returns), [Tartumaa](#tartumaa-municipal-returns), [Viljandimaa](#viljandimaa-municipal-returns) and [Virumaa](#virumaa-municipal-returns) list-vote figures sum the published group tallies. For Pärnumaa, the published totals give 28,613 participants and 28,350 votes. The municipal entries give 28,713 participants and 28,370 votes. For [Järvamaa](#järvamaa-municipal-returns), the summary uses the printed 18,544 votes. The individual group entries sum to 18,814. The [Harjumaa](#harjumaa-municipal-returns), [Läänemaa](#läänemaa-municipal-returns) and Võrumaa rows exclude the boroughs included in the published surveys. Their rural turnout rates are calculated from the remaining rows. For Harjumaa, the published subtotals and footnote give 34,312 rural votes, while the [municipal entries give 34,298](#harjumaa-vote-totals). Dashes mark figures omitted from this transcription. The conflicting electorate counts for Petserimaa leave its turnout rate unresolved.
 
 | Survey | Municipal rows | Eligible | Attended | Printed turnout | Calculated turnout | List votes | Seats | Source, printed pages |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
@@ -1326,6 +1326,264 @@ The 24 February report also raised the possibility of a new poll in rural Viljan
 [Oma Maa, 8 March, p. 1](https://dea.digar.ee/?a=is&oid=omamaa19270308&type=staticpdf#page=1) reported that the review generally found the elections lawful. It distinguished one supervisory protest about counting preference votes in Kärstna from voters’ separate protests to the court. [Sakala, 29 March, p. 1](https://dea.digar.ee/?a=is&oid=sakalaew19270329&type=staticpdf#page=1) reported a complaint seeking annulment in Pajusi and discussed that outcome as a possibility. These reports do not establish an annulment or a repeat poll in any of these municipalities. The survey gives no rerun dates or explanatory footnote. Each return is counted once.
 
 Rural Viljandi recorded 693 of 1,266 attending. The [Viljandi city election](EE-1926-1927-urban.md#viljandi) took place on 15–16 January ([Oma Maa, 20 January, p. 3](https://dea.digar.ee/?a=is&oid=omamaa19270120&type=staticpdf#page=3)). Mustla borough’s December 1926 election was subject to a [31 January order for a new poll](https://dea.digar.ee/?a=is&oid=sakalaew19270201&type=staticpdf#page=1), [reversed on 1 April](https://dea.digar.ee/?a=is&oid=sakalaew19270402&type=staticpdf#page=2). Neither urban election enters the rural figures. The [20–21 March county contest](EE-1927-county.md#viljandi) appears separately in the same May issue on [p. 146](https://www.digar.ee/arhiiv/et/download/135807#page=14) and [p. 147](https://www.digar.ee/arhiiv/et/download/135807#page=15).
+
+## Tartumaa municipal returns
+
+*Maaomavalitsus*, [10 September 1927, no. 13](https://www.digar.ee/arhiiv/et/download/135818#page=1), prints the returns on two spreads. For rows 1–48, [p. 246](https://www.digar.ee/arhiiv/et/download/135818#page=8) gives the municipal figures and groups A–B, and [p. 247](https://www.digar.ee/arhiiv/et/download/135818#page=9) gives C–J. For rows 49–64, [p. 248](https://www.digar.ee/arhiiv/et/download/135818#page=10) and [p. 249](https://www.digar.ee/arhiiv/et/download/135818#page=11) repeat that layout and give the totals and group percentages.
+
+All 64 rows are under the rural heading. Jõgeva (10), Vana-Otepää (61) and Vastse-Otepää (62) are rural returns. No separate borough row was identified or deducted. The table retains the abbreviated readings K.-Võnnu (13) and L.-Tähtvere (53). The latter is distinct from Tähtvere (52). The survey gives no individual poll dates or approval decisions, and no explanatory footnote was found for the differences below.
+
+### Tartumaa turnout and council size
+
+| Basis | Roll | Attendance | Printed turnout | Calculated | Lists | Council seats | Group votes | Gap | Group seats |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Published totals | 72,443 | 48,236 | 66.5% | 66.58% | 501 | 1,125 | 47,821 | 415 | 1,125 |
+| Rows 1–48 | 57,641 | 38,867 |  | 67.43% | 393 | 858 | 38,481 | 386 | 868 |
+| Rows 49–64 | 14,767 | 9,369 |  | 63.45% | 108 | 267 | 9,340 | 29 | 267 |
+| Rows 1–64 | 72,408 | 48,236 |  | 66.62% | 501 | 1,125 | 47,821 | 415 | 1,135 |
+
+The overview uses the published roll of **72,443**. Adding the municipal rolls gives **72,408**, a difference of 35 that cannot be assigned to any one row. The same 48,236 participants give 66.58% on the published roll and 66.62% on the row sum. Both round to 66.6% at one decimal, while the survey prints 66.5%. Calculated turnout is 100 × attendance divided by roll, rounded half up directly to the stated precision.
+
+In 26 rows the printed whole percentage differs from the nearest whole percentage calculated from the counts. Eight differ by at least one full percentage point before rounding. They are Aakre (1), Ahja (2), Elistvere (6), Kavastu (15), Kokora (19), Pala (32), Uderna (54) and Vana-Otepää (61). The other 18 differences occur in rows 8, 9, 11, 12, 14, 16, 18, 24, 26–28, 33, 42, 45, 46, 48, 63 and 64.
+
+Votes are the sum of the reported A–J entries for each municipality. The survey gives a list count for the municipality only. It has no separate municipal valid-vote column. The gap is attendance less group votes. It is positive in 41 rows and zero in 23. The **gap of 415 remains unclassified**. Peipsiäärne (35) accounts for 215 and K.-Võnnu (13) for 68.
+
+| No. | Municipality | Roll | Attendance | Printed | Calculated | Lists | Printed seats | Votes | Gap |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | Aakre | 1,096 | 743 | 65% | 67.79% | 13 | 16 | 742 | 1 |
+| 2 | Ahja | 1,821 | 1,197 | 64% | 65.73% | 10 | 23 | 1,196 | 1 |
+| 3 | Alatskivi | 1,281 | 900 | 70% | 70.26% | 7 | 18 | 899 | 1 |
+| 4 | Aru | 592 | 415 | 70% | 70.10% | 4 | 15 | 415 | 0 |
+| 5 | Avinurme | 2,772 | 1,334 | 48% | 48.12% | 14 | 25 | 1,330 | 4 |
+| 6 | Elistvere | 1,377 | 847 | 59% | 61.51% | 9 | 19 | 830 | 17 |
+| 7 | Haaslava | 1,136 | 844 | 74% | 74.30% | 5 | 17 | 842 | 2 |
+| 8 | Hellenurme | 319 | 229 | 71% | 71.79% | 4 | 15 | 229 | 0 |
+| 9 | Härjanurme | 730 | 523 | 71% | 71.64% | 8 | 15 | 522 | 1 |
+| 10 | Jõgeva | 1,512 | 972 | 64% | 64.29% | 4 | 19 | 972 | 0 |
+| 11 | Kaarepere | 1,137 | 655 | 57% | 57.61% | 8 | 17 | 650 | 5 |
+| 12 | Kambja | 1,265 | 910 | 71% | 71.94% | 8 | 17 | 910 | 0 |
+| 13 | K.-Võnnu | 2,393 | 1,687 | 70% | 70.50% | 10 | 25 | 1,619 | 68 |
+| 14 | Kasepää | 1,830 | 1,093 | 59% | 59.73% | 9 | 22 | 1,083 | 10 |
+| 15 | Kavastu | 1,747 | 1,086 | 60% | 62.16% | 11 | 24 | 1,081 | 5 |
+| 16 | Kavilda | 1,239 | 827 | 66% | 66.75% | 7 | 17 | 825 | 2 |
+| 17 | Kirepi | 403 | 275 | 68% | 68.24% | 3 | 15 | 274 | 1 |
+| 18 | Kodijärve | 874 | 674 | 78% | 77.12% | 17 | 15 | 674 | 0 |
+| 19 | Kokora | 622 | 453 | 42% | 72.83% | 7 | 15 | 451 | 2 |
+| 20 | Kongota | 896 | 496 | 55% | 55.36% | 3 | 15 | 494 | 2 |
+| 21 | Kudina | 2,124 | 1,593 | 75% | 75.00% | 14 | 24 | 1,590 | 3 |
+| 22 | Kuremaa | 1,262 | 868 | 69% | 68.78% | 6 | 19 | 867 | 1 |
+| 23 | Krüüdneri | 1,290 | 1,049 | 81% | 81.32% | 10 | 18 | 1,046 | 3 |
+| 24 | Laeva | 924 | 617 | 66% | 66.77% | 5 | 15 | 617 | 0 |
+| 25 | Laiuse | 1,695 | 1,160 | 68% | 68.44% | 11 | 22 | 1,154 | 6 |
+| 26 | Lohusuu | 1,221 | 690 | 56% | 56.51% | 5 | 19 | 674 | 16 |
+| 27 | Luke | 590 | 446 | 75% | 75.59% | 6 | 15 | 446 | 0 |
+| 28 | Luunja | 905 | 621 | 68% | 68.62% | 6 | 15 | 621 | 0 |
+| 29 | Meeksi | 1,185 | 901 | 76% | 76.03% | 12 | 17 | 901 | 0 |
+| 30 | Meeri | 1,320 | 908 | 69% | 68.79% | 11 | 18 | 906 | 2 |
+| 31 | Mäksa | 1,182 | 821 | 69% | 69.46% | 9 | 18 | 819 | 2 |
+| 32 | Pala | 1,380 | 875 | 48% | 63.41% | 11 | 22 | 872 | 3 |
+| 33 | Palupera | 1,018 | 770 | 75% | 75.64% | 10 | 16 | 770 | 0 |
+| 34 | Pangodi | 829 | 450 | 54% | 54.28% | 6 | 15 | 449 | 1 |
+| 35 | Peipsiäärne | 2,167 | 1,609 | 74% | 74.25% | 8 | 25 | 1,394 | 215 |
+| 36 | Pilkuse | 424 | 318 | 75% | 75.00% | 9 | 15 | 318 | 0 |
+| 37 | Puurmanni | 1,292 | 779 | 60% | 60.29% | 11 | 18 | 775 | 4 |
+| 38 | Päidla | 603 | 425 | 70% | 70.48% | 4 | 15 | 425 | 0 |
+| 39 | Pühajärve | 1,007 | 899 | 89% | 89.28% | 6 | 16 | 899 | 0 |
+| 40 | Raadi | 1,338 | 828 | 62% | 61.88% | 9 | 19 | 828 | 0 |
+| 41 | Ranna | 1,005 | 534 | 53% | 53.13% | 5 | 16 | 534 | 0 |
+| 42 | Rannu | 1,502 | 928 | 61% | 61.78% | 6 | 18 | 925 | 3 |
+| 43 | Rasina | 948 | 722 | 76% | 76.16% | 16 | 16 | 722 | 0 |
+| 44 | Roela | 1,035 | 662 | 64% | 63.96% | 8 | 16 | 662 | 0 |
+| 45 | Ropka | 915 | 621 | 67% | 67.87% | 7 | 15 | 620 | 1 |
+| 46 | Rõngu | 1,278 | 1,021 | 79% | 79.89% | 7 | 18 | 1,019 | 2 |
+| 47 | Saadjärve | 1,184 | 951 | 80% | 80.32% | 8 | 17 | 950 | 1 |
+| 48 | Saare | 976 | 641 | 65% | 65.68% | 6 | 17 | 640 | 1 |
+| 49 | Sootaga | 1,105 | 753 | 68% | 68.14% | 6 | 17 | 737 | 16 |
+| 50 | Tammistu | 593 | 335 | 56% | 56.49% | 4 | 15 | 335 | 0 |
+| 51 | Torma | 2,279 | 1,235 | 54% | 54.19% | 10 | 25 | 1,234 | 1 |
+| 52 | Tähtvere | 1,074 | 767 | 71% | 71.42% | 4 | 19 | 766 | 1 |
+| 53 | L.-Tähtvere | 1,526 | 770 | 50% | 50.46% | 9 | 21 | 769 | 1 |
+| 54 | Uderna | 466 | 285 | 50% | 61.16% | 6 | 15 | 284 | 1 |
+| 55 | Ulila | 758 | 480 | 63% | 63.32% | 6 | 15 | 479 | 1 |
+| 56 | Vaimastvere | 1,049 | 561 | 53% | 53.48% | 4 | 16 | 557 | 4 |
+| 57 | Valguta | 930 | 626 | 67% | 67.31% | 6 | 15 | 624 | 2 |
+| 58 | Vara | 883 | 540 | 61% | 61.16% | 10 | 15 | 540 | 0 |
+| 59 | Vana-Kuuste | 1,291 | 970 | 75% | 75.14% | 6 | 18 | 969 | 1 |
+| 60 | Vastse-Kuuste | 954 | 659 | 69% | 69.08% | 6 | 16 | 658 | 1 |
+| 61 | Vana-Otepää | 703 | 507 | 71% | 72.12% | 13 | 15 | 507 | 0 |
+| 62 | Vastse-Otepää | 426 | 328 | 77% | 77.00% | 9 | 15 | 328 | 0 |
+| 63 | Vesneri | 552 | 418 | 75% | 75.72% | 5 | 15 | 418 | 0 |
+| 64 | Vorbuse | 178 | 135 | 75% | 75.84% | 4 | 15 | 135 | 0 |
+
+### Tartumaa list votes and seats
+
+The local key follows the ten vote and seat pairs across each spread. Row votes and row seats sum the reported municipal entries in each column. The two printed percentage columns each sum to 100.00%. For comparison, the last two columns use the published group counts divided by 47,821 votes and 1,125 seats respectively.
+
+| Group | Description | Printed votes | Row votes | Printed seats | Row seats | Printed vote % | Printed seat % | Calculated vote % | Calculated seat % |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| A | Settlers, state tenants and smallholders’ association | 4,869 | 4,869 | 124 | 124 | 10.2 | 11.0 | 10.18 | 11.02 |
+| B | Estonian People’s Party | 1,867 | 1,867 | 42 | 42 | 3.87 | 3.74 | 3.90 | 3.73 |
+| C | Estonian Socialist Workers’ Party | 2,581 | 2,581 | 54 | 54 | 5.45 | 4.8 | 5.40 | 4.80 |
+| D | Christian People’s Party | 40 | 40 | 1 | 1 | 0.08 | 0.08 | 0.08 | 0.09 |
+| E | Farmers’ Assemblies | 4,021 | 4,021 | 104 | 114 | 8.35 | 9.22 | 8.41 | 9.24 |
+| F | Labour Party | 56 | 56 | 1 | 1 | 0.11 | 0.08 | 0.12 | 0.09 |
+| G | Centre groups | 1,803 | 1,803 | 46 | 46 | 3.74 | 4.1 | 3.77 | 4.09 |
+| H | Other bourgeois groupings | 15,080 | 15,080 | 360 | 360 | 31.6 | 32.08 | 31.53 | 32.00 |
+| I | Other socialist groupings | 8,337 | 8,337 | 197 | 197 | 17.4 | 17.5 | 17.43 | 17.51 |
+| J | Miscellaneous | 9,167 | 9,167 | 196 | 196 | 19.2 | 17.4 | 19.17 | 17.42 |
+|  | Total | 47,821 | 47,821 | 1,125 | 1,135 | 100.00 | 100.00 |  |  |
+
+**Luunja (28) and group E show the same ten-seat excess.** Luunja has 15 printed council seats. Its four group figures add to 25, including 16 printed for E. Across all municipalities E adds to 114 seats against 104 printed. Retaining both readings gives 1,135 individual group seats against 1,125 in both the council totals and the published group totals. The other 63 municipal seat sums and nine group seat sums agree with the printed totals. All ten group vote sums agree as well.
+
+Each cell gives **votes/seats**. Of 640 cells, 402 have neither figure and are left blank. Another 226 have both figures. A dash after the slash marks an unreported seat count, with no zero inferred. The 12 such entries are Haaslava (B, J), Kodijärve (C, I), Laiuse (A, J), Meeksi (G), Rasina (J), Roela (G), Rõngu (J), Saadjärve (G) and Saare (C). The last column sums reported seats across both tables.
+
+#### Tartumaa groups A–E
+
+| No. | Municipality | A | B | C | D | E |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: |
+| 1 | Aakre |  |  | 161/4 |  | 187/4 |
+| 2 | Ahja | 160/3 |  |  |  |  |
+| 3 | Alatskivi | 107/2 |  | 144/3 |  |  |
+| 4 | Aru |  |  |  |  |  |
+| 5 | Avinurme |  |  |  |  |  |
+| 6 | Elistvere | 109/2 |  |  |  |  |
+| 7 | Haaslava | 128/2 | 21/— | 386/9 |  | 275/6 |
+| 8 | Hellenurme | 180/12 |  |  |  |  |
+| 9 | Härjanurme |  |  |  |  |  |
+| 10 | Jõgeva |  |  |  |  |  |
+| 11 | Kaarepere |  | 120/3 |  |  | 145/4 |
+| 12 | Kambja | 114/2 |  | 363/7 |  |  |
+| 13 | K.-Võnnu | 262/4 |  | 111/2 |  |  |
+| 14 | Kasepää |  |  |  |  |  |
+| 15 | Kavastu |  |  |  |  |  |
+| 16 | Kavilda |  |  |  |  |  |
+| 17 | Kirepi |  |  |  |  |  |
+| 18 | Kodijärve | 266/7 |  | 33/— |  |  |
+| 19 | Kokora |  |  | 85/3 |  |  |
+| 20 | Kongota | 136/4 |  |  |  |  |
+| 21 | Kudina | 150/1 | 270/4 |  |  | 229/4 |
+| 22 | Kuremaa | 239/5 | 176/4 | 242/5 |  | 210/5 |
+| 23 | Krüüdneri |  |  |  |  |  |
+| 24 | Laeva |  |  |  |  | 140/3 |
+| 25 | Laiuse | 77/— | 222/5 |  |  |  |
+| 26 | Lohusuu |  |  |  |  |  |
+| 27 | Luke |  |  |  |  |  |
+| 28 | Luunja | 168/3 | 31/1 |  |  | 208/16 |
+| 29 | Meeksi | 127/3 | 92/2 |  |  | 195/4 |
+| 30 | Meeri | 292/7 |  |  |  |  |
+| 31 | Mäksa | 136/3 | 45/1 |  |  | 233/6 |
+| 32 | Pala |  | 53/1 |  |  | 107/3 |
+| 33 | Palupera | 141/3 |  |  |  |  |
+| 34 | Pangodi |  |  |  |  |  |
+| 35 | Peipsiäärne |  |  |  |  |  |
+| 36 | Pilkuse | 113/6 |  |  |  |  |
+| 37 | Puurmanni | 348/8 |  |  |  |  |
+| 38 | Päidla |  |  |  |  |  |
+| 39 | Pühajärve |  |  |  |  |  |
+| 40 | Raadi | 314/8 |  |  |  | 139/3 |
+| 41 | Ranna | 33/1 |  |  |  |  |
+| 42 | Rannu | 108/2 |  | 225/4 |  |  |
+| 43 | Rasina |  | 134/3 |  |  | 282/7 |
+| 44 | Roela |  | 108/3 | 177/4 |  | 182/5 |
+| 45 | Ropka |  | 101/2 |  |  |  |
+| 46 | Rõngu |  | 134/2 | 292/6 |  |  |
+| 47 | Saadjärve | 343/7 |  |  |  |  |
+| 48 | Saare | 140/4 |  | 29/— |  | 91/2 |
+| 49 | Sootaga |  |  |  |  | 301/7 |
+| 50 | Tammistu | 195/9 |  |  |  |  |
+| 51 | Torma | 61/1 | 75/1 |  |  | 281/6 |
+| 52 | Tähtvere |  |  |  |  | 203/5 |
+| 53 | L.-Tähtvere |  |  |  |  | 174/5 |
+| 54 | Uderna | 76/4 | 23/1 |  |  |  |
+| 55 | Ulila |  | 137/5 |  |  |  |
+| 56 | Vaimastvere |  |  |  |  |  |
+| 57 | Valguta |  | 59/1 |  |  |  |
+| 58 | Vara | 255/7 |  |  |  |  |
+| 59 | Vana-Kuuste |  |  | 301/6 |  |  |
+| 60 | Vastse-Kuuste |  |  |  | 40/1 | 200/5 |
+| 61 | Vana-Otepää |  |  |  |  | 77/3 |
+| 62 | Vastse-Otepää | 91/4 | 66/3 | 32/1 |  | 119/6 |
+| 63 | Vesneri |  |  |  |  |  |
+| 64 | Vorbuse |  |  |  |  | 43/5 |
+
+#### Tartumaa groups F–J
+
+| No. | Municipality | F | G | H | I | J | A–J seats |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | Aakre |  | 263/6 | 68/1 | 63/1 |  | 16 |
+| 2 | Ahja |  |  | 434/9 | 464/9 | 138/2 | 23 |
+| 3 | Alatskivi |  | 55/1 | 379/7 | 214/5 |  | 18 |
+| 4 | Aru |  |  | 239/9 | 176/6 |  | 15 |
+| 5 | Avinurme | 56/1 | 213/4 | 795/16 | 74/1 | 192/3 | 25 |
+| 6 | Elistvere |  |  | 195/5 | 104/2 | 422/10 | 19 |
+| 7 | Haaslava |  |  |  |  | 32/— | 17 |
+| 8 | Hellenurme |  |  |  |  | 49/3 | 15 |
+| 9 | Härjanurme |  |  | 361/11 | 108/3 | 53/1 | 15 |
+| 10 | Jõgeva |  |  | 455/8 | 517/11 |  | 19 |
+| 11 | Kaarepere |  |  | 286/7 | 99/3 |  | 17 |
+| 12 | Kambja |  |  |  | 81/1 | 352/7 | 17 |
+| 13 | K.-Võnnu |  |  | 637/10 | 281/4 | 328/5 | 25 |
+| 14 | Kasepää |  |  |  |  | 1,083/22 | 22 |
+| 15 | Kavastu |  |  | 722/16 | 133/3 | 226/5 | 24 |
+| 16 | Kavilda |  |  | 364/8 | 222/4 | 239/5 | 17 |
+| 17 | Kirepi |  |  | 140/7 | 134/8 |  | 15 |
+| 18 | Kodijärve |  |  | 219/5 | 38/— | 118/3 | 15 |
+| 19 | Kokora |  |  | 132/5 |  | 234/7 | 15 |
+| 20 | Kongota |  |  | 231/7 | 127/4 |  | 15 |
+| 21 | Kudina |  |  | 139/2 | 334/5 | 468/8 | 24 |
+| 22 | Kuremaa |  |  |  |  |  | 19 |
+| 23 | Krüüdneri |  |  | 888/15 | 67/1 | 91/2 | 18 |
+| 24 | Laeva |  |  | 190/4 | 287/8 |  | 15 |
+| 25 | Laiuse |  |  | 478/10 | 344/7 | 33/— | 22 |
+| 26 | Lohusuu |  |  | 305/8 | 201/6 | 168/5 | 19 |
+| 27 | Luke |  |  | 321/10 |  | 125/5 | 15 |
+| 28 | Luunja |  |  |  | 214/5 |  | 25 |
+| 29 | Meeksi |  | 28/— | 137/3 | 40/1 | 282/4 | 17 |
+| 30 | Meeri |  |  | 239/3 | 158/3 | 217/5 | 18 |
+| 31 | Mäksa |  | 91/1 | 83/2 | 231/5 |  | 18 |
+| 32 | Pala |  |  | 183/4 |  | 529/14 | 22 |
+| 33 | Palupera |  | 55/1 | 380/9 | 194/3 |  | 16 |
+| 34 | Pangodi |  | 66/1 | 193/7 | 148/6 | 42/1 | 15 |
+| 35 | Peipsiäärne |  |  |  |  | 1,394/25 | 25 |
+| 36 | Pilkuse |  |  | 205/9 |  |  | 15 |
+| 37 | Puurmanni |  | 41/1 | 40/1 | 119/3 | 227/5 | 18 |
+| 38 | Päidla |  | 147/5 |  |  | 278/10 | 15 |
+| 39 | Pühajärve |  |  |  | 93/1 | 806/15 | 16 |
+| 40 | Raadi |  | 80/2 |  | 135/2 | 160/4 | 19 |
+| 41 | Ranna |  |  | 336/10 | 165/5 |  | 16 |
+| 42 | Rannu |  |  | 362/8 | 230/4 |  | 18 |
+| 43 | Rasina |  |  | 130/3 | 130/3 | 46/— | 16 |
+| 44 | Roela |  | 25/— | 170/4 |  |  | 16 |
+| 45 | Ropka |  |  | 193/5 | 188/4 | 138/4 | 15 |
+| 46 | Rõngu |  |  | 553/10 |  | 40/— | 18 |
+| 47 | Saadjärve |  | 37/— | 149/3 | 283/5 | 138/2 | 17 |
+| 48 | Saare |  | 198/6 | 74/2 | 108/3 |  | 17 |
+| 49 | Sootaga |  |  | 109/2 | 289/7 | 38/1 | 17 |
+| 50 | Tammistu |  |  | 140/6 |  |  | 15 |
+| 51 | Torma |  | 61/1 | 756/16 |  |  | 25 |
+| 52 | Tähtvere |  |  | 173/4 | 390/10 |  | 19 |
+| 53 | L.-Tähtvere |  | 119/3 | 267/8 | 209/5 |  | 21 |
+| 54 | Uderna |  |  | 104/6 | 81/4 |  | 15 |
+| 55 | Ulila |  |  | 128/4 | 161/5 | 53/1 | 15 |
+| 56 | Vaimastvere |  |  | 419/12 | 138/4 |  | 16 |
+| 57 | Valguta |  |  | 111/2 | 254/7 | 200/5 | 15 |
+| 58 | Vara |  |  | 219/6 | 66/2 |  | 15 |
+| 59 | Vana-Kuuste |  |  | 668/12 |  |  | 18 |
+| 60 | Vastse-Kuuste |  |  | 200/5 | 218/5 |  | 16 |
+| 61 | Vana-Otepää |  | 111/3 | 111/3 |  | 208/6 | 15 |
+| 62 | Vastse-Otepää |  |  |  |  | 20/1 | 15 |
+| 63 | Vesneri |  | 161/5 | 257/10 |  |  | 15 |
+| 64 | Vorbuse |  | 52/6 | 13/1 | 27/3 |  | 15 |
+
+### Tartumaa disputes and press comparisons
+
+[Kaja, 2 March 1927, p. 7](https://dea.digar.ee/?a=is&oid=kaja19270302-1&type=staticpdf#page=7) and [Postimees, 2 March, p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19270302&type=staticpdf#page=2) report the annulment of the Kambja rural council election. [Postimees, 29 March, p. 2](https://dea.digar.ee/?a=is&oid=postimeesew19270329&type=staticpdf#page=2) links the annulment to a complaint and announces a new poll for what appears to be **15–16 May**. The month is less clear than the day numbers. The notice establishes a schedule only. These checks did not verify that the poll took place or that the September return records its result. Kambja is counted once, in row 12, with 910 participants and 910 group votes.
+
+[Postimees, 5 March 1927, p. 5](https://dea.digar.ee/?a=is&oid=postimeesew19270305&type=staticpdf#page=5) reports protests including Haaslava and separately mentions defects in returns including Luke and Avinurme. Rasina appears to follow Haaslava, and Vana-Otepää and Alatskivi appear among the latter cases. These additional readings are less certain. The notice discusses corrections and confirmation. It does not establish a complete list of disputes, individual final decisions or repeat polls for these municipalities.
+
+[Kaja, 14 September 1927, p. 7](https://dea.digar.ee/?a=is&oid=kaja19270914-1&type=staticpdf#page=7) associates the general round with 20–21 February and repeats the figures of 64 councils, 72,443 electors, 48,236 participants and 1,125 seats. Its People’s Party vote reads 1,876 with 42 seats. Both the survey total and the sum of B entries give **1,867** with 42 seats. The tables use the survey figures and do not assign the general dates to individual municipalities.
+
+The Tartu county council election of 20–21 March 1927 had 78,958 electors, 35,923 participants and 25 seats (*Maaomavalitsus*, 10 May 1927, [p. 146](https://www.digar.ee/arhiiv/et/download/135807#page=14) and [p. 147](https://www.digar.ee/arhiiv/et/download/135807#page=15)). The rural totals exclude that election, the Tartu city election and all borough council elections.
 
 ## Local returns
 

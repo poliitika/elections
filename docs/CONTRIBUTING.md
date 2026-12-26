@@ -384,6 +384,8 @@ The [19 Valgamaa municipalities](EE-1927-rural.md#valgamaa-municipal-returns) re
 
 The [38 Viljandimaa municipalities](EE-1927-rural.md#viljandimaa-municipal-returns) recorded 26,318 participants and 26,239 group votes. The difference of 79 remains unclassified. The reported seats total 659 despite six blank seat entries. Vana-Suislepa shows three lists in the municipal column and 13 across the groups, accounting for the difference between 212 and 222 lists countywide. No repeat poll was verified in rural Viljandi, Kärstna or Pajusi.
 
+The [64 Tartumaa municipalities](EE-1927-rural.md#tartumaa-municipal-returns) recorded 48,236 participants and 47,821 group votes. The gap of 415 remains unclassified. The municipal rolls total 72,408 against 72,443 printed. Luunja’s 25 group seats against 15 council seats account for the entire ten-seat excess in group E. The survey counts Kambja once. The reported schedule for a new poll does not establish that it took place.
+
 #### March 1927 county council elections
 
 The [eight-county return](EE-1927-county.md) gives 192,603 participants and 138 elected members. It excludes Järva, Lääne and Harju. For Viljandi, Sakala reported 22,344 valid votes after review, matching the eight list counts in Oma Maa. The May table’s vote figures sum to 23,060. Separate reports count 18,587 people voting in Järva and 22,832 in Lääne. The reported turnout rates and list totals vary by source. Contemporary reports say the Supreme Court upheld the March elections in Järva and Lääne.

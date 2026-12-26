@@ -370,6 +370,8 @@ In [Tartu](EE-1926-1927-urban.md#tartu-1819-december-1926), the attendance repor
 
 [Põltsamaa and Tapa](EE-1926-1927-urban.md#põltsamaa-and-tapa-1819-december-1926) each elected 15 councillors on 18–19 December 1926. In Põltsamaa the seven lists total 1,061 votes, four fewer than the reported attendance. Tapa’s tentative sum of 1,157 depends on uncertain digits. The reported annulment in Tapa concerned the council’s choice of city executive.
 
+In [Pärnu](EE-1926-1927-urban.md#pärnu-89-january-1927), the preliminary list counts total 10,235, matching reported participation. The 11 January local table gives 10,217 across city entries and 10,087 across five districts. Two lists account for the difference of 130. The detailed reports agree on the allocation of 40 seats. Valid and invalid paper counts remain unverified.
+
 For [Valga and Tõrva](EE-1926-1927-urban.md#valga-and-tõrva-89-january-1927), the 11 January Postimees figures give 5,392 group votes against 5,402 participants in Valga and 1,259 against 1,258 in Tõrva. Valga’s 70.4% refers to the previous election. The January 1927 accounts yield 66.70% and 66.91%. The court report on Tõrva’s February council decisions leaves the January election complaint unresolved.
 
 [Paldiski](EE-1926-1927-urban.md#paldiski-89-january-1927) voted on 8–9 January under the name Baltiski. Postimees reported 489 votes cast. The five lists total 488 votes and 15 seats under the preferred reading. The one-vote difference remains unexplained.

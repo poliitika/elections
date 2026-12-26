@@ -105,13 +105,48 @@ The city board confirmed voting on **28–29 March** in [*Valdības Vēstnesis*,
 
 ## Rīgas Jūrmala
 
-Before polling, the 10 March ministry paper (no. 470, p. 1) reported **15 lists** in column 1 and **19** in column 3, with 402 candidacies in both accounts. One further reading of the second figure is unclear. The third column gives 8,013 residents and 534 residents per list. Dividing 8,013 by 15 gives 534.2, consistent with the rounded ratio. The conflicting list counts remain unresolved.
+[*Iekšlietu Ministrijas Vēstnesis*, 10 March 1931, no. 470, p. 1, columns 1–3](https://dom.lndb.lv/data/obj/file/14466989.pdf#page=1) described arrangements for 28–29 March. It listed **five precincts each** for Rīgas Jūrmala, Liepāja and Daugavpils. The actual poll dates in Rīgas Jūrmala remain unverified.
 
-The 31 March dispatch in the 1 April *Revalsche Zeitung* (p. 2) reports an increase from one German representative without identifying the comparison year. The new count reads **3** in the text layer and **8** in two further readings. The dispatch predates the court decision.
+Column 1 gives **15 lists** for Rīgas Jūrmala and column 3 gives **19**. One further reading of the second figure is unclear. Both passages give **402 candidacies**. Column 3 reports 8,013 residents, 534 residents per list and 20 per candidacy. Dividing 8,013 by 15 gives 534.2, while dividing by 19 gives 421.74. The published ratio thus supports 15, but the list counts still conflict. The ratio per candidacy agrees with 8,013 ÷ 402 = 19.93. These population figures cannot establish turnout.
 
-**Five council places changed after judicial review.** In [*Valdības Vēstnesis*, 11 May 1931, no. 103, p. 8, upper left, points 1–2](https://dom.lndb.lv/data/obj/file/1024772.pdf#page=8), the city board reported the **28 April** judgment of the administrative division of the Rīga Regional Court. The court declared list **11** unlawful and annulled the election commission’s decision admitting its candidates to the council. The board cites gazette no. 81 for the earlier publication. That issue could not be checked independently.
+A Rīga dispatch dated 31 March in [*Revalsche Zeitung*, 1 April 1931, p. 2, right column](https://dea.digar.ee/cgi-bin/dea?a=is&oid=revalschezeitung19310401&type=staticpdf#page=2) reports an increase from one German representative without specifying the comparison year. The new count reads **3** in the text layer and **8** in two further readings. The dispatch predates judicial review.
 
-Point 2 reports replacements for five councillors and cites lists **3, 4, 6, 8 and 13**. Those references do not establish how many seats each list received. The notice gives no basis for linking list 11 to the German group or concluding that the entire election was annulled or repeated. The poll dates, roll, participation, vote totals and full revised allocation remain unverified. The separate council and audit commission matter in the 31 March ministry paper (no. 476, p. 1, lower middle) concerns council business.
+**Five council places changed after judicial review.** In [*Valdības Vēstnesis*, 11 May 1931, no. 103, p. 8, upper left, points 1–2](https://dom.lndb.lv/data/obj/file/1024772.pdf#page=8), the city board reported the **28 April** judgment of the administrative division of the Rīga Regional Court. The court declared list **11** unlawful and annulled the election commission’s decision admitting its candidates to the council.
+
+Both points of the notice cite gazette **no. 81** for the original publication. The [National Library gazette catalogue](https://dom.lndb.lv/data/obj/97878.html) lists [*Valdības Vēstnesis*, 13 April 1931, no. 80, p. 1](https://dom.lndb.lv/data/obj/file/1053933.pdf#page=1) and [*Valdības Vēstnesis*, 15 April 1931, no. 82, p. 1](https://dom.lndb.lv/data/obj/file/1053634.pdf#page=1). Neither the catalogue nor the nearby Periodika records checked establish the date or contents of no. 81.
+
+Point 2 reports replacements for five councillors and cites lists **3, 4, 6, 8 and 13**. The references give no seat breakdown and do not link list 11 to the German group. The notice concerns five places and gives no evidence that the whole election was annulled. A search of available gazette issues through **20 June 1931** found no further review or repeat poll. The roll, participation, list votes, original allocation and full revised allocation remain unverified.
+
+The separate council and audit commission matter in the 31 March ministry paper (no. 476, p. 1, lower middle) concerns council business.
+
+## Ķemeri
+
+The city board confirmed voting on **28–29 March** in [*Valdības Vēstnesis*, 8 April 1931, no. 76, p. 4, upper left, first two columns](https://dom.lndb.lv/data/obj/file/1053003.pdf#page=4). Its notice under § 106 publishes list headings **1–5**. The headings identify lists. The roll, turnout, group votes and seat totals remain unverified.
+
+## Bauska
+
+[*Zemgales Balss*, 1 April 1931, no. 74, p. 3, columns 1–2](https://periodika.lv/periodika2-viewer/document/pdf?issue=719975#page=3) reported the following results. The 29 March date belongs to a separate item above the report. Bauska’s polling dates remain unverified. The entry for list 10 continues at the top of column 2.
+
+| List | Votes | Seats |
+| ---: | ---: | ---: |
+| 1 | 290 | 3 |
+| 2 | 177 | 2 |
+| 3 | 792 | 7 |
+| 4 | 244 | 2 |
+| 5 | 129 | 1 |
+| 6 | 387 | 3 |
+| 7 | 140 | 1 |
+| 8 | 101 | 1 or 0 |
+| 9 | 351 | 3 |
+| 10 | 113 | 1 |
+| 11 | 111 | 1 |
+| **Calculated sum** | **2,835** | **25 or 24** |
+
+The **2,835 list votes** are the sum of the reported figures. They do not establish how many ballots were cast or valid. For **list 8**, repeated readings give one seat and the text layer gives zero. The other ten lists sum to 24 seats, giving **25 or 24 seats** in all.
+
+For **list 9**, the paper compares an earlier **296 votes and 2 seats** with **351 votes and 3 seats** in 1931. Only the latter figures enter the totals. The comparison year is unspecified.
+
+[*Zemgales Balss*, 9 April 1931, no. 77, p. 3, column 2](https://periodika.lv/periodika2-viewer/document/pdf?issue=719977#page=3) describes the new council under list numbers **1–11**. Those references provide no independent seat count or certification. The register, turnout, reviewed result and any repeat poll remain unverified.
 
 ## Rural parishes and counties
 

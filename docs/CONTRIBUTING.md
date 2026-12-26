@@ -350,9 +350,11 @@ In [Tartu county](EE-1923-county.md#tartu-county), the eight group entries sum t
 
 #### 1926–1927 city and borough elections
 
-The [local returns for seven cities and five boroughs](EE-1926-1927-urban.md) include polls in December 1926 and January 1927. Tallinn reported 50,373 valid and 328 invalid votes. Valga’s 70.4% refers to the previous election. The two January 1927 accounts yield 66.70% and 66.91%. The two Tartu accounts differ by 108 participants. The Supreme Court reversed the annulment of Mustla’s December election on 1 April 1927. The announced March repeat poll remains unverified.
+The [local returns for nine cities and five boroughs](EE-1926-1927-urban.md) include polls in December 1926 and January 1927. Tallinn reported 50,373 valid and 328 invalid votes. Valga’s 70.4% refers to the previous election. The two January 1927 accounts yield 66.70% and 66.91%. The two Tartu accounts differ by 108 participants. The Supreme Court reversed the annulment of Mustla’s December election on 1 April 1927. The announced March repeat poll remains unverified.
 
 [Narva and Rakvere](EE-1926-1927-urban.md#narva-and-rakvere-1516-january-1927) voted on 15–16 January. Põhja Kodu reported 9,452 votes and 40 seats in Narva. In Rakvere, Päevaleht reported 3,515 valid votes and 30 seats. Review of 17 disputed papers shifted one seat. The reports leave open whether the vote totals already include those papers.
+
+[Paide and Viljandi](EE-1926-1927-urban.md#paide-and-viljandi-1516-january-1927) also voted on 15–16 January. In Paide, Järvamaa reported 1,673 list votes and six invalid papers, accounting for all 1,679 participants. Viljandi’s press reports agree on 30 seats but differ by one seat between Labour and the Socialists. Later disputes in both cities concerned the councils’ selection of city executives.
 
 #### February 1927 rural council elections
 

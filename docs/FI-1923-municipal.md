@@ -51,7 +51,77 @@ The first seven numeric columns come from the 1924 yearbook, table 230. The last
 
 Full membership fell by 66 in Uusimaa and 18 each in Vaasa and Oulu between series. These changes do not quantify changes to seats filled.
 
-**Åland** is included in Finland. Its early turnout was 178 / 13,662 = 1.30%. [Åland, 28 November 1923, p. 1](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1378061?page=1) announces 4 December for Mariehamn. [Åland, 5 December 1923, p. 2](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1378052?page=2) reports the previous day’s municipal election. These dates apply to Mariehamn. Polling dates elsewhere in the province and the allocation of votes by municipality remain unverified.
+## Åland in December 1923
+
+Finland’s totals include Åland. **Kökar’s missing return explains why the comparison covers 15 of Åland’s 16 councils.** Local reports establish council results for Mariehamn, Jomala and Saltvik. Only Mariehamn has a confirmed polling date, **Tuesday 4 December 1923**.
+
+### Councils covered
+
+The [1925 Statistical Yearbook of Finland, table 12, p. 16, PDF p. 37](https://otos.stat.fi/bitstreams/b7e47fa4-6dc9-4c26-a6d1-363f55b93e86/download#page=37) lists one city and 15 rural municipalities, including Kökar, at the end of 1923. The city appears under its Finnish name, Maarianhamina. Tilastokatsauksia, August 1931, gives [councils covered on p. 43](https://otos.stat.fi/bitstreams/d256deab-d4f4-498c-b746-a5b18f5af3d5/download#page=43) and [members serving on p. 42](https://otos.stat.fi/bitstreams/d256deab-d4f4-498c-b746-a5b18f5af3d5/download#page=42). Each December election corresponds to the following council year.
+
+| December election | Council year | City | Rural | Councils covered | Members serving |
+| --- | --- | ---: | ---: | ---: | ---: |
+| 1922 | 1923 | 1 | 15 | 16 | 228 |
+| 1923 | 1924 | 1 | 14 | 15 | 216 |
+| 1924 | 1925 | 1 | 15 | 16 | 228 |
+
+The 1928 yearbook (table 239, note 4) and the 1936 yearbook (table 257, note 5) both identify Kökar and Suursaari as missing in 1923. Only Kökar was in Åland. Note 3 to table 239 lists Suursaari alone for the 1924 election. The missing return leaves Kökar’s election and turnout unresolved. The comparison gives no evidence of a cancellation or boundary change. The difference of 12 serving members between years cannot establish Kökar’s seat count.
+
+### Council and auditor returns
+
+The 1924 and 1925 yearbooks cited above give separate returns for the two offices in tables 230 and 232 respectively. The final column includes continuing members.
+
+| December election | Office | Participants | Valid papers | Rejected papers | Elected | Serving the following year |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| 1923 | Council | 178 | 173 | 5 | 72 | 216 |
+| 1923 | Auditor | 113 | 108 | 5 | 32 | 60 |
+| 1924 | Council | 241 | 233 | 8 | 76 | 228 |
+| 1924 | Auditor | 185 | 179 | 6 | 34 | 64 |
+
+The 1923 return records **25 polling areas** and **13,662 eligible voters** (6,306 men and 7,356 women). The 141 men and 37 women who voted for the council give **178 participants**, or **1.30%**. The polling areas were subdivisions within municipalities. Their count alone cannot show how many municipalities polled.
+
+Both rejection counts are published. Council papers total 173 + 5 = 178 and auditor papers total 108 + 5 = 113. Adding participants across offices would count anyone who voted in both twice. The **72 councillors elected** for ordinary terms in 1924–26 formed one third of the **216 serving in 1924**. The following election covered 28 polling areas and 13,901 eligible voters.
+
+### Mariehamn
+
+The central board’s notice dated 2 October set the filing deadline before noon on 5 November and the election for 4 December. See [Åland, 20 October 1923, p. 1](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1378215?page=1) and [Åland, 31 October 1923, p. 1](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1378169?page=1). The board material dated 5 November shows **three council lists and two auditor lists** ([Åland, 7 November 1923, p. 1](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1378140?page=1)). The [filing report on p. 2](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1378140?page=2) says the third council list had no auditor nominations. Separate ballot papers for 4 December appear in [Åland, 14 November 1923, p. 1](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1378110?page=1) and [Åland, 28 November 1923, p. 1](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1378061?page=1).
+
+[Åland, 5 December 1923, p. 2](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1378052?page=2) reports the previous day’s election, both returning and newly elected councillors, a separate auditor result and **43 ballot papers**. [Åbo Underrättelser, 9 December 1923, p. 4](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1711466?page=4) confirms Tuesday’s election for the next three years, reports deputies and repeats the same 43 papers.
+
+### Municipal evidence
+
+The table distinguishes advance notices from outcomes. A dash means no verified filing or schedule. Meeting dates concern council business only.
+
+| Municipality | Filing or schedule | Result or limit |
+| --- | --- | --- |
+| Mariehamn | Three council lists, two auditor lists, 4 December | Council and auditor results, voted 4 December, 43 papers |
+| Jomala | 4 December | Council result reported 8 December, voting date unknown |
+| Saltvik | 4 December, 9 am to 8 pm | Council and auditor results reported 8 December, 50 papers, voting date unknown |
+| Sund | One submitted list shown, 4 December | Meeting on 11 December advertised, result unresolved |
+| Lumparland | — | Attribution uncertain, result unresolved |
+| Hammarland | — | Meeting notice for 19 December, result unresolved |
+| Vårdö | — | Meeting on 19 December reported, result unresolved |
+| Föglö | — | Meeting notice for 14 January 1924, result unresolved |
+| Kökar | — | Missing statistical return, result unresolved |
+| Brändö | — | Unresolved |
+| Eckerö | — | Unresolved |
+| Finström | — | Unresolved |
+| Geta | — | Unresolved |
+| Kumlinge | — | Unresolved |
+| Lemland | — | Unresolved |
+| Sottunga | — | Unresolved |
+
+**Jomala and Saltvik.** [Åland, 24 October 1923, p. 4](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1378202?page=4) announces Jomala’s council, auditor and deputy election. The filing deadline reads noon on the fifth, but the month is unclear. Saltvik’s notice dated 29 November gives the council and auditor polling hours ([Åland, 1 December 1923, p. 3](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1378055?page=3)). A separate item on that page mentions 3 and 4 December. Its connection to Lumparland is too uncertain to assign either date there.
+
+[Åland, 8 December 1923, p. 2](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1378348?page=2) reports returning and newly elected councillors in both Jomala and Saltvik. It also reports Saltvik’s deputies and auditors, followed by **50 ballot papers**. This supports voting in Saltvik. Neither this count nor Mariehamn’s **43 papers** establishes the number of distinct voters, valid council papers or the split by office. Neither can be subtracted from the island totals to allocate the remaining votes.
+
+**Sund.** [Åland, 20 October 1923, p. 4](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1378215?page=4) gives noon on 5 November for filings and 4 December for the election, including deputies. The board notice dated 6 November shows one submitted list covering councillors and auditors and repeats the election date ([Åland, 14 November 1923, p. 4](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1378110?page=4)). The final number of approved lists and whether voting took place remain unknown.
+
+**Meetings.** The 8 December report also announces Sund’s meeting. The other meeting references concern [Hammarland, Åland, 15 December 1923, p. 3](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1378326?page=3), [Vårdö, Åland, 5 January 1924, p. 2](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1378239?page=2) and [Föglö, Åland, 12 January 1924, p. 4](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1378210?page=4).
+
+**Single-list procedure.** [Åland, 9 January 1924, p. 2](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1378226?page=2) discusses a parliamentary proposal to dispense with voting for a single list. The regional government’s retrospective account in [FR 1/1941, PDF p. 3](https://dokument.lagtinget.ax/tidigare_handlingar/fr_1_1941.pdf#page=3) dates Åland’s adoption of the Finnish amendments of 21 February 1925 to the regional law of 14 July 1925. [FR 16/1925, PDF p. 17](https://dokument.lagtinget.ax/tidigare_handlingar/fr_16_1925.pdf#page=17) gives the proposed timetable and [proposed §28, PDF p. 19](https://dokument.lagtinget.ax/tidigare_handlingar/fr_16_1925.pdf#page=19) describes a single-list declaration on 4 December. The proposal alone cannot establish the final wording or commencement. The later rule gives no basis for assuming a declaration without voting in Sund in 1923.
+
+**Coverage.** The review searched 124 digitized pages of Åland from 3 October 1923 through 16 January 1924, including 38 pages in December, and checked selected mainland newspapers. Indexing and recognition errors may conceal other reports. **Thirteen council outcomes remain unverified.** No second local polling day or certified local paper totals were verified.
 
 ## Single-list municipalities
 

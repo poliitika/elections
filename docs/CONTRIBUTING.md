@@ -432,6 +432,8 @@ Harju voted again on 21–22 August after the Supreme Court upheld the annulment
 
 The [city and borough returns](EE-1929-1930-urban.md) cover a staggered election cycle. Tartu, Pärnu and Valga reported results in December 1929. Petseri, Tapa and Mustla voted on 14–15 December 1929. Tallinn, Nõmme and Türi voted on 18–19 January 1930. The court annulled Antsla’s 4–5 January poll on 22 January. On 10 March it upheld the 22–23 February repeat poll. Voters chose one list and could underline one candidate on it. The ranked ballot squares used in 1934 came later.
 
+For [Pärnu on 14–15 December 1929](EE-1929-1930-urban.md#pärnu-1415-december-1929), four reports agree on 11,102 participants. The 15 lists in the local edition of *Vaba Maa* total 11,093 votes. *Pärnu Päevaleht* reports 11,092 after exclusions. The Economic Union figures for district IV account for the one-vote difference. The reports leave the number of invalid papers unresolved.
+
 #### March 1930 rural and county council elections
 
 The [Valgamaa comparison](EE-1930-rural.md#valgamaa-municipal-observations) covers 14 parishes. Sooru’s reported attendance exceeds its electorate by 165. Leebiku’s 308 of 383 gives 80.42% against 79% printed. The press reports [16 seats in Hummuli and 15 in Laanemetsa](EE-1930-rural.md#valgamaa-parish-seats-and-election-review) and says the Hummuli and Tõlliste elections stood.

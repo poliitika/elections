@@ -6,7 +6,7 @@ The **County Council Election Act** was adopted on 6 September 1920 and publishe
 
 ## County returns
 
-The Estonian Counties Association published the eleven-county table in *Maaomavalitsus*, no. 2, February 1924. The table below preserves its printed participation counts and turnout rates. The source gives each list group’s votes and seats in separate columns, such as **75,394 votes and 71 seats** in the first group. A separate count of submitted, valid or invalid papers remains unverified. Checked 22 December 2026. [Issue catalogue](https://www.digar.ee/arhiiv/et/perioodika/31003) · [Discussion, printed p. 39](https://www.digar.ee/arhiiv/et/download/135752#page=19) · [Eligibility, participation and lists, printed p. 40](https://www.digar.ee/arhiiv/et/download/135752#page=20) · [Seats, printed p. 41](https://www.digar.ee/arhiiv/et/download/135752#page=21)
+The Estonian Counties Association published the eleven-county table in *Maaomavalitsus*, no. 2, February 1924. The table below preserves its printed participation counts and turnout rates. A separate count of submitted, valid or invalid papers remains unverified. Checked 22 December 2026. [Issue catalogue](https://www.digar.ee/arhiiv/et/perioodika/31003) · [Discussion, printed p. 39](https://www.digar.ee/arhiiv/et/download/135752#page=19) · [Eligibility, participation and lists, printed p. 40](https://www.digar.ee/arhiiv/et/download/135752#page=20) · [Seats, printed p. 41](https://www.digar.ee/arhiiv/et/download/135752#page=21)
 
 | Reporting unit | Eligible | Participants | Reported turnout | Lists | Seats |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -24,7 +24,45 @@ The Estonian Counties Association published the eleven-county table in *Maaomava
 | **Kokku (printed)** | 476,753 | 217,064 | 46.14% | 163 | 182 |
 | **County rows summed** | 476,763 | 217,064 | — | 163 | 182 |
 
-The county rows sum to **476,763 eligible**, ten more than the printed **476,753**. Participants, lists and seats reconcile. The printed **46.14%** matches the simple mean of the eleven printed county rates to two decimals. Dividing the printed national participation count by the printed electorate gives **45.53%**. The Tartu row prints **43.21%** alongside counts that give **43.35%**. In Harju, Valga and Võru the counts give 46.57%, 50.57% and 44.87% respectively, which also differ from the printed rates at their stated precision. The source leaves the calculation method and the reason for the count discrepancy unverified. [Printed p. 40, PDF p. 20](https://www.digar.ee/arhiiv/et/download/135752#page=20)
+The county rows give **10 more eligible voters** than the printed total. The other three counts match the printed totals. Dividing 217,064 by either electorate gives **45.53%**. The unweighted mean of the eleven printed county rates (507.58 ÷ 11) rounds to the printed **46.14%**. The calculation method is unconfirmed. At the printed precision, the counts give 46.57% for Harju, 43.35% for Tartu, 50.57% for Valga and 44.87% for Võru.
+
+A search of *Maaomavalitsus* for March–December 1924 found no correction to the electorate or Tartu figures. The [April erratum, no. 4, p. 80](https://www.digar.ee/arhiiv/et/download/135750#page=16) gives no replacement figures. The [August table, no. 8, p. 142](https://www.digar.ee/arhiiv/et/download/135760#page=14) covers rural municipal councils.
+
+## National results by group
+
+*Maaomavalitsus*, no. 2, February 1924, prints the first three groups on [p. 40](https://www.digar.ee/arhiiv/et/download/135752#page=20) and the remaining eight on [p. 41](https://www.digar.ee/arhiiv/et/download/135752#page=21). The English labels are abbreviated. “Other groups” identifies column 10 by position because its heading is unclear.
+
+| Column | Group | Votes | Seats |
+| ---: | --- | ---: | ---: |
+| 1 | Farmers | 75,394 | 71 |
+| 2 | Settlers, state tenants and smallholders | 14,010 | 9 |
+| 3 | National liberals and demobilised soldiers | 1,117 | |
+| 4 | Estonian People’s Party | 10,470 | 6 |
+| 5 | Union of Settlers and Tenants | 25,169 | 21 |
+| 6 | Christian People’s Party | 5,354 | 4 |
+| 7 | Social Democrats and independent socialists | 28,955 | 29 |
+| 8 | Working People’s United Front | 22,934 (tentative) | 17 |
+| 9 | Labour Party | 15,446 | 10 |
+| 10 | Other groups | 11,818 | 11 |
+| 11 | National minorities | 4,520 | 4 |
+
+The ten numeric seat entries sum to **182**. Column 3 has a blank seat cell. Two vote columns on [p. 41](https://www.digar.ee/arhiiv/et/download/135752#page=21) prevent a reliable national vote total.
+
+- **Column 6.** The county entries sum to 5,900 (1,564 + 2,239 + 816 + 735 + 546). The difference from the printed 5,354 equals Viru’s 546 votes. The reason is unknown.
+- **Column 8.** The damaged hundreds digit looks most like 9, but 5 is also possible. The county entries sum to 22,884, which differs from both 22,934 and 22,534.
+
+## Tartu county
+
+| Report | Stage and figures |
+| --- | --- |
+| [Kaja, 15 December 1923, p. 3](https://dea.digar.ee/?a=d&d=kaja19231215-1.1.3) | With returns outstanding, the Farmers had 8,005 votes. |
+| [Postimees, 30 December 1923, p. 2](https://dea.digar.ee/?a=d&d=postimeesew19231230.2.6) | Reported as final. Lists 5–6 received 5,171 + 3,189 = 8,360 votes, lists 7–8 received 2,767 + 2,356 = 5,123 and lists 10–11 received 2,719 + 1,594 = 4,313. |
+| [Päewaleht, 5 January 1924, p. 6](https://dea.digar.ee/?a=d&d=paevalehtew19240105.2.16) | The archive text of this final press report gives 30,429 votes overall and 8,360, 5,123 and 4,311 for the same pairs. These readings remain unconfirmed against the scan. |
+| *Maaomavalitsus*, no. 2, February 1924, [p. 40](https://www.digar.ee/arhiiv/et/download/135752#page=20) and [p. 41](https://www.digar.ee/arhiiv/et/download/135752#page=21) | The corresponding groups in columns 1, 4 and 5 have 8,360, 5,129 and 4,367 votes. The five numeric seat entries sum to 7 + 4 + 3 + 5 + 4 = 23. |
+
+Press list numbers and group columns use different numbering. Each pair counts once. Neither final press report establishes official confirmation or a corrected electorate.
+
+The February table’s eight vote entries sum to **30,509** (8,360 + 888 + 5,129 + 4,367 + 735 + 5,549 + 4,757 + 724). With 70,602 eligible voters, that sum gives the printed **43.21%**. The printed **30,609 participants** give **43.35%**. This match does not establish which numerator the publication used. The group sum is 100 below the participant count and 80 above the January vote report. Both differences remain unclassified.
 
 ## Karksi follow-up poll
 

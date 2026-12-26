@@ -302,13 +302,15 @@ The ordinary rural poll was set for 4–5 November. Auvere-Joala voted on 25–2
 
 #### December 1923 city and borough elections
 
-The [urban election survey](EE-1923-urban.md) gives partial returns for ten cities and five boroughs. Kilingi-Nõmme accounts for the reported 211 and 78 votes. Nõmme has a separate polling announcement. Kuressaare reported 1,538 valid and 22 invalid votes out of 1,560 cast. Paide and Haapsalu voted on 8–9 December. The press figures sum to 1,583 votes and 20 seats for Paide and 1,999 votes and 29 seats for Haapsalu. The Haapsalu list total is 12 below the reported 2,011 participants.
+The [urban election survey](EE-1923-urban.md) gives partial returns for ten cities and five boroughs. [Türi](EE-1923-urban.md#borough-returns) voted on 8–9 December. Kilingi-Nõmme and Sindi voted on 15–16 December, with 566 and 954 participants respectively according to the press. The same dates were announced for Nõmme near Tallinn, where the actual polling days remain unverified. Kuressaare reported 1,538 valid and 22 invalid votes out of 1,560 cast. Paide and Haapsalu voted on 8–9 December. The press figures sum to 1,583 votes and 20 seats for Paide and 1,999 votes and 29 seats for Haapsalu. The Haapsalu list total is 12 below the reported 2,011 participants.
 
 Petseri appears separately in the court evidence. In 1924 the Supreme Court reversed the annulment of Tallinn’s December poll and upheld the annulment of Petseri’s. The final Tallinn list totals after review and any replacement poll in Petseri remain unverified.
 
 #### December 1923 county council elections
 
 The [eleven-county return](EE-1923-county.md) reports 217,064 participants, 163 lists and 182 seats. The county electorates sum to 476,763, ten above the printed total. Pärnu’s official notice combines the ordinary 9–10 December poll and the [23–24 December vote in Karksi precinct II](EE-1923-county.md#karksi-follow-up-poll). The county figures do not establish participation in that precinct.
+
+In [Tartu county](EE-1923-county.md#tartu-county), the eight group entries sum to 30,509 votes. Dividing by 70,602 eligible voters reproduces the printed 43.21%. The reported 30,609 participants give 43.35%. The source leaves the difference of 100 unexplained.
 
 #### 1926–1927 city and borough elections
 

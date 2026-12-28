@@ -211,9 +211,13 @@
     "https://dea.digar.ee/?a=d&d=AKriigiteataja19190215.2.11",
     "https://dea.digar.ee/?a=is&oid=AKriigiteataja19190430&type=staticpdf#page=13",
     "https://dea.digar.ee/?a=d&d=sakalaew19190326.2.9",
-    "https://github.com/poliitika/candidacies/blob/main/README.md#1919-constituent-assembly-sources"
+    "https://github.com/poliitika/candidacies/blob/main/README.md#1919-constituent-assembly-sources",
+    "https://www.vvk.ee/varasemad/r95/vtl_viis.stm",
+    "https://www.vvk.ee/varasemad/r95/vtl_liikmed.stm",
+    "https://www.vvk.ee/varasemad/r99/vtl_viis.stm",
+    "https://www.vvk.ee/varasemad/r99/vtl_liikmed.stm"
   ],
-  "retrieved_on": "2026-12-22",
+  "retrieved_on": "2026-12-28",
   "elections": {
     "ee:election:assembly:1919": {
       "election_date": "1919-04-05",
@@ -3243,7 +3247,7 @@
           "name": "Jõgeva- ja Tartumaa",
           "allocated_seats": 8,
           "valid_ballots": 41862,
-          "elected_candidates": 8,
+          "elected_candidates": 9,
           "candidates": 97,
           "turnout_denominator": 63700,
           "turnout_percent": 66.7
@@ -3252,7 +3256,7 @@
           "name": "Tartu linn",
           "allocated_seats": 9,
           "valid_ballots": 41333,
-          "elected_candidates": 13,
+          "elected_candidates": 12,
           "candidates": 113,
           "turnout_denominator": 64261,
           "turnout_percent": 65.0
@@ -3862,6 +3866,12 @@
           "checked_on": "2026-12-23",
           "source": "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=35",
           "comment": "The 9 March 1995 evening figures and current archive give 791,957 eligible voters, matching the parliamentary district total. The commission compendium gives 791,988. Both series include 785,310 domestic electors. The overseas counts differ by 31 in both the electorate and participation columns (6,647 versus 6,678). The date and reason for the change remain unverified."
+        },
+        {
+          "field": "districts",
+          "checked_on": "2026-12-28",
+          "source": "https://www.vvk.ee/varasemad/r95/vtl_viis.stm",
+          "comment": "Matching all 101 initial mandates to district returns by registration number, ballot name and votes gives 9 and 12 winners in districts 8 and 9, respectively. Parliamentary table 1.2.2 reports 8 and 13. We use the district of candidacy for each winner. The cause of the difference remains unverified."
         }
       ],
       "advance_voting": {
@@ -3923,7 +3933,7 @@
           "name": "Harju- ja Raplamaa",
           "allocated_seats": 12,
           "valid_ballots": 55320,
-          "elected_candidates": 11,
+          "elected_candidates": 10,
           "turnout_denominator": 97982,
           "turnout_percent": 57.4
         },
@@ -3939,7 +3949,7 @@
           "name": "Lääne- ja Ida-Virumaa",
           "allocated_seats": 13,
           "valid_ballots": 63486,
-          "elected_candidates": 10,
+          "elected_candidates": 11,
           "turnout_denominator": 113873,
           "turnout_percent": 56.7
         },
@@ -3947,7 +3957,7 @@
           "name": "Järva- ja Viljandimaa",
           "allocated_seats": 9,
           "valid_ballots": 42029,
-          "elected_candidates": 7,
+          "elected_candidates": 8,
           "turnout_denominator": 76426,
           "turnout_percent": 55.8
         },
@@ -3963,7 +3973,7 @@
           "name": "Tartu linn",
           "allocated_seats": 8,
           "valid_ballots": 38846,
-          "elected_candidates": 9,
+          "elected_candidates": 8,
           "turnout_denominator": 68926,
           "turnout_percent": 57.4
         },
@@ -4249,6 +4259,12 @@
           "checked_on": "2026-12-21",
           "comment": "The district results have 1,884 entries. Eesti Maarahva Erakond has 166 rather than 167 in the final national table. All district vote totals reconcile. We omit district candidate counts rather than assign the difference to a district.",
           "source": "https://www.vvk.ee/varasemad/r99/htl_start.stm"
+        },
+        {
+          "field": "districts",
+          "checked_on": "2026-12-28",
+          "source": "https://www.vvk.ee/varasemad/r99/vtl_viis.stm",
+          "comment": "Matching all 101 initial mandates to district returns by registration number, ballot name and votes gives 10, 11, 8 and 8 winners in districts 4, 6, 7 and 9, respectively. Parliamentary table 1.2.3 reports 11, 10, 7 and 9. We use the district of candidacy for each winner. The cause of the difference remains unverified."
         }
       ],
       "advance_voting": {

@@ -39,9 +39,15 @@ In 2015 the Ministry reports three more voters and three more valid ballots than
 - **Finland-resident turnout:** the Ministry's [turnout page](https://tulospalvelu.vaalit.fi/EKV-2023/en/aanestys1.html) and table 13sx give 3,078,010 / 4,277,487 = **72.0%**. [Table 13sv](https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13sv.px) gives 32,028 / 262,950 = **12.2%** for Finnish citizens living abroad. These are residence categories, not voting locations. For 2023, table 13sv does not give invalid-ballot counts by residence; do not combine resident voter counts with worldwide valid or invalid ballots.
 - **Candidates, constituencies and seats:** [table 13sm](https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13sm.px) gives 2,424 candidates for 2023 / Candidates / Total sex / Total age / Whole country. The 13 constituency rows, including Åland, sum to the same total. The regional export gives 200 seats; the 13 constituency rows in [table 13t4](https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13t4.px) sum to 200 elected MPs. Constituencies are not polling districts. For `districts`, keep the Ministry's two-digit `identifier` (area type `V`, inspection count `INSP`). Read the Finnish `name`, `number-to-be-elected`, `eligible-voters-total`, `total-votes` and `approved-total-votes` directly from that area, not its children. Prefix the identifier with `VP` to match 13sm and 13t4. Each seat allocation agrees with the number elected.
 
+## Constituency allocations in 1979–1991
+
+The [Ministry of Justice](https://vaalit.fi/vaalipiirit-eduskuntavaaleissa) publishes [seat allocations by election](https://vaalit.fi/documents/5430845/0/Vaalipiirit%20ja%20edustajanpaikkojen%20jako%201907-%20%282%29.pdf/dba8d27b-2d85-4756-7d88-2dcb6dbf49a7?t=1795599563891#page=2). Use the 1979, 1983, 1987 and 1991 columns on page 2. Match former constituency names in parentheses to the election reports. All 60 allocations agree with the numbers elected. The 1995 and 1999 columns also agree with the corresponding returns.
+
+Finlex identifies the decisions for [1979](https://www.finlex.fi/fi/lainsaadanto/1978/699), [1983](https://www.finlex.fi/fi/lainsaadanto/1982/674) and [1987](https://www.finlex.fi/fi/lainsaadanto/1986/664). For these years the counts come from the Ministry table. For 1991, [Decision 584/1990, §§ 1–3](https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1990/584) also confirms the allocation for all 15 constituencies, including Åland.
+
 ## 1979 initial winners
 
-[Statistics Finland’s 1979 parliamentary election report](https://otos.stat.fi/handle/123456789/17131), printed p. 7, describes the direct, proportional election on **18–19 March 1979**. Åland elected one representative. The other 199 seats were apportioned among 14 constituencies by registered Finnish citizen population. Table C (p. 15) and table 8 (p. 94) agree on the seats filled. We could not independently verify the pre-election decree. Table 1 (pp. 18–19) reports 5,269 voting districts and 298,197 advance votes taken into account.
+[Statistics Finland’s 1979 parliamentary election report](https://otos.stat.fi/handle/123456789/17131), printed p. 7, describes the direct, proportional election on **18–19 March 1979**. Åland elected one representative. The other 199 seats were apportioned among 14 constituencies by registered Finnish citizen population. Table C (p. 15) and table 8 (p. 94) agree on the seats filled. Table 1 (pp. 18–19) reports 5,269 voting districts and 298,197 advance votes taken into account.
 
 | Nomination | Candidacies | Valid votes | Seats |
 | --- | ---: | ---: | ---: |
@@ -57,7 +63,7 @@ The [Parliamentary Elections Act 391/1969](https://www.finlex.fi/fi/lainsaadanto
 
 ## 1983 initial winners
 
-[Statistics Finland's 1983 parliamentary election report](https://otos.stat.fi/handle/123456789/17130), printed pp. 8 and 13, describes the direct, proportional election on **20–21 March 1983**. Åland returned one member. The population in the domicile registers determined how the other 199 seats were divided among 14 constituencies. We record initial winners from table 3 (p. 87) and leave pre-election allocations unset because we did not verify the allocation decree.
+[Statistics Finland's 1983 parliamentary election report](https://otos.stat.fi/handle/123456789/17130), printed pp. 8 and 13, describes the direct, proportional election on **20–21 March 1983**. Åland returned one member. The population in the domicile registers determined how the other 199 seats were divided among 14 constituencies. We record initial winners from table 3 (p. 87).
 
 Tables 1 and 13 (pp. 24 and 123) give 5,198 voting districts and 357,838 advance votes taken into account. Of 359,660 advance submissions, 1,639 were excluded and 183 arrived late. Table 12 (pp. 121–122) gives 355,099 valid advance ballots.
 
@@ -78,7 +84,7 @@ The [Parliamentary Elections Act 391/1969](https://www.finlex.fi/fi/lainsaadanto
 
 ## 1987 initial winners
 
-[Statistics Finland's 1987 parliamentary election report](https://otos.stat.fi/handle/123456789/17136), printed p. 8, describes the direct, proportional election on **15–16 March 1987**. The allocation reserved one of 200 seats for Åland. The other 199 were apportioned among 14 constituencies by Finnish citizen population. The constituency seat counts here follow the initial returns in table 2 (p. 134). We record only the seats filled because we could not verify the pre-election decree. Tables 1 and 10 (pp. 70 and 175) give 5,050 voting districts and 454,376 advance voters. Table 9 (p. 174) counts 451,149 valid advance ballots. The report gives no separate home voting total.
+[Statistics Finland's 1987 parliamentary election report](https://otos.stat.fi/handle/123456789/17136), printed p. 8, describes the direct, proportional election on **15–16 March 1987**. The allocation reserved one of 200 seats for Åland. The other 199 were apportioned among 14 constituencies by Finnish citizen population. The constituency seat counts here follow the initial returns in table 2 (p. 134). Tables 1 and 10 (pp. 70 and 175) give 5,050 voting districts and 454,376 advance voters. Table 9 (p. 174) counts 451,149 valid advance ballots. The report gives no separate home voting total.
 
 | Nomination | Candidacies | Valid votes | Seats |
 | --- | ---: | ---: | ---: |
@@ -99,7 +105,7 @@ The [Parliamentary Elections Act 391/1969](https://www.finlex.fi/fi/lainsaadanto
 
 ## 1991 initial winners
 
-[Statistics Finland's 1991 parliamentary election report](https://otos.stat.fi/handle/123456789/17137), printed p. 11, describes the direct, proportional election on **17 March 1991**. The allocation reserved one of 200 seats for Åland. The other 199 were apportioned among 14 constituencies by Finnish citizen population. The constituency seat counts here follow the initial returns in table 3 (p. 164). We record only the seats filled because we could not verify the pre-election decree. Tables 1 and 12 (pp. 67 and 234) give 4,736 voting districts, 1,133,506 advance voters and 6,509 home voters.
+[Statistics Finland's 1991 parliamentary election report](https://otos.stat.fi/handle/123456789/17137), printed p. 11, describes the direct, proportional election on **17 March 1991**. The allocation reserved one of 200 seats for Åland. The other 199 were apportioned among 14 constituencies by Finnish citizen population. The constituency seat counts here follow the initial returns in table 3 (p. 164). Tables 1 and 12 (pp. 67 and 234) give 4,736 voting districts, 1,133,506 advance voters and 6,509 home voters.
 
 | Nomination | Candidacies | Valid votes | Seats |
 | --- | ---: | ---: | ---: |

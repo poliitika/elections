@@ -204,10 +204,7 @@ class CountryTest(unittest.TestCase):
             for code, district in row['districts'].items():
                 present = [g['name'] for g in lists if g.get('district_candidates', g['district_votes'])[code]]
                 self.assertEqual(len(present), len(set(present)))
-                if cc == 'fi' and year <= 1991:
-                    self.assertNotIn('allocated_seats', district)
-                else:
-                    self.assertEqual(district['allocated_seats'], district['elected_candidates'])
+                self.assertEqual(district['allocated_seats'], district['elected_candidates'])
                 for field, key in fields:
                     gap = vote_gap if field == 'votes' and code == '04' else 0
                     self.assertEqual(sum(g['district_' + field][code] for g in groups), district[key] + gap)

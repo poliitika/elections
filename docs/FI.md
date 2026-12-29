@@ -70,9 +70,18 @@ Page 7 explains the statistical assignment of Åland votes to RKP based on parli
 
 [Statistics Finland](https://otos.stat.fi/handle/123456789/17127), tables 1–3, gives the electorate, ballots, voting districts and constituency votes by nomination. Table 15 counts 280,617 advance votes taken into account out of 289,398 submissions. The remaining 7,859 were excluded and 922 were late.
 
-We checked all 1,347 rows in table 13 (pp. 98–109). The **200 underlined winners** match the seat allocation in all 195 combinations of constituency and nomination after accounting for the Åland footnote in table 9. Table 14 confirms the lowest winning comparison figure in each of the 15 constituencies. Two unmarked rows, one in Uusimaa and one in southern Häme, exceed those minima. We rely on the election marks and official allocation. The reason for the discrepancy remains open.
+We checked all 1,347 rows in table 13 (pp. 98–109). The **200 underlined winners** match the seat allocation in all 195 combinations of constituency and nomination after accounting for the Åland footnote in table 9. We also recalculated the 199 mainland seats under [Act 391/1969, §§85–87](https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1969/391). Within each party or electoral alliance in table 5, rank candidates by personal votes. Divide the total votes for the party or alliance by each candidate’s rank, starting at one. Take the highest quotients in the constituency. There was no tie across a seat boundary. The allocation agrees with table 9 and the whole-number minima in table 14.
 
-Use table 6 for candidacies. Compared with that table, the codes on unmarked rows in table 13 give one more SDP entry in Kymi and one fewer in Kuopio, one more KESK entry in Central Finland and one fewer in Kymi, and one more SMP entry in Kuopio and one fewer in Central Finland. These differences leave all constituency and national totals unchanged.
+Two unmarked rows in table 13 appear above the winning cutoff. Multiplying each exact quotient by ten and then rounding to two decimal places reproduces both printed figures. Neither earns a seat.
+
+| Constituency | Printed figure | Votes divided by rank | Last winning quotient |
+| --- | ---: | ---: | ---: |
+| Uusimaa, p. 103 | 30,304.50 | 60,609 ÷ 20 = 3,030.45 | 94,233 ÷ 8 = 11,779.125 |
+| Southern Häme, p. 104 | 24,384.29 | 34,138 ÷ 14 ≈ 2,438.43 | 61,179 ÷ 5 = 12,235.8 |
+
+Use table 6 for nominations. Three district codes on non-winning rows in table 13 conflict with the counts. The printed quotients agree with the ranks when the SDP entry moves from Kymi to Kuopio (27,656 ÷ 3), the KESK entry from Central Finland to Kymi (45,873 ÷ 12) and the SMP entry from Kuopio to Central Finland (6,645 ÷ 4). This reconciles all 195 nomination counts. The district assignments are inferred for this check.
+
+After those adjustments, personal votes sum to the totals in tables 3 and 5 in 194 of 195 cells. The 14 Kuopio SMP rows sum to 12,848, two short of 12,850. The cause is unknown. Use tables 3 and 5 for votes. Table 13 also gives leading comparison figures of 55,726 for the first alliance in northern Häme and 9,454 for SPK in Uusimaa, where table 5 gives 52,726 and 9,459. In North Karelia the third quotient of the second alliance is 31,134 ÷ 3 = 10,378, printed as 10,338. These differences do not change the allocation.
 
 The note to table 9 groups the Åländsk samling seat with RKP. Tables 3, 4 and 6 identify the two Åland nominations and **5,836 + 3,646 = 9,482 votes**. We keep the seat with these entries in `combined_nominations`. This category also includes a Helsinki nomination with 509 votes.
 

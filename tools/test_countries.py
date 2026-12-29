@@ -159,6 +159,29 @@ class CountryTest(unittest.TestCase):
             if year == 1972:
                 self.assertEqual(lists['Kansallinen Kokoomus']['district_votes']['04'], 31331)
 
+    def test_finnish_1975_disputed_comparison_figures(self):
+        data = json.loads((ROOT / 'data/fi.json').read_text(encoding='utf-8'))
+        row = data['elections']['fi:election:parliament:1975']
+        lists = {g['name']: g for g in row['results']['other_lists']}
+        kok = 'Kansallinen Kokoomus'
+        kesk = 'Keskustapuolue'
+        lkp = 'Liberaalinen Kansanpuolue'
+        skl = 'Suomen Kristillinen Liitto'
+        skyp = 'Suomen Kansan Yhtenäisyyden Puolue'
+        # Table 5 gives the electoral alliances. Table 14 gives the winning minima.
+        for code, members, votes, seats, rank, minimum in [
+                ('02', [kok, skyp], 60609, 5, 20, 11779),
+                ('06', [kesk, lkp, skyp], 34138, 2, 14, 12235),
+                ('07', [kok, skl, skyp], 52726, 4, 1, 11918),
+                ('10', ['Suomen Maaseudun Puolue'], 12850, 1, 1, 10881),
+                ('11', [kesk, lkp, skl], 31134, 3, 3, 9376)]:
+            with self.subTest(district=code):
+                self.assertEqual(sum(lists[m]['district_votes'][code] for m in members), votes)
+                self.assertEqual(sum(lists[m]['district_seats'][code] for m in members), seats)
+                self.assertGreaterEqual(Fraction(votes, seats), minimum)
+                self.assertLess(Fraction(votes, seats + 1), minimum)
+                self.assertEqual(Fraction(votes, rank) >= minimum, rank <= seats)
+
     def test_constituency_results(self):
         for cc, year, size in [('fi', 1970, 9), ('fi', 1972, 9), ('fi', 1975, 12),
                                ('fi', 1979, 12), ('fi', 1983, 9), ('fi', 1987, 12), ('fi', 1991, 17),

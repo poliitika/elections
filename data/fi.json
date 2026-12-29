@@ -417,13 +417,19 @@
         },
         {
           "field": "results",
-          "comment": "Three unmarked entries in table 13 have constituency codes that disagree with the distribution in table 6. Use table 6 for nominations. The constituency and national totals agree.",
+          "comment": "Use table 6 for nominations. Three unmarked district codes in table 13 disagree. The printed quotients support Kuopio for the excess SDP entry in Kymi, Kymi for the excess KESK entry in Central Finland and Central Finland for the excess SMP entry in Kuopio.",
           "source": "https://otos.stat.fi/handle/123456789/17127",
           "checked_on": "2026-12-29"
         },
         {
           "field": "results",
-          "comment": "Two unmarked comparison figures exceed the lowest winning figures in Uusimaa and southern Häme. Use the explicit election marks in table 13, which agree with the seat counts in table 9 and the winning minima in table 14.",
+          "comment": "Two unmarked figures in table 13 exceed the winning minima. In Uusimaa 60,609 divided by 20 gives 3,030.45. In southern Häme 34,138 divided by 14 gives 2,438.43 rounded. Both fall below the cutoffs. The recalculated seats agree with the election marks and table 9.",
+          "source": "https://otos.stat.fi/handle/123456789/17127",
+          "checked_on": "2026-12-29"
+        },
+        {
+          "field": "results",
+          "comment": "Use tables 3 and 5 for district votes. With the inferred district corrections, Kuopio SMP votes in table 13 sum to 12,848 against 12,850. Other comparison figures differ in northern Häme, Uusimaa and North Karelia. None changes the allocation.",
           "source": "https://otos.stat.fi/handle/123456789/17127",
           "checked_on": "2026-12-29"
         }

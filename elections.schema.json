@@ -85,6 +85,32 @@
               "ballot_reference": {"const": "nationwide_list"},
               "list_seats": {"type": "integer", "minimum": 1},
               "list_candidates": {"type": "integer", "minimum": 1},
+              "list_results": {
+                "description": "Nationwide ballot only, keyed by official list number. Seats exclude constituency wins.",
+                "type": "object",
+                "minProperties": 1,
+                "propertyNames": {"pattern": "^[1-9][0-9]*$"},
+                "additionalProperties": {"$ref": "#/$defs/listResult"}
+              },
+              "single_member_results": {
+                "description": "District ballots and initial winning nominations by constituency code.",
+                "type": "object",
+                "minProperties": 1,
+                "propertyNames": {"pattern": "\\S"},
+                "additionalProperties": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["name", "first_round"],
+                  "oneOf": [{"required": ["winning_nomination"]}, {"required": ["independent"]}],
+                  "properties": {
+                    "name": {"type": "string", "pattern": "\\S"},
+                    "winning_nomination": {"type": "string", "pattern": "\\S"},
+                    "independent": {"const": true},
+                    "first_round": {"$ref": "#/$defs/districtRound"},
+                    "runoff": {"$ref": "#/$defs/districtRound"}
+                  }
+                }
+              },
               "single_member_districts": {"type": "integer", "minimum": 1},
               "single_member_candidates": {"type": "integer", "minimum": 1},
               "first_round_seats": {"type": "integer", "minimum": 0, "description": "Single-member seats decided on election_date."},
@@ -307,10 +333,12 @@
                   "properties": {
                     "name": {"type": "string", "pattern": "\\S"},
                     "kind": {"enum": ["alliance", "joint_list", "party", "party_or_association"]},
+                    "list_number": {"type": "integer", "minimum": 1, "description": "Official list number in this election."},
                     "votes": {"type": "integer", "minimum": 0},
                     "internet_votes": {"type": "integer", "minimum": 0},
                     "district_votes": {"$ref": "#/$defs/districtCounts"},
                     "district_candidates": {"$ref": "#/$defs/districtCounts"},
+                    "district_seats": {"$ref": "#/$defs/districtCounts"},
                     "seats": {"type": "integer", "minimum": 0},
                     "candidates": {"type": "integer", "minimum": 0}
                   }
@@ -325,6 +353,7 @@
                   "internet_votes": {"type": "integer", "minimum": 0},
                   "district_votes": {"$ref": "#/$defs/districtCounts"},
                   "district_candidates": {"$ref": "#/$defs/districtCounts"},
+                  "district_seats": {"$ref": "#/$defs/districtCounts"},
                   "seats": {"type": "integer", "minimum": 0},
                   "candidates": {"type": "integer", "minimum": 0}
                 }
@@ -352,6 +381,18 @@
     }
   },
   "$defs": {
+    "districtRound": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["candidates", "turnout_denominator", "voters", "valid_ballots", "invalid_ballots"],
+      "properties": {
+        "candidates": {"type": "integer", "minimum": 1},
+        "turnout_denominator": {"type": "integer", "minimum": 1},
+        "voters": {"type": "integer", "minimum": 0},
+        "valid_ballots": {"type": "integer", "minimum": 0},
+        "invalid_ballots": {"type": "integer", "minimum": 0}
+      }
+    },
     "municipalGroup": {
       "type": "object",
       "required": ["votes", "candidates"],

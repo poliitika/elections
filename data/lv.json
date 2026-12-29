@@ -54,9 +54,11 @@
     "https://www.cvk.lv/jaunums/3-oktobri-latvija-un-arvalstis-notiks-15-saeimas-velesanas",
     "https://www.cvk.lv/saeima-2026-rezultati",
     "https://www.cvk.lv/jaunums/cvk-apstiprina-15-saeimas-velesanu-rezultatus",
-    "https://likumi.lv/ta/id/35261-saeimas-velesanu-likums"
+    "https://likumi.lv/ta/id/35261-saeimas-velesanu-likums",
+    "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/186c246d-3adc-4c88-86a3-2eabf979f41a/download/candidatelists.json",
+    "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-saraksti/"
   ],
-  "retrieved_on": "2026-12-21",
+  "retrieved_on": "2026-12-29",
   "elections": {
     "lv:election:parliament:1995": {
       "election_date": "1995-09-30",
@@ -323,11 +325,40 @@
       "candidates": 1829,
       "seats": 100,
       "districts": {
-        "1": {"name": "Rīga", "allocated_seats": 36, "turnout_denominator": 565297, "voters": 298339, "valid_envelopes": 296928, "valid_ballots": 294095},
-        "2": {"name": "Vidzeme", "allocated_seats": 26, "turnout_denominator": 396278, "voters": 262572, "valid_envelopes": 262137, "valid_ballots": 258710},
-        "3": {"name": "Latgale", "allocated_seats": 13, "turnout_denominator": 194825, "voters": 111319, "valid_envelopes": 111159, "valid_ballots": 109994},
-        "4": {"name": "Kurzeme", "allocated_seats": 12, "turnout_denominator": 180070, "voters": 114977, "valid_envelopes": 114855, "valid_ballots": 113437},
-        "5": {"name": "Zemgale", "allocated_seats": 13, "turnout_denominator": 205937, "voters": 129161, "valid_envelopes": 128943, "valid_ballots": 127403}
+        "1": {"name": "Rīga", "allocated_seats": 36, "turnout_denominator": 565297, "voters": 298339, "valid_envelopes": 296928, "valid_ballots": 294095, "candidates": 649, "elected_candidates": 36},
+        "2": {"name": "Vidzeme", "allocated_seats": 26, "turnout_denominator": 396278, "voters": 262572, "valid_envelopes": 262137, "valid_ballots": 258710, "candidates": 440, "elected_candidates": 26},
+        "3": {"name": "Latgale", "allocated_seats": 13, "turnout_denominator": 194825, "voters": 111319, "valid_envelopes": 111159, "valid_ballots": 109994, "candidates": 264, "elected_candidates": 13},
+        "4": {"name": "Kurzeme", "allocated_seats": 12, "turnout_denominator": 180070, "voters": 114977, "valid_envelopes": 114855, "valid_ballots": 113437, "candidates": 229, "elected_candidates": 12},
+        "5": {"name": "Zemgale", "allocated_seats": 13, "turnout_denominator": 205937, "voters": 129161, "valid_envelopes": 128943, "valid_ballots": 127403, "candidates": 247, "elected_candidates": 13}
+      },
+      "results": {
+        "source": "https://arhivs.cvk.lv/lv/14-saeimas-velesanu-rezultati/",
+        "candidates_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/186c246d-3adc-4c88-86a3-2eabf979f41a/download/candidatelists.json",
+        "district_votes_source": "https://arhivs.cvk.lv/lv/14-saeimas-velesanu-rezultati/",
+        "district_candidates_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/186c246d-3adc-4c88-86a3-2eabf979f41a/download/candidatelists.json",
+        "parties": {},
+        "other_lists": [
+          {"name": "Jaunā VIENOTĪBA", "kind": "party_or_association", "votes": 173425, "seats": 26, "candidates": 115, "district_votes": {"1": 61137, "2": 61485, "3": 7747, "4": 18879, "5": 24177}, "district_candidates": {"1": 39, "2": 29, "3": 16, "4": 15, "5": 16}, "list_number": 1, "district_seats": {"1": 11, "2": 8, "3": 2, "4": 2, "5": 3}},
+          {"name": "\"Latvijas Krievu savienība\"", "kind": "party_or_association", "votes": 33203, "seats": 0, "candidates": 102, "district_votes": {"1": 14106, "2": 5173, "3": 8022, "4": 1706, "5": 4196}, "district_candidates": {"1": 38, "2": 22, "3": 16, "4": 11, "5": 15}, "list_number": 2, "district_seats": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}},
+          {"name": "Zaļo un Zemnieku savienība", "kind": "party_or_association", "votes": 113676, "seats": 16, "candidates": 115, "district_votes": {"1": 16371, "2": 31711, "3": 16157, "4": 24230, "5": 25207}, "district_candidates": {"1": 39, "2": 29, "3": 16, "4": 15, "5": 16}, "list_number": 3, "district_seats": {"1": 3, "2": 4, "3": 3, "4": 3, "5": 3}},
+          {"name": "TAUTAS KALPI LATVIJAI", "kind": "party_or_association", "votes": 9176, "seats": 0, "candidates": 82, "district_votes": {"1": 2572, "2": 2758, "3": 1079, "4": 1188, "5": 1579}, "district_candidates": {"1": 34, "2": 17, "3": 11, "4": 8, "5": 12}, "list_number": 4, "district_seats": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}},
+          {"name": "\"SUVERĒNĀ VARA\"", "kind": "party_or_association", "votes": 29603, "seats": 0, "candidates": 100, "district_votes": {"1": 14918, "2": 5528, "3": 5526, "4": 1773, "5": 1858}, "district_candidates": {"1": 39, "2": 24, "3": 16, "4": 11, "5": 10}, "list_number": 5, "district_seats": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}},
+          {"name": "\"Kristīgi Progresīvā Partija\"", "kind": "party_or_association", "votes": 1379, "seats": 0, "candidates": 31, "district_votes": {"1": 462, "2": 393, "3": 156, "4": 142, "5": 226}, "district_candidates": {"1": 12, "2": 4, "3": 5, "4": 5, "5": 5}, "list_number": 6, "district_seats": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}},
+          {"name": "\"Saskaņa\" sociāldemokrātiskā partija", "kind": "party_or_association", "votes": 43943, "seats": 0, "candidates": 87, "district_votes": {"1": 19713, "2": 6237, "3": 12749, "4": 2328, "5": 2916}, "district_candidates": {"1": 30, "2": 16, "3": 16, "4": 15, "5": 10}, "list_number": 7, "district_seats": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}},
+          {"name": "Politiskā partija \"Stabilitātei!\"", "kind": "party_or_association", "votes": 62168, "seats": 11, "candidates": 65, "district_votes": {"1": 27172, "2": 7978, "3": 20634, "4": 2487, "5": 3897}, "district_candidates": {"1": 30, "2": 12, "3": 10, "4": 5, "5": 8}, "list_number": 8, "district_seats": {"1": 5, "2": 1, "3": 4, "4": 0, "5": 1}},
+          {"name": "Politiskā partija \"Tautas varas spēks\"", "kind": "party_or_association", "votes": 10350, "seats": 0, "candidates": 112, "district_votes": {"1": 4412, "2": 2009, "3": 2146, "4": 576, "5": 1207}, "district_candidates": {"1": 39, "2": 28, "3": 15, "4": 14, "5": 16}, "list_number": 9, "district_seats": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}},
+          {"name": "Partija \"Vienoti Latvijai\"", "kind": "party_or_association", "votes": 1413, "seats": 0, "candidates": 28, "district_votes": {"1": 399, "2": 513, "3": 154, "4": 145, "5": 202}, "district_candidates": {"1": 10, "2": 7, "3": 3, "4": 4, "5": 4}, "list_number": 10, "district_seats": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}},
+          {"name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"", "kind": "party_or_association", "votes": 84939, "seats": 13, "candidates": 115, "district_votes": {"1": 21200, "2": 29861, "3": 6428, "4": 11768, "5": 15682}, "district_candidates": {"1": 39, "2": 29, "3": 16, "4": 15, "5": 16}, "list_number": 11, "district_seats": {"1": 4, "2": 4, "3": 1, "4": 2, "5": 2}},
+          {"name": "LATVIJA PIRMAJĀ VIETĀ", "kind": "party_or_association", "votes": 57033, "seats": 9, "candidates": 115, "district_votes": {"1": 25518, "2": 13473, "3": 7259, "4": 4907, "5": 5876}, "district_candidates": {"1": 39, "2": 29, "3": 16, "4": 15, "5": 16}, "list_number": 12, "district_seats": {"1": 4, "2": 2, "3": 1, "4": 1, "5": 1}},
+          {"name": "Konservatīvie", "kind": "party_or_association", "votes": 28270, "seats": 0, "candidates": 115, "district_votes": {"1": 8067, "2": 9229, "3": 2809, "4": 3316, "5": 4849}, "district_candidates": {"1": 39, "2": 29, "3": 16, "4": 15, "5": 16}, "list_number": 13, "district_seats": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}},
+          {"name": "Politiskā partija \"KATRAM UN KATRAI\"", "kind": "party_or_association", "votes": 33578, "seats": 0, "candidates": 115, "district_votes": {"1": 13737, "2": 8190, "3": 4132, "4": 3515, "5": 4004}, "district_candidates": {"1": 39, "2": 29, "3": 16, "4": 15, "5": 16}, "list_number": 14, "district_seats": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}},
+          {"name": "\"PROGRESĪVIE\"", "kind": "party_or_association", "votes": 56327, "seats": 10, "candidates": 115, "district_votes": {"1": 26881, "2": 15591, "3": 2735, "4": 5512, "5": 5608}, "district_candidates": {"1": 39, "2": 29, "3": 16, "4": 15, "5": 16}, "list_number": 15, "district_seats": {"1": 5, "2": 2, "3": 1, "4": 1, "5": 1}},
+          {"name": "Attīstībai/Par!", "kind": "party_or_association", "votes": 45452, "seats": 0, "candidates": 115, "district_votes": {"1": 11564, "2": 19432, "3": 4420, "4": 3510, "5": 6526}, "district_candidates": {"1": 39, "2": 29, "3": 16, "4": 15, "5": 16}, "list_number": 16, "district_seats": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}},
+          {"name": "\"Apvienība Latvijai\"", "kind": "party_or_association", "votes": 2985, "seats": 0, "candidates": 72, "district_votes": {"1": 906, "2": 1205, "3": 175, "4": 284, "5": 415}, "district_candidates": {"1": 27, "2": 20, "3": 12, "4": 6, "5": 7}, "list_number": 17, "district_seats": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}},
+          {"name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"", "kind": "party_or_association", "votes": 100631, "seats": 15, "candidates": 115, "district_votes": {"1": 20513, "2": 33078, "3": 5693, "4": 25329, "5": 16018}, "district_candidates": {"1": 39, "2": 29, "3": 16, "4": 15, "5": 16}, "list_number": 18, "district_seats": {"1": 4, "2": 5, "3": 1, "4": 3, "5": 2}},
+          {"name": "Politiskā partija \"Republika\"", "kind": "party_or_association", "votes": 16088, "seats": 0, "candidates": 115, "district_votes": {"1": 4447, "2": 4866, "3": 1973, "4": 1842, "5": 2960}, "district_candidates": {"1": 39, "2": 29, "3": 16, "4": 15, "5": 16}, "list_number": 19, "district_seats": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}}
+        ],
+        "independents": {"votes": 0, "seats": 0, "candidates": 0, "district_votes": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "district_candidates": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "district_seats": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}}
       }
     },
     "lv:election:parliament:2026": {
@@ -344,11 +375,35 @@
       "candidates": 1428,
       "seats": 100,
       "districts": {
-        "riga": {"name": "Rīgas apgabals", "allocated_seats": 38, "turnout_denominator": 599242, "voters": 278249, "valid_envelopes": 276464, "valid_ballots": 273189, "candidates": 522},
-        "vidzeme": {"name": "Vidzemes apgabals", "allocated_seats": 26, "turnout_denominator": 400969, "voters": 236786, "valid_envelopes": 236615, "valid_ballots": 233707, "candidates": 347},
-        "latgale": {"name": "Latgales apgabals", "allocated_seats": 12, "turnout_denominator": 183759, "voters": 86685, "valid_envelopes": 86607, "valid_ballots": 84862, "candidates": 180},
-        "kurzeme": {"name": "Kurzemes apgabals", "allocated_seats": 11, "turnout_denominator": 174176, "voters": 96250, "valid_envelopes": 96195, "valid_ballots": 94879, "candidates": 172},
-        "zemgale": {"name": "Zemgales apgabals", "allocated_seats": 13, "turnout_denominator": 199469, "voters": 108678, "valid_envelopes": 108609, "valid_ballots": 107209, "candidates": 207}
+        "riga": {"name": "Rīgas apgabals", "allocated_seats": 38, "turnout_denominator": 599242, "voters": 278249, "valid_envelopes": 276464, "valid_ballots": 273189, "candidates": 522, "elected_candidates": 38},
+        "vidzeme": {"name": "Vidzemes apgabals", "allocated_seats": 26, "turnout_denominator": 400969, "voters": 236786, "valid_envelopes": 236615, "valid_ballots": 233707, "candidates": 347, "elected_candidates": 26},
+        "latgale": {"name": "Latgales apgabals", "allocated_seats": 12, "turnout_denominator": 183759, "voters": 86685, "valid_envelopes": 86607, "valid_ballots": 84862, "candidates": 180, "elected_candidates": 12},
+        "kurzeme": {"name": "Kurzemes apgabals", "allocated_seats": 11, "turnout_denominator": 174176, "voters": 96250, "valid_envelopes": 96195, "valid_ballots": 94879, "candidates": 172, "elected_candidates": 11},
+        "zemgale": {"name": "Zemgales apgabals", "allocated_seats": 13, "turnout_denominator": 199469, "voters": 108678, "valid_envelopes": 108609, "valid_ballots": 107209, "candidates": 207, "elected_candidates": 13}
+      },
+      "results": {
+        "source": "https://www.cvk.lv/saeima-2026-rezultati",
+        "candidates_source": "https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-saraksti/",
+        "district_votes_source": "https://www.cvk.lv/saeima-2026-rezultati",
+        "district_candidates_source": "https://www.cvk.lv/saeima-2026-rezultati",
+        "parties": {},
+        "other_lists": [
+          {"name": "SUVERĒNĀ VARA / APVIENĪBA JAUNLATVIEŠI", "kind": "party_or_association", "list_number": 1, "votes": 94211, "seats": 15, "candidates": 124, "district_votes": {"riga": 44959, "vidzeme": 18642, "latgale": 14953, "kurzeme": 5564, "zemgale": 10093}, "district_candidates": {"riga": 43, "vidzeme": 31, "latgale": 17, "kurzeme": 15, "zemgale": 18}, "district_seats": {"riga": 7, "vidzeme": 3, "latgale": 3, "kurzeme": 1, "zemgale": 1}},
+          {"name": "\"Mēs mainām noteikumus\"", "kind": "party_or_association", "list_number": 2, "votes": 27579, "seats": 0, "candidates": 77, "district_votes": {"riga": 7576, "vidzeme": 10693, "latgale": 1721, "kurzeme": 3830, "zemgale": 3759}, "district_candidates": {"riga": 27, "vidzeme": 20, "latgale": 11, "kurzeme": 9, "zemgale": 10}, "district_seats": {"riga": 0, "vidzeme": 0, "latgale": 0, "kurzeme": 0, "zemgale": 0}},
+          {"name": "Politisko partiju apvienība \"Saskaņas Centrs\"", "kind": "party_or_association", "list_number": 3, "votes": 6598, "seats": 0, "candidates": 103, "district_votes": {"riga": 1945, "vidzeme": 1412, "latgale": 1942, "kurzeme": 747, "zemgale": 552}, "district_candidates": {"riga": 37, "vidzeme": 24, "latgale": 16, "kurzeme": 8, "zemgale": 18}, "district_seats": {"riga": 0, "vidzeme": 0, "latgale": 0, "kurzeme": 0, "zemgale": 0}},
+          {"name": "Zaļo un Zemnieku savienība", "kind": "party_or_association", "list_number": 4, "votes": 35405, "seats": 0, "candidates": 125, "district_votes": {"riga": 5146, "vidzeme": 11353, "latgale": 5786, "kurzeme": 6482, "zemgale": 6638}, "district_candidates": {"riga": 43, "vidzeme": 31, "latgale": 17, "kurzeme": 16, "zemgale": 18}, "district_seats": {"riga": 0, "vidzeme": 0, "latgale": 0, "kurzeme": 0, "zemgale": 0}},
+          {"name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"", "kind": "party_or_association", "list_number": 5, "votes": 71579, "seats": 10, "candidates": 125, "district_votes": {"riga": 18309, "vidzeme": 25813, "latgale": 5832, "kurzeme": 8771, "zemgale": 12854}, "district_candidates": {"riga": 43, "vidzeme": 31, "latgale": 17, "kurzeme": 16, "zemgale": 18}, "district_seats": {"riga": 3, "vidzeme": 3, "latgale": 1, "kurzeme": 1, "zemgale": 2}},
+          {"name": "\"Gobzema saraksts\"", "kind": "party_or_association", "list_number": 6, "votes": 7900, "seats": 0, "candidates": 72, "district_votes": {"riga": 2434, "vidzeme": 2643, "latgale": 300, "kurzeme": 1133, "zemgale": 1390}, "district_candidates": {"riga": 34, "vidzeme": 16, "latgale": 4, "kurzeme": 7, "zemgale": 11}, "district_seats": {"riga": 0, "vidzeme": 0, "latgale": 0, "kurzeme": 0, "zemgale": 0}},
+          {"name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"", "kind": "party_or_association", "list_number": 7, "votes": 283892, "seats": 41, "candidates": 125, "district_votes": {"riga": 84160, "vidzeme": 94440, "latgale": 16332, "kurzeme": 45435, "zemgale": 43525}, "district_candidates": {"riga": 43, "vidzeme": 31, "latgale": 17, "kurzeme": 16, "zemgale": 18}, "district_seats": {"riga": 13, "vidzeme": 13, "latgale": 3, "kurzeme": 6, "zemgale": 6}},
+          {"name": "LATVIJA PIRMAJĀ VIETĀ", "kind": "party_or_association", "list_number": 8, "votes": 105198, "seats": 17, "candidates": 124, "district_votes": {"riga": 37245, "vidzeme": 23243, "latgale": 25174, "kurzeme": 8096, "zemgale": 11440}, "district_candidates": {"riga": 42, "vidzeme": 31, "latgale": 17, "kurzeme": 16, "zemgale": 18}, "district_seats": {"riga": 6, "vidzeme": 3, "latgale": 5, "kurzeme": 1, "zemgale": 2}},
+          {"name": "Jaunā VIENOTĪBA", "kind": "party_or_association", "list_number": 9, "votes": 51183, "seats": 7, "candidates": 125, "district_votes": {"riga": 21087, "vidzeme": 16904, "latgale": 2615, "kurzeme": 4692, "zemgale": 5885}, "district_candidates": {"riga": 43, "vidzeme": 31, "latgale": 17, "kurzeme": 16, "zemgale": 18}, "district_seats": {"riga": 3, "vidzeme": 2, "latgale": 0, "kurzeme": 1, "zemgale": 1}},
+          {"name": "JKP Jaunā konservatīvā partija", "kind": "party_or_association", "list_number": 10, "votes": 2628, "seats": 0, "candidates": 84, "district_votes": {"riga": 740, "vidzeme": 791, "latgale": 224, "kurzeme": 305, "zemgale": 568}, "district_candidates": {"riga": 28, "vidzeme": 19, "latgale": 10, "kurzeme": 11, "zemgale": 16}, "district_seats": {"riga": 0, "vidzeme": 0, "latgale": 0, "kurzeme": 0, "zemgale": 0}},
+          {"name": "\"Latvijas attīstībai\"", "kind": "party_or_association", "list_number": 11, "votes": 17533, "seats": 0, "candidates": 84, "district_votes": {"riga": 5957, "vidzeme": 6226, "latgale": 1252, "kurzeme": 1941, "zemgale": 2157}, "district_candidates": {"riga": 33, "vidzeme": 23, "latgale": 6, "kurzeme": 11, "zemgale": 11}, "district_seats": {"riga": 0, "vidzeme": 0, "latgale": 0, "kurzeme": 0, "zemgale": 0}},
+          {"name": "\"Austošā Saule Latvijai\"", "kind": "party_or_association", "list_number": 12, "votes": 10696, "seats": 0, "candidates": 75, "district_votes": {"riga": 3034, "vidzeme": 3995, "latgale": 468, "kurzeme": 1414, "zemgale": 1785}, "district_candidates": {"riga": 25, "vidzeme": 24, "latgale": 7, "kurzeme": 10, "zemgale": 9}, "district_seats": {"riga": 0, "vidzeme": 0, "latgale": 0, "kurzeme": 0, "zemgale": 0}},
+          {"name": "Politiskā partija \"Stabilitātei!\"", "kind": "party_or_association", "list_number": 13, "votes": 16062, "seats": 0, "candidates": 60, "district_votes": {"riga": 6303, "vidzeme": 2151, "latgale": 5515, "kurzeme": 1065, "zemgale": 1028}, "district_candidates": {"riga": 38, "vidzeme": 4, "latgale": 7, "kurzeme": 5, "zemgale": 6}, "district_seats": {"riga": 0, "vidzeme": 0, "latgale": 0, "kurzeme": 0, "zemgale": 0}},
+          {"name": "\"PROGRESĪVIE\"", "kind": "party_or_association", "list_number": 14, "votes": 63382, "seats": 10, "candidates": 125, "district_votes": {"riga": 34294, "vidzeme": 15401, "latgale": 2748, "kurzeme": 5404, "zemgale": 5535}, "district_candidates": {"riga": 43, "vidzeme": 31, "latgale": 17, "kurzeme": 16, "zemgale": 18}, "district_seats": {"riga": 6, "vidzeme": 2, "latgale": 0, "kurzeme": 1, "zemgale": 1}}
+        ],
+        "independents": {"votes": 0, "seats": 0, "candidates": 0, "district_votes": {"riga": 0, "vidzeme": 0, "latgale": 0, "kurzeme": 0, "zemgale": 0}, "district_candidates": {"riga": 0, "vidzeme": 0, "latgale": 0, "kurzeme": 0, "zemgale": 0}, "district_seats": {"riga": 0, "vidzeme": 0, "latgale": 0, "kurzeme": 0, "zemgale": 0}}
       },
       "flags": [
         {

@@ -70,6 +70,8 @@ The CVK [overview](https://arhivs.cvk.lv/lv/14-saeimas-velesanas/) gives the pol
 
 On 2026-12-29 we compared the CVK's [elected returns](https://arhivs.cvk.lv/lv/14-saeima-ieveletie-deputati/) with its [open data](https://data.gov.lv/dati/dataset/14-saeimas-velesanas-sv2022) (CC0). The columns below use ballot list numbers. Seven lists reached 5% of the 914,022 valid envelopes nationally. Applying the [section 38 divisors](https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=01.10.2022#p38) of 1, 3, 5 and so on to constituency list votes reproduced all 95 district-by-list allocations, including zero seats for the other 12 lists.
 
+The [19 ballot lists](https://arhivs.cvk.lv/lv/14-saeimas-kandidatu-saraksti/) appear in ballot number order. [Section 9](https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=01.10.2022#p9) allowed a party or an association of parties to submit a list. We use `party_or_association` and the election-time label because we have not verified registration IDs. The [CVK list file](https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/186c246d-3adc-4c88-86a3-2eabf979f41a/download/candidatelists.json) gives the eligible candidate count in each constituency. All 95 counts match the detailed returns. The list votes sum to 903,639 valid papers.
+
 | Constituency | Candidates | 1 | 3 | 8 | 11 | 12 | 15 | 18 | Elected |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Rīga | 649 | 11 | 3 | 5 | 4 | 4 | 5 | 4 | 36 |
@@ -81,7 +83,9 @@ On 2026-12-29 we compared the CVK's [elected returns](https://arhivs.cvk.lv/lv/1
 
 Count the national summary in each of the 19 `candidate-list-results-nr-*.json` files once. Excluding three rows marked `IsStrikedOut` leaves 1,829 distinct result IDs. Within each constituency and list, we reproduced every `PlaceNumber` by ranking the list vote total plus `PlusCount.Count` minus `MinusCount.Count`, highest first, breaking ties by ascending `Number`. Keep this [section 39](https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=01.10.2022#p39) score separate from personal votes. No tie crossed a seat boundary.
 
-All 100 rows with `IsElected` set to true matched [`electedcandidates.json`](https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json) by `Id`, constituency, list number, `Number`, rank, marks and score. Scope `Number` to the constituency and list. The result files have no separate substitute field. [Sections 41–42](https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=01.10.2022#p41) govern later replacements. The 1,729 remaining results were unsuccessful in the initial allocation. Person identities still require separate verification.
+All 100 rows with `IsElected` set to true matched [`electedcandidates.json`](https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json) by `Id`, constituency, list number, `Number`, rank, marks and score. We also checked each winner's full spelling against the district list and the elected returns. The 100 winners have just 19 distinct ballot numbers and 40 distinct pairs of constituency and number. Adding the ballot list distinguishes all 100. Preserve the original `Number` even where an exclusion left a gap. The three gaps are on list 9 in Latgale and Kurzeme and list 17 in Rīga.
+
+The 1,729 remaining results were unsuccessful in the initial allocation. The result files have no separate substitute field. [Sections 41–42](https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=01.10.2022#p41) govern later replacements. The checks above establish identity only for the 2022 contest.
 
 ## 15th Saeima, 2026
 
@@ -94,8 +98,21 @@ The latest completed and confirmed national Saeima election as of 21 December 20
 - **Constituencies and seats:** The five electoral constituencies are not polling stations. Voters abroad are assigned to Rīga under section 8. The [pre-election CVK notice](https://www.cvk.lv/jaunums/3-oktobri-latvija-un-arvalstis-notiks-15-saeimas-velesanas) gives the allocation (38, 26, 12, 11, 13). Both the five constituency totals and the national list allocations sum to 100. District keys in 2026 are CVK result IDs, not the table positions used for 2018 and 2022.
 - **Candidacies:** The final CVK snapshot's district-by-list `candidateCount` metadata sum to 1,428 (522 + 347 + 180 + 172 + 207). This is not the 1,434 reported in the [July submission notice](https://www.cvk.lv/jaunums/noslegusies-kandidatu-sarakstu-iesniegsana-15-saeimas-velesanam).
 
-## Future candidate results and name fields
+## Initial allocation for the 3 October 2026 election
 
-Voters select one list, with optional *par* (for) or *pret* (against) marks for candidates. CVK describes these counts and the resulting scores in its list drill-downs. Under sections 23 and 39 of the election law, a candidate's score is the constituency list vote total plus for marks minus against marks. It is not a standalone vote count; candidate scores must not be summed to get list votes.
+On 29 December 2026 we checked the [final CVK snapshot](https://www.cvk.lv/saeima-2026-rezultati) (sequence 1072, dated 16 October) against the [archived returns](https://arhivs.cvk.lv/lv/15-saeimas-velesanu-rezultati/) and the [14 ballot lists](https://arhivs.cvk.lv/lv/15-saeimas-kandidatu-saraksti/). The 70 constituency and list combinations account for 793,846 valid papers and 1,428 candidates. [Sections 9–11 of the election law](https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=03.10.2026#p9) allowed parties and associations of parties to submit lists. Each candidate had to agree in writing to stand on a single list in one constituency. A list could include up to five more candidates than the constituency had seats.
 
-The published fields make a candidate-only dataset feasible in principle, but the aggregate schema does not hold candidate rows. A separate, explicitly authorized dataset would need to verify final coverage and keep the election, constituency, list, marks and score distinct. Section 11 specifies given name and surname in list submissions, and section 15 requires publication of the lists. That does not establish that the results feed exposes those fields separately. If names were in scope, preserve the official display name and Latvian diacritics; never split a display name to infer components. Individual rows and result-field availability were not checked.
+Six lists reached 5% of the 804,490 valid envelopes nationally. Applying the [section 38 divisors](https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=03.10.2026#p38) of 1, 3, 5 and so on to constituency votes reproduced the [approved allocations](https://www.cvk.lv/jaunums/cvk-apstiprina-15-saeimas-velesanu-rezultatus). The numbered columns identify the winning ballot lists.
+
+| Constituency | Candidates | 1 | 5 | 7 | 8 | 9 | 14 | Elected |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Rīga | 522 | 7 | 3 | 13 | 6 | 3 | 6 | 38 |
+| Vidzeme | 347 | 3 | 3 | 13 | 3 | 2 | 2 | 26 |
+| Latgale | 180 | 3 | 1 | 3 | 5 | 0 | 0 | 12 |
+| Kurzeme | 172 | 1 | 1 | 6 | 1 | 1 | 1 | 11 |
+| Zemgale | 207 | 1 | 2 | 6 | 2 | 1 | 1 | 13 |
+| **Total** | **1,428** | **15** | **10** | **41** | **17** | **7** | **10** | **100** |
+
+The original position (*Kārtas nr.sarakstā*) runs from 1 to the candidate count on each constituency list. Under [section 39](https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=03.10.2026#p39), the constituency list vote total plus *par* marks minus *pret* marks gives a score for ranking candidates. It cannot be used as a personal vote count. We reproduced all 1,428 ranks (*Vietas nr.*), breaking ties by original position. No tie crossed a seat boundary. For 56 winners the final rank differs from the original position.
+
+All 100 initial winners matched the [CVK elected returns](https://arhivs.cvk.lv/lv/15-saeima-ieveletie-deputati/) by constituency, list, original position, marks, score, rank and full spelling. They have only 22 distinct positions and 49 distinct pairs of constituency and position. Adding the list distinguishes all 100. We confirmed the spellings within each list and constituency against [CVK Decision No. 83, point 2](https://www.vestnesis.lv/op/2026/201.5). These sources give full names. They do not establish name components or links to other elections. The remaining 1,328 candidacies were unsuccessful in the initial allocation.

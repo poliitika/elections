@@ -1,4 +1,5 @@
 import json
+from fractions import Fraction
 from pathlib import Path
 import unittest
 
@@ -68,33 +69,93 @@ class CountryTest(unittest.TestCase):
                 self.assertEqual(row['districts']['04']['valid_ballots'], 122331)
                 self.assertIn('districts', {f['field'] for f in row['flags']})
 
-    def test_finnish_2023_results(self):
+    def test_finnish_nomination_totals(self):
         data = json.loads((ROOT / 'data/fi.json').read_text(encoding='utf-8'))
-        row = data['elections']['fi:election:parliament:2023']
-        results = row['results']
-        for field in ('source', 'candidates_source', 'district_votes_source', 'district_candidates_source'):
-            self.assertIn(results[field], data['sources'])
-        self.assertEqual(results['parties'], {})
-        lists = results['other_lists']
-        self.assertEqual(len({g['name'] for g in lists}), 27)
-        parties = [g for g in lists if g['kind'] == 'party']
-        joint = [g for g in lists if g['kind'] == 'joint_list']
-        groups = [*lists, results['independents']]
-        for subset, expected in [(parties, (22, 2393, 3080434, 199)), (joint, (5, 23, 14614, 1)),
-                                 ([results['independents']], (1, 8, 556, 0))]:
-            totals = tuple(sum(g[k] for g in subset) for k in ('candidates', 'votes', 'seats'))
-            self.assertEqual((len(subset), *totals), expected)
-        self.assertEqual(sum(g['seats'] for g in groups), row['seats'])
-        for district in row['districts'].values():
-            self.assertEqual(district['elected_candidates'], district['allocated_seats'])
-        for field, total in [('votes', 'valid_ballots'), ('candidates', 'candidates')]:
-            key = 'district_' + field
-            for group in groups:
-                self.assertEqual(group[key].keys(), row['districts'].keys())
-                self.assertEqual(sum(group[key].values()), group[field])
+        for year, party, joint, independent in [
+                (2019, (19, 2332, 2992334, 198), (17, 123, 82970, 2), (1, 13, 6612, 0)),
+                (2023, (22, 2393, 3080434, 199), (5, 23, 14614, 1), (1, 8, 556, 0))]:
+            row = data['elections'][f'fi:election:parliament:{year}']
+            results = row['results']
+            lists = results['other_lists']
+            parties = [g for g in lists if g['kind'] == 'party']
+            joint_lists = [g for g in lists if g['kind'] == 'joint_list']
+            for subset, expected in [(parties, party), (joint_lists, joint), ([results['independents']], independent)]:
+                totals = tuple(sum(g[k] for g in subset) for k in ('candidates', 'votes', 'seats'))
+                self.assertEqual((len(subset), *totals), expected)
+            if year == 2023:
+                self.assertEqual(len({g['name'] for g in lists}), 27)
+                for field, total in [('votes', 'valid_ballots'), ('candidates', 'candidates')]:
+                    count = sum(g['district_' + field]['05'] for g in joint_lists)
+                    self.assertEqual(count, row['districts']['05'][total])
+
+    def test_constituency_results(self):
+        for cc, year, size in [('fi', 2019, 36), ('fi', 2023, 27), ('lv', 2022, 19), ('lv', 2026, 14)]:
+            data = json.loads((ROOT / f'data/{cc}.json').read_text(encoding='utf-8'))
+            row = data['elections'][f'{cc}:election:parliament:{year}']
+            results = row['results']
+            self.assertEqual(results['parties'], {})
+            for field in ('source', 'candidates_source', 'district_votes_source', 'district_candidates_source'):
+                self.assertIn(results[field], data['sources'])
+            lists = results['other_lists']
+            self.assertEqual(len(lists), size)
+            groups = [*lists, results['independents']]
+            if cc == 'lv':
+                self.assertEqual([g['list_number'] for g in lists], list(range(1, size + 1)))
+                self.assertEqual(results['independents']['candidates'], 0)
+            for field, total in [('votes', 'valid_ballots'), ('candidates', 'candidates'), ('seats', 'seats')]:
+                self.assertEqual(sum(g[field] for g in groups), row[total])
+                for g in groups:
+                    counts = g['district_' + field]
+                    self.assertEqual(counts.keys(), row['districts'].keys())
+                    self.assertEqual(sum(counts.values()), g[field])
             for code, district in row['districts'].items():
-                self.assertEqual(sum(g[key][code] for g in groups), district[total])
-            self.assertEqual(sum(g[key]['05'] for g in joint), row['districts']['05'][total])
+                present = [g['name'] for g in lists if g['district_candidates'][code]]
+                self.assertEqual(len(present), len(set(present)))
+                self.assertEqual(district['allocated_seats'], district['elected_candidates'])
+                for field, key in [('votes', 'valid_ballots'), ('candidates', 'candidates'), ('seats', 'allocated_seats')]:
+                    self.assertEqual(sum(g['district_' + field][code] for g in groups), district[key])
+                if cc == 'lv':
+                    # The 5% threshold uses valid envelopes nationwide.
+                    seats = district['allocated_seats']
+                    ranked = sorted((Fraction(g['district_votes'][code], 2 * n + 1), g['list_number'])
+                                    for g in lists if 20 * g['votes'] >= row['valid_envelopes']
+                                    for n in range(seats))
+                    self.assertGreater(ranked[-seats][0], ranked[-seats - 1][0])
+                    allocated = [number for _, number in ranked[-seats:]]
+                    for g in lists:
+                        self.assertEqual(allocated.count(g['list_number']), g['district_seats'][code])
+
+    def test_lithuanian_results_by_ballot(self):
+        data = json.loads((ROOT / 'data/lt.json').read_text(encoding='utf-8'))
+        for year, size, both, first, second, independents in [
+                (2020, 17, 728, (1174725, 1112903, 61822), (924409, 887742, 36667), 4),
+                (2024, 15, 680, (1244050, 1197729, 46321), (878610, 846865, 31745), 2)]:
+            row = data['elections'][f'lt:election:parliament:{year}']
+            m = row['mixed_member']
+            lists = m['list_results']
+            districts = m['single_member_results']
+            self.assertEqual(len(lists), size)
+            seats = {k: g['seats'] for k, g in lists.items() if g['seats']}
+            self.assertEqual(seats, {'3': 8, '5': 23, '12': 6, '13': 16, '16': 9, '17': 8} if year == 2020
+                             else {'3': 18, '8': 6, '11': 8, '12': 14, '13': 17, '14': 7})
+            self.assertEqual(sum(g['votes'] for g in lists.values()), row['valid_ballots'])
+            self.assertEqual(sum(g['seats'] for g in lists.values()), m['list_seats'])
+            self.assertEqual(sum(g['candidates'] for g in lists.values()), m['list_candidates'])
+            self.assertEqual(m['list_candidates'] + m['single_member_candidates'] - both, row['candidates'])
+            self.assertEqual(set(districts), {str(n) for n in range(1, 72)})
+            self.assertEqual(sum('independent' in d for d in districts.values()), independents)
+            self.assertEqual(sum('runoff' not in d for d in districts.values()), m['first_round_seats'])
+            for stage, expected in [('first_round', first), ('runoff', second)]:
+                rounds = [d[stage] for d in districts.values() if stage in d]
+                for r in rounds:
+                    self.assertEqual(r['valid_ballots'] + r['invalid_ballots'], r['voters'])
+                    if stage == 'runoff':
+                        self.assertEqual(r['candidates'], 2)
+                totals = tuple(sum(r[k] for r in rounds) for k in ('voters', 'valid_ballots', 'invalid_ballots'))
+                self.assertEqual(totals, expected)
+                source = row if stage == 'first_round' else m['runoff']
+                self.assertEqual(sum(r['turnout_denominator'] for r in rounds), source['turnout_denominator'])
+            self.assertEqual(sum(d['first_round']['candidates'] for d in districts.values()), m['single_member_candidates'])
 
     def test_lithuanian_ballots_and_runoff(self):
         data = json.loads((ROOT / 'data/lt.json').read_text(encoding='utf-8'))

@@ -152,7 +152,7 @@ Sum only `electoral_district` nodes by `nr`, excluding Tallinn's overlapping `ci
 
 For `municipal.results` use the national [2017 vote table](https://kov2017.valimised.ee/valimistulemus.html) and the [2017 archive](https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised) for candidacies and seats. In 2021 and 2025 use `election-result/data.json` (not the party-only summary) and aggregate the candidate tree's district children by type. Match only party labels to legal names in force on polling day. Do not retain local alliance or independent names. No nationwide seat allocation is inferred from national vote shares.
 
-For 2025 the *Valimistel osalemine* and *Ringkonnad ja mandaadid* tables each give 1,684 seats across 78 councils. In the latter table, take the Tallinn total once and use the Jõhvi row for the merged council. The national archive's elected-member totals independently sum to 1,684. The nationwide party feed supplies votes and percentages. A complete nomination-group seat split still needs a verified aggregate source. [2025 municipal archive](https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/kohaliku-omavalitsuse-volikogu-valimised-2025) · [National municipal archive](https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu) · [National party feed](https://kov2025.valimised.ee/resources/election-result-by-party/data.json)
+For 2025 the *Valimistel osalemine* and *Ringkonnad ja mandaadid* tables each give 1,684 seats across 78 councils. In the latter table, take the Tallinn total once and use the Jõhvi row for the merged council. The national archive's elected-member totals independently sum to 1,684. The nationwide party feed supplies votes and percentages. Use the council result reports below for the seat split. [2025 municipal archive](https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/kohaliku-omavalitsuse-volikogu-valimised-2025) · [National municipal archive](https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/toimunud-kohaliku-omavalitsuse-volikogu) · [National party feed](https://kov2025.valimised.ee/resources/election-result-by-party/data.json)
 
 Under § 68, municipal mandates take effect the day after the relevant municipal election committee publishes its registration decision. To establish a mandate date, find that decision's publication date for the council. [Municipal Council Election Act, § 68](https://www.riigiteataja.ee/et/akt/120052025003#para68)
 
@@ -167,6 +167,21 @@ For the 2013 municipal election, the [English series](https://www.valimised.ee/e
 In 2021, the final audit places the invalid ballot before counting. Add it to the 1,966 paper overrides for 1,967 pre-count exclusions and record it in `invalid_in_cancelled`. The detailed result and group totals give 273,620 counted and valid ballots. The advance-voting table includes these 273,620 ballots. [Local Government Council Election Act, § 54²(3) and (5)](https://www.riigiteataja.ee/akt/103012020011#para54b2) · [2021 final audit, PDF pp. 6–7](https://www.valimised.ee/sites/default/files/2022-02/2021%20kohaliku%20omavalitsuse%20valimine%20e-h%C3%A4%C3%A4letamise%20auditi%20l%C3%B5pparuanne.asice) · [2021 detailed result](https://kov2021.valimised.ee/resources/detailed-voting-result/data.json)
 
 In 2025, `status.eVoters` gives 270,818 before invalid ballots were removed and `status.eVotes` gives 270,815 after. [2025 participation notice](https://www.valimised.ee/et/tapsustatud-andmetel-osales-kohalikel-valimistel-592-valijatest) · [2025 detailed result](https://kov2025.valimised.ee/resources/detailed-voting-result/data.json)
+
+#### Initial council mandates in 2021 and 2025
+
+We matched all 3,401 initial winners to the official candidate reports by council code, local district, registration number, name and nomination group. All polling stations were confirmed and electronic votes counted. The total by council also agrees with the sum of the groups’ `numberOfMandates` and the number of rows with `elected` set to true.
+
+| Results | Councils | Districts | Personal | District | Compensation | Party lists | Local alliances | Independents | Total |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| [2021](https://opendata.valimised.ee/api/KOV_2021/RESULTS.xml) | 79 | 89 | 194 | 1,496 | 27 | 963 | 753 | 1 | 1,717 |
+| [2025](https://opendata.valimised.ee/api/KOV_2025/RESULTS.xml) | 78 | 85 | 180 | 1,476 | 28 | 960 | 723 | 1 | 1,684 |
+
+Use only `resultsInAdminUnit` entries with `mandateCount`. Match `adminUnit/code` to a council in the [2021](https://opendata.valimised.ee/api/KOV_2021/ELECTION_CANDIDATES.xml) or [2025](https://opendata.valimised.ee/api/KOV_2025/ELECTION_CANDIDATES.xml) candidate report. The council groups sum to 584,901 and 591,562 valid votes. Exclude county and country subtotals. The results list winners and reserves and omit some other candidates. Use the candidate reports for complete ballot counts.
+
+Count winners by district of candidacy in ascending district number. Tallinn (`0784`) returned 9, 11, 7, 16, 12, 7, 7 and 10 in 2021 and 6, 12, 8, 14, 9, 11, 8 and 11 in 2025. All compensation mandates were in Tallinn. Council `0586` returned 5, 3, 4 and 9 across four districts in 2021. All other councils had one district. A candidate number is unique within that council and election.
+
+The [2021 archive candidate table](https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/kohaliku-omavalitsuse-volikogu-valimised-2021) shows 17 seats in Narva and 31 in Narva-Jõesuu. We use 31 for Narva (`0511`) and 17 for Narva-Jõesuu (`0514`) from the result report. All three checks agree there. The discrepancy does not affect the national total.
 
 #### 2013 municipal group coverage
 

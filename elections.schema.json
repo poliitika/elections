@@ -22,7 +22,7 @@
           ":election:european-parliament:": {"properties": {"term_id": false, "assembly_id": false, "mandates_by_type": false, "municipal": false}},
           ":election:municipal:": {
             "required": ["municipal"],
-            "properties": {"term_id": false, "assembly_id": false, "additional_seat": false, "mandates_by_type": false, "results": false, "districts": false}
+            "properties": {"term_id": false, "assembly_id": false, "additional_seat": false, "results": false, "districts": false}
           }
         }
       }],

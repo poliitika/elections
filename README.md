@@ -35,7 +35,7 @@ For local turnout divide `voters` by `turnout_denominator` within the same counc
 
 Do not join on the municipality name: the 2021 Jõhvi (`0251`) and Toila (`0803`) councils have a single 2025 election entry (`0250`). Use the election-time source label, not a current directory name.
 
-`municipal.results` covers 2017, 2021 and 2025. Sum votes and candidacies across `parties` (by registry ID), `alliances` (all local alliances combined) and `independents`. Only 2017 has verified national seat counts by group. Missing seats are unknown, not zero. These totals do not indicate which lists competed in a particular municipality.
+`municipal.results` covers 2017, 2021 and 2025. Sum votes, candidacies and seats across `parties` (by registry ID), `alliances` (all local alliances combined) and `independents`. Seats are summed across local contests. In 2021 and 2025, `mandates_by_type` groups the same seats by how they were won. See the [initial results](docs/CONTRIBUTING.md#initial-council-mandates-in-2021-and-2025) for the correction to the 2021 Narva and Narva-Jõesuu totals.
 
 ## Parliamentary and assembly results
 

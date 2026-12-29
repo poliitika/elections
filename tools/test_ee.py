@@ -214,11 +214,24 @@ class EstonianElectionTest(unittest.TestCase):
             self.assertEqual(results['independents']['candidates'], local['independent_candidates'])
             groups = parties + [results['alliances'], results['independents']]
             self.assertEqual(sum(r['votes'] for r in groups), row['valid_ballots'])
-            if year == 2017:
-                self.assertEqual(sum(r['seats'] for r in groups), row['seats'])
-                self.assertTrue(all(r['seats'] <= r['candidates'] for r in groups))
-            else:
-                self.assertFalse(any('seats' in r for r in groups))
+            self.assertEqual(sum(r['seats'] for r in groups), row['seats'])
+            self.assertTrue(all(r['seats'] <= r['candidates'] for r in groups))
+
+    def test_initial_council_mandates(self):
+        for year, split, types in [(2021, (963, 753, 1), (194, 1496, 27)),
+                                   (2025, (960, 723, 1), (180, 1476, 28))]:
+            row = MUNICIPAL[f'ee:election:municipal:{year}']
+            local = row['municipal']
+            self.assertIn(f'https://opendata.valimised.ee/api/KOV_{year}/RESULTS.xml', local['council_sources'])
+            results = local['results']
+            self.assertEqual((sum(g['seats'] for g in results['parties'].values()),
+                              results['alliances']['seats'], results['independents']['seats']), split)
+            self.assertEqual(row['mandates_by_type'], dict(zip(('personal', 'district', 'compensation'), types)))
+            self.assertEqual(sum(types), row['seats'])
+        row = MUNICIPAL['ee:election:municipal:2021']
+        councils = row['municipal']['councils']
+        self.assertEqual((councils['0511']['seats'], councils['0514']['seats']), (31, 17))
+        self.assertIn('municipal', {f['field'] for f in row['flags']})
 
     def test_council_counts(self):
         for year in (2021, 2025):

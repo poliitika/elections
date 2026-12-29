@@ -33,7 +33,9 @@
     "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_puo_maa.xml.zip",
     "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.xml.zip",
     "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_puo_maa.xml.zip",
-    "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.xml.zip"
+    "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.xml.zip",
+    "https://tulospalvelu.vaalit.fi/E-2015/e-2015_puo_maa.xml.zip",
+    "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.xml.zip"
   ],
   "retrieved_on": "2026-12-29",
   "elections": {
@@ -216,19 +218,19 @@
       "seats": 200,
       "voting_districts": 2142,
       "districts": {
-        "01": {"name": "Helsingin vaalipiiri", "allocated_seats": 22, "turnout_denominator": 521875, "voters": 362247, "valid_ballots": 359875, "candidates": 269},
-        "02": {"name": "Uudenmaan vaalipiiri", "allocated_seats": 35, "turnout_denominator": 747900, "voters": 522469, "valid_ballots": 520119, "candidates": 394},
-        "03": {"name": "Varsinais-Suomen vaalipiiri", "allocated_seats": 17, "turnout_denominator": 387499, "voters": 264597, "valid_ballots": 263394, "candidates": 166},
-        "04": {"name": "Satakunnan vaalipiiri", "allocated_seats": 8, "turnout_denominator": 185799, "voters": 123003, "valid_ballots": 122331, "candidates": 126},
-        "05": {"name": "Ahvenanmaan maakunnan vaalipiiri", "allocated_seats": 1, "turnout_denominator": 27017, "voters": 12479, "valid_ballots": 12187, "candidates": 7},
-        "06": {"name": "Hämeen vaalipiiri", "allocated_seats": 14, "turnout_denominator": 308319, "voters": 203765, "valid_ballots": 202446, "candidates": 127},
-        "07": {"name": "Pirkanmaan vaalipiiri", "allocated_seats": 19, "turnout_denominator": 409815, "voters": 279355, "valid_ballots": 278073, "candidates": 203},
-        "08": {"name": "Kaakkois-Suomen vaalipiiri", "allocated_seats": 17, "turnout_denominator": 387403, "voters": 246895, "valid_ballots": 245545, "candidates": 149},
-        "09": {"name": "Savo-Karjalan vaalipiiri", "allocated_seats": 16, "turnout_denominator": 342671, "voters": 217977, "valid_ballots": 216880, "candidates": 139},
-        "10": {"name": "Vaasan vaalipiiri", "allocated_seats": 16, "turnout_denominator": 369917, "voters": 246905, "valid_ballots": 245817, "candidates": 156},
-        "11": {"name": "Keski-Suomen vaalipiiri", "allocated_seats": 10, "turnout_denominator": 226176, "voters": 151906, "valid_ballots": 151269, "candidates": 127},
-        "12": {"name": "Oulun vaalipiiri", "allocated_seats": 18, "turnout_denominator": 386036, "voters": 250800, "valid_ballots": 249652, "candidates": 165},
-        "13": {"name": "Lapin vaalipiiri", "allocated_seats": 7, "turnout_denominator": 162906, "voters": 101458, "valid_ballots": 100871, "candidates": 118}
+        "01": {"name": "Helsingin vaalipiiri", "allocated_seats": 22, "elected_candidates": 22, "turnout_denominator": 521875, "voters": 362247, "valid_ballots": 359875, "candidates": 269},
+        "02": {"name": "Uudenmaan vaalipiiri", "allocated_seats": 35, "elected_candidates": 35, "turnout_denominator": 747900, "voters": 522469, "valid_ballots": 520119, "candidates": 394},
+        "03": {"name": "Varsinais-Suomen vaalipiiri", "allocated_seats": 17, "elected_candidates": 17, "turnout_denominator": 387499, "voters": 264597, "valid_ballots": 263394, "candidates": 166},
+        "04": {"name": "Satakunnan vaalipiiri", "allocated_seats": 8, "elected_candidates": 8, "turnout_denominator": 185799, "voters": 123003, "valid_ballots": 122331, "candidates": 126},
+        "05": {"name": "Ahvenanmaan maakunnan vaalipiiri", "allocated_seats": 1, "elected_candidates": 1, "turnout_denominator": 27017, "voters": 12479, "valid_ballots": 12187, "candidates": 7},
+        "06": {"name": "Hämeen vaalipiiri", "allocated_seats": 14, "elected_candidates": 14, "turnout_denominator": 308319, "voters": 203765, "valid_ballots": 202446, "candidates": 127},
+        "07": {"name": "Pirkanmaan vaalipiiri", "allocated_seats": 19, "elected_candidates": 19, "turnout_denominator": 409815, "voters": 279355, "valid_ballots": 278073, "candidates": 203},
+        "08": {"name": "Kaakkois-Suomen vaalipiiri", "allocated_seats": 17, "elected_candidates": 17, "turnout_denominator": 387403, "voters": 246895, "valid_ballots": 245545, "candidates": 149},
+        "09": {"name": "Savo-Karjalan vaalipiiri", "allocated_seats": 16, "elected_candidates": 16, "turnout_denominator": 342671, "voters": 217977, "valid_ballots": 216880, "candidates": 139},
+        "10": {"name": "Vaasan vaalipiiri", "allocated_seats": 16, "elected_candidates": 16, "turnout_denominator": 369917, "voters": 246905, "valid_ballots": 245817, "candidates": 156},
+        "11": {"name": "Keski-Suomen vaalipiiri", "allocated_seats": 10, "elected_candidates": 10, "turnout_denominator": 226176, "voters": 151906, "valid_ballots": 151269, "candidates": 127},
+        "12": {"name": "Oulun vaalipiiri", "allocated_seats": 18, "elected_candidates": 18, "turnout_denominator": 386036, "voters": 250800, "valid_ballots": 249652, "candidates": 165},
+        "13": {"name": "Lapin vaalipiiri", "allocated_seats": 7, "elected_candidates": 7, "turnout_denominator": 162906, "voters": 101458, "valid_ballots": 100871, "candidates": 118}
       },
       "flags": [
         {
@@ -254,11 +256,217 @@
           "checked_on": "2026-12-21",
           "source": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_alu_maa.xml.zip",
           "comment": "StatFin 13yk counts 1,386,958 advance voters, compared with 1,386,961 in the Ministry inspection file. Both imply 1,596,898 election-day voters."
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-29",
+          "source": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_puo_maa.xml.zip",
+          "comment": "The Ministry’s candidate and nominator results sum to 2,968,462 valid votes, including 122,334 in Satakunta (04). These exceed the StatFin valid ballot counts by three. The cause remains unverified."
         }
       ],
       "advance_voting": {
         "source": "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13yk.px",
         "total": 1386958
+      },
+      "results": {
+        "source": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_puo_maa.xml.zip",
+        "candidates_source": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.xml.zip",
+        "district_votes_source": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_puo_maa.xml.zip",
+        "district_candidates_source": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.xml.zip",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Kansallinen Kokoomus",
+            "kind": "party",
+            "votes": 540212,
+            "candidates": 214,
+            "seats": 37,
+            "district_votes": {"01": 93392, "02": 124754, "03": 55355, "04": 18377, "05": 0, "06": 43544, "07": 54648, "08": 38947, "09": 24980, "10": 29195, "11": 19776, "12": 27089, "13": 10155},
+            "district_candidates": {"01": 22, "02": 35, "03": 15, "04": 14, "05": 0, "06": 14, "07": 19, "08": 17, "09": 16, "10": 16, "11": 14, "12": 18, "13": 14},
+            "district_seats": {"01": 6, "02": 9, "03": 4, "04": 1, "05": 0, "06": 3, "07": 4, "08": 3, "09": 2, "10": 2, "11": 1, "12": 2, "13": 0}
+          },
+          {
+            "name": "Suomen Sosialidemokraattinen Puolue",
+            "kind": "party",
+            "votes": 490102,
+            "candidates": 216,
+            "seats": 34,
+            "district_votes": {"01": 55874, "02": 86462, "03": 40835, "04": 27631, "05": 0, "06": 44737, "07": 54220, "08": 54604, "09": 34629, "10": 29024, "11": 28710, "12": 22433, "13": 10943},
+            "district_candidates": {"01": 22, "02": 35, "03": 17, "04": 14, "05": 0, "06": 14, "07": 19, "08": 17, "09": 16, "10": 16, "11": 14, "12": 18, "13": 14},
+            "district_seats": {"01": 4, "02": 6, "03": 3, "04": 2, "05": 0, "06": 3, "07": 4, "08": 4, "09": 2, "10": 2, "11": 2, "12": 1, "13": 1}
+          },
+          {
+            "name": "Perussuomalaiset",
+            "kind": "party",
+            "votes": 524054,
+            "candidates": 215,
+            "seats": 38,
+            "district_votes": {"01": 40583, "02": 93411, "03": 50813, "04": 30600, "05": 0, "06": 39537, "07": 49551, "08": 51707, "09": 42696, "10": 38964, "11": 29142, "12": 40429, "13": 16621},
+            "district_candidates": {"01": 22, "02": 35, "03": 17, "04": 14, "05": 0, "06": 14, "07": 19, "08": 17, "09": 16, "10": 16, "11": 14, "12": 18, "13": 13},
+            "district_seats": {"01": 3, "02": 7, "03": 3, "04": 2, "05": 0, "06": 3, "07": 4, "08": 4, "09": 3, "10": 3, "11": 2, "12": 3, "13": 1}
+          },
+          {
+            "name": "Suomen Keskusta",
+            "kind": "party",
+            "votes": 626218,
+            "candidates": 216,
+            "seats": 49,
+            "district_votes": {"01": 25947, "02": 59749, "03": 42763, "04": 25247, "05": 0, "06": 36020, "07": 46189, "08": 61794, "09": 70573, "10": 67333, "11": 40729, "12": 106581, "13": 43293},
+            "district_candidates": {"01": 22, "02": 35, "03": 17, "04": 14, "05": 0, "06": 14, "07": 19, "08": 17, "09": 16, "10": 16, "11": 14, "12": 18, "13": 14},
+            "district_seats": {"01": 1, "02": 4, "03": 3, "04": 2, "05": 0, "06": 3, "07": 3, "08": 5, "09": 6, "10": 5, "11": 4, "12": 9, "13": 4}
+          },
+          {
+            "name": "Vasemmistoliitto",
+            "kind": "party",
+            "votes": 211702,
+            "candidates": 216,
+            "seats": 12,
+            "district_votes": {"01": 35435, "02": 22698, "03": 27001, "04": 11730, "05": 0, "06": 12182, "07": 21780, "08": 7336, "09": 12750, "10": 7238, "11": 10145, "12": 29580, "13": 13827},
+            "district_candidates": {"01": 22, "02": 35, "03": 17, "04": 14, "05": 0, "06": 14, "07": 19, "08": 17, "09": 16, "10": 16, "11": 14, "12": 18, "13": 14},
+            "district_seats": {"01": 2, "02": 1, "03": 2, "04": 1, "05": 0, "06": 1, "07": 1, "08": 0, "09": 1, "10": 0, "11": 0, "12": 2, "13": 1}
+          },
+          {
+            "name": "Vihreä liitto",
+            "kind": "party",
+            "votes": 253102,
+            "candidates": 208,
+            "seats": 15,
+            "district_votes": {"01": 67806, "02": 52034, "03": 22875, "04": 3335, "05": 0, "06": 10350, "07": 28537, "08": 15664, "09": 14599, "10": 6136, "11": 13599, "12": 15524, "13": 2643},
+            "district_candidates": {"01": 22, "02": 35, "03": 17, "04": 8, "05": 0, "06": 14, "07": 19, "08": 17, "09": 16, "10": 16, "11": 14, "12": 18, "13": 12},
+            "district_seats": {"01": 5, "02": 3, "03": 1, "04": 0, "05": 0, "06": 0, "07": 2, "08": 1, "09": 1, "10": 0, "11": 1, "12": 1, "13": 0}
+          },
+          {
+            "name": "Suomen ruotsalainen kansanpuolue",
+            "kind": "party",
+            "votes": 144802,
+            "candidates": 104,
+            "seats": 9,
+            "district_votes": {"01": 24645, "02": 53232, "03": 13111, "04": 426, "05": 0, "06": 0, "07": 0, "08": 728, "09": 0, "10": 50777, "11": 0, "12": 1413, "13": 470},
+            "district_candidates": {"01": 22, "02": 35, "03": 2, "04": 5, "05": 0, "06": 0, "07": 0, "08": 4, "09": 0, "10": 16, "11": 0, "12": 16, "13": 4},
+            "district_seats": {"01": 1, "02": 4, "03": 1, "04": 0, "05": 0, "06": 0, "07": 0, "08": 0, "09": 0, "10": 3, "11": 0, "12": 0, "13": 0}
+          },
+          {
+            "name": "Suomen Kristillisdemokraatit (KD)",
+            "kind": "party",
+            "votes": 105134,
+            "candidates": 193,
+            "seats": 5,
+            "district_votes": {"01": 6407, "02": 13750, "03": 6319, "04": 3525, "05": 0, "06": 12412, "07": 13553, "08": 11056, "09": 13578, "10": 14076, "11": 6656, "12": 2690, "13": 1112},
+            "district_candidates": {"01": 21, "02": 35, "03": 17, "04": 14, "05": 0, "06": 14, "07": 19, "08": 17, "09": 16, "10": 16, "11": 14, "12": 9, "13": 1},
+            "district_seats": {"01": 0, "02": 1, "03": 0, "04": 0, "05": 0, "06": 1, "07": 1, "08": 0, "09": 1, "10": 1, "11": 0, "12": 0, "13": 0}
+          },
+          {
+            "name": "Suomen Työväenpuolue STP",
+            "kind": "party",
+            "votes": 984,
+            "candidates": 33,
+            "seats": 0,
+            "district_votes": {"01": 244, "02": 174, "03": 184, "04": 39, "05": 0, "06": 0, "07": 61, "08": 53, "09": 130, "10": 64, "11": 35, "12": 0, "13": 0},
+            "district_candidates": {"01": 16, "02": 3, "03": 5, "04": 1, "05": 0, "06": 0, "07": 1, "08": 1, "09": 3, "10": 2, "11": 1, "12": 0, "13": 0},
+            "district_seats": {"01": 0, "02": 0, "03": 0, "04": 0, "05": 0, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 0, "13": 0}
+          },
+          {
+            "name": "Itsenäisyyspuolue",
+            "kind": "party",
+            "votes": 13638,
+            "candidates": 151,
+            "seats": 0,
+            "district_votes": {"01": 1242, "02": 2131, "03": 963, "04": 436, "05": 0, "06": 742, "07": 2289, "08": 1806, "09": 705, "10": 1461, "11": 379, "12": 1038, "13": 446},
+            "district_candidates": {"01": 19, "02": 27, "03": 12, "04": 11, "05": 0, "06": 9, "07": 18, "08": 8, "09": 8, "10": 13, "11": 6, "12": 9, "13": 11},
+            "district_seats": {"01": 0, "02": 0, "03": 0, "04": 0, "05": 0, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 0, "13": 0}
+          },
+          {
+            "name": "Köyhien Asialla",
+            "kind": "party",
+            "votes": 623,
+            "candidates": 5,
+            "seats": 0,
+            "district_votes": {"01": 328, "02": 295, "03": 0, "04": 0, "05": 0, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 0, "13": 0},
+            "district_candidates": {"01": 1, "02": 4, "03": 0, "04": 0, "05": 0, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 0, "13": 0},
+            "district_seats": {"01": 0, "02": 0, "03": 0, "04": 0, "05": 0, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 0, "13": 0}
+          },
+          {
+            "name": "Piraattipuolue",
+            "kind": "party",
+            "votes": 25086,
+            "candidates": 123,
+            "seats": 0,
+            "district_votes": {"01": 5119, "02": 5893, "03": 2008, "04": 388, "05": 0, "06": 1658, "07": 3037, "08": 1085, "09": 1269, "10": 933, "11": 1264, "12": 1614, "13": 818},
+            "district_candidates": {"01": 22, "02": 29, "03": 9, "04": 2, "05": 0, "06": 7, "07": 19, "08": 5, "09": 4, "10": 5, "11": 8, "12": 8, "13": 5},
+            "district_seats": {"01": 0, "02": 0, "03": 0, "04": 0, "05": 0, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 0, "13": 0}
+          },
+          {
+            "name": "Muutos 2011",
+            "kind": "party",
+            "votes": 7442,
+            "candidates": 72,
+            "seats": 0,
+            "district_votes": {"01": 480, "02": 3473, "03": 172, "04": 393, "05": 0, "06": 632, "07": 486, "08": 199, "09": 277, "10": 228, "11": 86, "12": 797, "13": 219},
+            "district_candidates": {"01": 3, "02": 26, "03": 3, "04": 8, "05": 0, "06": 5, "07": 3, "08": 4, "09": 3, "10": 3, "11": 2, "12": 7, "13": 5},
+            "district_seats": {"01": 0, "02": 0, "03": 0, "04": 0, "05": 0, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 0, "13": 0}
+          },
+          {
+            "name": "Suomen Kommunistinen Puolue",
+            "kind": "party",
+            "votes": 7529,
+            "candidates": 112,
+            "seats": 0,
+            "district_votes": {"01": 1485, "02": 1189, "03": 664, "04": 127, "05": 0, "06": 489, "07": 1130, "08": 286, "09": 639, "10": 200, "11": 639, "12": 396, "13": 285},
+            "district_candidates": {"01": 22, "02": 16, "03": 15, "04": 3, "05": 0, "06": 5, "07": 10, "08": 5, "09": 8, "10": 3, "11": 9, "12": 7, "13": 9},
+            "district_seats": {"01": 0, "02": 0, "03": 0, "04": 0, "05": 0, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 0, "13": 0}
+          },
+          {
+            "name": "Kommunistinen Työväenpuolue - Rauhan ja Sosialismin puolesta",
+            "kind": "party",
+            "votes": 1103,
+            "candidates": 30,
+            "seats": 0,
+            "district_votes": {"01": 76, "02": 262, "03": 63, "04": 80, "05": 0, "06": 143, "07": 123, "08": 106, "09": 55, "10": 57, "11": 31, "12": 68, "13": 39},
+            "district_candidates": {"01": 4, "02": 7, "03": 2, "04": 4, "05": 0, "06": 3, "07": 2, "08": 2, "09": 1, "10": 1, "11": 1, "12": 1, "13": 2},
+            "district_seats": {"01": 0, "02": 0, "03": 0, "04": 0, "05": 0, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 0, "13": 0}
+          },
+          {
+            "name": "Åländsk samling",
+            "kind": "joint_list",
+            "list_number": 1,
+            "votes": 10910,
+            "candidates": 4,
+            "seats": 1,
+            "district_votes": {"01": 0, "02": 0, "03": 0, "04": 0, "05": 10910, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 0, "13": 0},
+            "district_candidates": {"01": 0, "02": 0, "03": 0, "04": 0, "05": 4, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 0, "13": 0},
+            "district_seats": {"01": 0, "02": 0, "03": 0, "04": 0, "05": 1, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 0, "13": 0}
+          },
+          {
+            "name": "Liberalerna på Åland",
+            "kind": "joint_list",
+            "list_number": 2,
+            "votes": 1277,
+            "candidates": 3,
+            "seats": 0,
+            "district_votes": {"01": 0, "02": 0, "03": 0, "04": 0, "05": 1277, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 0, "13": 0},
+            "district_candidates": {"01": 0, "02": 0, "03": 0, "04": 0, "05": 3, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 0, "13": 0},
+            "district_seats": {"01": 0, "02": 0, "03": 0, "04": 0, "05": 0, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 0, "13": 0}
+          },
+          {
+            "name": "Pirkanmaan Sitoutumattomat yhteislista",
+            "kind": "joint_list",
+            "list_number": 14,
+            "votes": 2469,
+            "candidates": 17,
+            "seats": 0,
+            "district_votes": {"01": 0, "02": 0, "03": 0, "04": 0, "05": 0, "06": 0, "07": 2469, "08": 0, "09": 0, "10": 0, "11": 0, "12": 0, "13": 0},
+            "district_candidates": {"01": 0, "02": 0, "03": 0, "04": 0, "05": 0, "06": 0, "07": 17, "08": 0, "09": 0, "10": 0, "11": 0, "12": 0, "13": 0},
+            "district_seats": {"01": 0, "02": 0, "03": 0, "04": 0, "05": 0, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 0, "13": 0}
+          }
+        ],
+        "independents": {
+          "votes": 2075,
+          "candidates": 14,
+          "seats": 0,
+          "district_votes": {"01": 812, "02": 612, "03": 268, "04": 0, "05": 0, "06": 0, "07": 0, "08": 174, "09": 0, "10": 131, "11": 78, "12": 0, "13": 0},
+          "district_candidates": {"01": 7, "02": 2, "03": 1, "04": 0, "05": 0, "06": 0, "07": 0, "08": 1, "09": 0, "10": 1, "11": 2, "12": 0, "13": 0},
+          "district_seats": {"01": 0, "02": 0, "03": 0, "04": 0, "05": 0, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 0, "13": 0}
+        }
       }
     },
     "fi:election:parliament:2019": {

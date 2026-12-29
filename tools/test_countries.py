@@ -72,6 +72,7 @@ class CountryTest(unittest.TestCase):
     def test_finnish_nomination_totals(self):
         data = json.loads((ROOT / 'data/fi.json').read_text(encoding='utf-8'))
         for year, party, joint, independent in [
+                (2015, (15, 2108, 2951731, 199), (3, 24, 14656, 1), (1, 14, 2075, 0)),
                 (2019, (19, 2332, 2992334, 198), (17, 123, 82970, 2), (1, 13, 6612, 0)),
                 (2023, (22, 2393, 3080434, 199), (5, 23, 14614, 1), (1, 8, 556, 0))]:
             row = data['elections'][f'fi:election:parliament:{year}']
@@ -89,7 +90,8 @@ class CountryTest(unittest.TestCase):
                     self.assertEqual(count, row['districts']['05'][total])
 
     def test_constituency_results(self):
-        for cc, year, size in [('fi', 2019, 36), ('fi', 2023, 27), ('lv', 2022, 19), ('lv', 2026, 14)]:
+        for cc, year, size in [('fi', 2015, 18), ('fi', 2019, 36), ('fi', 2023, 27),
+                               ('lv', 2018, 16), ('lv', 2022, 19), ('lv', 2026, 14)]:
             data = json.loads((ROOT / f'data/{cc}.json').read_text(encoding='utf-8'))
             row = data['elections'][f'{cc}:election:parliament:{year}']
             results = row['results']
@@ -99,11 +101,16 @@ class CountryTest(unittest.TestCase):
             lists = results['other_lists']
             self.assertEqual(len(lists), size)
             groups = [*lists, results['independents']]
+            # The Ministry counted three more votes in Satakunta than StatFin.
+            vote_gap = 3 if (cc, year) == ('fi', 2015) else 0
+            if vote_gap:
+                self.assertIn('results', {f['field'] for f in row['flags']})
             if cc == 'lv':
                 self.assertEqual([g['list_number'] for g in lists], list(range(1, size + 1)))
                 self.assertEqual(results['independents']['candidates'], 0)
             for field, total in [('votes', 'valid_ballots'), ('candidates', 'candidates'), ('seats', 'seats')]:
-                self.assertEqual(sum(g[field] for g in groups), row[total])
+                gap = vote_gap if field == 'votes' else 0
+                self.assertEqual(sum(g[field] for g in groups), row[total] + gap)
                 for g in groups:
                     counts = g['district_' + field]
                     self.assertEqual(counts.keys(), row['districts'].keys())
@@ -113,7 +120,8 @@ class CountryTest(unittest.TestCase):
                 self.assertEqual(len(present), len(set(present)))
                 self.assertEqual(district['allocated_seats'], district['elected_candidates'])
                 for field, key in [('votes', 'valid_ballots'), ('candidates', 'candidates'), ('seats', 'allocated_seats')]:
-                    self.assertEqual(sum(g['district_' + field][code] for g in groups), district[key])
+                    gap = vote_gap if field == 'votes' and code == '04' else 0
+                    self.assertEqual(sum(g['district_' + field][code] for g in groups), district[key] + gap)
                 if cc == 'lv':
                     # The 5% threshold uses valid envelopes nationwide.
                     seats = district['allocated_seats']
@@ -127,7 +135,13 @@ class CountryTest(unittest.TestCase):
 
     def test_lithuanian_results_by_ballot(self):
         data = json.loads((ROOT / 'data/lt.json').read_text(encoding='utf-8'))
+        list_seats = {
+            2016: {'1': 13, '2': 20, '5': 5, '6': 19, '7': 8, '11': 5},
+            2020: {'3': 8, '5': 23, '12': 6, '13': 16, '16': 9, '17': 8},
+            2024: {'3': 18, '8': 6, '11': 8, '12': 14, '13': 17, '14': 7},
+        }
         for year, size, both, first, second, independents in [
+                (2016, 14, 644, (1272734, 1199946, 72788), (916419, 883482, 32937), 5),
                 (2020, 17, 728, (1174725, 1112903, 61822), (924409, 887742, 36667), 4),
                 (2024, 15, 680, (1244050, 1197729, 46321), (878610, 846865, 31745), 2)]:
             row = data['elections'][f'lt:election:parliament:{year}']
@@ -136,9 +150,12 @@ class CountryTest(unittest.TestCase):
             districts = m['single_member_results']
             self.assertEqual(len(lists), size)
             seats = {k: g['seats'] for k, g in lists.items() if g['seats']}
-            self.assertEqual(seats, {'3': 8, '5': 23, '12': 6, '13': 16, '16': 9, '17': 8} if year == 2020
-                             else {'3': 18, '8': 6, '11': 8, '12': 14, '13': 17, '14': 7})
-            self.assertEqual(sum(g['votes'] for g in lists.values()), row['valid_ballots'])
+            self.assertEqual(seats, list_seats[year])
+            credited = sum(g['votes'] for g in lists.values())
+            self.assertEqual(row['valid_ballots'] - credited, 73 if year == 2016 else 0)
+            if year == 2016:
+                self.assertIn('valid_ballots', {f['field'] for f in row['flags']})
+                self.assertEqual({k for k, d in districts.items() if 'runoff' not in d}, {'3', '56', '57'})
             self.assertEqual(sum(g['seats'] for g in lists.values()), m['list_seats'])
             self.assertEqual(sum(g['candidates'] for g in lists.values()), m['list_candidates'])
             self.assertEqual(m['list_candidates'] + m['single_member_candidates'] - both, row['candidates'])

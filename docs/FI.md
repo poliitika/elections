@@ -39,6 +39,25 @@ In 2015 the Ministry reports three more voters and three more valid ballots than
 - **Finland-resident turnout:** the Ministry's [turnout page](https://tulospalvelu.vaalit.fi/EKV-2023/en/aanestys1.html) and table 13sx give 3,078,010 / 4,277,487 = **72.0%**. [Table 13sv](https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13sv.px) gives 32,028 / 262,950 = **12.2%** for Finnish citizens living abroad. These are residence categories, not voting locations. For 2023, table 13sv does not give invalid-ballot counts by residence; do not combine resident voter counts with worldwide valid or invalid ballots.
 - **Candidates, constituencies and seats:** [table 13sm](https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13sm.px) gives 2,424 candidates for 2023 / Candidates / Total sex / Total age / Whole country. The 13 constituency rows, including Åland, sum to the same total. The regional export gives 200 seats; the 13 constituency rows in [table 13t4](https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13t4.px) sum to 200 elected MPs. Constituencies are not polling districts. For `districts`, keep the Ministry's two-digit `identifier` (area type `V`, inspection count `INSP`). Read the Finnish `name`, `number-to-be-elected`, `eligible-voters-total`, `total-votes` and `approved-total-votes` directly from that area, not its children. Prefix the identifier with `VP` to match 13sm and 13t4. Each seat allocation agrees with the number elected.
 
+## 2015 initial winners
+
+On 29 December 2026 we verified **200 initial winners** in the 19 April 2015 election. The [Ministry of Justice](https://tulospalvelu.vaalit.fi/E-2015/en/ladattavat_tiedostot.html) permits free use and holds users responsible for lawful handling of personal data. We checked the published MD5 values against the uncompressed [candidate](https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.xml.zip), [nominator](https://tulospalvelu.vaalit.fi/E-2015/e-2015_puo_maa.xml.zip) and [regional](https://tulospalvelu.vaalit.fi/E-2015/e-2015_alu_maa.xml.zip) XML files.
+
+| Nomination | Candidacies | Valid votes | Seats |
+| --- | ---: | ---: | ---: |
+| 15 party labels | 2,108 | 2,951,731 | 199 |
+| Three joint lists | 24 | 14,656 | 1 |
+| 14 individual nominations | 14 | 2,075 | 0 |
+| **Total** | **2,146** | **2,968,462** | **200** |
+
+The Ministry's three inspection files agree on **122,334** valid votes in Satakunta (`04`). The [StatFin count](https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13sw.px) is **122,331**. All other constituencies agree. The Ministry’s figures populate `results`. The StatFin series still supplies turnout, advance voters and `valid_ballots`, including 2,968,459 valid ballots nationwide. The reason for the difference remains unknown.
+
+For `calculation-phase="INSP"` and `area-type="V"`, the 180 combinations of constituency and `nominator-number` agreed on candidate ranges, advance votes, polling-day votes, total votes and seats. [The file description, p. 21](https://tulospalvelu.vaalit.fi/E-2015/ohje/EKV2015_CSV_record_description_en.pdf#page=21), explains how the national category `99` combines joint lists and individual nominations. Two joint lists stood in Åland and one in Pirkanmaa. The 14 single entries all used `E` followed by the candidate number.
+
+We applied the [Election Act, §§ 88–91 and 110](https://www.finlex.fi/fi/lainsaadanto/1998/714), grouping candidates by constituency and `electoral-alliance-number`. Of 173 groups, seven pooled votes across two lists and won six seats. Dividing each group's votes by personal vote rank and sorting the exact quotients within each constituency reproduced all 2,146 final positions with the published order for ties. All three pairs of equal quotients fell below the last seat. No personal vote tie within a group affected a winner.
+
+The top places up to `allocated_seats` matched all 200 [XML winners](https://tulospalvelu.vaalit.fi/E-2015/ohje/election-schemas.zip) (`elected-information="1"`). Votes and comparative indices also matched for all winners and 73 substitutes (`2`) in the 13 constituency reports from [Helsinki](https://tulospalvelu.vaalit.fi/E-2015/en/val01.html) through [Lapland](https://tulospalvelu.vaalit.fi/E-2015/en/val13.html). The seat totals exclude substitutes. Candidate numbering starts at 2 in each constituency. The 200 winners share 131 numbers. These checks identify results within this election only.
+
 ## 2019 initial winners
 
 On 29 December 2026 we checked **200 initial winners** in the 14 April 2019 direct election. The [Ministry of Justice](https://tulospalvelu.vaalit.fi/EKV-2019/en/ladattavat_tiedostot.html) permits free use and holds users responsible for lawful handling of personal data. We checked the published MD5 values against the uncompressed [nominator](https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_puo_maa.xml.zip), [candidate](https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.xml.zip) and [regional](https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_alu_maa.xml.zip) XML files.

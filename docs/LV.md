@@ -60,6 +60,25 @@ The 12th Saeima [first sat on 4 November 2014](https://www.saeima.lv/lv/sasaukum
 
 The [CVK overview](https://arhivs.cvk.lv/lv/13-saeimas-velesanas/) reports 1,461 registered candidates on 16 lists. The [results archive](https://arhivs.cvk.lv/lv/13-saeimas-velesanu-rezultati/) gives turnout to three decimal places (54.558%). Each list's five district vote counts sum to its national total. The district results also match the [pre-election seat allocation](https://www.vestnesis.lv/op/2018/117.10). The June register used to allocate seats counted 1,548,100 electors; the October turnout denominator was 1,548,673.
 
+### Initial allocation for the 6 October 2018 election
+
+On 29 December 2026 we checked the [16 ballot lists](https://arhivs.cvk.lv/lv/13-saeimas-kandidatu-saraksti/) against the CVK’s [open data](https://data.gov.lv/dati/dataset/13-saeimas-velesanas) (CC0). The [registered total](https://arhivs.cvk.lv/lv/13-saeimas-velesanas/), the sum of the list counts and the number of distinct candidate result IDs all equal **1,461**. [Sections 9–11 of the election law](https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=06.10.2018#p9) allowed parties and associations of parties to submit lists. Each candidate had to agree in writing to stand on a single list in one constituency. Each list could have up to three more candidates than its constituency had seats.
+
+The [constituency returns](https://arhivs.cvk.lv/lv/13-saeimas-velesanu-rezultati/) account for all 839,000 valid papers. Seven lists reached 5% of the 843,920 valid envelopes nationally. Applying the [section 38 divisors](https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=06.10.2018#p38) of 1, 3, 5 and so on to constituency votes reproduced all 80 seat counts. The numbered columns identify the winning ballot lists.
+
+| Constituency | Candidates | 2 | 4 | 9 | 10 | 13 | 15 | 16 | Elected |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Rīga | 500 | 5 | 4 | 11 | 5 | 3 | 5 | 2 | 35 |
+| Vidzeme | 350 | 5 | 4 | 3 | 4 | 2 | 4 | 3 | 25 |
+| Latgale | 217 | 2 | 1 | 6 | 1 | 1 | 1 | 2 | 14 |
+| Kurzeme | 182 | 2 | 2 | 1 | 1 | 1 | 3 | 2 | 12 |
+| Zemgale | 212 | 2 | 2 | 2 | 2 | 1 | 3 | 2 | 14 |
+| **Total** | **1,461** | **16** | **13** | **23** | **13** | **8** | **16** | **11** | **100** |
+
+In each of the 16 `candidate-list-results-nr-*.json` files, count each candidate once. `Region.Code` matches the district key. In `LocationResults` the constituency entry (`Location.Type` 1) and the national entry (type 0) give identical marks and scores for that candidate. The [section 39](https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=06.10.2018#p39) score (`Points.Count`) equals constituency list votes plus `PlusCount.Count` minus `MinusCount.Count` for all 1,461 entries. This score determines rank and cannot serve as a personal vote count. We broke ties by original position (`Number`). No tie crossed a seat boundary.
+
+The 100 highest qualifying entries within their constituency lists matched [`electedCandidates.json`](https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json) by result ID, constituency, list, original position and both name fields. The [CVK elected returns](https://arhivs.cvk.lv/lv/13-saeima-ieveletie-deputati/) confirm the constituency, list and exact full spelling for all 100. Original positions run from 1 to the candidate count on each constituency list. The winners have only 16 distinct positions and 40 distinct pairs of constituency and position. Adding the list distinguishes all 100. For 54 winners the final rank differs from the original position. The other 1,361 candidacies were unsuccessful in the initial allocation.
+
 ## 14th Saeima, 2022
 
 The CVK [overview](https://arhivs.cvk.lv/lv/14-saeimas-velesanas/) gives the polling day and national turnout. The [results archive](https://arhivs.cvk.lv/lv/14-saeimas-velesanu-rezultati/) gives the five district rolls, participation, valid envelopes and valid papers. Each of the 19 list vote totals matches the sum across the five districts, which elected 36, 26, 13, 12 and 13 MPs respectively. The [CVK comparison](https://www.cvk.lv/jaunums/izlozeti-15-saeimas-velesanam-registreto-deputatu-kandidatu-sarakstu-kartas-numuri) confirms 1,829 candidates. [Decision No. 17 of 2 June](https://likumi.lv/ta/id/332998) confirms the same seat allocations **before** voting. Its May register counts are not the October turnout denominators. District keys follow the order in the CVK results, not polling station IDs. As in 2026, do not interpret the gap between voters and valid ballot papers as a count of physical invalid papers.

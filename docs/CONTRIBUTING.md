@@ -183,6 +183,19 @@ Count winners by district of candidacy in ascending district number. Tallinn (`0
 
 The [2021 archive candidate table](https://www.valimised.ee/et/valimiste-arhiiv/kohaliku-omavalitsuse-volikogu-valimised/kohaliku-omavalitsuse-volikogu-valimised-2021) shows 17 seats in Narva and 31 in Narva-Jõesuu. We use 31 for Narva (`0511`) and 17 for Narva-Jõesuu (`0514`) from the result report. All three checks agree there. The discrepancy does not affect the national total.
 
+#### Initial council mandates in 2017
+
+The [official archive](https://www.valimised.ee/sites/default/files/2022-02/KOV2017_election_result_data.zip) contains 79 detailed council reports and national results and turnout reports. We checked all 106 districts, 11,804 candidacies and 1,729 initial mandates. We publish the council totals here. These checks do not establish identities across elections.
+
+1. Match the four-digit code in each `DETAILED_RESULT_PARISH` filename to the `adminUnit/code` in the `RESULTS` and `POSTELECTION_PARTICIPATION_INFO` reports. Use only units with a `mandateCount`. Exclude the 15 county totals and the national total. Check the electorate and participants against the council’s `KOKKU` row. Together the councils report 1,100,647 registered voters and 586,519 participants.
+2. Count the candidates under each `districtNumber` by nomination type. Sum the paper and electronic votes for each entry and compare them with the total marked `R`. The 582,542 valid votes reconcile by district, council and national nomination group. All 557 polling stations and electronic voting were confirmed.
+3. Match each `elected` entry marked true to the same council’s `electedPersons` by registration number, name, vote count and nomination. Party lists won 979 seats, local alliances 747 and independents three.
+4. Apply [§§ 56 and 56¹ of the law in force on 15 October 2017](https://www.riigiteataja.ee/akt/121062016008). A candidate reached the personal quota when votes times district seats equalled or exceeded valid district votes. Outside Tallinn, check the remaining seats by district using d’Hondt, the council-wide 5% threshold and divisors starting after each list’s personal seats. In Tallinn, account for the district quotas before allocating the remaining seats citywide. The allocations matched without ties at the last seat.
+
+The resulting 179 personal, 1,519 district list and 31 compensation seats sum to 1,729. Tallinn alone used compensation mandates. Its eight districts had 9, 10, 8, 16, 11, 8, 7 and 10 allocated seats. Grouping the winners by district of candidacy gives 9, 8, 8, 18, 12, 7, 6 and 11 instead.
+
+**Tartu discrepancy.** In Tartu city (`0793`), the XML labels 41 seats as `KM` under `compensationMandates`. Tartu had a single district, with eight personal mandates and 41 list mandates under § 56. The district calculation reproduces the published seats for every list. The snapshot counts the 41 as `district` and flags the conflicting label. This classification changes no winner.
+
 #### 2013 municipal group coverage
 
 The *Valimistel osalemine* table records 14,784 candidacies and 2,951 elected candidates for the 20 October 2013 election across 215 municipalities. Its party labels are the names in use at the election. [Statistical volume, PDF pp. 114–115](https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=115) · [Estonian party registry snapshot](https://github.com/poliitika/parties/blob/main/data/ee.json)

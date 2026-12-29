@@ -218,23 +218,36 @@ class EstonianElectionTest(unittest.TestCase):
             self.assertTrue(all(r['seats'] <= r['candidates'] for r in groups))
 
     def test_initial_council_mandates(self):
-        for year, split, types in [(2021, (963, 753, 1), (194, 1496, 27)),
+        for year, split, types in [(2017, (979, 747, 3), (179, 1519, 31)),
+                                   (2021, (963, 753, 1), (194, 1496, 27)),
                                    (2025, (960, 723, 1), (180, 1476, 28))]:
             row = MUNICIPAL[f'ee:election:municipal:{year}']
             local = row['municipal']
-            self.assertIn(f'https://opendata.valimised.ee/api/KOV_{year}/RESULTS.xml', local['council_sources'])
+            source = ('https://www.valimised.ee/sites/default/files/2022-02/KOV2017_election_result_data.zip'
+                      if year == 2017 else f'https://opendata.valimised.ee/api/KOV_{year}/RESULTS.xml')
+            self.assertIn(source, local['council_sources'])
             results = local['results']
             self.assertEqual((sum(g['seats'] for g in results['parties'].values()),
                               results['alliances']['seats'], results['independents']['seats']), split)
             self.assertEqual(row['mandates_by_type'], dict(zip(('personal', 'district', 'compensation'), types)))
             self.assertEqual(sum(types), row['seats'])
+        row = MUNICIPAL['ee:election:municipal:2017']
+        tartu = row['municipal']['councils']['0793']
+        self.assertEqual((tartu['seats'], tartu['district_candidates']), (49, {'1': 360}))
+        self.assertIn('mandates_by_type', {f['field'] for f in row['flags']})
         row = MUNICIPAL['ee:election:municipal:2021']
         councils = row['municipal']['councils']
         self.assertEqual((councils['0511']['seats'], councils['0514']['seats']), (31, 17))
         self.assertIn('municipal', {f['field'] for f in row['flags']})
 
     def test_council_counts(self):
-        for year in (2021, 2025):
+        multi_district = {
+            2017: {'0205': 5, '0214': 2, '0293': 2, '0486': 5, '0586': 5,
+                   '0624': 2, '0698': 5, '0712': 2, '0784': 8},
+            2021: {'0784': 8, '0586': 4},
+            2025: {'0784': 8},
+        }
+        for year, expected in multi_district.items():
             row = MUNICIPAL[f'ee:election:municipal:{year}']
             local = row['municipal']
             self.assertTrue(set(local['council_sources']).issubset(SNAPSHOT['sources']))
@@ -251,11 +264,10 @@ class EstonianElectionTest(unittest.TestCase):
                 self.assertEqual(sum(c[k] for c in councils.values()), local[k] if k in groups else row[k])
             sizes = {k: len(v['district_candidates']) for k, v in councils.items()}
             self.assertEqual(sum(sizes.values()), row['electoral_districts'])
-            self.assertEqual({k: n for k, n in sizes.items() if n > 1},
-                             {'0784': 8, '0586': 4} if year == 2021 else {'0784': 8})
+            self.assertEqual({k: n for k, n in sizes.items() if n > 1}, expected)
             self.assertEqual(councils['0784']['name'], 'Tallinn')
             self.assertEqual(set(councils) & {'0250', '0251', '0803'},
-                             {'0251', '0803'} if year == 2021 else {'0250'})
+                             {'0251', '0803'} if year < 2025 else {'0250'})
 
     def test_districts(self):
         for key, row in PARLIAMENTARY.items():

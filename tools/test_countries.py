@@ -73,7 +73,7 @@ class CountryTest(unittest.TestCase):
         for year, candidates, runoff_count, pct in [(2012, (1927, 1872, 978), 67, 35.91),
                                                      (2016, (1415, 1386, 673), 68, 38.10),
                                                      (2020, (1754, 1724, 758), 68, 39.24),
-                                                     (2024, (1740, 1721, 699), 63, 41.31)]:
+                                                     (2024, (1740, 1721, 699), 63, 41.41)]:
             row = data['elections'][f'lt:election:parliament:{year}']
             tiers = row['mixed_member']
             runoff = tiers['runoff']
@@ -95,8 +95,10 @@ class CountryTest(unittest.TestCase):
             self.assertEqual((row['candidates'], tiers['list_candidates'], tiers['single_member_candidates']), candidates)
             self.assertLess(row['election_date'], runoff['election_date'])
             self.assertEqual((runoff['electoral_districts'], runoff['turnout_percent']), (runoff_count, pct))
-            if year != 2024:
-                self.assertEqual(round(runoff['voters'] * 100 / runoff['turnout_denominator'], 2), pct)
+            self.assertEqual(round(runoff['voters'] * 100 / runoff['turnout_denominator'], 2), pct)
+            if year == 2024:
+                self.assertEqual((runoff['voters'], runoff['turnout_denominator']), (878610, 2121562))
+                self.assertIn('mixed_member', {f['field'] for f in row['flags']})
 
     def test_latvian_envelopes(self):
         data = json.loads((ROOT / 'data/lv.json').read_text(encoding='utf-8'))

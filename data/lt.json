@@ -3,6 +3,8 @@
   "sources": [
     "https://www2.lrs.lt/sip/portal.show?p_k=2&p_r=8787",
     "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/ba0c2d3099e711ef955ff95815eb5ce5",
+    "https://e-seimas.lrs.lt/rs/lasupplement/TAD/ba0c2d3099e711ef955ff95815eb5ce5/bb44110299e711ef955ff95815eb5ce5/format/ISO_PDF/",
+    "https://pre-prod.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiVienm.html",
     "https://e-seimas.lrs.lt/rs/lasupplement/TAD/ba0c2d3099e711ef955ff95815eb5ce5/bb44110599e711ef955ff95815eb5ce5/format/ISO_PDF/",
     "https://www2.lrs.lt/sip/getFile3?p_fid=85541",
     "https://www2.lrs.lt/sip/getFile3?p_fid=85536",
@@ -30,7 +32,7 @@
     "https://www.vrk.lt/statiniai/puslapiai/2013_seimo_rinkimai/output_lt/rezultatai_vienmand_apygardose/rezultatai_vienmand_apygardose1turas.html",
     "https://www.vrk.lt/statiniai/puslapiai/2013_seimo_rinkimai/output_lt/rezultatai_vienmand_apygardose2/rezultatai_vienmand_apygardose2turas.html"
   ],
-  "retrieved_on": "2026-12-21",
+  "retrieved_on": "2026-12-29",
   "elections": {
     "lt:election:parliament:2024": {
       "election_date": "2024-10-13",
@@ -56,9 +58,19 @@
         "runoff": {
           "election_date": "2024-10-27",
           "electoral_districts": 63,
-          "turnout_percent": 41.31
+          "turnout_denominator": 2121562,
+          "voters": 878610,
+          "turnout_percent": 41.41
         }
-      }
+      },
+      "flags": [
+        {
+          "field": "mixed_member",
+          "checked_on": "2026-12-29",
+          "comment": "The 63 certified runoff districts and the VRK summary give 878,610 voters on a roll of 2,121,562 (41.41%). The Seimas table reports 41.31%. The difference is unexplained.",
+          "source": "https://www2.lrs.lt/sip/getFile3?p_fid=85541"
+        }
+      ]
     },
     "lt:election:parliament:2020": {
       "election_date": "2020-10-11",

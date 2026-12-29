@@ -64,6 +64,25 @@ The [CVK overview](https://arhivs.cvk.lv/lv/13-saeimas-velesanas/) reports 1,461
 
 The CVK [overview](https://arhivs.cvk.lv/lv/14-saeimas-velesanas/) gives the polling day and national turnout. The [results archive](https://arhivs.cvk.lv/lv/14-saeimas-velesanu-rezultati/) gives the five district rolls, participation, valid envelopes and valid papers. Each of the 19 list vote totals matches the sum across the five districts, which elected 36, 26, 13, 12 and 13 MPs respectively. The [CVK comparison](https://www.cvk.lv/jaunums/izlozeti-15-saeimas-velesanam-registreto-deputatu-kandidatu-sarakstu-kartas-numuri) confirms 1,829 candidates. [Decision No. 17 of 2 June](https://likumi.lv/ta/id/332998) confirms the same seat allocations **before** voting. Its May register counts are not the October turnout denominators. District keys follow the order in the CVK results, not polling station IDs. As in 2026, do not interpret the gap between voters and valid ballot papers as a count of physical invalid papers.
 
+### Initial allocation for the 1 October 2022 election
+
+[Constitution articles 5–6](https://likumi.lv/ta/id/57980-latvijas-republikas-satversme?version_date=01.10.2022#p5) provide for 100 members elected directly by proportional representation. Under the [election law in force](https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=01.10.2022#p10), section 10(3) limited each candidate to one list in one constituency. Section 11, point 1 required each candidate's signed agreement to stand.
+
+On 2026-12-29 we compared the CVK's [elected returns](https://arhivs.cvk.lv/lv/14-saeima-ieveletie-deputati/) with its [open data](https://data.gov.lv/dati/dataset/14-saeimas-velesanas-sv2022) (CC0). The columns below use ballot list numbers. Seven lists reached 5% of the 914,022 valid envelopes nationally. Applying the [section 38 divisors](https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=01.10.2022#p38) of 1, 3, 5 and so on to constituency list votes reproduced all 95 district-by-list allocations, including zero seats for the other 12 lists.
+
+| Constituency | Candidates | 1 | 3 | 8 | 11 | 12 | 15 | 18 | Elected |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Rīga | 649 | 11 | 3 | 5 | 4 | 4 | 5 | 4 | 36 |
+| Vidzeme | 440 | 8 | 4 | 1 | 4 | 2 | 2 | 5 | 26 |
+| Latgale | 264 | 2 | 3 | 4 | 1 | 1 | 1 | 1 | 13 |
+| Kurzeme | 229 | 2 | 3 | 0 | 2 | 1 | 1 | 3 | 12 |
+| Zemgale | 247 | 3 | 3 | 1 | 2 | 1 | 1 | 2 | 13 |
+| **Total** | **1,829** | **26** | **16** | **11** | **13** | **9** | **10** | **15** | **100** |
+
+Count the national summary in each of the 19 `candidate-list-results-nr-*.json` files once. Excluding three rows marked `IsStrikedOut` leaves 1,829 distinct result IDs. Within each constituency and list, we reproduced every `PlaceNumber` by ranking the list vote total plus `PlusCount.Count` minus `MinusCount.Count`, highest first, breaking ties by ascending `Number`. Keep this [section 39](https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=01.10.2022#p39) score separate from personal votes. No tie crossed a seat boundary.
+
+All 100 rows with `IsElected` set to true matched [`electedcandidates.json`](https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json) by `Id`, constituency, list number, `Number`, rank, marks and score. Scope `Number` to the constituency and list. The result files have no separate substitute field. [Sections 41–42](https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=01.10.2022#p41) govern later replacements. The 1,729 remaining results were unsuccessful in the initial allocation. Person identities still require separate verification.
+
 ## 15th Saeima, 2026
 
 The latest completed and confirmed national Saeima election as of 21 December 2026 was held on **3 October 2026**. The Central Election Commission (CVK) [approved the final results on 16 October](https://www.cvk.lv/jaunums/cvk-apstiprina-15-saeimas-velesanu-rezultatus); [decision No. 83](https://www.vestnesis.lv/op/2026/201.5) was published in the official gazette on 19 October. The 15th Saeima [first sat on 3 November](https://www.saeima.lv/lv/sasaukumi/15-saeima/stenogrammas/latvijas-republikas-15-saeimas-rudens-sesijas-pirma-sede-2026-gada-3-novembri/), so `lv:parliament:15` identifies the resulting term, not the polling date. Under [Constitution articles 10–13](https://likumi.lv/ta/en/en/id/57980-latvijas-republikas-satversme), the regular term is four years, elections are on the first Saturday in October, and the new Saeima first sits on the first Tuesday in November. Dissolution has separate timing rules.

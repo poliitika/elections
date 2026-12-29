@@ -1,6 +1,9 @@
 {
   "country_code": "lv",
   "sources": [
+    "https://likumi.lv/ta/id/217505",
+    "https://www.vestnesis.lv/ta/id/217476",
+    "https://www.vestnesis.lv/ta/id/217505",
     "https://www.saeima.lv/lv/sasaukumi/6-saeima/",
     "https://arhivs.cvk.lv/lv/6-saeimas-velesanas/",
     "https://www.vestnesis.lv/ta/id/37396",
@@ -511,30 +514,32 @@
         {
           "field": "candidates",
           "checked_on": "2026-12-29",
-          "comment": "The CVK annual report and 2011 briefing give 1,234 registered candidates. The 13 list counts and 65 district list returns each total 1,235. Kurzeme has 165 result rows against 164 in the candidate statistics. The other four constituencies agree. The cause remains unresolved.",
-          "source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-balsis-kurzemes/"
+          "comment": "CVK Decision No. 52 removed one candidate from list 13 in Kurzeme on 8 September 2010. The archive still shows 165 results there and 83 entries on list 13 nationwide. Excluding that entry from registration counts gives 164 in Kurzeme, 82 on list 13 and 1,234 overall. The archive does not explain why it retains the entry. No seat changes.",
+          "source": "https://www.vestnesis.lv/ta/id/217505"
         }
       ],
       "results": {
         "source": "https://likumi.lv/ta/id/219791",
+        "candidates_source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-saraksti/",
         "district_votes_source": "https://arhivs.cvk.lv/lv/10-saeimas-velesanu-rezultati/",
+        "district_candidates_source": "https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-saraksti/",
         "parties": {},
         "other_lists": [
-          {"name": "\"PCTVL - Par cilvēka tiesībām vienotā Latvijā\"", "kind": "party_or_association", "votes": 13847, "seats": 0, "district_votes": {"1": 5521, "2": 2347, "3": 3661, "4": 551, "5": 1767}, "list_number": 1, "district_seats": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}},
-          {"name": "VIENOTĪBA", "kind": "party_or_association", "votes": 301429, "seats": 33, "district_votes": {"1": 85832, "2": 110194, "3": 19231, "4": 38383, "5": 47789}, "list_number": 2, "district_seats": {"1": 9, "2": 12, "3": 2, "4": 4, "5": 6}},
-          {"name": "\"Ražots Latvijā\"", "kind": "party_or_association", "votes": 9380, "seats": 0, "district_votes": {"1": 2308, "2": 2609, "3": 931, "4": 1789, "5": 1743}, "list_number": 3, "district_seats": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}},
-          {"name": "Politisko partiju apvienība \"Saskaņas Centrs\"", "kind": "party_or_association", "votes": 251400, "seats": 29, "district_votes": {"1": 117064, "2": 38873, "3": 59281, "4": 15534, "5": 20648}, "list_number": 4, "district_seats": {"1": 13, "2": 4, "3": 8, "4": 2, "5": 2}},
-          {"name": "\"Tautas kontrole\"", "kind": "party_or_association", "votes": 4002, "seats": 0, "district_votes": {"1": 1048, "2": 1097, "3": 548, "4": 600, "5": 709}, "list_number": 5, "district_seats": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}},
-          {"name": "Zaļo un Zemnieku savienība", "kind": "party_or_association", "votes": 190025, "seats": 22, "district_votes": {"1": 31508, "2": 58909, "3": 20844, "4": 40648, "5": 38116}, "list_number": 6, "district_seats": {"1": 3, "2": 6, "3": 3, "4": 5, "5": 5}},
-          {"name": "\"Par prezidentālu republiku\"", "kind": "party_or_association", "votes": 7102, "seats": 0, "district_votes": {"1": 1524, "2": 2171, "3": 983, "4": 1289, "5": 1135}, "list_number": 7, "district_seats": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}},
-          {"name": "Partiju apvienība \"Par Labu Latviju\"", "kind": "party_or_association", "votes": 73881, "seats": 8, "district_votes": {"1": 23073, "2": 16696, "3": 15387, "4": 9846, "5": 8879}, "list_number": 8, "district_seats": {"1": 2, "2": 2, "3": 2, "4": 1, "5": 1}},
-          {"name": "\"ATBILDĪBA - sociāldemokrātiska politisko partiju apvienība\"", "kind": "party_or_association", "votes": 6139, "seats": 0, "district_votes": {"1": 1134, "2": 1742, "3": 1259, "4": 1068, "5": 936}, "list_number": 9, "district_seats": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}},
-          {"name": "Partija \"Daugava - Latvijai\"", "kind": "party_or_association", "votes": 1661, "seats": 0, "district_votes": {"1": 434, "2": 443, "3": 420, "4": 141, "5": 223}, "list_number": 10, "district_seats": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}},
-          {"name": "\"Pēdējā partija\"", "kind": "party_or_association", "votes": 8458, "seats": 0, "district_votes": {"1": 2734, "2": 2603, "3": 832, "4": 973, "5": 1316}, "list_number": 11, "district_seats": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}},
-          {"name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"", "kind": "party_or_association", "votes": 74029, "seats": 8, "district_votes": {"1": 21821, "2": 26349, "3": 3958, "4": 9446, "5": 12455}, "list_number": 12, "district_seats": {"1": 2, "2": 3, "3": 1, "4": 1, "5": 1}},
-          {"name": "Kristīgi demokrātiskā savienība", "kind": "party_or_association", "votes": 3488, "seats": 0, "district_votes": {"1": 906, "2": 830, "3": 820, "4": 473, "5": 459}, "list_number": 13, "district_seats": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}}
+          {"name": "\"PCTVL - Par cilvēka tiesībām vienotā Latvijā\"", "kind": "party_or_association", "votes": 13847, "seats": 0, "candidates": 96, "district_votes": {"1": 5521, "2": 2347, "3": 3661, "4": 551, "5": 1767}, "district_candidates": {"1": 30, "2": 26, "3": 19, "4": 9, "5": 12}, "list_number": 1, "district_seats": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}},
+          {"name": "VIENOTĪBA", "kind": "party_or_association", "votes": 301429, "seats": 33, "candidates": 115, "district_votes": {"1": 85832, "2": 110194, "3": 19231, "4": 38383, "5": 47789}, "district_candidates": {"1": 32, "2": 30, "3": 19, "4": 16, "5": 18}, "list_number": 2, "district_seats": {"1": 9, "2": 12, "3": 2, "4": 4, "5": 6}},
+          {"name": "\"Ražots Latvijā\"", "kind": "party_or_association", "votes": 9380, "seats": 0, "candidates": 85, "district_votes": {"1": 2308, "2": 2609, "3": 931, "4": 1789, "5": 1743}, "district_candidates": {"1": 26, "2": 14, "3": 15, "4": 13, "5": 17}, "list_number": 3, "district_seats": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}},
+          {"name": "Politisko partiju apvienība \"Saskaņas Centrs\"", "kind": "party_or_association", "votes": 251400, "seats": 29, "candidates": 115, "district_votes": {"1": 117064, "2": 38873, "3": 59281, "4": 15534, "5": 20648}, "district_candidates": {"1": 32, "2": 30, "3": 19, "4": 16, "5": 18}, "list_number": 4, "district_seats": {"1": 13, "2": 4, "3": 8, "4": 2, "5": 2}},
+          {"name": "\"Tautas kontrole\"", "kind": "party_or_association", "votes": 4002, "seats": 0, "candidates": 66, "district_votes": {"1": 1048, "2": 1097, "3": 548, "4": 600, "5": 709}, "district_candidates": {"1": 31, "2": 11, "3": 7, "4": 6, "5": 11}, "list_number": 5, "district_seats": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}},
+          {"name": "Zaļo un Zemnieku savienība", "kind": "party_or_association", "votes": 190025, "seats": 22, "candidates": 115, "district_votes": {"1": 31508, "2": 58909, "3": 20844, "4": 40648, "5": 38116}, "district_candidates": {"1": 32, "2": 30, "3": 19, "4": 16, "5": 18}, "list_number": 6, "district_seats": {"1": 3, "2": 6, "3": 3, "4": 5, "5": 5}},
+          {"name": "\"Par prezidentālu republiku\"", "kind": "party_or_association", "votes": 7102, "seats": 0, "candidates": 93, "district_votes": {"1": 1524, "2": 2171, "3": 983, "4": 1289, "5": 1135}, "district_candidates": {"1": 28, "2": 22, "3": 16, "4": 13, "5": 14}, "list_number": 7, "district_seats": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}},
+          {"name": "Partiju apvienība \"Par Labu Latviju\"", "kind": "party_or_association", "votes": 73881, "seats": 8, "candidates": 115, "district_votes": {"1": 23073, "2": 16696, "3": 15387, "4": 9846, "5": 8879}, "district_candidates": {"1": 32, "2": 30, "3": 19, "4": 16, "5": 18}, "list_number": 8, "district_seats": {"1": 2, "2": 2, "3": 2, "4": 1, "5": 1}},
+          {"name": "\"ATBILDĪBA - sociāldemokrātiska politisko partiju apvienība\"", "kind": "party_or_association", "votes": 6139, "seats": 0, "candidates": 115, "district_votes": {"1": 1134, "2": 1742, "3": 1259, "4": 1068, "5": 936}, "district_candidates": {"1": 32, "2": 30, "3": 19, "4": 16, "5": 18}, "list_number": 9, "district_seats": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}},
+          {"name": "Partija \"Daugava - Latvijai\"", "kind": "party_or_association", "votes": 1661, "seats": 0, "candidates": 84, "district_votes": {"1": 434, "2": 443, "3": 420, "4": 141, "5": 223}, "district_candidates": {"1": 28, "2": 22, "3": 12, "4": 9, "5": 13}, "list_number": 10, "district_seats": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}},
+          {"name": "\"Pēdējā partija\"", "kind": "party_or_association", "votes": 8458, "seats": 0, "candidates": 38, "district_votes": {"1": 2734, "2": 2603, "3": 832, "4": 973, "5": 1316}, "district_candidates": {"1": 11, "2": 10, "3": 5, "4": 6, "5": 6}, "list_number": 11, "district_seats": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}},
+          {"name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"", "kind": "party_or_association", "votes": 74029, "seats": 8, "candidates": 115, "district_votes": {"1": 21821, "2": 26349, "3": 3958, "4": 9446, "5": 12455}, "district_candidates": {"1": 32, "2": 30, "3": 19, "4": 16, "5": 18}, "list_number": 12, "district_seats": {"1": 2, "2": 3, "3": 1, "4": 1, "5": 1}},
+          {"name": "Kristīgi demokrātiskā savienība", "kind": "party_or_association", "votes": 3488, "seats": 0, "candidates": 82, "district_votes": {"1": 906, "2": 830, "3": 820, "4": 473, "5": 459}, "district_candidates": {"1": 29, "2": 12, "3": 19, "4": 12, "5": 10}, "list_number": 13, "district_seats": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}}
         ],
-        "independents": {"votes": 0, "seats": 0, "district_votes": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "district_seats": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}}
+        "independents": {"votes": 0, "seats": 0, "candidates": 0, "district_votes": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "district_candidates": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "district_seats": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}}
       }
     },
     "lv:election:parliament:2011": {

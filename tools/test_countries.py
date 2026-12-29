@@ -25,8 +25,9 @@ class CountryTest(unittest.TestCase):
                         self.assertNotIn('invalid_ballots', row)
                         self.assertLessEqual(row['valid_ballots'], row['valid_envelopes'])
                         self.assertLessEqual(row['valid_envelopes'], row['voters'])
-                    elif key == 'lv:election:parliament:1998':
-                        self.assertEqual(row['voters'] - row['valid_ballots'] - row['invalid_ballots'], 3803)
+                    elif key in ('fi:election:parliament:1966', 'lv:election:parliament:1998'):
+                        gap = 128 if cc == 'fi' else 3803
+                        self.assertEqual(row['voters'] - row['valid_ballots'] - row['invalid_ballots'], gap)
                         self.assertIn('invalid_ballots', {f['field'] for f in row['flags']})
                     elif key == 'lv:election:parliament:1993':
                         self.assertEqual(row['valid_ballot_basis'], 'credited_list_votes')
@@ -49,7 +50,8 @@ class CountryTest(unittest.TestCase):
                             self.assertEqual(terms[row['term_id']]['election_date'], row['election_date'])
 
     def test_two_day_parliamentary_polls(self):
-        for cc, periods in [('fi', [('1970-03-15', '1970-03-16'), ('1972-01-02', '1972-01-03'),
+        for cc, periods in [('fi', [('1966-03-20', '1966-03-21'), ('1970-03-15', '1970-03-16'),
+                                   ('1972-01-02', '1972-01-03'),
                                    ('1975-09-21', '1975-09-22'), ('1979-03-18', '1979-03-19'),
                                    ('1983-03-20', '1983-03-21'), ('1987-03-15', '1987-03-16')]),
                             ('lv', [('1993-06-05', '1993-06-06'), ('1995-09-30', '1995-10-01')])]:
@@ -60,8 +62,8 @@ class CountryTest(unittest.TestCase):
 
     def test_finnish_worldwide_totals(self):
         data = json.loads((ROOT / 'data/fi.json').read_text(encoding='utf-8'))
-        totals = (1284, 1295, 1347, 1370, 1331, 1917, 1911, 2083, 1925 + 68, 2029, 2004, 2315, 2146, 2468, 2424)
-        for year, candidates in zip((1970, 1972, *range(1975, 2024, 4)), totals, strict=True):
+        totals = (1038, 1284, 1295, 1347, 1370, 1331, 1917, 1911, 2083, 1925 + 68, 2029, 2004, 2315, 2146, 2468, 2424)
+        for year, candidates in zip((1966, 1970, 1972, *range(1975, 2024, 4)), totals, strict=True):
             row = data['elections'][f'fi:election:parliament:{year}']
             self.assertEqual(row['turnout_basis'], 'all_registered')
             self.assertEqual(round(row['voters'] * 100 / row['turnout_denominator'], 1), row['turnout_percent'])
@@ -73,14 +75,17 @@ class CountryTest(unittest.TestCase):
     def test_finnish_advance_voting_and_constituencies(self):
         data = json.loads((ROOT / 'data/fi.json').read_text(encoding='utf-8'))
         for year, polling, advance in [
-                (1970, 5311, 170228), (1972, 5267, 162737), (1975, 5256, 280617),
+                (1966, 5392, None), (1970, 5311, 170228), (1972, 5267, 162737), (1975, 5256, 280617),
                 (1979, 5269, 298197), (1983, 5198, 357838), (1987, 5050, 454376),
                 (1991, 4736, 1133506), (1995, 3731, 1217805), (1999, 3314, 1094283),
                 (2003, None, 1044607 + 17410), (2007, 2611, 1213702 + 17063), (2011, 2361, 1319878 + 22894),
                 (2015, 2142, 1363488 + 23470), (2019, 1943, 1555387 + 30721), (2023, 1808, 1730789 + 30887)]:
             row = data['elections'][f'fi:election:parliament:{year}']
-            self.assertIn(row['advance_voting']['source'], data['sources'])
-            self.assertEqual(row['advance_voting']['total'], advance)
+            if advance is None:
+                self.assertNotIn('advance_voting', row)
+            else:
+                self.assertIn(row['advance_voting']['source'], data['sources'])
+                self.assertEqual(row['advance_voting']['total'], advance)
             self.assertEqual(row.get('voting_districts'), polling)
             if year == 2007:
                 self.assertIn('advance_voting', {f['field'] for f in row['flags']})
@@ -122,7 +127,8 @@ class CountryTest(unittest.TestCase):
         schema = json.loads((ROOT / 'elections.schema.json').read_text(encoding='utf-8'))
         validator = Draft202012Validator(schema)
         for year, home, count, votes, seats in [
-                (1970, None, 26, 10968, 1), (1972, None, 3, 7672, 1), (1975, None, 3, 9991, 1),
+                (1966, None, 20, 18381, 1), (1970, None, 26, 10968, 1),
+                (1972, None, 3, 7672, 1), (1975, None, 3, 9991, 1),
                 (1979, None, 5, 9506, 1), (1983, None, 50, 68543, 4), (1987, None, 43, 27700, 1),
                 (1991, 6509, 26, 21141, 1), (1995, 8559, 93, 32178, 1), (1999, 7847, 68, 21734, 1)]:
             row = data['elections'][f'fi:election:parliament:{year}']
@@ -149,13 +155,18 @@ class CountryTest(unittest.TestCase):
 
     def test_finnish_early_nominations(self):
         rows = json.loads((ROOT / 'data/fi.json').read_text(encoding='utf-8'))['elections']
-        for year, count, votes in [(1970, 4, 6857 + 1969), (1972, 3, 411 + 5189 + 2072), (1975, 2, 9482)]:
+        for year, count, votes in [(1966, 2, 6856 + 1), (1970, 4, 6857 + 1969),
+                                   (1972, 3, 411 + 5189 + 2072), (1975, 2, 9482)]:
             row = rows[f'fi:election:parliament:{year}']
             self.assertIn('results', {f['field'] for f in row['flags']})
             group = row['results']['combined_nominations']
             self.assertEqual((group['district_candidates']['05'], group['district_votes']['05']), (count, votes))
             lists = {g['name']: g for g in row['results']['other_lists']}
             self.assertEqual(lists['Ruotsalainen Kansanpuolue']['district_seats']['05'], 0)
+            if year == 1966:
+                self.assertEqual(row['candidate_basis'], 'list_entries')
+                self.assertEqual(row['candidates'], 1004 + 15 * 2 + 4)
+                self.assertEqual(row['valid_ballots'], 2369885 + 161)
             if year == 1972:
                 self.assertEqual(lists['Kansallinen Kokoomus']['district_votes']['04'], 31331)
 
@@ -183,7 +194,7 @@ class CountryTest(unittest.TestCase):
                 self.assertEqual(Fraction(votes, rank) >= minimum, rank <= seats)
 
     def test_constituency_results(self):
-        for cc, year, size in [('fi', 1970, 9), ('fi', 1972, 9), ('fi', 1975, 12),
+        for cc, year, size in [('fi', 1966, 8), ('fi', 1970, 9), ('fi', 1972, 9), ('fi', 1975, 12),
                                ('fi', 1979, 12), ('fi', 1983, 9), ('fi', 1987, 12), ('fi', 1991, 17),
                                ('fi', 1995, 18), ('fi', 1999, 18), ('fi', 2003, 23), ('fi', 2007, 23),
                                ('fi', 2011, 20), ('fi', 2015, 18), ('fi', 2019, 36), ('fi', 2023, 27),
@@ -194,16 +205,11 @@ class CountryTest(unittest.TestCase):
             row = data['elections'][f'{cc}:election:parliament:{year}']
             results = row['results']
             self.assertEqual(results['parties'], {})
-            fields = [('votes', 'valid_ballots'), ('seats', 'elected_candidates')]
+            fields = [('votes', 'valid_ballots'), ('seats', 'elected_candidates'), ('candidates', 'candidates')]
             district_only = cc == 'lv' and year in (1995, 1998)
-            sources = ['source', 'district_votes_source']
-            if (cc, year) == ('lv', 2010):
-                self.assertIn('candidates', {f['field'] for f in row['flags']})
-            else:
-                fields.append(('candidates', 'candidates'))
-                sources.append('district_candidates_source')
-                if not district_only:
-                    sources.append('candidates_source')
+            sources = ['source', 'district_votes_source', 'district_candidates_source']
+            if not district_only:
+                sources.append('candidates_source')
             for field in sources:
                 self.assertIn(results[field], data['sources'])
             lists = results['other_lists']
@@ -216,8 +222,10 @@ class CountryTest(unittest.TestCase):
             if cc == 'lv':
                 self.assertEqual([g['list_number'] for g in lists], list(range(1, size + 1)))
                 if year == 2010:
-                    self.assertTrue(all('candidates' not in g and 'district_candidates' not in g for g in groups))
-                elif district_only:
+                    self.assertIn('candidates', {f['field'] for f in row['flags']})
+                    self.assertEqual(lists[12]['district_candidates']['4'], 12)
+                    self.assertEqual((lists[12]['candidates'], lists[12]['seats']), (82, 0))
+                if district_only:
                     self.assertTrue(all('candidates' not in g for g in groups))
                     self.assertEqual(sum(d['candidates'] for d in row['districts'].values()),
                                      1765 if year == 1995 else 1958)

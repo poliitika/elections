@@ -44,17 +44,74 @@ The [CVK annual report](https://arhivs.cvk.lv/faili/gada-apkopojumi/cvk-publiska
 
 The 10th Saeima [first sat on 2 November 2010](https://www.saeima.lv/lv/sasaukumi/10-saeima/stenogrammas/latvijas-republikas-10-saeimas-rudens-sesijas-pirma-sede-2010-gada-2-novembri/). After the July 2011 dissolution referendum, [Constitution article 49](https://likumi.lv/ta/en/en/id/57980-latvijas-republikas-satversme) kept members' mandates in force until the next Saeima convened on 17 October. The [Saeima annual report](https://www.saeima.lv/files/PP/Saeimasgadaparskats2011.pdf#page=5) gives 16 October as the last day; the term data use the successor's first sitting as the boundary, as for 2018.
 
+### Initial allocation for the 2 October 2010 election
+
+On 29 December 2026 we checked the [CVK constituency results](https://arhivs.cvk.lv/lv/10-saeimas-velesanu-rezultati/) against the [national vote totals](https://arhivs.cvk.lv/lv/10-saeimas-velesanas/). Votes on the 13 lists sum to 944,841 valid papers. Five lists reached 5% of the 965,538 valid envelopes nationally. Applying the [section 38 divisors](https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=02.10.2010#p38) of 1, 3, 5 and so on to constituency votes reproduced all 65 seat counts. The numbered columns identify the winning lists by ballot number in [CVK Decision No. 68](https://likumi.lv/ta/id/219791).
+
+| Constituency | Candidates | 2 | 4 | 6 | 8 | 12 | Elected |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Rīga | 375 | 9 | 13 | 3 | 2 | 2 | 29 |
+| Vidzeme | 297 | 12 | 4 | 6 | 2 | 3 | 27 |
+| Latgale | 207 | 2 | 8 | 3 | 2 | 1 | 16 |
+| Kurzeme | 164 | 4 | 2 | 5 | 1 | 1 | 13 |
+| Zemgale | 191 | 6 | 2 | 5 | 1 | 1 | 15 |
+| **Total** | **1,234** | **33** | **29** | **22** | **8** | **8** | **100** |
+
+The constituency counts are the denominators in the [CVK candidate statistics](https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-statistika/) for the districts where candidates stood. They agree with the annual report. The [archive of 13 lists](https://arhivs.cvk.lv/lv/10-saeimas-kandidatu-saraksti/) totals 1,235 candidates. The [10 September gazette](https://www.vestnesis.lv/laidiens/2010/09/10/nr/144) records a removal from the candidate lists. We could not verify whether the archive counts included that entry, so we omit candidate counts by list.
+
+Under [sections 9–11](https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=02.10.2010#p9), parties and associations of parties could submit lists. Each candidate had to agree in writing to stand on a single list in one constituency. [Decision No. 69](https://www.vestnesis.lv/ta/id/219792) and the [CVK elected returns](https://arhivs.cvk.lv/lv/10-saeima-ieveletie-deputati/) agree on all 100 winners by list, constituency and full spelling. The 100 entries have 99 distinct full names. One list contains the same spelling in two different constituencies. Keep these entries separate.
+
+Both sources number the elected entries from 1 to the seat count on each winning list. We could not verify original ballot positions or reproduce the [section 39 ranking](https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=02.10.2010#p39) from individual marks.
+
 ## 11th Saeima, 2011
 
 The early election was held on **17 September 2011**. The [CVK annual report](https://arhivs.cvk.lv/faili/gada-apkopojumi/cvk-publiskais-gada-parskats-2011.pdf#page=8) records 1,543,785 eligible on polling day (1,491,810 in Latvia and 51,975 abroad), 917,713 voters (59.45%), 916,469 valid envelopes, 908,214 valid papers and 1,092 registered candidates. The [CVK results archive](https://arhivs.cvk.lv/lv/11-saeimas-velesanu-rezultati/) sums to the same voters, envelopes and papers across the five districts. The [CVK gazette notice](https://www.vestnesis.lv/ta/id/237313) instead gives 917,714 voters and 59.49%; the [CVK briefing](https://www.vestnesis.lv/ta/id/236136) identifies 1,542,700 as the **26 July** register, not the polling-day electorate. A later [municipal referendum briefing](https://www.jelgavasnovads.lv/lv/media/1265/download?attachment=) cites 1,543,786; the CVK annual report's electorate is used. The annual report also gives 8,256 ballot-box envelopes without a valid paper; the valid-envelope and valid-paper totals differ by 8,255. No category breakdown or `invalid_ballots` count is inferred.
 
 The [pre-election order](https://likumi.lv/ta/id/233680) and [final seat decision](https://likumi.lv/ta/id/237205) agree on 30, 27, 15, 13 and 15 seats in the same district order. The July district registers used to allocate seats are not polling-day electorates, so district turnout denominators are omitted. The [first-sitting transcript](https://www.saeima.lv/lv/sasaukumi/11-saeima/stenogrammas/latvijas-republikas-11-saeimas-rudens-sesijas-pirma-sede-2011-gada-17-oktobri/) confirms **17 October 2011**, not 17 November as the Saeima annual report's overview says. The term ends at the next first sitting on 4 November 2014.
 
+### Initial allocation for the 17 September 2011 election
+
+On 29 December 2026 we counted the numbered entries under each constituency heading in the [13 lists published on 5 September](https://www.vestnesis.lv/laidiens/2011/09/05/nr/139). Within each of the 63 published constituency lists the positions run from one to the number of candidates without gaps. They reconcile to the [CVK list counts](https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-saraksti/), the five constituency totals and 1,092 candidates nationally. For the constituency totals, use the denominators in the [CVK candidate statistics](https://arhivs.cvk.lv/lv/11-saeimas-kandidatu-statistika/) for the districts where candidates stood. The separate residence table groups candidates differently. [Sections 9–11 of the election law](https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=17.09.2011#p9) allowed parties and associations of parties to submit lists. Each candidate had to agree in writing to stand on a single list in one constituency.
+
+The [CVK results](https://arhivs.cvk.lv/lv/11-saeimas-velesanu-rezultati/) account for all 908,214 valid papers. List 13 stood only in Rīga, Kurzeme and Zemgale. Its blank vote cells in Vidzeme and Latgale correspond to dashes in the [gazette results](https://www.vestnesis.lv/ta/id/237313). Both districts therefore have zero candidates, votes and seats for that list.
+
+Five lists reached 5% of the 916,469 valid envelopes nationally. Applying the [section 38 divisors](https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=17.09.2011#p38) of 1, 3, 5 and so on to constituency votes reproduced all 65 seat counts. The [CVK overview](https://arhivs.cvk.lv/lv/11-saeimas-velesanas/) sorts its national vote table by votes. The columns below use the ballot numbers in [Decision No. 84](https://likumi.lv/ta/id/237205).
+
+| Constituency | Candidates | 1 | 3 | 6 | 8 | 11 | Elected |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Rīga | 331 | 6 | 5 | 13 | 4 | 2 | 30 |
+| Vidzeme | 259 | 7 | 7 | 5 | 5 | 3 | 27 |
+| Latgale | 171 | 2 | 2 | 8 | 1 | 2 | 15 |
+| Kurzeme | 165 | 2 | 4 | 2 | 2 | 3 | 13 |
+| Zemgale | 166 | 3 | 4 | 3 | 2 | 3 | 15 |
+| **Total** | **1,092** | **20** | **22** | **31** | **14** | **13** | **100** |
+
+We compared [Decision No. 85 of 4 October](https://www.vestnesis.lv/ta/id/237206) with the [CVK elected returns](https://arhivs.cvk.lv/lv/11-saeima-ieveletie-deputati/). All 100 initial winners agree by constituency, list and exact full spelling. The elected returns give a running number for the winners. Do not treat it as an original ballot position. These sources establish who won. They lack the individual marks needed to reproduce the [section 39 ranking](https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=17.09.2011#p39).
+
 ## 12th Saeima, 2014
 
 The [CVK turnout archive](https://arhivs.cvk.lv/lv/12-saeimas-velesanu-aktivitate/) and [results archive](https://arhivs.cvk.lv/lv/12-saeimas-velesanu-rezultati/) give **4 October 2014**, 1,552,235 eligible voters, 913,491 voters (58.85%), 912,553 valid envelopes and 906,538 valid papers. The [CVK fact sheet](https://lvportals.lv/dienaskartiba/265682-12-saeimas-velesanas-faktu-lapa-2014) gives 1,156 registered candidates on 13 lists. All five district totals and all 13 district-by-list vote sums in the [CVK results XML](https://data.gov.lv/dati/dataset/2014-gada-12-saeimas-velesanu-rezultati-un-veletaju-aktivitate) agree with the national results. The [pre-election order](https://likumi.lv/ta/id/266854) and [final decision](https://www.vestnesis.lv/op/2014/211.14) agree on 32, 26, 15, 13 and 14 seats in the same order. The June seat-allocation registers are not the October turnout denominators. District keys for all three years follow CVK result order; the 2014 XML's `RegID` values are offset by one.
 
 The 12th Saeima [first sat on 4 November 2014](https://www.saeima.lv/lv/sasaukumi/12-saeima/stenogrammas/latvijas-republikas-12-saeimas-rudens-sesijas-pirma-sede-2014-gada-4-novembri/), and its term ends at the 13th Saeima's first sitting on 6 November 2018.
+
+### Initial allocation for the 4 October 2014 election
+
+On 29 December 2026 we checked the [CVK results XML](https://data.gov.lv/dati/dataset/2014-gada-12-saeimas-velesanu-rezultati-un-veletaju-aktivitate) (CC0) against the [national returns](https://arhivs.cvk.lv/lv/12-saeimas-velesanu-rezultati/). The [CVK fact sheet](https://lvportals.lv/dienaskartiba/265682-12-saeimas-velesanas-faktu-lapa-2014) reports 1,156 candidates. All 1,156 entries in the XML ballot table have a distinct `KandID` and exactly one corresponding constituency result. [Sections 9–11 of the election law](https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=04.10.2014#p9) allowed parties and associations of parties to submit lists. Each candidate had to agree in writing to stand on a single list in one constituency. A list could include up to three more candidates than its constituency had seats.
+
+The 13 lists account for 906,538 valid papers. Six lists reached 5% of the 912,553 valid envelopes nationally. Applying the [section 38 divisors](https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=04.10.2014#p38) of 1, 3, 5 and so on to constituency votes reproduced all 65 allocations. The numbered columns identify the winning lists by ballot number (`Loze`).
+
+| Constituency | Candidates | 4 | 7 | 8 | 11 | 12 | 13 | Elected |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Rīga | 365 | 7 | 5 | 3 | 12 | 3 | 2 | 32 |
+| Vidzeme | 292 | 7 | 6 | 2 | 3 | 6 | 2 | 26 |
+| Latgale | 176 | 3 | 1 | 1 | 6 | 3 | 1 | 15 |
+| Kurzeme | 152 | 3 | 2 | 1 | 1 | 5 | 1 | 13 |
+| Zemgale | 171 | 3 | 3 | 1 | 2 | 4 | 1 | 14 |
+| **Total** | **1,156** | **23** | **17** | **8** | **24** | **21** | **7** | **100** |
+
+The XML uses `NrSar` twice. In `PamatTabulas/Kandidati` it gives the original position, from 1 to the candidate count on each constituency list. In `PartijasRegionos/PartReg/Kandidati` it gives the final rank. Under [section 39](https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=04.10.2014#p39), the constituency list vote total plus `Plusi` minus `Svitrojumi` gives a score (`Punkti`) for ranking candidates. It cannot serve as a personal vote count. We reproduced all 1,156 ranks, breaking ties by original position. No tie crossed a seat boundary. Final rank differed from original position for 982 candidates, including 60 winners.
+
+Every constituency result has `Statuss` set to `Nav info`. We checked the winning ranks against [CVK Decision No. 116 of 22 October](https://www.vestnesis.lv/op/2014/211.14) and the [CVK elected returns](https://arhivs.cvk.lv/lv/12-saeima-ieveletie-deputati/). Both confirm all 100 winners by constituency, list and full spelling. The elected returns also confirm both name fields. The winners have only 17 distinct original positions and 45 distinct pairs of constituency and position. Adding the list distinguishes all 100. The remaining 1,056 candidacies were unsuccessful in the initial allocation.
 
 ## 13th Saeima, 2018
 

@@ -92,25 +92,7 @@
                 "propertyNames": {"pattern": "^[1-9][0-9]*$"},
                 "additionalProperties": {"$ref": "#/$defs/listResult"}
               },
-              "single_member_results": {
-                "description": "District ballots and initial winning nominations by constituency code.",
-                "type": "object",
-                "minProperties": 1,
-                "propertyNames": {"pattern": "\\S"},
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": false,
-                  "required": ["name", "first_round"],
-                  "oneOf": [{"required": ["winning_nomination"]}, {"required": ["independent"]}],
-                  "properties": {
-                    "name": {"type": "string", "pattern": "\\S"},
-                    "winning_nomination": {"type": "string", "pattern": "\\S"},
-                    "independent": {"const": true},
-                    "first_round": {"$ref": "#/$defs/districtRound"},
-                    "runoff": {"$ref": "#/$defs/districtRound"}
-                  }
-                }
-              },
+              "single_member_results": {"$ref": "#/$defs/singleMemberResults"},
               "single_member_districts": {"type": "integer", "minimum": 1},
               "single_member_candidates": {"type": "integer", "minimum": 1},
               "first_round_seats": {"type": "integer", "minimum": 0, "description": "Single-member seats decided on election_date."},
@@ -127,6 +109,7 @@
                     "additionalProperties": {"enum": ["first_round", "runoff"]}
                   },
                   "election_date": {"type": "string", "format": "date"},
+                  "single_member_results": {"$ref": "#/$defs/singleMemberResults"},
                   "runoff_date": {"type": "string", "format": "date"}
                 }
               },
@@ -381,6 +364,26 @@
     }
   },
   "$defs": {
+    "singleMemberResults": {
+      "description": "District ballots and outcomes by constituency code. Annulled contests have no winner.",
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {"pattern": "\\S"},
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "first_round"],
+        "oneOf": [{"required": ["winning_nomination"]}, {"required": ["independent"]}, {"required": ["annulled"]}],
+        "properties": {
+          "name": {"type": "string", "pattern": "\\S"},
+          "winning_nomination": {"type": "string", "pattern": "\\S"},
+          "independent": {"const": true},
+          "annulled": {"const": true},
+          "first_round": {"$ref": "#/$defs/districtRound"},
+          "runoff": {"$ref": "#/$defs/districtRound"}
+        }
+      }
+    },
     "districtRound": {
       "type": "object",
       "additionalProperties": false,

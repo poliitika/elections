@@ -39,6 +39,63 @@ In 2015 the Ministry reports three more voters and three more valid ballots than
 - **Finland-resident turnout:** the Ministry's [turnout page](https://tulospalvelu.vaalit.fi/EKV-2023/en/aanestys1.html) and table 13sx give 3,078,010 / 4,277,487 = **72.0%**. [Table 13sv](https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13sv.px) gives 32,028 / 262,950 = **12.2%** for Finnish citizens living abroad. These are residence categories, not voting locations. For 2023, table 13sv does not give invalid-ballot counts by residence; do not combine resident voter counts with worldwide valid or invalid ballots.
 - **Candidates, constituencies and seats:** [table 13sm](https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13sm.px) gives 2,424 candidates for 2023 / Candidates / Total sex / Total age / Whole country. The 13 constituency rows, including Åland, sum to the same total. The regional export gives 200 seats; the 13 constituency rows in [table 13t4](https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13t4.px) sum to 200 elected MPs. Constituencies are not polling districts. For `districts`, keep the Ministry's two-digit `identifier` (area type `V`, inspection count `INSP`). Read the Finnish `name`, `number-to-be-elected`, `eligible-voters-total`, `total-votes` and `approved-total-votes` directly from that area, not its children. Prefix the identifier with `VP` to match 13sm and 13t4. Each seat allocation agrees with the number elected.
 
+## 2003 initial winners
+
+On 29 December 2026 we verified the **200 initial winners** of the 16 March 2003 election. The Ministry’s [national result](https://tulospalvelu.vaalit.fi/E2003/s/tulos/tulos_kokomaa.html) and all 15 [constituency returns](https://tulospalvelu.vaalit.fi/E2003/s/tulos/lasktila.html) agree on votes and seats. We used the public HTML reports for aggregate checks. The pages reviewed here do not specify permission to redistribute personal records.
+
+| Nomination | Candidacies | Valid votes | Seats |
+| --- | ---: | ---: | ---: |
+| 18 party labels | 2,002 | 2,778,185 | 199 |
+| Five joint lists | 18 | 12,031 | 1 |
+| Nine individual nominations | 9 | 1,541 | 0 |
+| **Total** | **2,029** | **2,791,757** | **200** |
+
+Use two-digit codes in the Ministry's [constituency order](https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/kokomaa.htm). Each [nomination report](https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/helsinginvaalipiiri.html) shows ballot number ranges and electoral alliances. We matched these to the [lists in the result](https://tulospalvelu.vaalit.fi/E2003/s/tulos/vptulos_helsinkivp.html) using the Finnish or bilingual headings. The national category *Muut ryhmät* includes one joint list in Uusimaa, four in Åland and nine single nominations.
+
+Under the [Election Act, §§ 88–91 and 110](https://www.finlex.fi/fi/lainsaadanto/1998/714), the 200 constituency nominations formed 164 groups for allocation. The 20 electoral alliances won 28 seats. Comparing exact quotients within each constituency reproduced every group's seat total with no tie at the last seat. From [Helsinki](https://tulospalvelu.vaalit.fi/E2003/s/valitut/helsinkivpval.htm) through [Lapland](https://tulospalvelu.vaalit.fi/E2003/s/valitut/lappivpval.htm), every winner and each of the 71 substitutes matched a unique ballot entry within the constituency and nomination using the reported name. The 200 winners used 122 distinct numbers. Numbering starts at 2 in every constituency.
+
+All winner quotients agreed with the published comparative indices. Each substitute had the next quotient for that group. The reported personal votes followed rank order within each group. We checked the list seat counts against the winners and excluded substitutes. The reports reviewed here did not give individual votes for all unsuccessful candidates, so we could not reconstruct the full personal ranking.
+
+StatFin 13sv and 13sw supply the electorate, turnout and ballot totals using the same conversion as in 2011. The Ministry’s vote totals agree in all 15 constituencies. Candidate and seat totals also agree with 13sm and 13t4 after combining the two pairs of constituencies for comparison. The [archived StatFin table](https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/001_oi57_statfin_tulos1_2003_fi.px) gives 1,062,017 advance voters (`Alue=SSS`, `Äänestystiedot=Sar4`, `Sukupuoli=S`). The 15 constituencies sum to this total, including 1,044,607 residents and 17,410 citizens living abroad. We could not verify the number of polling districts.
+
+## 2007 initial winners
+
+On 29 December 2026 we verified the **200 initial winners** of the 18 March 2007 election from the Ministry of Justice’s [completed counts](https://tulospalvelu.vaalit.fi/E2007/s/tulos/lasktila.html). The [national return](https://tulospalvelu.vaalit.fi/E2007/s/tulos/tulos_kokomaa.html) and all 15 constituency returns agree on votes and seats. We used the public HTML reports for aggregate verification. The archive pages reviewed here do not specify permission to redistribute personal records.
+
+| Nomination | Candidacies | Valid votes | Seats |
+| --- | ---: | ---: | ---: |
+| 18 party labels | 1,983 | 2,758,648 | 199 |
+| Five joint lists | 15 | 12,080 | 1 |
+| Six individual nominations | 6 | 508 | 0 |
+| **Total** | **2,004** | **2,771,236** | **200** |
+
+Use two-digit codes in the Ministry’s [constituency order](https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/kokomaa.htm). For example, [Helsinki’s nominations](https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/helsinginvaalipiiri.html) give number ranges and identify electoral alliances. The [candidate results](https://tulospalvelu.vaalit.fi/E2007/s/tulos/ehdvptulos_helsinkivp.html) give votes by candidate number and abbreviation. Across all 15 reports, each abbreviation’s votes summed to exactly one [constituency list total](https://tulospalvelu.vaalit.fi/E2007/s/tulos/vptulos_helsinkivp.html). We checked all 201 nominations against these totals and the candidate ranges. The national category *Muut ryhmät* includes two joint lists in Uusimaa, one in Varsinais-Suomi, two in Åland and six single nominations.
+
+Following the [Election Act, §§ 88–91 and 110](https://www.finlex.fi/fi/lainsaadanto/1998/714), we ranked candidates by personal votes within 173 groups. Of these, 22 electoral alliances won 22 seats in total. Dividing each group's votes by personal vote rank and comparing the exact quotients within each constituency reproduced all list seat counts. No tie at the last seat or within a group affected a winner. Votes and comparative indices matched the separate reports for all 200 winners and 73 substitutes from [Helsinki](https://tulospalvelu.vaalit.fi/E2007/s/valitut/helsinkivpval.htm) through [Lapland](https://tulospalvelu.vaalit.fi/E2007/s/valitut/lappivpval.htm). The seat totals exclude substitutes. Candidate numbering starts at 2 in every constituency. The 200 winners share 134 numbers.
+
+StatFin 13sv and 13sw agree with all 15 original constituencies on voters, invalid ballots and valid votes using the same conversion as in 2011. Comparing the merged areas in 13sm and 13t4 also gives the same candidate and seat counts. The [archived comparison table](https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin_Passiivi/evaa/120_evaa_tau_104_en.px) gives 2,611 voting districts and 1,230,765 advance voters in 2007 (select `Lkm5`, whole country, measures `001` and `008`). This includes 1,213,702 residents and 17,063 citizens living abroad. Use the national figures only from this comparison because the Vaasa and Oulu boundaries differ. The Ministry’s advance ballot columns sum to 1,225,332 including invalid ballots. Both sources count 2,790,752 voters overall. The [2007 StatFin table](https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/001_oi57_statfin_tulos1_2007_fi.px) also gives 1,217,124 valid (`Sar11`) and 8,208 invalid (`Sar8`) advance ballots counted separately. Of 2,601 local reporting rows, 140 show a total of 5,433 advance voters (`Sar4`) and zero separately counted advance ballots. The other 2,461 rows reconcile. [Section 82](https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2002/247) provides for counting ballots together in small polling districts. We could not verify individual local decisions. Keep advance voter counts separate from the number of ballots counted in that category.
+
+## 2011 initial winners
+
+On 29 December 2026 we verified **200 initial winners** in the 17 April 2011 election across all 15 constituencies. The [Ministry of Justice](https://tulospalvelu.vaalit.fi/EKV-2011/en/ladattavat_tiedostot.html) permits free use and holds users responsible for lawful handling of personal data. We checked the published MD5 values against the uncompressed [regional](https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_alu_maa.xml.zip), [nominator](https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_puo_maa.xml.zip) and [candidate](https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.xml.zip) XML files.
+
+The regional file gives **2,361 polling districts**. Use the original constituency codes for the 2011 seats. [StatFin 13sv](https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13sv.px) and [13sw](https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13sw.px) agree on the electorate, voters, invalid ballots and valid votes in all 15 constituencies. Match codes 01–07 directly. For 08–11 (Kymi, South Savo, North Savo and North Karelia), select VP81, VP82, VP91 and VP92 respectively. For 12–15, select VP10–VP13.
+
+[StatFin 13sm](https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13sm.px) and [13t4](https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13t4.px) group the 2011 candidates and elected members into 13 areas. For comparison only, add 08 and 09 for VP08 (212 candidates, 18 seats) and 10 and 11 for VP09 (226 candidates, 15 seats). The four original seat totals were 12, 6, 9 and 6.
+
+| Nomination | Candidacies | Valid votes | Seats |
+| --- | ---: | ---: | ---: |
+| 17 party labels | 2,293 | 2,927,808 | 199 |
+| Three joint lists | 10 | 10,665 | 1 |
+| 12 individual nominations | 12 | 1,098 | 0 |
+| **Total** | **2,315** | **2,939,571** | **200** |
+
+In the inspection count (`calculation-phase="INSP"`, `area-type="V"`), candidate ranges, advance votes, polling-day votes, totals and seats matched for all 222 pairs of constituency and `nominator-number`. The [file description, pp. 10–11](https://tulospalvelu.vaalit.fi/EKV-2011/ohje/EKV2011_CSV_record_description_en.pdf#page=10), explains the national category `99`. One joint list stood in Varsinais-Suomi and two in Åland. All 12 single nominations used the abbreviation `E` followed by the candidate number.
+
+We applied the [Election Act, §§ 88–91 and 110](https://www.finlex.fi/fi/lainsaadanto/1998/714), grouping candidates by constituency and `electoral-alliance-number`. Of 204 groups, 15 pooled votes across two or three lists and won seven seats. Dividing each group's votes by personal vote rank and sorting the exact quotients within each constituency reproduced all 2,315 final positions using the published order for ties. All ten pairs of equal quotients fell below the last seat. No personal vote tie within a group affected a winner.
+
+The top places up to `allocated_seats` matched all 200 [XML winners](https://tulospalvelu.vaalit.fi/EKV-2011/ohje/election-schemas.zip) (`elected-information="1"`). Votes and comparative indices also matched for the winners and 80 substitutes (`2`) in the 15 constituency reports from [Helsinki](https://tulospalvelu.vaalit.fi/EKV-2011/en/val01.html) through [Lapland](https://tulospalvelu.vaalit.fi/EKV-2011/en/val15.html). The seat totals exclude substitutes. Candidate numbering starts at 2 in every constituency. The 200 winners share 134 numbers. These checks identify results within this election only.
+
 ## 2015 initial winners
 
 On 29 December 2026 we verified **200 initial winners** in the 19 April 2015 election. The [Ministry of Justice](https://tulospalvelu.vaalit.fi/E-2015/en/ladattavat_tiedostot.html) permits free use and holds users responsible for lawful handling of personal data. We checked the published MD5 values against the uncompressed [candidate](https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.xml.zip), [nominator](https://tulospalvelu.vaalit.fi/E-2015/e-2015_puo_maa.xml.zip) and [regional](https://tulospalvelu.vaalit.fi/E-2015/e-2015_alu_maa.xml.zip) XML files.

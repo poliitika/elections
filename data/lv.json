@@ -127,10 +127,97 @@
     "https://arhivs.cvk.lv/lv/tautsaimnieku-politiska-apvieniba-tautsaimnieks/",
     "https://arhivs.cvk.lv/lv/savieniba-latvijas-cels/",
     "https://arhivs.cvk.lv/lv/latvijas-nacionali-konservativa-partija-lnnk-un-latvijas-zala-partija/",
-    "https://arhivs.cvk.lv/lv/demokratu-partija/"
+    "https://arhivs.cvk.lv/lv/demokratu-partija/",
+    "https://www.saeima.lv/lv/sasaukumi/5-saeima/",
+    "https://www.saeima.lv/arhivs/8_saeima/likumdev_vesture.htm",
+    "https://www.saeima.lv/steno/st_93/060793.html",
+    "https://www.saeima.lv/steno/st_95/st0711.html",
+    "https://likumi.lv/ta/id/62990-par-5-saeimas-velesanu-izsludinasanu",
+    "https://arhivs.cvk.lv/lv/5-saeimas-velesanas/",
+    "https://likumi.lv/ta/id/235785-par-instrukcijas-par-balsu-skaitisanu-velesanu-iecirknos-apstiprinasanu",
+    "https://likumi.lv/ta/id/66524-par-5-saeimas-velesanam",
+    "https://likumi.lv/ta/id/286158-par-velesanu-apgabalos-ievelamo-deputatu-skaita-noteiksanu",
+    "https://likumi.lv/ta/id/60004-par-papildinajumu-latvijas-republikas-likuma-par-5-saeimas-velesanam"
   ],
   "retrieved_on": "2026-12-29",
   "elections": {
+    "lv:election:parliament:1993": {
+      "election_date": "1993-06-05",
+      "election_end_date": "1993-06-06",
+      "list_vote_target": "list",
+      "term_id": "lv:parliament:5",
+      "turnout_basis": "unverified",
+      "voters": 1118316,
+      "turnout_percent": 89.9,
+      "valid_ballots": 1118316,
+      "valid_ballot_basis": "credited_list_votes",
+      "electoral_districts": 5,
+      "candidates": 879,
+      "seats": 100,
+      "districts": {
+        "1": {"name": "Rīga", "allocated_seats": 24},
+        "2": {"name": "Vidzeme", "allocated_seats": 26},
+        "3": {"name": "Latgale", "allocated_seats": 20},
+        "4": {"name": "Kurzeme", "allocated_seats": 14},
+        "5": {"name": "Zemgale", "allocated_seats": 16}
+      },
+      "flags": [
+        {
+          "field": "election_end_date",
+          "checked_on": "2026-12-29",
+          "comment": "The online election notice gives 5 and 3 June. Both parliamentary accounts give 5 and 6 June 1993.",
+          "source": "https://likumi.lv/ta/id/62990-par-5-saeimas-velesanu-izsludinasanu"
+        },
+        {
+          "field": "turnout_basis",
+          "checked_on": "2026-12-29",
+          "comment": "The CVK retrospective gives 1,245,124 eligible voters and 1,118,316 voters. This yields 89.82%, while both the CVK and Saeima report 89.9%. The turnout denominator remains unverified.",
+          "source": "https://www.vestnesis.lv/ta/id/236136"
+        },
+        {
+          "field": "valid_ballot_basis",
+          "checked_on": "2026-12-29",
+          "comment": "The 23 published list totals sum to 1,118,316 votes. This equals the retrospective voter count. The official validity split remains unverified.",
+          "source": "https://arhivs.cvk.lv/lv/5-saeimas-velesanas/"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-29",
+          "comment": "The CVK archive gives national votes and seat totals. Its Npk column indicates row order. Official ballot numbers, constituency returns and candidate-level allocation remain unverified.",
+          "source": "https://arhivs.cvk.lv/lv/5-saeimas-velesanas/"
+        }
+      ],
+      "results": {
+        "source": "https://arhivs.cvk.lv/lv/5-saeimas-velesanas/",
+        "parties": {},
+        "other_lists": [
+          {"name": "\"SAVIENĪBA \"LATVIJAS CEĻŠ\"\"", "kind": "party_or_association", "votes": 362473, "seats": 36},
+          {"name": "\"LATVIJAS NACIONĀLĀ NEATKARĪBAS KUSTĪBA\"", "kind": "party_or_association", "votes": 149347, "seats": 15},
+          {"name": "\"SASKAŅA LATVIJAI ,- ATDZIMŠANA TAUTSAIMNIECĪBAI\"", "kind": "party_or_association", "votes": 134289, "seats": 13},
+          {"name": "\"LATVIJAS ZEMNIEKU SAVIENĪBA\"", "kind": "party_or_association", "votes": 119116, "seats": 12},
+          {"name": "\"\"LĪDZTIESĪBA\"\"", "kind": "party_or_association", "votes": 64444, "seats": 7},
+          {"name": "Vēlēšanu apvienība \"TēVZEMEI UN BRĪVĪBAI \"", "kind": "party_or_association", "votes": 59855, "seats": 6},
+          {"name": "\"LATVIJAS KRISTĪGO DEMOKRĀTU SAVIENĪBA \"", "kind": "party_or_association", "votes": 56057, "seats": 6},
+          {"name": "\"DEMOKRĀTISKĀ CENTRA PARTIJA\"", "kind": "party_or_association", "votes": 53303, "seats": 5},
+          {"name": "\"PRETKOMUNISTU APVIENĪBA\"", "kind": "party_or_association", "votes": 5954, "seats": 0},
+          {"name": "\"ZAĻAIS SARAKSTS\"", "kind": "party_or_association", "votes": 13362, "seats": 0},
+          {"name": "\"LATVIJAS DEMOKRĀTISKĀ DARBA PARTIJA (LDDP)\"", "kind": "party_or_association", "votes": 10509, "seats": 0},
+          {"name": "\"LATVIJAS TAUTAS FRONTE\"", "kind": "party_or_association", "votes": 29396, "seats": 0},
+          {"name": "\"REPUBLIKAS PLATFORMA\"", "kind": "party_or_association", "votes": 5075, "seats": 0},
+          {"name": "\"KONSERVATĪVIE UN ZEMNIEKI\"", "kind": "party_or_association", "votes": 2797, "seats": 0},
+          {"name": "\"LATVIJAS SOCIĀLDEMOKRĀTISKĀ STRĀDNIEKU PARTIJA\"", "kind": "party_or_association", "votes": 7416, "seats": 0},
+          {"name": "\"NEATKARĪGO SAVIENĪBA\"", "kind": "party_or_association", "votes": 1968, "seats": 0},
+          {"name": "\"LATVIJAS LIBERĀLĀ PARTIJA\"", "kind": "party_or_association", "votes": 1520, "seats": 0},
+          {"name": "\"Krievu Nacionāais Demokrātiskais saraksts (Demokrātiskās iniciatīvas centrs - Baltijas konstitucionālā partija)\"", "kind": "party_or_association", "votes": 13006, "seats": 0},
+          {"name": "\"SAIMNIECISKĀS ROSĪBAS LĪGA\"", "kind": "party_or_association", "votes": 8333, "seats": 0},
+          {"name": "Pilsoņu kopa \" MŪSU ZEME \"", "kind": "party_or_association", "votes": 8687, "seats": 0},
+          {"name": "\"Vēlēšanu apvienība \"LATVIJAS LAIME\"\"", "kind": "party_or_association", "votes": 9814, "seats": 0},
+          {"name": "\"LIBERĀLĀ ALIANSE\"", "kind": "party_or_association", "votes": 525, "seats": 0},
+          {"name": "\"LATVIJAS VIENĪBAS PARTIJA\"", "kind": "party_or_association", "votes": 1070, "seats": 0}
+        ],
+        "independents": {"votes": 0, "seats": 0}
+      }
+    },
     "lv:election:parliament:1995": {
       "election_date": "1995-09-30",
       "election_end_date": "1995-10-01",

@@ -57,8 +57,10 @@
         ],
         "dependentSchemas": {
           "valid_ballot_basis": {
-            "required": ["mixed_member", "flags"],
+            "required": ["term_id", "list_vote_target", "flags"],
+            "oneOf": [{"required": ["mixed_member"]}, {"required": ["results"]}],
             "properties": {
+              "list_vote_target": {"const": "list"},
               "mixed_member": {"required": ["list_results"]},
               "flags": {"contains": {"required": ["field"], "properties": {"field": {"const": "valid_ballot_basis"}}}}
             }

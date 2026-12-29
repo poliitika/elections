@@ -28,6 +28,9 @@ class CountryTest(unittest.TestCase):
                     elif key == 'lv:election:parliament:1998':
                         self.assertEqual(row['voters'] - row['valid_ballots'] - row['invalid_ballots'], 3803)
                         self.assertIn('invalid_ballots', {f['field'] for f in row['flags']})
+                    elif key == 'lv:election:parliament:1993':
+                        self.assertEqual(row['valid_ballot_basis'], 'credited_list_votes')
+                        self.assertNotIn('invalid_ballots', row)
                     elif key == 'lt:election:parliament:1996':
                         self.assertEqual(row['valid_ballot_basis'], 'credited_list_votes')
                         self.assertEqual(row['voters'] - row['valid_ballots'], 67751)
@@ -47,7 +50,8 @@ class CountryTest(unittest.TestCase):
 
     def test_two_day_parliamentary_polls(self):
         for cc, periods in [('fi', [('1979-03-18', '1979-03-19'), ('1983-03-20', '1983-03-21'),
-                                   ('1987-03-15', '1987-03-16')]), ('lv', [('1995-09-30', '1995-10-01')])]:
+                                   ('1987-03-15', '1987-03-16')]),
+                            ('lv', [('1993-06-05', '1993-06-06'), ('1995-09-30', '1995-10-01')])]:
             data = json.loads((ROOT / f'data/{cc}.json').read_text(encoding='utf-8'))
             for start, end in periods:
                 row = data['elections'][f'{cc}:election:parliament:{start[:4]}']
@@ -392,6 +396,36 @@ class CountryTest(unittest.TestCase):
             if year == 2024:
                 self.assertEqual((runoff['voters'], runoff['turnout_denominator']), (878610, 2121562))
                 self.assertIn('mixed_member', {f['field'] for f in row['flags']})
+
+    def test_latvian_national_return_1993(self):
+        data = json.loads((ROOT / 'data/lv.json').read_text(encoding='utf-8'))
+        row = data['elections']['lv:election:parliament:1993']
+        self.assertEqual((row['voters'], row['valid_ballots'], row['candidates']), (1118316, 1118316, 879))
+        self.assertEqual((row['turnout_basis'], row['turnout_percent']), ('unverified', 89.9))
+        self.assertNotIn('turnout_denominator', row)
+        self.assertEqual({k: d['allocated_seats'] for k, d in row['districts'].items()},
+                         {'1': 24, '2': 26, '3': 20, '4': 14, '5': 16})
+        self.assertTrue(all('elected_candidates' not in d for d in row['districts'].values()))
+        results = row['results']
+        self.assertIn(results['source'], data['sources'])
+        lists = results['other_lists']
+        self.assertEqual(len({g['name'] for g in lists}), len(lists))
+        self.assertEqual(len(lists), 23)
+        self.assertTrue(all('list_number' not in g for g in lists))
+        self.assertEqual(sum(g['votes'] for g in lists), row['valid_ballots'])
+        self.assertEqual(sum(g['seats'] for g in lists), row['seats'])
+        self.assertEqual(row['seats'], 100)
+        eligible = [g for g in lists if 25 * g['votes'] >= row['valid_ballots']]
+        self.assertEqual([g['seats'] for g in eligible], [36, 15, 13, 12, 7, 6, 6, 5])
+        self.assertEqual(eligible[-1]['votes'], 53303)
+        schema = json.loads((ROOT / 'elections.schema.json').read_text(encoding='utf-8'))
+        validator = Draft202012Validator(schema)
+        self.assertTrue(validator.is_valid(data))
+        row['invalid_ballots'] = 0
+        self.assertFalse(validator.is_valid(data))
+        del row['invalid_ballots']
+        del row['results']
+        self.assertFalse(validator.is_valid(data))
 
     def test_latvian_envelopes(self):
         data = json.loads((ROOT / 'data/lv.json').read_text(encoding='utf-8'))

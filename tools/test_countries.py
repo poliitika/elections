@@ -68,7 +68,8 @@ class CountryTest(unittest.TestCase):
     def test_finnish_advance_voting_and_constituencies(self):
         data = json.loads((ROOT / 'data/fi.json').read_text(encoding='utf-8'))
         for year, polling, advance in [
-                (1987, 5050, 454376), (1991, 4736, 1133506), (1995, 3731, 1217805), (1999, 3314, 1094283),
+                (1979, 5269, 298197), (1983, 5198, 357838), (1987, 5050, 454376),
+                (1991, 4736, 1133506), (1995, 3731, 1217805), (1999, 3314, 1094283),
                 (2003, None, 1044607 + 17410), (2007, 2611, 1213702 + 17063), (2011, 2361, 1319878 + 22894),
                 (2015, 2142, 1363488 + 23470), (2019, 1943, 1555387 + 30721), (2023, 1808, 1730789 + 30887)]:
             row = data['elections'][f'fi:election:parliament:{year}']
@@ -114,31 +115,38 @@ class CountryTest(unittest.TestCase):
         data = json.loads((ROOT / 'data/fi.json').read_text(encoding='utf-8'))
         schema = json.loads((ROOT / 'elections.schema.json').read_text(encoding='utf-8'))
         validator = Draft202012Validator(schema)
-        for year, home, count, votes in [
-                (1987, None, 43, 27700), (1991, 6509, 26, 21141),
-                (1995, 8559, 93, 32178), (1999, 7847, 68, 21734)]:
+        for year, home, count, votes, seats in [
+                (1979, None, 5, 9506, 1), (1983, None, 50, 68543, 4), (1987, None, 43, 27700, 1),
+                (1991, 6509, 26, 21141, 1), (1995, 8559, 93, 32178, 1), (1999, 7847, 68, 21734, 1)]:
             row = data['elections'][f'fi:election:parliament:{year}']
             self.assertEqual(row.get('home_voting', {}).get('total'), home)
             results = row['results']
             other = [g for g in results['other_lists'] if g['kind'] != 'party']
-            self.assertEqual([(g['kind'], g['votes']) for g in other],
-                             [('party_or_association', 115988)] if year == 1987 else [])
+            expected = {1983: [525207], 1987: [115988]}.get(year, [])
+            self.assertEqual([g['votes'] for g in other], expected)
+            self.assertTrue(all(g['kind'] == 'party_or_association' for g in other))
             group = results['combined_nominations']
-            self.assertEqual((group['candidates'], group['votes'], group['seats']), (count, votes, 1))
+            self.assertEqual((group['candidates'], group['votes'], group['seats']), (count, votes, seats))
             self.assertEqual(group['district_seats']['05'], 1)
-            self.assertTrue(validator.is_valid(data))
-            results['independents'] = group
-            self.assertFalse(validator.is_valid(data))
-            del results['independents']
-            results['other_lists'][0]['kind'] = 'joint_list'
-            self.assertFalse(validator.is_valid(data))
-            results['other_lists'][0]['kind'] = 'party'
+            if year == 1979:
+                self.assertEqual(results['district_votes_source'], 'https://otos.stat.fi/handle/123456789/17131')
+                self.assertEqual(group['district_votes']['05'], 9286)
+            if year == 1983:
+                self.assertEqual({k for k, v in group['district_seats'].items() if v}, {'01', '02', '05', '15'})
+        self.assertTrue(validator.is_valid(data))
+        results['independents'] = group
+        self.assertFalse(validator.is_valid(data))
+        del results['independents']
+        results['other_lists'][0]['kind'] = 'joint_list'
+        self.assertFalse(validator.is_valid(data))
 
     def test_constituency_results(self):
-        for cc, year, size in [('fi', 1987, 12), ('fi', 1991, 17), ('fi', 1995, 18), ('fi', 1999, 18), ('fi', 2003, 23), ('fi', 2007, 23), ('fi', 2011, 20),
-                               ('fi', 2015, 18), ('fi', 2019, 36), ('fi', 2023, 27),
-                               ('lv', 1995, 19), ('lv', 1998, 21), ('lv', 2002, 20), ('lv', 2006, 19), ('lv', 2010, 13), ('lv', 2011, 13), ('lv', 2014, 13),
-                               ('lv', 2018, 16), ('lv', 2022, 19), ('lv', 2026, 14)]:
+        for cc, year, size in [('fi', 1979, 12), ('fi', 1983, 9), ('fi', 1987, 12), ('fi', 1991, 17),
+                               ('fi', 1995, 18), ('fi', 1999, 18), ('fi', 2003, 23), ('fi', 2007, 23),
+                               ('fi', 2011, 20), ('fi', 2015, 18), ('fi', 2019, 36), ('fi', 2023, 27),
+                               ('lv', 1995, 19), ('lv', 1998, 21), ('lv', 2002, 20), ('lv', 2006, 19),
+                               ('lv', 2010, 13), ('lv', 2011, 13), ('lv', 2014, 13), ('lv', 2018, 16),
+                               ('lv', 2022, 19), ('lv', 2026, 14)]:
             data = json.loads((ROOT / f'data/{cc}.json').read_text(encoding='utf-8'))
             row = data['elections'][f'{cc}:election:parliament:{year}']
             results = row['results']
@@ -196,7 +204,7 @@ class CountryTest(unittest.TestCase):
             for code, district in row['districts'].items():
                 present = [g['name'] for g in lists if g.get('district_candidates', g['district_votes'])[code]]
                 self.assertEqual(len(present), len(set(present)))
-                if cc == 'fi' and year in (1987, 1991):
+                if cc == 'fi' and year <= 1991:
                     self.assertNotIn('allocated_seats', district)
                 else:
                     self.assertEqual(district['allocated_seats'], district['elected_candidates'])

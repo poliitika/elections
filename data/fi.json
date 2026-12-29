@@ -1,6 +1,13 @@
 {
   "country_code": "fi",
   "sources": [
+    "https://otos.stat.fi/handle/123456789/17125",
+    "https://otos.stat.fi/handle/123456789/17126",
+    "https://otos.stat.fi/handle/123456789/17127",
+    "https://www.finlex.fi/fi/lainsaadanto/1969/569",
+    "https://www.finlex.fi/fi/lainsaadanto/1971/746",
+    "https://www.finlex.fi/fi/lainsaadanto/1975/500",
+    "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1975/319",
     "https://otos.stat.fi/handle/123456789/17131",
     "https://otos.stat.fi/handle/123456789/17120",
     "https://otos.stat.fi/handle/123456789/17130",
@@ -59,6 +66,528 @@
   ],
   "retrieved_on": "2026-12-29",
   "elections": {
+    "fi:election:parliament:1970": {
+      "election_date": "1970-03-15",
+      "election_end_date": "1970-03-16",
+      "term_id": "fi:parliament:1970",
+      "list_vote_target": "candidate",
+      "turnout_denominator": 3094359,
+      "turnout_basis": "all_registered",
+      "voters": 2544510,
+      "turnout_percent": 82.2,
+      "valid_ballots": 2535782,
+      "invalid_ballots": 8728,
+      "electoral_districts": 15,
+      "candidates": 1284,
+      "seats": 200,
+      "flags": [
+        {
+          "field": "results",
+          "comment": "The report (p. 8) places the Åland winner under RKP and the other Åländsk Samling entries under others. Keep the winning entry, its 6,857 votes and the seat with those other nominations. The separately reported 145 SKDL votes stay in that category.",
+          "source": "https://otos.stat.fi/handle/123456789/17125",
+          "checked_on": "2026-12-29"
+        },
+        {
+          "field": "advance_voting",
+          "comment": "Table 4 reports 170,228 advance voters. Table 6 lists 3,884 excluded submissions separately. The report does not give a reconciliation of submissions with the voter count.",
+          "source": "https://otos.stat.fi/handle/123456789/17125",
+          "checked_on": "2026-12-29"
+        }
+      ],
+      "voting_districts": 5311,
+      "advance_voting": {
+        "source": "https://otos.stat.fi/handle/123456789/17125",
+        "total": 170228
+      },
+      "districts": {
+        "01": {"name": "Helsingin kaupungin vaalipiiri", "allocated_seats": 22, "elected_candidates": 22, "turnout_denominator": 382952, "voters": 309588, "valid_ballots": 308920, "candidates": 156},
+        "02": {"name": "Uudenmaan läänin vaalipiiri", "allocated_seats": 20, "elected_candidates": 20, "turnout_denominator": 308433, "voters": 251984, "valid_ballots": 251154, "candidates": 140},
+        "03": {"name": "Turun läänin eteläinen vaalipiiri", "allocated_seats": 16, "elected_candidates": 16, "turnout_denominator": 262277, "voters": 213348, "valid_ballots": 212703, "candidates": 111},
+        "04": {"name": "Turun läänin pohjoinen vaalipiiri", "allocated_seats": 13, "elected_candidates": 13, "turnout_denominator": 203684, "voters": 171890, "valid_ballots": 170976, "candidates": 65},
+        "05": {"name": "Ahvenanmaan maakunnan vaalipiiri", "allocated_seats": 1, "elected_candidates": 1, "turnout_denominator": 14767, "voters": 8999, "valid_ballots": 8971, "candidates": 5},
+        "06": {"name": "Hämeen läänin eteläinen vaalipiiri", "allocated_seats": 14, "elected_candidates": 14, "turnout_denominator": 227901, "voters": 188094, "valid_ballots": 187283, "candidates": 96},
+        "07": {"name": "Hämeen läänin pohjoinen vaalipiiri", "allocated_seats": 13, "elected_candidates": 13, "turnout_denominator": 203807, "voters": 168272, "valid_ballots": 167708, "candidates": 78},
+        "08": {"name": "Kymen läänin vaalipiiri", "allocated_seats": 15, "elected_candidates": 15, "turnout_denominator": 234612, "voters": 193292, "valid_ballots": 192630, "candidates": 91},
+        "09": {"name": "Mikkelin läänin vaalipiiri", "allocated_seats": 10, "elected_candidates": 10, "turnout_denominator": 145772, "voters": 118376, "valid_ballots": 117821, "candidates": 70},
+        "10": {"name": "Kuopion läänin vaalipiiri", "allocated_seats": 11, "elected_candidates": 11, "turnout_denominator": 168951, "voters": 138362, "valid_ballots": 137815, "candidates": 55},
+        "11": {"name": "Pohjois-Karjalan läänin vaalipiiri", "allocated_seats": 8, "elected_candidates": 8, "turnout_denominator": 120317, "voters": 98177, "valid_ballots": 97724, "candidates": 48},
+        "12": {"name": "Vaasan läänin vaalipiiri", "allocated_seats": 19, "elected_candidates": 19, "turnout_denominator": 284814, "voters": 239303, "valid_ballots": 238819, "candidates": 113},
+        "13": {"name": "Keski-Suomen läänin vaalipiiri", "allocated_seats": 11, "elected_candidates": 11, "turnout_denominator": 158354, "voters": 132241, "valid_ballots": 131668, "candidates": 77},
+        "14": {"name": "Oulun läänin vaalipiiri", "allocated_seats": 18, "elected_candidates": 18, "turnout_denominator": 251805, "voters": 208849, "valid_ballots": 208272, "candidates": 112},
+        "15": {"name": "Lapin läänin vaalipiiri", "allocated_seats": 9, "elected_candidates": 9, "turnout_denominator": 125913, "voters": 103735, "valid_ballots": 103318, "candidates": 67}
+      },
+      "results": {
+        "source": "https://otos.stat.fi/handle/123456789/17125",
+        "candidates_source": "https://otos.stat.fi/handle/123456789/17125",
+        "district_votes_source": "https://otos.stat.fi/handle/123456789/17125",
+        "district_candidates_source": "https://otos.stat.fi/handle/123456789/17125",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Suomen Kansan Demokraattinen Liitto",
+            "kind": "party",
+            "votes": 420556,
+            "candidates": 178,
+            "seats": 36,
+            "district_votes": {"01": 46483, "02": 34312, "03": 42909, "04": 34256, "05": 145, "06": 29107, "07": 35227, "08": 16685, "09": 10137, "10": 29150, "11": 10070, "12": 28208, "13": 23479, "14": 51347, "15": 29041},
+            "district_candidates": {"01": 19, "02": 16, "03": 14, "04": 12, "05": 1, "06": 12, "07": 12, "08": 11, "09": 10, "10": 10, "11": 7, "12": 17, "13": 11, "14": 17, "15": 9},
+            "district_seats": {"01": 4, "02": 3, "03": 4, "04": 3, "05": 0, "06": 2, "07": 3, "08": 1, "09": 1, "10": 2, "11": 1, "12": 2, "13": 2, "14": 5, "15": 3}
+          },
+          {
+            "name": "Työväen ja Pienviljelijäin Sosialidemokraattinen Liitto",
+            "kind": "party",
+            "votes": 35453,
+            "candidates": 47,
+            "seats": 0,
+            "district_votes": {"01": 3858, "02": 3863, "03": 2967, "04": 703, "05": 0, "06": 2952, "07": 2625, "08": 3861, "09": 5079, "10": 1392, "11": 1124, "12": 1064, "13": 5118, "14": 490, "15": 357},
+            "district_candidates": {"01": 3, "02": 4, "03": 2, "04": 1, "05": 0, "06": 2, "07": 1, "08": 4, "09": 10, "10": 1, "11": 1, "12": 2, "13": 11, "14": 1, "15": 4},
+            "district_seats": {"01": 0, "02": 0, "03": 0, "04": 0, "05": 0, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 0, "13": 0, "14": 0, "15": 0}
+          },
+          {
+            "name": "Suomen Sosialidemokraattinen Puolue",
+            "kind": "party",
+            "votes": 594185,
+            "candidates": 199,
+            "seats": 52,
+            "district_votes": {"01": 84301, "02": 77817, "03": 47190, "04": 44617, "05": 0, "06": 54828, "07": 48459, "08": 64735, "09": 28995, "10": 22578, "11": 21825, "12": 31949, "13": 32123, "14": 22178, "15": 12590},
+            "district_candidates": {"01": 22, "02": 20, "03": 16, "04": 13, "05": 0, "06": 14, "07": 13, "08": 15, "09": 10, "10": 11, "11": 8, "12": 19, "13": 11, "14": 18, "15": 9},
+            "district_seats": {"01": 6, "02": 7, "03": 4, "04": 4, "05": 0, "06": 5, "07": 4, "08": 6, "09": 3, "10": 2, "11": 2, "12": 3, "13": 3, "14": 2, "15": 1}
+          },
+          {
+            "name": "Suomen Maaseudun Puolue",
+            "kind": "party",
+            "votes": 265939,
+            "candidates": 199,
+            "seats": 18,
+            "district_votes": {"01": 11738, "02": 13418, "03": 20470, "04": 19517, "05": 0, "06": 15933, "07": 12083, "08": 16057, "09": 14993, "10": 29220, "11": 23381, "12": 28446, "13": 16582, "14": 31252, "15": 12849},
+            "district_candidates": {"01": 22, "02": 20, "03": 16, "04": 13, "05": 0, "06": 14, "07": 13, "08": 15, "09": 10, "10": 11, "11": 8, "12": 19, "13": 11, "14": 18, "15": 9},
+            "district_seats": {"01": 0, "02": 1, "03": 1, "04": 1, "05": 0, "06": 1, "07": 1, "08": 1, "09": 1, "10": 2, "11": 2, "12": 2, "13": 1, "14": 3, "15": 1}
+          },
+          {
+            "name": "Suomen Kristillinen Liitto",
+            "kind": "party",
+            "votes": 28547,
+            "candidates": 48,
+            "seats": 1,
+            "district_votes": {"01": 4423, "02": 1719, "03": 2485, "04": 1673, "05": 0, "06": 3115, "07": 1280, "08": 5560, "09": 2065, "10": 0, "11": 728, "12": 1611, "13": 3194, "14": 694, "15": 0},
+            "district_candidates": {"01": 3, "02": 1, "03": 12, "04": 1, "05": 0, "06": 10, "07": 1, "08": 1, "09": 3, "10": 0, "11": 1, "12": 1, "13": 11, "14": 3, "15": 0},
+            "district_seats": {"01": 0, "02": 0, "03": 0, "04": 0, "05": 0, "06": 0, "07": 0, "08": 1, "09": 0, "10": 0, "11": 0, "12": 0, "13": 0, "14": 0, "15": 0}
+          },
+          {
+            "name": "Keskustapuolue",
+            "kind": "party",
+            "votes": 434150,
+            "candidates": 192,
+            "seats": 36,
+            "district_votes": {"01": 5619, "02": 19463, "03": 29826, "04": 33430, "05": 0, "06": 24280, "07": 15620, "08": 35319, "09": 34323, "10": 33293, "11": 22082, "12": 56734, "13": 26831, "14": 67721, "15": 29609},
+            "district_candidates": {"01": 22, "02": 19, "03": 15, "04": 13, "05": 0, "06": 14, "07": 13, "08": 14, "09": 10, "10": 11, "11": 8, "12": 17, "13": 9, "14": 18, "15": 9},
+            "district_seats": {"01": 0, "02": 2, "03": 2, "04": 2, "05": 0, "06": 2, "07": 1, "08": 2, "09": 4, "10": 3, "11": 2, "12": 4, "13": 3, "14": 6, "15": 3}
+          },
+          {
+            "name": "Liberaalinen Kansanpuolue",
+            "kind": "party",
+            "votes": 150823,
+            "candidates": 148,
+            "seats": 8,
+            "district_votes": {"01": 29661, "02": 20018, "03": 14759, "04": 5834, "05": 0, "06": 10337, "07": 8690, "08": 12282, "09": 6406, "10": 2617, "11": 5058, "12": 5028, "13": 7101, "14": 14141, "15": 8891},
+            "district_candidates": {"01": 22, "02": 20, "03": 16, "04": 3, "05": 0, "06": 14, "07": 12, "08": 15, "09": 7, "10": 2, "11": 7, "12": 1, "13": 2, "14": 18, "15": 9},
+            "district_seats": {"01": 2, "02": 1, "03": 1, "04": 1, "05": 0, "06": 0, "07": 0, "08": 1, "09": 0, "10": 0, "11": 0, "12": 1, "13": 0, "14": 1, "15": 0}
+          },
+          {
+            "name": "Kansallinen Kokoomus",
+            "kind": "party",
+            "votes": 457582,
+            "candidates": 193,
+            "seats": 37,
+            "district_votes": {"01": 85762, "02": 40181, "03": 40208, "04": 30946, "05": 0, "06": 46644, "07": 43724, "08": 38046, "09": 15823, "10": 19565, "11": 13456, "12": 36646, "13": 17240, "14": 19618, "15": 9723},
+            "district_candidates": {"01": 22, "02": 20, "03": 16, "04": 9, "05": 0, "06": 14, "07": 13, "08": 15, "09": 10, "10": 9, "11": 8, "12": 19, "13": 11, "14": 18, "15": 9},
+            "district_seats": {"01": 7, "02": 3, "03": 3, "04": 2, "05": 0, "06": 4, "07": 4, "08": 3, "09": 1, "10": 2, "11": 1, "12": 3, "13": 2, "14": 1, "15": 1}
+          },
+          {
+            "name": "Ruotsalainen Kansanpuolue",
+            "kind": "party",
+            "votes": 137579,
+            "candidates": 54,
+            "seats": 11,
+            "district_votes": {"01": 36539, "02": 40220, "03": 11687, "04": 0, "05": 0, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 49133, "13": 0, "14": 0, "15": 0},
+            "district_candidates": {"01": 16, "02": 19, "03": 1, "04": 0, "05": 0, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 18, "13": 0, "14": 0, "15": 0},
+            "district_seats": {"01": 3, "02": 3, "03": 1, "04": 0, "05": 0, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 4, "13": 0, "14": 0, "15": 0}
+          }
+        ],
+        "combined_nominations": {
+          "votes": 10968,
+          "candidates": 26,
+          "seats": 1,
+          "district_votes": {"01": 536, "02": 143, "03": 202, "04": 0, "05": 8826, "06": 87, "07": 0, "08": 85, "09": 0, "10": 0, "11": 0, "12": 0, "13": 0, "14": 831, "15": 258},
+          "district_candidates": {"01": 5, "02": 1, "03": 3, "04": 0, "05": 4, "06": 2, "07": 0, "08": 1, "09": 0, "10": 0, "11": 0, "12": 0, "13": 0, "14": 1, "15": 9},
+          "district_seats": {"01": 0, "02": 0, "03": 0, "04": 0, "05": 1, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 0, "13": 0, "14": 0, "15": 0}
+        }
+      }
+    },
+    "fi:election:parliament:1972": {
+      "election_date": "1972-01-02",
+      "election_end_date": "1972-01-03",
+      "term_id": "fi:parliament:1972",
+      "list_vote_target": "candidate",
+      "turnout_denominator": 3178011,
+      "turnout_basis": "all_registered",
+      "voters": 2587060,
+      "turnout_percent": 81.4,
+      "valid_ballots": 2577949,
+      "invalid_ballots": 9111,
+      "electoral_districts": 15,
+      "candidates": 1295,
+      "seats": 200,
+      "flags": [
+        {
+          "field": "districts",
+          "comment": "District voter totals use the ballots counted in table 2. Table 1 excludes 76 voters with no known municipality, accounting for differences of 5 in southern Häme, 10 in Central Finland, 22 in Vaasa and 39 in Oulu.",
+          "source": "https://otos.stat.fi/handle/123456789/17126",
+          "checked_on": "2026-12-29"
+        },
+        {
+          "field": "results",
+          "comment": "Table 2 (pp. 38–39) prints 31,311 votes for Kansallinen Kokoomus in northern Turku. Table 14 gives comparison figures of 31,331 and 15,665.50. Only 31,331 reconciles with both tables C and D.",
+          "source": "https://otos.stat.fi/handle/123456789/17126",
+          "checked_on": "2026-12-29"
+        },
+        {
+          "field": "results",
+          "comment": "Page 7 explains that the report groups the Åland vote with RKP based on parliamentary grouping. Table 9 places two nominations under RKP and one under others. We count the three Åland nominations, 7,672 votes and one seat together under combined_nominations using table 3.",
+          "source": "https://otos.stat.fi/handle/123456789/17126",
+          "checked_on": "2026-12-29"
+        }
+      ],
+      "voting_districts": 5267,
+      "advance_voting": {
+        "source": "https://otos.stat.fi/handle/123456789/17126",
+        "total": 162737
+      },
+      "districts": {
+        "01": {"name": "Helsingin kaupungin vaalipiiri", "allocated_seats": 22, "elected_candidates": 22, "turnout_denominator": 387865, "voters": 307995, "valid_ballots": 307314, "candidates": 170},
+        "02": {"name": "Uudenmaan läänin vaalipiiri", "allocated_seats": 21, "elected_candidates": 21, "turnout_denominator": 338741, "voters": 273907, "valid_ballots": 272719, "candidates": 147},
+        "03": {"name": "Turun läänin eteläinen vaalipiiri", "allocated_seats": 16, "elected_candidates": 16, "turnout_denominator": 270596, "voters": 218355, "valid_ballots": 217511, "candidates": 96},
+        "04": {"name": "Turun läänin pohjoinen vaalipiiri", "allocated_seats": 13, "elected_candidates": 13, "turnout_denominator": 206990, "voters": 173398, "valid_ballots": 172572, "candidates": 65},
+        "05": {"name": "Ahvenanmaan maakunnan vaalipiiri", "allocated_seats": 1, "elected_candidates": 1, "turnout_denominator": 14962, "voters": 7706, "valid_ballots": 7672, "candidates": 3},
+        "06": {"name": "Hämeen läänin eteläinen vaalipiiri", "allocated_seats": 15, "elected_candidates": 15, "turnout_denominator": 237532, "voters": 193460, "valid_ballots": 192725, "candidates": 105},
+        "07": {"name": "Hämeen läänin pohjoinen vaalipiiri", "allocated_seats": 13, "elected_candidates": 13, "turnout_denominator": 210628, "voters": 170515, "valid_ballots": 169836, "candidates": 65},
+        "08": {"name": "Kymen läänin vaalipiiri", "allocated_seats": 15, "elected_candidates": 15, "turnout_denominator": 239316, "voters": 196472, "valid_ballots": 195966, "candidates": 90},
+        "09": {"name": "Mikkelin läänin vaalipiiri", "allocated_seats": 10, "elected_candidates": 10, "turnout_denominator": 147242, "voters": 118513, "valid_ballots": 118014, "candidates": 60},
+        "10": {"name": "Kuopion läänin vaalipiiri", "allocated_seats": 11, "elected_candidates": 11, "turnout_denominator": 171158, "voters": 138115, "valid_ballots": 137640, "candidates": 77},
+        "11": {"name": "Pohjois-Karjalan läänin vaalipiiri", "allocated_seats": 8, "elected_candidates": 8, "turnout_denominator": 120514, "voters": 96253, "valid_ballots": 95850, "candidates": 64},
+        "12": {"name": "Vaasan läänin vaalipiiri", "allocated_seats": 18, "elected_candidates": 18, "turnout_denominator": 288062, "voters": 240298, "valid_ballots": 239667, "candidates": 124},
+        "13": {"name": "Keski-Suomen läänin vaalipiiri", "allocated_seats": 10, "elected_candidates": 10, "turnout_denominator": 162052, "voters": 133322, "valid_ballots": 132748, "candidates": 60},
+        "14": {"name": "Oulun läänin vaalipiiri", "allocated_seats": 18, "elected_candidates": 18, "turnout_denominator": 254888, "voters": 213256, "valid_ballots": 212625, "candidates": 112},
+        "15": {"name": "Lapin läänin vaalipiiri", "allocated_seats": 9, "elected_candidates": 9, "turnout_denominator": 127465, "voters": 105495, "valid_ballots": 105090, "candidates": 57}
+      },
+      "results": {
+        "source": "https://otos.stat.fi/handle/123456789/17126",
+        "candidates_source": "https://otos.stat.fi/handle/123456789/17126",
+        "district_votes_source": "https://otos.stat.fi/handle/123456789/17126",
+        "district_candidates_source": "https://otos.stat.fi/handle/123456789/17126",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Suomen Kansan Demokraattinen Liitto",
+            "kind": "party",
+            "votes": 438757,
+            "candidates": 186,
+            "seats": 37,
+            "district_votes": {"01": 48883, "02": 39591, "03": 44454, "04": 34687, "05": 0, "06": 31680, "07": 36013, "08": 17268, "09": 10290, "10": 28654, "11": 9702, "12": 28355, "13": 24476, "14": 53746, "15": 30958},
+            "district_candidates": {"01": 22, "02": 17, "03": 15, "04": 11, "05": 0, "06": 15, "07": 12, "08": 13, "09": 10, "10": 11, "11": 8, "12": 16, "13": 10, "14": 17, "15": 9},
+            "district_seats": {"01": 4, "02": 3, "03": 3, "04": 3, "05": 0, "06": 3, "07": 3, "08": 1, "09": 1, "10": 3, "11": 1, "12": 2, "13": 2, "14": 5, "15": 3}
+          },
+          {
+            "name": "Työväen ja Pienviljelijäin Sosialidemokraattinen Liitto",
+            "kind": "party",
+            "votes": 25527,
+            "candidates": 92,
+            "seats": 0,
+            "district_votes": {"01": 2888, "02": 2719, "03": 1957, "04": 791, "05": 0, "06": 2860, "07": 3484, "08": 2666, "09": 2394, "10": 1204, "11": 995, "12": 990, "13": 1996, "14": 320, "15": 263},
+            "district_candidates": {"01": 22, "02": 4, "03": 1, "04": 2, "05": 0, "06": 15, "07": 1, "08": 2, "09": 10, "10": 11, "11": 8, "12": 2, "13": 10, "14": 1, "15": 3},
+            "district_seats": {"01": 0, "02": 0, "03": 0, "04": 0, "05": 0, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 0, "13": 0, "14": 0, "15": 0}
+          },
+          {
+            "name": "Suomen Sosialidemokraattinen Puolue",
+            "kind": "party",
+            "votes": 664724,
+            "candidates": 199,
+            "seats": 55,
+            "district_votes": {"01": 90178, "02": 90749, "03": 53411, "04": 48353, "05": 0, "06": 61523, "07": 52945, "08": 71401, "09": 33105, "10": 25063, "11": 24069, "12": 35106, "13": 37275, "14": 27821, "15": 13725},
+            "district_candidates": {"01": 22, "02": 21, "03": 16, "04": 13, "05": 0, "06": 15, "07": 13, "08": 15, "09": 10, "10": 11, "11": 8, "12": 18, "13": 10, "14": 18, "15": 9},
+            "district_seats": {"01": 7, "02": 8, "03": 4, "04": 4, "05": 0, "06": 5, "07": 5, "08": 6, "09": 3, "10": 2, "11": 2, "12": 3, "13": 3, "14": 2, "15": 1}
+          },
+          {
+            "name": "Suomen Maaseudun Puolue",
+            "kind": "party",
+            "votes": 236206,
+            "candidates": 170,
+            "seats": 18,
+            "district_votes": {"01": 10373, "02": 13132, "03": 19214, "04": 15715, "05": 0, "06": 14518, "07": 10915, "08": 13657, "09": 14307, "10": 24348, "11": 20262, "12": 25040, "13": 16107, "14": 27289, "15": 11329},
+            "district_candidates": {"01": 11, "02": 21, "03": 14, "04": 11, "05": 0, "06": 11, "07": 11, "08": 14, "09": 8, "10": 11, "11": 8, "12": 17, "13": 7, "14": 18, "15": 8},
+            "district_seats": {"01": 1, "02": 1, "03": 2, "04": 1, "05": 0, "06": 1, "07": 0, "08": 1, "09": 1, "10": 2, "11": 2, "12": 2, "13": 1, "14": 2, "15": 1}
+          },
+          {
+            "name": "Suomen Kristillinen Liitto",
+            "kind": "party",
+            "votes": 65228,
+            "candidates": 73,
+            "seats": 4,
+            "district_votes": {"01": 9406, "02": 6361, "03": 4761, "04": 4516, "05": 0, "06": 5092, "07": 4637, "08": 8807, "09": 4971, "10": 3000, "11": 2567, "12": 3644, "13": 4291, "14": 2263, "15": 912},
+            "district_candidates": {"01": 11, "02": 21, "03": 2, "04": 2, "05": 0, "06": 4, "07": 2, "08": 1, "09": 2, "10": 11, "11": 8, "12": 1, "13": 3, "14": 4, "15": 1},
+            "district_seats": {"01": 0, "02": 0, "03": 0, "04": 0, "05": 0, "06": 0, "07": 1, "08": 1, "09": 1, "10": 0, "11": 0, "12": 0, "13": 1, "14": 0, "15": 0}
+          },
+          {
+            "name": "Keskustapuolue",
+            "kind": "party",
+            "votes": 423039,
+            "candidates": 171,
+            "seats": 35,
+            "district_votes": {"01": 5314, "02": 17743, "03": 26957, "04": 32585, "05": 0, "06": 23041, "07": 13359, "08": 35145, "09": 31354, "10": 34745, "11": 20859, "12": 58772, "13": 26060, "14": 66564, "15": 30541},
+            "district_candidates": {"01": 22, "02": 7, "03": 13, "04": 12, "05": 0, "06": 15, "07": 8, "08": 15, "09": 8, "10": 10, "11": 8, "12": 18, "13": 8, "14": 18, "15": 9},
+            "district_seats": {"01": 0, "02": 2, "03": 2, "04": 3, "05": 0, "06": 2, "07": 0, "08": 3, "09": 2, "10": 3, "11": 2, "12": 5, "13": 2, "14": 6, "15": 3}
+          },
+          {
+            "name": "Liberaalinen Kansanpuolue",
+            "kind": "party",
+            "votes": 132955,
+            "candidates": 153,
+            "seats": 7,
+            "district_votes": {"01": 26353, "02": 19068, "03": 13218, "04": 4594, "05": 0, "06": 9409, "07": 6563, "08": 10327, "09": 5300, "10": 2877, "11": 4336, "12": 7988, "13": 4448, "14": 12047, "15": 6427},
+            "district_candidates": {"01": 22, "02": 21, "03": 16, "04": 1, "05": 0, "06": 15, "07": 5, "08": 15, "09": 2, "10": 1, "11": 8, "12": 18, "13": 2, "14": 18, "15": 9},
+            "district_seats": {"01": 2, "02": 1, "03": 1, "04": 0, "05": 0, "06": 0, "07": 1, "08": 0, "09": 1, "10": 0, "11": 0, "12": 0, "13": 0, "14": 1, "15": 0}
+          },
+          {
+            "name": "Kansallinen Kokoomus",
+            "kind": "party",
+            "votes": 453434,
+            "candidates": 199,
+            "seats": 34,
+            "district_votes": {"01": 79772, "02": 44333, "03": 41421, "04": 31331, "05": 0, "06": 44602, "07": 41920, "08": 36695, "09": 16293, "10": 17749, "11": 13060, "12": 34653, "13": 18095, "14": 22575, "15": 10935},
+            "district_candidates": {"01": 22, "02": 21, "03": 16, "04": 13, "05": 0, "06": 15, "07": 13, "08": 15, "09": 10, "10": 11, "11": 8, "12": 18, "13": 10, "14": 18, "15": 9},
+            "district_seats": {"01": 6, "02": 3, "03": 3, "04": 2, "05": 0, "06": 4, "07": 3, "08": 3, "09": 1, "10": 1, "11": 1, "12": 3, "13": 1, "14": 2, "15": 1}
+          },
+          {
+            "name": "Ruotsalainen Kansanpuolue",
+            "kind": "party",
+            "votes": 130407,
+            "candidates": 49,
+            "seats": 9,
+            "district_votes": {"01": 34147, "02": 39023, "03": 12118, "04": 0, "05": 0, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 45119, "13": 0, "14": 0, "15": 0},
+            "district_candidates": {"01": 16, "02": 14, "03": 3, "04": 0, "05": 0, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 16, "13": 0, "14": 0, "15": 0},
+            "district_seats": {"01": 2, "02": 3, "03": 1, "04": 0, "05": 0, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 3, "13": 0, "14": 0, "15": 0}
+          }
+        ],
+        "combined_nominations": {
+          "votes": 7672,
+          "candidates": 3,
+          "seats": 1,
+          "district_votes": {"01": 0, "02": 0, "03": 0, "04": 0, "05": 7672, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 0, "13": 0, "14": 0, "15": 0},
+          "district_candidates": {"01": 0, "02": 0, "03": 0, "04": 0, "05": 3, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 0, "13": 0, "14": 0, "15": 0},
+          "district_seats": {"01": 0, "02": 0, "03": 0, "04": 0, "05": 1, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 0, "13": 0, "14": 0, "15": 0}
+        }
+      }
+    },
+    "fi:election:parliament:1975": {
+      "election_date": "1975-09-21",
+      "election_end_date": "1975-09-22",
+      "term_id": "fi:parliament:1975",
+      "list_vote_target": "candidate",
+      "turnout_denominator": 3741460,
+      "turnout_basis": "all_registered",
+      "voters": 2761223,
+      "turnout_percent": 73.8,
+      "valid_ballots": 2749818,
+      "invalid_ballots": 11405,
+      "electoral_districts": 15,
+      "candidates": 1347,
+      "seats": 200,
+      "flags": [
+        {
+          "field": "election_date",
+          "checked_on": "2026-12-29",
+          "source": "https://otos.stat.fi/handle/123456789/17127",
+          "comment": "The Finnish and Swedish text of the final report (p. 8) gives 21–22 September 1975. The English summary (p. 11) incorrectly gives 1972."
+        },
+        {
+          "field": "results",
+          "comment": "Table 9 groups the Åländsk samling seat with RKP. Count the seat with the two Åland nominations and their 9,482 votes in tables 3 and 6.",
+          "source": "https://otos.stat.fi/handle/123456789/17127",
+          "checked_on": "2026-12-29"
+        },
+        {
+          "field": "results",
+          "comment": "Three unmarked entries in table 13 have constituency codes that disagree with the distribution in table 6. Use table 6 for nominations. The constituency and national totals agree.",
+          "source": "https://otos.stat.fi/handle/123456789/17127",
+          "checked_on": "2026-12-29"
+        },
+        {
+          "field": "results",
+          "comment": "Two unmarked comparison figures exceed the lowest winning figures in Uusimaa and southern Häme. Use the explicit election marks in table 13, which agree with the seat counts in table 9 and the winning minima in table 14.",
+          "source": "https://otos.stat.fi/handle/123456789/17127",
+          "checked_on": "2026-12-29"
+        }
+      ],
+      "voting_districts": 5256,
+      "advance_voting": {
+        "source": "https://otos.stat.fi/handle/123456789/17127",
+        "total": 280617
+      },
+      "districts": {
+        "01": {"name": "Helsingin kaupungin vaalipiiri", "allocated_seats": 21, "elected_candidates": 21, "turnout_denominator": 456204, "voters": 312963, "valid_ballots": 312044, "candidates": 148},
+        "02": {"name": "Uudenmaan läänin vaalipiiri", "allocated_seats": 24, "elected_candidates": 24, "turnout_denominator": 422991, "voters": 318935, "valid_ballots": 317457, "candidates": 144},
+        "03": {"name": "Turun läänin eteläinen vaalipiiri", "allocated_seats": 16, "elected_candidates": 16, "turnout_denominator": 311973, "voters": 233082, "valid_ballots": 232211, "candidates": 96},
+        "04": {"name": "Turun läänin pohjoinen vaalipiiri", "allocated_seats": 13, "elected_candidates": 13, "turnout_denominator": 237707, "voters": 182339, "valid_ballots": 181023, "candidates": 75},
+        "05": {"name": "Ahvenanmaan maakunnan vaalipiiri", "allocated_seats": 1, "elected_candidates": 1, "turnout_denominator": 24103, "voters": 9598, "valid_ballots": 9482, "candidates": 2},
+        "06": {"name": "Hämeen läänin eteläinen vaalipiiri", "allocated_seats": 15, "elected_candidates": 15, "turnout_denominator": 269731, "voters": 207396, "valid_ballots": 206022, "candidates": 75},
+        "07": {"name": "Hämeen läänin pohjoinen vaalipiiri", "allocated_seats": 13, "elected_candidates": 13, "turnout_denominator": 239974, "voters": 183698, "valid_ballots": 182999, "candidates": 84},
+        "08": {"name": "Kymen läänin vaalipiiri", "allocated_seats": 15, "elected_candidates": 15, "turnout_denominator": 271855, "voters": 205937, "valid_ballots": 205271, "candidates": 90},
+        "09": {"name": "Mikkelin läänin vaalipiiri", "allocated_seats": 9, "elected_candidates": 9, "turnout_denominator": 159878, "voters": 120467, "valid_ballots": 120037, "candidates": 89},
+        "10": {"name": "Kuopion läänin vaalipiiri", "allocated_seats": 11, "elected_candidates": 11, "turnout_denominator": 189568, "voters": 141905, "valid_ballots": 141208, "candidates": 78},
+        "11": {"name": "Pohjois-Karjalan läänin vaalipiiri", "allocated_seats": 8, "elected_candidates": 8, "turnout_denominator": 133271, "voters": 99391, "valid_ballots": 98901, "candidates": 84},
+        "12": {"name": "Vaasan läänin vaalipiiri", "allocated_seats": 18, "elected_candidates": 18, "turnout_denominator": 371514, "voters": 257142, "valid_ballots": 256559, "candidates": 126},
+        "13": {"name": "Keski-Suomen läänin vaalipiiri", "allocated_seats": 10, "elected_candidates": 10, "turnout_denominator": 188523, "voters": 143781, "valid_ballots": 143125, "candidates": 84},
+        "14": {"name": "Oulun läänin vaalipiiri", "allocated_seats": 17, "elected_candidates": 17, "turnout_denominator": 307247, "voters": 228621, "valid_ballots": 227931, "candidates": 102},
+        "15": {"name": "Lapin läänin vaalipiiri", "allocated_seats": 9, "elected_candidates": 9, "turnout_denominator": 156921, "voters": 115968, "valid_ballots": 115548, "candidates": 70}
+      },
+      "results": {
+        "source": "https://otos.stat.fi/handle/123456789/17127",
+        "candidates_source": "https://otos.stat.fi/handle/123456789/17127",
+        "district_votes_source": "https://otos.stat.fi/handle/123456789/17127",
+        "district_candidates_source": "https://otos.stat.fi/handle/123456789/17127",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Suomen Sosialidemokraattinen Puolue",
+            "kind": "party",
+            "votes": 683590,
+            "candidates": 224,
+            "seats": 54,
+            "district_votes": {"01": 85529, "02": 94233, "03": 50013, "04": 47247, "05": 0, "06": 62923, "07": 52613, "08": 75808, "09": 33790, "10": 27656, "11": 28130, "12": 37620, "13": 40959, "14": 30085, "15": 16984},
+            "district_candidates": {"01": 21, "02": 24, "03": 16, "04": 14, "05": 0, "06": 15, "07": 14, "08": 15, "09": 14, "10": 14, "11": 14, "12": 18, "13": 14, "14": 17, "15": 14},
+            "district_seats": {"01": 6, "02": 8, "03": 4, "04": 4, "05": 0, "06": 5, "07": 4, "08": 6, "09": 3, "10": 2, "11": 3, "12": 3, "13": 3, "14": 2, "15": 1}
+          },
+          {
+            "name": "Suomen Kansan Demokraattinen Liitto",
+            "kind": "party",
+            "votes": 519483,
+            "candidates": 209,
+            "seats": 40,
+            "district_votes": {"01": 56641, "02": 52991, "03": 50552, "04": 40373, "05": 0, "06": 36204, "07": 46832, "08": 20396, "09": 11917, "10": 32439, "11": 10796, "12": 32181, "13": 28702, "14": 62675, "15": 36784},
+            "district_candidates": {"01": 19, "02": 22, "03": 15, "04": 13, "05": 0, "06": 14, "07": 13, "08": 14, "09": 11, "10": 13, "11": 13, "12": 17, "13": 14, "14": 17, "15": 14},
+            "district_seats": {"01": 4, "02": 4, "03": 4, "04": 3, "05": 0, "06": 3, "07": 4, "08": 1, "09": 1, "10": 3, "11": 1, "12": 2, "13": 2, "14": 5, "15": 3}
+          },
+          {
+            "name": "Kansallinen Kokoomus",
+            "kind": "party",
+            "votes": 505145,
+            "candidates": 179,
+            "seats": 35,
+            "district_votes": {"01": 75254, "02": 59626, "03": 50429, "04": 34466, "05": 0, "06": 51331, "07": 44283, "08": 40620, "09": 19253, "10": 18654, "11": 14390, "12": 37869, "13": 19476, "14": 27570, "15": 11924},
+            "district_candidates": {"01": 11, "02": 22, "03": 14, "04": 10, "05": 0, "06": 12, "07": 10, "08": 12, "09": 11, "10": 12, "11": 14, "12": 14, "13": 8, "14": 15, "15": 14},
+            "district_seats": {"01": 4, "02": 5, "03": 3, "04": 3, "05": 0, "06": 4, "07": 3, "08": 3, "09": 2, "10": 1, "11": 1, "12": 2, "13": 2, "14": 1, "15": 1}
+          },
+          {
+            "name": "Keskustapuolue",
+            "kind": "party",
+            "votes": 484772,
+            "candidates": 151,
+            "seats": 39,
+            "district_votes": {"01": 7659, "02": 23975, "03": 31545, "04": 34029, "05": 0, "06": 25999, "07": 15760, "08": 36604, "09": 34528, "10": 40606, "11": 23461, "12": 64740, "13": 31426, "14": 77292, "15": 37148},
+            "district_candidates": {"01": 6, "02": 5, "03": 10, "04": 13, "05": 0, "06": 10, "07": 14, "08": 11, "09": 11, "10": 12, "11": 9, "12": 16, "13": 12, "14": 14, "15": 8},
+            "district_seats": {"01": 0, "02": 2, "03": 2, "04": 2, "05": 0, "06": 2, "07": 1, "08": 3, "09": 3, "10": 4, "11": 2, "12": 5, "13": 3, "14": 6, "15": 4}
+          },
+          {
+            "name": "Ruotsalainen Kansanpuolue",
+            "kind": "party",
+            "votes": 128211,
+            "candidates": 38,
+            "seats": 9,
+            "district_votes": {"01": 26498, "02": 39745, "03": 11797, "04": 0, "05": 0, "06": 0, "07": 0, "08": 1393, "09": 0, "10": 0, "11": 0, "12": 48778, "13": 0, "14": 0, "15": 0},
+            "district_candidates": {"01": 7, "02": 11, "03": 3, "04": 0, "05": 0, "06": 0, "07": 0, "08": 1, "09": 0, "10": 0, "11": 0, "12": 16, "13": 0, "14": 0, "15": 0},
+            "district_seats": {"01": 3, "02": 2, "03": 1, "04": 0, "05": 0, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 3, "13": 0, "14": 0, "15": 0}
+          },
+          {
+            "name": "Liberaalinen Kansanpuolue",
+            "kind": "party",
+            "votes": 119534,
+            "candidates": 63,
+            "seats": 9,
+            "district_votes": {"01": 24049, "02": 18391, "03": 11995, "04": 7753, "05": 0, "06": 6785, "07": 7642, "08": 7876, "09": 4558, "10": 3027, "11": 3162, "12": 7151, "13": 3604, "14": 8726, "15": 4815},
+            "district_candidates": {"01": 15, "02": 6, "03": 3, "04": 1, "05": 0, "06": 4, "07": 14, "08": 3, "09": 3, "10": 1, "11": 3, "12": 2, "13": 2, "14": 3, "15": 3},
+            "district_seats": {"01": 2, "02": 2, "03": 1, "04": 1, "05": 0, "06": 0, "07": 0, "08": 1, "09": 0, "10": 0, "11": 0, "12": 1, "13": 0, "14": 1, "15": 0}
+          },
+          {
+            "name": "Suomen Maaseudun Puolue",
+            "kind": "party",
+            "votes": 98815,
+            "candidates": 167,
+            "seats": 2,
+            "district_votes": {"01": 4269, "02": 7181, "03": 7934, "04": 7045, "05": 0, "06": 7168, "07": 3725, "08": 4998, "09": 5135, "10": 12850, "11": 8255, "12": 9335, "13": 6096, "14": 11883, "15": 2941},
+            "district_candidates": {"01": 15, "02": 18, "03": 9, "04": 12, "05": 0, "06": 9, "07": 6, "08": 9, "09": 12, "10": 14, "11": 12, "12": 17, "13": 9, "14": 15, "15": 10},
+            "district_seats": {"01": 0, "02": 0, "03": 0, "04": 0, "05": 0, "06": 0, "07": 0, "08": 0, "09": 0, "10": 1, "11": 0, "12": 0, "13": 0, "14": 1, "15": 0}
+          },
+          {
+            "name": "Suomen Kristillinen Liitto",
+            "kind": "party",
+            "votes": 90599,
+            "candidates": 53,
+            "seats": 9,
+            "district_votes": {"01": 8969, "02": 7269, "03": 7850, "04": 5189, "05": 0, "06": 9848, "07": 6857, "08": 11488, "09": 6058, "10": 3329, "11": 4511, "12": 6166, "13": 5977, "14": 5851, "15": 1237},
+            "district_candidates": {"01": 3, "02": 2, "03": 2, "04": 2, "05": 0, "06": 3, "07": 2, "08": 15, "09": 14, "10": 1, "11": 2, "12": 2, "13": 2, "14": 2, "15": 1},
+            "district_seats": {"01": 1, "02": 1, "03": 1, "04": 0, "05": 0, "06": 1, "07": 1, "08": 1, "09": 0, "10": 0, "11": 1, "12": 1, "13": 0, "14": 1, "15": 0}
+          },
+          {
+            "name": "Suomen Kansan Yhtenäisyyden Puolue",
+            "kind": "party",
+            "votes": 45402,
+            "candidates": 93,
+            "seats": 1,
+            "district_votes": {"01": 1464, "02": 983, "03": 7075, "04": 2033, "05": 0, "06": 1354, "07": 1586, "08": 2389, "09": 1018, "10": 1796, "11": 5604, "12": 7967, "13": 5405, "14": 3370, "15": 3358},
+            "district_candidates": {"01": 21, "02": 2, "03": 16, "04": 2, "05": 0, "06": 1, "07": 2, "08": 3, "09": 3, "10": 2, "11": 14, "12": 4, "13": 4, "14": 17, "15": 2},
+            "district_seats": {"01": 0, "02": 0, "03": 0, "04": 0, "05": 0, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 1, "13": 0, "14": 0, "15": 0}
+          },
+          {
+            "name": "Suomen Perustuslaillinen Kansanpuolue",
+            "kind": "party",
+            "votes": 43344,
+            "candidates": 107,
+            "seats": 1,
+            "district_votes": {"01": 19201, "02": 9459, "03": 1885, "04": 1267, "05": 0, "06": 1989, "07": 2102, "08": 1701, "09": 394, "10": 647, "11": 0, "12": 4228, "13": 237, "14": 0, "15": 234},
+            "district_candidates": {"01": 21, "02": 24, "03": 6, "04": 5, "05": 0, "06": 4, "07": 6, "08": 4, "09": 5, "10": 8, "11": 0, "12": 18, "13": 3, "14": 0, "15": 3},
+            "district_seats": {"01": 1, "02": 0, "03": 0, "04": 0, "05": 0, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 0, "13": 0, "14": 0, "15": 0}
+          },
+          {
+            "name": "Suomen Yksityisyrittäjäin Puoluejärjestö",
+            "kind": "party",
+            "votes": 11475,
+            "candidates": 31,
+            "seats": 0,
+            "district_votes": {"01": 1283, "02": 1668, "03": 521, "04": 1216, "05": 0, "06": 1320, "07": 759, "08": 1008, "09": 2341, "10": 0, "11": 256, "12": 189, "13": 312, "14": 479, "15": 123},
+            "district_candidates": {"01": 6, "02": 6, "03": 1, "04": 2, "05": 0, "06": 2, "07": 2, "08": 2, "09": 2, "10": 0, "11": 2, "12": 1, "13": 2, "14": 2, "15": 1},
+            "district_seats": {"01": 0, "02": 0, "03": 0, "04": 0, "05": 0, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 0, "13": 0, "14": 0, "15": 0}
+          },
+          {
+            "name": "Sosialistinen Työväenpuolue",
+            "kind": "party",
+            "votes": 9457,
+            "candidates": 29,
+            "seats": 0,
+            "district_votes": {"01": 719, "02": 1936, "03": 615, "04": 405, "05": 0, "06": 1101, "07": 840, "08": 990, "09": 1045, "10": 204, "11": 336, "12": 335, "13": 931, "14": 0, "15": 0},
+            "district_candidates": {"01": 2, "02": 2, "03": 1, "04": 1, "05": 0, "06": 1, "07": 1, "08": 1, "09": 3, "10": 1, "11": 1, "12": 1, "13": 14, "14": 0, "15": 0},
+            "district_seats": {"01": 0, "02": 0, "03": 0, "04": 0, "05": 0, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 0, "13": 0, "14": 0, "15": 0}
+          }
+        ],
+        "combined_nominations": {
+          "votes": 9991,
+          "candidates": 3,
+          "seats": 1,
+          "district_votes": {"01": 509, "02": 0, "03": 0, "04": 0, "05": 9482, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 0, "13": 0, "14": 0, "15": 0},
+          "district_candidates": {"01": 1, "02": 0, "03": 0, "04": 0, "05": 2, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 0, "13": 0, "14": 0, "15": 0},
+          "district_seats": {"01": 0, "02": 0, "03": 0, "04": 0, "05": 1, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 0, "13": 0, "14": 0, "15": 0}
+        }
+      }
+    },
     "fi:election:parliament:1979": {
       "election_date": "1979-03-18",
       "election_end_date": "1979-03-19",

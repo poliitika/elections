@@ -50,8 +50,19 @@
           }
         },
         "else": {"required": ["turnout_denominator"]},
-        "oneOf": [{"required": ["invalid_ballots"]}, {"required": ["valid_envelopes"]}],
+        "oneOf": [
+          {"required": ["invalid_ballots"]},
+          {"required": ["valid_envelopes"]},
+          {"required": ["valid_ballot_basis"]}
+        ],
         "dependentSchemas": {
+          "valid_ballot_basis": {
+            "required": ["mixed_member", "flags"],
+            "properties": {
+              "mixed_member": {"required": ["list_results"]},
+              "flags": {"contains": {"required": ["field"], "properties": {"field": {"const": "valid_ballot_basis"}}}}
+            }
+          },
           "mixed_member": {
             "required": ["term_id", "list_vote_target"],
             "properties": {"list_vote_target": {"const": "list"}, "results": false, "mandates_by_type": false}
@@ -69,6 +80,7 @@
           "turnout_percent": {"type": "number", "minimum": 0, "maximum": 100},
           "valid_ballots": {"type": "integer", "minimum": 0},
           "invalid_ballots": {"type": "integer", "minimum": 0},
+          "valid_ballot_basis": {"const": "credited_list_votes", "description": "Use the sum of credited list votes when the official nationwide validity split is unverified. Leave invalid_ballots absent and explain in flags."},
           "valid_envelopes": {"type": "integer", "minimum": 0, "description": "Valid voting envelopes where the count of physical invalid papers is not equivalent to voters minus valid papers."},
           "electoral_districts": {"type": "integer", "minimum": 1},
           "voting_districts": {"type": "integer", "minimum": 1, "description": "Administrative voting districts, not electoral constituencies."},
@@ -81,12 +93,14 @@
             "type": "object",
             "additionalProperties": false,
             "required": ["ballot_reference", "list_seats", "list_candidates", "single_member_districts", "single_member_candidates", "first_round_seats"],
+            "dependentRequired": {"list_number_basis": ["list_results"], "later_reruns": ["rerun"]},
             "properties": {
               "ballot_reference": {"const": "nationwide_list"},
               "list_seats": {"type": "integer", "minimum": 1},
               "list_candidates": {"type": "integer", "minimum": 1},
+              "list_number_basis": {"const": "source_order", "description": "One-based position in the cited source when official list numbers are unverified."},
               "list_results": {
-                "description": "Nationwide ballot only, keyed by official list number. Seats exclude constituency wins.",
+                "description": "Nationwide ballot only. Keys are official list numbers unless list_number_basis specifies source order. Seats exclude constituency wins.",
                 "type": "object",
                 "minProperties": 1,
                 "propertyNames": {"pattern": "^[1-9][0-9]*$"},
@@ -96,23 +110,8 @@
               "single_member_districts": {"type": "integer", "minimum": 1},
               "single_member_candidates": {"type": "integer", "minimum": 1},
               "first_round_seats": {"type": "integer", "minimum": 0, "description": "Single-member seats decided on election_date."},
-              "rerun": {
-                "description": "Repeat election following annulment. District codes map to the round annulled in the original election.",
-                "type": "object",
-                "additionalProperties": false,
-                "required": ["districts", "election_date"],
-                "properties": {
-                  "districts": {
-                    "type": "object",
-                    "minProperties": 1,
-                    "propertyNames": {"pattern": "\\S"},
-                    "additionalProperties": {"enum": ["first_round", "runoff"]}
-                  },
-                  "election_date": {"type": "string", "format": "date"},
-                  "single_member_results": {"$ref": "#/$defs/singleMemberResults"},
-                  "runoff_date": {"type": "string", "format": "date"}
-                }
-              },
+              "rerun": {"$ref": "#/$defs/rerun"},
+              "later_reruns": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/rerun"}},
               "runoff": {
                 "type": "object",
                 "additionalProperties": false,
@@ -289,7 +288,13 @@
           "results": {
             "type": "object",
             "additionalProperties": false,
-            "required": ["source", "parties", "independents"],
+            "required": ["source", "parties"],
+            "oneOf": [{"required": ["independents"]}, {"required": ["combined_nominations"]}],
+            "dependentSchemas": {
+              "combined_nominations": {
+                "properties": {"other_lists": {"items": {"properties": {"kind": {"not": {"const": "joint_list"}}}}}}
+              }
+            },
             "anyOf": [
               {"properties": {"parties": {"minProperties": 1}}},
               {"required": ["other_lists"]}
@@ -327,19 +332,10 @@
                   }
                 }
               },
-              "independents": {
-                "type": "object",
-                "additionalProperties": false,
-                "required": ["votes", "seats"],
-                "properties": {
-                  "votes": {"type": "integer", "minimum": 0},
-                  "internet_votes": {"type": "integer", "minimum": 0},
-                  "district_votes": {"$ref": "#/$defs/districtCounts"},
-                  "district_candidates": {"$ref": "#/$defs/districtCounts"},
-                  "district_seats": {"$ref": "#/$defs/districtCounts"},
-                  "seats": {"type": "integer", "minimum": 0},
-                  "candidates": {"type": "integer", "minimum": 0}
-                }
+              "independents": {"$ref": "#/$defs/nominationTotals"},
+              "combined_nominations": {
+                "$ref": "#/$defs/nominationTotals",
+                "description": "Joint lists and individual nominations counted together where the official results do not separate them."
               }
             }
           },
@@ -352,7 +348,7 @@
               "additionalProperties": false,
               "required": ["checked_on", "comment", "source"],
               "properties": {
-                "field": {"enum": ["election_date", "election_end_date", "term_id", "assembly_id", "turnout_denominator", "turnout_basis", "voters", "turnout_percent", "valid_ballots", "invalid_ballots", "valid_envelopes", "electoral_districts", "voting_districts", "polling_places_abroad", "candidates", "candidate_basis", "seats", "mandates_by_type", "districts", "results", "home_voting", "voting_abroad", "advance_voting", "internet_voting", "additional_seat", "list_vote_target", "municipal", "mixed_member"]},
+                "field": {"enum": ["election_date", "election_end_date", "term_id", "assembly_id", "turnout_denominator", "turnout_basis", "voters", "turnout_percent", "valid_ballots", "invalid_ballots", "valid_ballot_basis", "valid_envelopes", "electoral_districts", "voting_districts", "polling_places_abroad", "candidates", "candidate_basis", "seats", "mandates_by_type", "districts", "results", "home_voting", "voting_abroad", "advance_voting", "internet_voting", "additional_seat", "list_vote_target", "municipal", "mixed_member"]},
                 "checked_on": {"type": "string", "format": "date"},
                 "comment": {"type": "string", "pattern": "\\S"},
                 "source": {"$ref": "#/$defs/source"}
@@ -364,8 +360,25 @@
     }
   },
   "$defs": {
+    "rerun": {
+      "description": "A repeat election after a turnout failure or annulment. District codes map to the affected round of the preceding contest.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["districts", "election_date"],
+      "properties": {
+        "districts": {
+          "type": "object",
+          "minProperties": 1,
+          "propertyNames": {"pattern": "\\S"},
+          "additionalProperties": {"enum": ["first_round", "runoff"]}
+        },
+        "election_date": {"type": "string", "format": "date"},
+        "single_member_results": {"$ref": "#/$defs/singleMemberResults"},
+        "runoff_date": {"type": "string", "format": "date"}
+      }
+    },
     "singleMemberResults": {
-      "description": "District ballots and outcomes by constituency code. Annulled contests have no winner.",
+      "description": "District ballots and outcomes by constituency code. Annulments and turnout failures have no winner.",
       "type": "object",
       "minProperties": 1,
       "propertyNames": {"pattern": "\\S"},
@@ -373,12 +386,13 @@
         "type": "object",
         "additionalProperties": false,
         "required": ["name", "first_round"],
-        "oneOf": [{"required": ["winning_nomination"]}, {"required": ["independent"]}, {"required": ["annulled"]}],
+        "oneOf": [{"required": ["winning_nomination"]}, {"required": ["independent"]}, {"required": ["annulled"]}, {"required": ["failed"]}],
         "properties": {
           "name": {"type": "string", "pattern": "\\S"},
           "winning_nomination": {"type": "string", "pattern": "\\S"},
           "independent": {"const": true},
           "annulled": {"const": true},
+          "failed": {"const": true, "description": "Turnout fell below the required threshold."},
           "first_round": {"$ref": "#/$defs/districtRound"},
           "runoff": {"$ref": "#/$defs/districtRound"}
         }
@@ -403,6 +417,20 @@
         "votes": {"type": "integer", "minimum": 0},
         "candidates": {"type": "integer", "minimum": 0},
         "seats": {"type": "integer", "minimum": 0}
+      }
+    },
+    "nominationTotals": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["votes", "seats"],
+      "properties": {
+        "votes": {"type": "integer", "minimum": 0},
+        "internet_votes": {"type": "integer", "minimum": 0},
+        "district_votes": {"$ref": "#/$defs/districtCounts"},
+        "district_candidates": {"$ref": "#/$defs/districtCounts"},
+        "district_seats": {"$ref": "#/$defs/districtCounts"},
+        "seats": {"type": "integer", "minimum": 0},
+        "candidates": {"type": "integer", "minimum": 0}
       }
     },
     "districtCounts": {

@@ -39,6 +39,81 @@ In 2015 the Ministry reports three more voters and three more valid ballots than
 - **Finland-resident turnout:** the Ministry's [turnout page](https://tulospalvelu.vaalit.fi/EKV-2023/en/aanestys1.html) and table 13sx give 3,078,010 / 4,277,487 = **72.0%**. [Table 13sv](https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13sv.px) gives 32,028 / 262,950 = **12.2%** for Finnish citizens living abroad. These are residence categories, not voting locations. For 2023, table 13sv does not give invalid-ballot counts by residence; do not combine resident voter counts with worldwide valid or invalid ballots.
 - **Candidates, constituencies and seats:** [table 13sm](https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13sm.px) gives 2,424 candidates for 2023 / Candidates / Total sex / Total age / Whole country. The 13 constituency rows, including Åland, sum to the same total. The regional export gives 200 seats; the 13 constituency rows in [table 13t4](https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13t4.px) sum to 200 elected MPs. Constituencies are not polling districts. For `districts`, keep the Ministry's two-digit `identifier` (area type `V`, inspection count `INSP`). Read the Finnish `name`, `number-to-be-elected`, `eligible-voters-total`, `total-votes` and `approved-total-votes` directly from that area, not its children. Prefix the identifier with `VP` to match 13sm and 13t4. Each seat allocation agrees with the number elected.
 
+## 1987 initial winners
+
+[Statistics Finland's 1987 parliamentary election report](https://otos.stat.fi/handle/123456789/17136), printed p. 8, describes the direct, proportional election on **15–16 March 1987**. The allocation reserved one of 200 seats for Åland. The other 199 were apportioned among 14 constituencies by Finnish citizen population. The constituency seat counts here follow the initial returns in table 2 (p. 134). We record only the seats filled because we could not verify the pre-election decree. Tables 1 and 10 (pp. 70 and 175) give 5,050 voting districts and 454,376 advance voters. Table 9 (p. 174) counts 451,149 valid advance ballots. The report gives no separate home voting total.
+
+| Nomination | Candidacies | Valid votes | Seats |
+| --- | ---: | ---: | ---: |
+| 11 party labels | 1,689 | 2,736,405 | 195 |
+| Vihreät | 185 | 115,988 | 4 |
+| Other nominations combined | 43 | 27,700 | 1 |
+| **Total** | **1,917** | **2,880,093** | **200** |
+
+For 1987 and both sexes combined, the local keys 01–15 correspond to `VP01`–`VP07`, `VP81`, `VP82`, `VP91`, `VP92` and `VP10`–`VP13` in [StatFin 13sv](https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13sv.px) and [13sw](https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13sw.px). Match by historical constituency name. Tables 2 and 4 place North Karelia before Kuopio and Central Finland before Vaasa. The valid and rejected ballots sum to the voters in every constituency. Votes, candidacies and seats reconcile by constituency and nomination category.
+
+Use p. 6 for Finnish labels, table 4 (p. 138) for candidacies and table 9 (p. 174) for votes. StatFin's `44` corresponds to Demokraattinen Vaihtoehto (122,181 votes). We retain the report's Vihreät category without assigning a later party identity. Category `99` combines other nominations, including Åland's seven candidates and 9,401 votes. The tables do not consistently distinguish joint lists from individual nominations.
+
+We checked all **1,917 rows** in table 8 (pp. 158–173). For each constituency we located election marks in the scan and compared them with the highest published comparison figures up to the seat count in table 2. We checked Åland separately from northern Turku on their shared page. All **200 marks** matched the winning positions. We inspected both sides of each last-seat cutoff and found no tie.
+
+For 15 figures that text recognition could not parse, the leading digits in the scan established bounds. Three fell entirely above their constituency's cutoff and twelve entirely below. This check verifies which rows won seats. It does not reconstruct the comparison figures from personal votes or verify the exact order within each group.
+
+The [Parliamentary Elections Act 391/1969](https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1969/391) provides for numbering from 2 within a constituency and separates initial winners from substitutes. Page 8 of the report describes separate substitute nominations in Åland. Table 8 gives votes and comparison figures without ballot numbers. We could not verify the actual numbering ranges or a separate substitute roster. Under [Act 370/1985, §90](https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1985/370), confirmation fell on 21 March 1987.
+
+## 1991 initial winners
+
+[Statistics Finland's 1991 parliamentary election report](https://otos.stat.fi/handle/123456789/17137), printed p. 11, describes the direct, proportional election on **17 March 1991**. The allocation reserved one of 200 seats for Åland. The other 199 were apportioned among 14 constituencies by Finnish citizen population. The constituency seat counts here follow the initial returns in table 3 (p. 164). We record only the seats filled because we could not verify the pre-election decree. Tables 1 and 12 (pp. 67 and 234) give 4,736 voting districts, 1,133,506 advance voters and 6,509 home voters.
+
+| Nomination | Candidacies | Valid votes | Seats |
+| --- | ---: | ---: | ---: |
+| 17 party labels | 1,885 | 2,704,777 | 199 |
+| Constituency associations combined | 26 | 21,141 | 1 |
+| **Total** | **1,911** | **2,725,918** | **200** |
+
+For 1991 and both sexes combined, the local keys 01–15 correspond to `VP01`–`VP07`, `VP81`, `VP82`, `VP91`, `VP92` and `VP10`–`VP13` in [StatFin 13sv](https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13sv.px) and [13sw](https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13sw.px). Match by historical constituency name. Tables 3 and 5 place North Karelia before Kuopio and Central Finland before Vaasa. The valid and rejected ballots sum to the voters in every constituency. Votes, candidacies and seats reconcile by constituency and nomination category.
+
+Use p. 7 for the Finnish labels, table 5 (p. 166) for candidacies and tables 2 and 11 (pp. 98–99 and 232–233) for vote totals. StatFin's `44` corresponds to Naisliike (12,725 votes). Category `99` combines all constituency associations, including Åland's 12 candidates and 9,344 votes. Table 3 attributes the Åland seat to Åländsk Samling. The tables do not consistently distinguish joint lists from individual nominations.
+
+We checked all **1,911 rows** of table 10 (pp. 214–231). On the scanned pages, the 200 election marks corresponded exactly to the highest reported comparison figures up to each constituency's seat count. No tie crossed a last seat. Two figures below their cutoffs had unclear fractional digits. Their integer parts established that neither affected a winner. We checked the published ranking without recalculating all comparison figures from personal votes.
+
+The [Parliamentary Elections Act 391/1969](https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1969/391) provides for numbering from 2 within a constituency and separates initial winners from substitutes. Page 11 of the report describes separate substitute nominations in Åland. Table 10 gives votes and comparison figures without ballot numbers. We could not verify the actual numbering ranges or a separate substitute roster. Under [Act 434/1990, §90](https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1990/434), confirmation fell on 22 March 1991.
+
+## 1995 initial winners
+
+The [Statistics Finland report on 19 March 1995](https://otos.stat.fi/handle/123456789/17132), printed pp. 9–10 and 26, describes a direct election in 15 constituencies. Tables 4 and 7 (pp. 184 and 187) give the candidate and winner counts by constituency and nomination. All 15 seat totals agree with the original allocations on p. 9. Table A (p. 30) gives 3,731 voting districts and 1,217,805 advance voters. Table 12 (p. 250) includes 8,559 home voters.
+
+| Nomination | Candidacies | Valid votes | Seats |
+| --- | ---: | ---: | ---: |
+| 18 party labels | 1,990 | 2,748,743 | 199 |
+| Constituency associations combined | 93 | 32,178 | 1 |
+| **Total** | **2,083** | **2,780,921** | **200** |
+
+Match [StatFin 13sv](https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13sv.px) and [13sw](https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13sw.px) for 1995 and both sexes combined, retaining the historical Finnish names from the report. The local keys 01–15 correspond in order to `VP01`–`VP07`, `VP81`, `VP82`, `VP91`, `VP92`, and `VP10`–`VP13`. Tables 4 and 7 place North Karelia before Kuopio and Central Finland before Vaasa. Match by name. Each constituency's valid and rejected ballots sum to its voters. All candidate, vote and seat counts reconcile by constituency and nomination category.
+
+Use p. 6 and table C (pp. 38–41) for the party labels. For instance, the 7,919 votes in StatFin's `44` correspond to Naisten Puolue. Category `99` combines all constituency associations. It includes Åland's 10 candidates, 9,905 votes and one seat, which table 7 attributes to Åländsk Samling. The tables do not give a complete breakdown between joint lists and individual nominations.
+
+We checked the **200 initial winners** against table 11 (pp. 228–249). For each of the 2,083 candidate rows, we located the election mark column on the scanned page and compared the marked rows with the highest reported comparison figures in each constituency. One digit in northern Häme required checking the scan against the 33,376 votes of the KESK–LKP alliance in table 9. Three figures below their constituency cutoffs had unclear fractional digits. Their integer parts established that none affected the last seat. The 200 election marks and the comparison rankings agreed, with no tie across a last seat. We did not independently verify every personal vote count.
+
+The original [Parliamentary Elections Act 391/1969](https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1969/391) provides for numbering from 2 within each constituency and distinguishes substitutes from elected candidates. The report (p. 10) describes the separate Åland substitute nominations. Table 11 gives votes and comparison figures without ballot numbers. We could not verify the actual ballot ranges or a separate substitute roster from that table.
+
+## 1999 constituency returns
+
+For the **21 March 1999** election, [Statistics Finland, *Eduskuntavaalit 1999*](https://otos.stat.fi/handle/123456789/17135), pp. 10–11 and tables 4 and 6 (printed pp. 272 and 275), gives the allocation, candidacies and initial winners by constituency. All 15 constituencies returned exactly their allotted seats. The one Åland seat is included in the 200. Tables A and 12 (pp. 38 and 381) show 3,314 voting districts and 1,094,283 advance voters, including 7,847 home voters. Table C counts 1,083,689 **valid** advance ballots.
+
+| Nomination | Candidacies | Valid votes | Seats |
+| --- | ---: | ---: | ---: |
+| 18 party labels | 1,925 | 2,659,557 | 199 |
+| Constituency associations combined | 68 | 21,734 | 1 |
+| **Total** | **1,993** | **2,681,291** | **200** |
+
+Use [StatFin 13sv](https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13sv.px) for registered voters, turnout and rejected ballots, and [13sw](https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13sw.px) for valid votes. Select 1999 and both sexes combined. The local keys 01–15 follow the constituency order used in 2003. In order they correspond to `VP01`–`VP07`, `VP81`, `VP82`, `VP91`, `VP92`, and `VP10`–`VP13`. Preserve the 1999 names **Mikkelin vaalipiiri** and **Kuopion vaalipiiri** for 09 and 10. For each constituency the votes sum to its valid ballots and the valid and rejected ballots sum to its voters. All three matrices agree with national totals by nomination category and constituency.
+
+Use the report's Finnish party labels (p. 7) and match the 1999 columns of table C (pp. 50–63) by vote totals. Some StatFin series carry later labels, including `KD` for `SKL` and `SKS (2007)` for `NUORS`. The category `99` (*Muut ryhmät*) covers all constituency associations. It includes the 12 Åland candidates, their 10,472 votes and one seat. The tables do not distinguish every joint list from individual nominations.
+
+The original [Election Act 714/1998](https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1998/714), §§196–197, took effect on 8 October 1998. Its transitional rule retained the division into constituencies from Act 391/1969 for this election. Sections 58 and 76 cover the personal vote, §111 restricts each person to one candidacy, and §§122 and 124 require consent. Sections 88–92 and 110 distinguish the initial result from substitutes. Under §41 the expected ballot numbers start at 2 in each constituency. Table 11 (pp. 342–380) gives names, votes and comparison figures without ballot numbers. We could not check the actual ballot ranges or a separate roster of substitutes from that table.
+
+We checked all **1,993 candidate rows** of table 11. We read the comparison figures from the text layer and checked the election marks against the scanned pages, since OCR sometimes rendered a star as a quotation mark. In each constituency the marked rows were exactly those with the highest reported comparison figures up to its seat allocation. The 200 marks agree with table 6, with no tie across a constituency's last seat. This checks the published ranking. We did not independently recalculate every comparison figure from personal votes.
+
 ## 2003 initial winners
 
 On 29 December 2026 we verified the **200 initial winners** of the 16 March 2003 election. The Ministry’s [national result](https://tulospalvelu.vaalit.fi/E2003/s/tulos/tulos_kokomaa.html) and all 15 [constituency returns](https://tulospalvelu.vaalit.fi/E2003/s/tulos/lasktila.html) agree on votes and seats. We used the public HTML reports for aggregate checks. The pages reviewed here do not specify permission to redistribute personal records.

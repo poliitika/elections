@@ -68,6 +68,34 @@ class CountryTest(unittest.TestCase):
                 self.assertEqual(row['districts']['04']['valid_ballots'], 122331)
                 self.assertIn('districts', {f['field'] for f in row['flags']})
 
+    def test_finnish_2023_results(self):
+        data = json.loads((ROOT / 'data/fi.json').read_text(encoding='utf-8'))
+        row = data['elections']['fi:election:parliament:2023']
+        results = row['results']
+        for field in ('source', 'candidates_source', 'district_votes_source', 'district_candidates_source'):
+            self.assertIn(results[field], data['sources'])
+        self.assertEqual(results['parties'], {})
+        lists = results['other_lists']
+        self.assertEqual(len({g['name'] for g in lists}), 27)
+        parties = [g for g in lists if g['kind'] == 'party']
+        joint = [g for g in lists if g['kind'] == 'joint_list']
+        groups = [*lists, results['independents']]
+        for subset, expected in [(parties, (22, 2393, 3080434, 199)), (joint, (5, 23, 14614, 1)),
+                                 ([results['independents']], (1, 8, 556, 0))]:
+            totals = tuple(sum(g[k] for g in subset) for k in ('candidates', 'votes', 'seats'))
+            self.assertEqual((len(subset), *totals), expected)
+        self.assertEqual(sum(g['seats'] for g in groups), row['seats'])
+        for district in row['districts'].values():
+            self.assertEqual(district['elected_candidates'], district['allocated_seats'])
+        for field, total in [('votes', 'valid_ballots'), ('candidates', 'candidates')]:
+            key = 'district_' + field
+            for group in groups:
+                self.assertEqual(group[key].keys(), row['districts'].keys())
+                self.assertEqual(sum(group[key].values()), group[field])
+            for code, district in row['districts'].items():
+                self.assertEqual(sum(g[key][code] for g in groups), district[total])
+            self.assertEqual(sum(g[key]['05'] for g in joint), row['districts']['05'][total])
+
     def test_lithuanian_ballots_and_runoff(self):
         data = json.loads((ROOT / 'data/lt.json').read_text(encoding='utf-8'))
         for year, candidates, runoff_count, pct in [(2012, (1927, 1872, 978), 67, 35.91),

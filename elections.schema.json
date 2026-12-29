@@ -296,7 +296,7 @@
                 "additionalProperties": {"$ref": "#/$defs/listResult"}
               },
               "other_lists": {
-                "description": "Electoral alliances and historical lists without a verified registration ID for this election.",
+                "description": "Election-time lists without a verified registration ID for this election.",
                 "type": "array",
                 "minItems": 1,
                 "uniqueItems": true,
@@ -306,7 +306,7 @@
                   "required": ["name", "kind", "votes", "seats"],
                   "properties": {
                     "name": {"type": "string", "pattern": "\\S"},
-                    "kind": {"enum": ["alliance", "party", "party_or_association"]},
+                    "kind": {"enum": ["alliance", "joint_list", "party", "party_or_association"]},
                     "votes": {"type": "integer", "minimum": 0},
                     "internet_votes": {"type": "integer", "minimum": 0},
                     "district_votes": {"$ref": "#/$defs/districtCounts"},

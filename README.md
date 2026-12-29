@@ -4,7 +4,7 @@
 
 National and electoral district totals by country. [Estonia](data/ee.json) · [JSON Schema](elections.schema.json) · [Sources and corrections](docs/CONTRIBUTING.md)
 
-[Finland, 1979–2023](data/fi.json) · [Eduskunta sources](docs/FI.md). The national turnout rate includes citizens resident abroad. Advance totals start in 2011. Constituency results start in 2015, when the number of constituencies changed from 15 to 13.
+[Finland, 1979–2023](data/fi.json) · [Eduskunta sources](docs/FI.md). The national turnout rate includes citizens resident abroad. Advance totals start in 2011. Constituency results start in 2015, when the number of constituencies changed from 15 to 13. The [2023 results](docs/FI.md#2023-votes-and-seats-by-list) include votes and candidacies by constituency and list, with all 200 initial seats verified.
 
 [Latvia, 1995–2026](data/lv.json) · [Saeima sources and counting rules](docs/LV.md). Through 2006 a candidate could stand in several constituencies, so district candidate counts can overlap. In 1995 and from 2002, records report `valid_envelopes` in place of `invalid_ballots`. The 1995 turnout rate has `turnout_basis: "unverified"`: the reported rolls conflict, so `turnout_denominator` is absent. Check `flags` before comparing turnout. The 1998 invalid papers do not account for all voters without a valid paper; the envelope total is unknown. The 5% threshold is based on valid envelopes, not valid list votes. A positive or negative preference mark is not a separate list vote.
 
@@ -43,8 +43,8 @@ In 2013, the [215 council reports](docs/CONTRIBUTING.md#2013-municipal-group-cov
 
 Parliamentary and assembly results use `results.source` and three groups.
 
-- `parties` contains results keyed by registration ID from 1999 onward. Earlier records use election-time list names. [Party register data](https://github.com/poliitika/parties/blob/main/data/ee.json)
-- `other_lists` contains election-time lists without a verified registration ID. The `kind` can be `alliance`, `party` or `party_or_association`. The latter covers the historical groups and the combined category in the 1992 source. Keep alliance votes with the list that received them.
+- `parties` contains Estonian results keyed by [registration ID](https://github.com/poliitika/parties/blob/main/data/ee.json) from 1999 onward.
+- `other_lists` contains election-time lists without a verified registration ID. The `kind` can be `alliance`, `joint_list`, `party` or `party_or_association`. The last covers historical groups and the combined category in Estonia's 1992 source. In Finland in 2023, keep the 22 party labels and five joint lists separate. Parties can pool votes for seat allocation within a constituency.
 - `independents`: combined votes and seats for independent candidates.
 
 Sum `votes` and `seats` across all three groups to reproduce national totals. Sum `candidates` when the group counts are available. `results.candidates_source` cites the candidate counts. These count candidacies, not party members or distinct people across elections. The absence of an ID does not imply zero votes.

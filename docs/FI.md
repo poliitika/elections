@@ -64,4 +64,27 @@ We checked the [Ministry’s SHA-256 digests](https://tulospalvelu.vaalit.fi/EKV
 
 For each result use `fi:election:parliament:2023`, the two-digit constituency `identifier` and `candidate-number` together. Numbering starts at 2 in every constituency. The 200 winners share just 149 distinct numbers. In the [candidate CSV](https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip), select field 4 = `V` and fields 43–44 = `V`, `T` for the completed inspection count. Match fields 2 and 15 to the constituency and candidate number. [Fields 35, 39 and 42](https://tulospalvelu.vaalit.fi/EKV-2023/ohje/EKV2023_CSV_record_description_en.pdf#page=23) give votes, election status and final position. All three matched the XML for all 2,424 candidacies.
 
-The [Constitution, §25](https://www.finlex.fi/fi/lainsaadanto/1999/731), provides for direct election. The [Election Act, §§122 and 124](https://www.finlex.fi/fi/lainsaadanto/1998/714), required signed consent to stand and accept the mandate for both party and constituency association candidates. Sections 91–94 distinguish the initial result from substitution. This check covers electoral results only. Individual identities remain unverified. Section 41 permits customary or abbreviated given names, so a ballot spelling alone cannot establish identity.
+The [Constitution, §25](https://www.finlex.fi/fi/lainsaadanto/1999/731), provides for direct election. The [Election Act, §§122 and 124](https://www.finlex.fi/fi/lainsaadanto/1998/714), required signed consent to stand and accept the mandate for both party and constituency association candidates. Sections 91–94 distinguish the initial result from substitution. The records identify the winning candidacies within this election. Section 41 permits customary or abbreviated given names, so a ballot spelling alone cannot establish identity across elections.
+
+## 2023 votes and seats by list
+
+We reproduced all **200 initial seats** from the personal votes in the 13 constituencies. The [Ministry of Justice files](https://tulospalvelu.vaalit.fi/EKV-2023/en/ladattavat_tiedostot.html) are open for use free of charge. The Ministry makes users responsible for lawful handling of personal data. The [snapshot](../data/fi.json) gives election-time totals only.
+
+| Nomination | Candidacies | Valid votes | Seats |
+| --- | ---: | ---: | ---: |
+| 22 party labels | 2,393 | 3,080,434 | 199 |
+| Five joint lists | 23 | 14,614 | 1 |
+| Eight individual nominations | 8 | 556 | 0 |
+| **Total** | **2,424** | **3,095,604** | **200** |
+
+Use the constituency rows of the [nominator XML](https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_puo_maa.xml.zip) to split the national category `standard-party-number="99"`. Four joint lists stood in Åland and one in Lapland. The other eight entries each stood alone. The three categories in the table reproduce the votes, candidacies and seats across all 211 constituency nominations. Each candidate number falls in the published range of exactly one nominator in that constituency.
+
+The 22 party labels and five joint lists appear in `results.other_lists` with `kind` set to `party` or `joint_list`. Match their exact election-time names. The Ministry's numbers identify entries in the election reports. We assigned no registry IDs. The eight individual candidates are combined under `independents` for reporting. Use `district_candidates` and `district_votes` with the two-digit constituency code, including `05` for Åland.
+
+To check the allocation under the [Election Act, §§ 88–91 and 110](https://www.finlex.fi/fi/lainsaadanto/1998/714), use the [candidate XML](https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.xml.zip).
+
+1. Group candidates within each constituency by `electoral-alliance-number`. Of the 186 groups, 19 pooled votes across two or three party lists. These 19 groups won ten seats in total. Each joint list competed as one group. Each individual nomination competed separately.
+2. Rank candidates within a group by personal votes. Divide the group's total votes by each candidate's rank, starting at one. Use the exact fractions when comparing scores. Section 90 provides for drawing lots to break ties. We used the official order for equal personal votes, all below the winning positions in their groups.
+3. Rank all candidates in the constituency by those scores. The order agreed with all 2,424 published final positions. No two exact scores tied within a constituency. The top positions up to `allocated_seats` matched the initial winners in every constituency. The 73 substitutes are excluded.
+
+We also checked the [Helsinki candidate results](https://tulospalvelu.vaalit.fi/EKV-2023/en/ehdkutulos_01.html) and the corresponding tables through [Lapland](https://tulospalvelu.vaalit.fi/EKV-2023/en/ehdkutulos_13.html). The 2,424 candidate numbers, nomination labels and advance, polling-day and total votes agreed with the XML. Each of the 200 winners matched exactly one entry in the same constituency by ballot name and votes. Both name fields agreed with the XML, as did the published comparative index. These are reports of the same election. They do not establish identity across elections.

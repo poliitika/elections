@@ -1,0 +1,164 @@
+{
+  "country_code": "hu",
+  "sources": [
+    "https://vtr.valasztas.hu/ep2024/",
+    "https://vtr.valasztas.hu/ep2024/data/config.json",
+    "https://vtr.valasztas.hu/ep2024/data/06091753/ver/Valleir.json",
+    "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/ListasJkv.json",
+    "https://vtr.valasztas.hu/ep2024/data/06091753/ver/euListakEsJeloltek.json",
+    "https://vtr.valasztas.hu/ep2024/data/06091753/ver/Kodtablak_en.json",
+    "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/Szavazolap.json",
+    "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/HatarszamEredmenye.json",
+    "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/DHondtMatrix.json",
+    "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/epGyoztesek.json",
+    "https://www.valasztas.hu/letoltheto-es-feldolgozhato-adatok-ep2024",
+    "https://portal-data.valasztas.hu/files/6928094c4d9f0500020a02f2/EP2024-v%C3%A9glegesszavaz%C3%B3k%C3%B6rieredm%C3%A9nyek.xls",
+    "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/KuviJkv.json",
+    "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/ReszvetelKulkepv.json",
+    "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/LevelJkv.json",
+    "https://www.valasztas.hu/jogszabalyok",
+    "https://net.jogtar.hu/jogszabaly?docid=a0300113.tv",
+    "https://net.jogtar.hu/jogszabaly?docid=a1300036.tv",
+    "https://www.europarl.europa.eu/factsheets/en/sheet/21/the-european-parliament-electoral-procedures",
+    "https://www.valasztas.hu/impresszum"
+  ],
+  "retrieved_on": "2026-12-30",
+  "elections": {
+    "hu:election:european-parliament:2024": {
+      "election_date": "2024-06-09",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 7803603,
+      "voters": 4640398,
+      "turnout_percent": 59.46,
+      "valid_ballots": 4569620,
+      "candidates": 306,
+      "invalid_ballots": 65949,
+      "electoral_districts": 1,
+      "voting_districts": 10119,
+      "polling_places_abroad": 147,
+      "candidate_basis": "stood",
+      "seats": 21,
+      "districts": {
+        "1": {
+          "name": "Magyarország",
+          "allocated_seats": 21,
+          "elected_candidates": 21,
+          "turnout_denominator": 7803603,
+          "voters": 4640398,
+          "turnout_percent": 59.46,
+          "valid_ballots": 4569620,
+          "candidates": 306
+        }
+      },
+      "results": {
+        "source": "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/ListasJkv.json",
+        "candidates_source": "https://vtr.valasztas.hu/ep2024/data/06091753/ver/euListakEsJeloltek.json",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "MEMO",
+            "kind": "party",
+            "list_number": 1,
+            "votes": 16806,
+            "candidates": 7,
+            "seats": 0
+          },
+          {
+            "name": "LMP – Zöldek",
+            "kind": "party",
+            "list_number": 2,
+            "votes": 39646,
+            "candidates": 14,
+            "seats": 0
+          },
+          {
+            "name": "DK-MSZP-Párbeszéd- ZÖLDEK",
+            "kind": "alliance",
+            "list_number": 3,
+            "votes": 367162,
+            "candidates": 61,
+            "seats": 2
+          },
+          {
+            "name": "2RK Párt",
+            "kind": "party",
+            "list_number": 4,
+            "votes": 30961,
+            "candidates": 23,
+            "seats": 0
+          },
+          {
+            "name": "MMN",
+            "kind": "party",
+            "list_number": 5,
+            "votes": 29285,
+            "candidates": 8,
+            "seats": 0
+          },
+          {
+            "name": "Momentum",
+            "kind": "party",
+            "list_number": 6,
+            "votes": 169082,
+            "candidates": 30,
+            "seats": 0
+          },
+          {
+            "name": "FIDESZ-KDNP",
+            "kind": "alliance",
+            "list_number": 7,
+            "votes": 2048211,
+            "candidates": 63,
+            "seats": 11
+          },
+          {
+            "name": "Jobbik",
+            "kind": "party",
+            "list_number": 8,
+            "votes": 45404,
+            "candidates": 16,
+            "seats": 0
+          },
+          {
+            "name": "TISZA",
+            "kind": "party",
+            "list_number": 9,
+            "votes": 1352699,
+            "candidates": 12,
+            "seats": 7
+          },
+          {
+            "name": "MKKP",
+            "kind": "party",
+            "list_number": 10,
+            "votes": 163960,
+            "candidates": 9,
+            "seats": 0
+          },
+          {
+            "name": "Mi Hazánk",
+            "kind": "party",
+            "list_number": 11,
+            "votes": 306404,
+            "candidates": 63,
+            "seats": 1
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "voters",
+          "source": "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/ListasJkv.json",
+          "checked_on": "2026-12-30",
+          "comment": "NVI counts 4,640,398 participants, including 59,290 accepted postal voting documents. Its 4,635,569 counted papers fall short of participation by 4,829. The difference comprises 4,429 domestically, 175 at diplomatic missions and 225 by post. NVI counts 65,949 invalid papers separately."
+        }
+      ]
+    }
+  }
+}

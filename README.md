@@ -16,7 +16,7 @@ Each `data/<country_code>.json` contains an `elections` map. Use the full ID, wh
 
 ## European Parliament in 2024
 
-Each country below elected its members in one nationwide constituency. These votes do not start a national parliamentary term. Use the list totals in `results.other_lists`. Each source note explains candidate counts, ballot rules and the initial allocation. See also [Estonia](#estonia).
+The [27-country inventory](docs/EP-2024.md) lists polling dates, turnout and all 720 seats. The [Estonian results](#estonia) and the eleven files below cover 304 initial winners. Each country in the table elected its members in one nationwide constituency. These votes do not start a national parliamentary term. Use the list totals in `results.other_lists`. Each source note explains candidate counts, ballot rules and the initial allocation.
 
 | Country | Poll | Voters | Valid list votes | Candidates | Seats | Checks |
 | --- | --- | ---: | ---: | ---: | ---: | --- |
@@ -24,12 +24,19 @@ Each country below elected its members in one nationwide constituency. These vot
 | [Croatia](data/hr.json) | 9 June | 752,264 | 740,722 | 300 | 12 | [Sources](docs/HR-EP-2024.md) |
 | [Czechia](data/cz.json) | 7–8 June | 2,993,252 | 2,968,889 | 674 | 21 | [Sources](docs/CZ-EP-2024.md) |
 | [Denmark](data/dk.json) | 9 June | 2,505,381 | 2,447,783 | 169 | 15 | [Sources](docs/DK-EP-2024.md) |
+| [France](data/fr.json) | 8–9 June | 25,470,472 | 24,753,773 | 3,078 | 81 | [Sources](docs/FR-EP-2024.md) |
+| [Hungary](data/hu.json) | 9 June | 4,640,398 | 4,569,620 | 306 | 21 | [Sources](docs/HU-EP-2024.md) |
 | [Portugal](data/pt.json) | 9 June | 3,951,979 | 3,874,771 | 357 | 21 | [Sources](docs/PT-EP-2024.md) |
 | [Slovakia](data/sk.json) | 8 June | 1,505,176 | 1,476,968 | 292 | 15 | [Sources](docs/SK-EP-2024.md) |
 | [Slovenia](data/si.json) | 9 June | 706,204 | 674,759 | 99 | 9 | [Sources](docs/SI-EP-2024.md) |
+| [Spain](data/es.json) | 9 June | 17,652,007 | 17,402,783 | 2,074 | 61 | [Sources](docs/ES-EP-2024.md) |
 | [Sweden](data/se.json) | 9 June | 4,240,459 | 4,198,011 | 1,340 | 21 | [Sources](docs/SE-EP-2024.md) |
 
-Denmark, Portugal and Sweden report registered candidates. The other five counts refer to candidates who stood. The Czech and Slovak `valid_envelopes` counts refer to returned official envelopes. In Croatia and Slovenia, the participant counts exceed the ballot counts by 224 and 263 respectively. In Sweden we count distinct candidate numbers nationally and give the number of eligible printed positions for each winning list. Individuals could stand on multiple lists. In Portugal regular places and substitutes are separate.
+Denmark, France, Portugal, Spain and Sweden report registered candidates. The other counts refer to candidates who stood. The Czech and Slovak `valid_envelopes` counts refer to returned official envelopes. The participant counts exceed the ballot counts by 224 in Croatia, 4,829 in Hungary and 263 in Slovenia. In Sweden we count distinct candidate numbers nationally and give the number of eligible printed positions for each winning list. Individuals could stand on multiple lists. Portugal and Spain count regular places separately from substitutes.
+
+In Spain the 17,527,438 valid ballots include 124,655 blank votes. The table shows votes credited to lists. The July correction moved 157 votes between two lists and left the seats unchanged. France reports blank and null votes separately. We include both in `invalid_ballots` and preserve the split in a flag.
+
+For the 70 winning lists in these eleven countries, the pairs of vote shares and seat counts agree with the European Parliament’s [published results](https://results.elections.europa.eu/en/tools/download-datasheets/). Compare percentages to two decimals, truncating in Croatia and Slovakia. Use the rows matching the ballot lists. Summing both coalitions and their members counts some seats twice. We use the national returns for the initial winners.
 
 ## Estonia
 
@@ -66,7 +73,7 @@ In Finland from 1966 and Latvia from 1993, `district_votes` and `district_seats`
 - `other_lists` contains election-time lists without a verified registration ID. The `kind` can be `alliance`, `joint_list`, `party` or `party_or_association`. The last covers historical groups and the combined category in Estonia's 1992 source, as well as Latvian ballot lists and two Finnish categories, KESK/LKP in 1983 and Vihreät in 1987. In Finland in 2023, keep the 22 party labels and five joint lists separate. Parties can pool votes for seat allocation within a constituency.
 - `independents` gives the combined results of independent candidates. Where Finland groups other nominations together, `combined_nominations` replaces `independents`. It counts as one category when summing the results. It cannot identify a specific ballot list.
 
-Sum `votes` and `seats` across all three groups to reproduce national totals. Sum `candidates` when the group counts are available. `results.candidates_source` cites the candidate counts. These count candidacies, not party members or distinct people across elections. The absence of an ID does not imply zero votes.
+Sum `votes` and `seats` across all three groups to reproduce credited votes and initial seats. Check for valid blank votes in [Spain](docs/ES-EP-2024.md). Sum `candidates` when the group counts are available. `results.candidates_source` cites the candidate counts. These count candidacies, not party members or distinct people across elections. The absence of an ID does not imply zero votes.
 
 Use the election's `name` for display, not the current register name. The same legal entity can run under different names. `seats` counts mandates won at the election, not later parliamentary membership. For a party's vote share, divide `votes` by `valid_ballots`.
 
@@ -137,6 +144,8 @@ With `jsonschema` installed, run `python3 -B -m unittest discover -s tools` from
 The [MIT + NO CLAUDE License](LICENSE) covers original contributions to this repository, including the selection and arrangement of data where protected. It does not restrict reuse of public-domain facts or change the terms of third-party material. See `sources` in each country file for the original sources.
 
 We selected and reformatted data from the Estonian State Electoral Office’s [election open data](https://www.valimised.ee/et/valimiste-arhiiv/valimiste-avaandmed) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). The source data remains under CC BY 4.0.
+
+Basado en datos de la [Agencia Estatal Boletín Oficial del Estado](https://www.boe.es). See the [Spanish corrections and sources](docs/ES-EP-2024.md).
 
 The [2024 election notes](#european-parliament-in-2024) credit each national authority and document reuse terms and calculations.
 

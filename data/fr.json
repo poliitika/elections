@@ -1,0 +1,397 @@
+{
+  "country_code": "fr",
+  "sources": [
+    "https://www.data.gouv.fr/datasets/resultats-des-elections-europeennes-du-9-juin-2024",
+    "https://www.data.gouv.fr/datasets/elections-europeennes-du-9-juin-2024-candidatures-enregistrees",
+    "https://static.data.gouv.fr/resources/resultats-des-elections-europeennes-du-9-juin-2024/20240613-154909/resultats-definitifs-par-departement.csv",
+    "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+    "https://static.data.gouv.fr/resources/resultats-des-elections-europeennes-du-9-juin-2024/20240613-155045/resultats-definitifs-par-departement.xlsx",
+    "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082743/candidats-eur-2024.xlsx",
+    "https://static.data.gouv.fr/resources/resultats-des-elections-europeennes-du-9-juin-2024/20240613-154902/resultats-definitifs-par-circonscription.csv",
+    "https://static.data.gouv.fr/resources/resultats-des-elections-europeennes-du-9-juin-2024/20240613-154915/resultats-definitifs-par-region.csv",
+    "https://elections.europa.eu/fr/how-to-vote/fr/",
+    "https://results.elections.europa.eu/en/national-results/france/2024-2029/",
+    "https://www.service-public.gouv.fr/particuliers/vosdroits/R17596",
+    "https://www.formulaires.service-public.gouv.fr/gf/cerfa_15041.do",
+    "https://www.senat.fr/rap/l17-396/l17-396_mono.html",
+    "https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf",
+    "https://echanges.dila.gouv.fr/OPENDATA/JORF/",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049548294",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049583560",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049707552",
+    "https://www.data.gouv.fr/datasets/jorf-les-donnees-de-l-edition-lois-et-decrets-du-journal-officiel"
+  ],
+  "retrieved_on": "2026-12-30",
+  "elections": {
+    "fr:election:european-parliament:2024": {
+      "election_date": "2024-06-08",
+      "election_end_date": "2024-06-09",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 49462981,
+      "voters": 25470472,
+      "turnout_percent": 51.49,
+      "valid_ballots": 24753773,
+      "candidates": 3078,
+      "invalid_ballots": 716699,
+      "candidate_basis": "registered",
+      "electoral_districts": 1,
+      "seats": 81,
+      "districts": {
+        "FE": {
+          "name": "France entière",
+          "allocated_seats": 81,
+          "elected_candidates": 81,
+          "turnout_denominator": 49462981,
+          "voters": 25470472,
+          "turnout_percent": 51.49,
+          "valid_ballots": 24753773,
+          "candidates": 3078
+        }
+      },
+      "results": {
+        "source": "https://static.data.gouv.fr/resources/resultats-des-elections-europeennes-du-9-juin-2024/20240613-154909/resultats-definitifs-par-departement.csv",
+        "candidates_source": "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "POUR UNE HUMANITE SOUVERAINE",
+            "kind": "party_or_association",
+            "list_number": 1,
+            "votes": 1230,
+            "seats": 0,
+            "candidates": 81
+          },
+          {
+            "name": "POUR UNE DEMOCRATIE REELLE : DECIDONS NOUS-MEMES !",
+            "kind": "party_or_association",
+            "list_number": 2,
+            "votes": 1443,
+            "seats": 0,
+            "candidates": 81
+          },
+          {
+            "name": "LA FRANCE FIERE, MENEE PAR MARION MARECHAL ET SOUTENUE PAR ÉRIC ZEMMOUR",
+            "kind": "party_or_association",
+            "list_number": 3,
+            "votes": 1353127,
+            "seats": 5,
+            "candidates": 81
+          },
+          {
+            "name": "LA FRANCE INSOUMISE - UNION POPULAIRE",
+            "kind": "party_or_association",
+            "list_number": 4,
+            "votes": 2448703,
+            "seats": 9,
+            "candidates": 81
+          },
+          {
+            "name": "LA FRANCE REVIENT ! AVEC JORDAN BARDELLA ET MARINE LE PEN",
+            "kind": "party_or_association",
+            "list_number": 5,
+            "votes": 7765936,
+            "seats": 30,
+            "candidates": 81
+          },
+          {
+            "name": "EUROPE ÉCOLOGIE",
+            "kind": "party_or_association",
+            "list_number": 6,
+            "votes": 1361883,
+            "seats": 5,
+            "candidates": 81
+          },
+          {
+            "name": "FREE PALESTINE",
+            "kind": "party_or_association",
+            "list_number": 7,
+            "votes": 14986,
+            "seats": 0,
+            "candidates": 81
+          },
+          {
+            "name": "PARTI ANIMALISTE - LES ANIMAUX COMPTENT, VOTRE VOIX AUSSI",
+            "kind": "party_or_association",
+            "list_number": 8,
+            "votes": 495936,
+            "seats": 0,
+            "candidates": 81
+          },
+          {
+            "name": "PARTI REVOLUTIONNAIRE COMMUNISTES",
+            "kind": "party_or_association",
+            "list_number": 9,
+            "votes": 1497,
+            "seats": 0,
+            "candidates": 81
+          },
+          {
+            "name": "PARTI PIRATE",
+            "kind": "party_or_association",
+            "list_number": 10,
+            "votes": 28119,
+            "seats": 0,
+            "candidates": 81
+          },
+          {
+            "name": "BESOIN D'EUROPE",
+            "kind": "party_or_association",
+            "list_number": 11,
+            "votes": 3614646,
+            "seats": 13,
+            "candidates": 81
+          },
+          {
+            "name": "PACE - PARTI DES CITOYENS EUROPÉENS, POUR L'ARMÉE EUROPÉENNE, POUR L'EUROPE SOCIALE , POUR LA PLANÈTE !",
+            "kind": "party_or_association",
+            "list_number": 12,
+            "votes": 7397,
+            "seats": 0,
+            "candidates": 81
+          },
+          {
+            "name": "ÉQUINOXE : ÉCOLOGIE PRATIQUE ET RENOUVEAU DÉMOCRATIQUE",
+            "kind": "party_or_association",
+            "list_number": 13,
+            "votes": 73002,
+            "seats": 0,
+            "candidates": 81
+          },
+          {
+            "name": "ECOLOGIE POSITIVE ET TERRITOIRES",
+            "kind": "party_or_association",
+            "list_number": 14,
+            "votes": 104954,
+            "seats": 0,
+            "candidates": 81
+          },
+          {
+            "name": "LISTE ASSELINEAU-FREXIT, POUR LE POUVOIR D'ACHAT ET POUR LA PAIX",
+            "kind": "party_or_association",
+            "list_number": 15,
+            "votes": 253036,
+            "seats": 0,
+            "candidates": 81
+          },
+          {
+            "name": "PAIX ET DECROISSANCE",
+            "kind": "party_or_association",
+            "list_number": 16,
+            "votes": 3726,
+            "seats": 0,
+            "candidates": 81
+          },
+          {
+            "name": "POUR UNE AUTRE EUROPE",
+            "kind": "party_or_association",
+            "list_number": 17,
+            "votes": 3688,
+            "seats": 0,
+            "candidates": 81
+          },
+          {
+            "name": "LA DROITE POUR FAIRE ENTENDRE LA VOIX DE LA FRANCE EN EUROPE",
+            "kind": "party_or_association",
+            "list_number": 18,
+            "votes": 1794171,
+            "seats": 6,
+            "candidates": 81
+          },
+          {
+            "name": "LUTTE OUVRIERE - LE CAMP DES TRAVAILLEURS",
+            "kind": "party_or_association",
+            "list_number": 19,
+            "votes": 121281,
+            "seats": 0,
+            "candidates": 81
+          },
+          {
+            "name": "CHANGER L'EUROPE",
+            "kind": "party_or_association",
+            "list_number": 20,
+            "votes": 13068,
+            "seats": 0,
+            "candidates": 81
+          },
+          {
+            "name": "NOUS LE PEUPLE",
+            "kind": "party_or_association",
+            "list_number": 21,
+            "votes": 13886,
+            "seats": 0,
+            "candidates": 81
+          },
+          {
+            "name": "POUR UN MONDE SANS FRONTIERES NI PATRONS, URGENCE REVOLUTION !",
+            "kind": "party_or_association",
+            "list_number": 22,
+            "votes": 37434,
+            "seats": 0,
+            "candidates": 81
+          },
+          {
+            "name": "\"POUR LE PAIN, LA PAIX, LA LIBERTÉ !\" PRÉSENTÉE PAR LE PARTI DES TRAVAILLEURS",
+            "kind": "party_or_association",
+            "list_number": 23,
+            "votes": 4120,
+            "seats": 0,
+            "candidates": 81
+          },
+          {
+            "name": "L'EUROPE CA SUFFIT !",
+            "kind": "party_or_association",
+            "list_number": 24,
+            "votes": 229190,
+            "seats": 0,
+            "candidates": 81
+          },
+          {
+            "name": "NON ! PRENONS-NOUS EN MAINS",
+            "kind": "party_or_association",
+            "list_number": 25,
+            "votes": 1507,
+            "seats": 0,
+            "candidates": 81
+          },
+          {
+            "name": "FORTERESSE EUROPE - LISTE D'UNITE NATIONALISTE",
+            "kind": "party_or_association",
+            "list_number": 26,
+            "votes": 5096,
+            "seats": 0,
+            "candidates": 81
+          },
+          {
+            "name": "RÉVEILLER L'EUROPE",
+            "kind": "party_or_association",
+            "list_number": 27,
+            "votes": 3424216,
+            "seats": 13,
+            "candidates": 81
+          },
+          {
+            "name": "NON À L'UE ET À L'OTAN, COMMUNISTES POUR LA PAIX ET LE PROGRÈS SOCIAL",
+            "kind": "party_or_association",
+            "list_number": 28,
+            "votes": 3078,
+            "seats": 0,
+            "candidates": 81
+          },
+          {
+            "name": "ALLIANCE RURALE",
+            "kind": "party_or_association",
+            "list_number": 29,
+            "votes": 582901,
+            "seats": 0,
+            "candidates": 81
+          },
+          {
+            "name": "FRANCE LIBRE",
+            "kind": "party_or_association",
+            "list_number": 30,
+            "votes": 5474,
+            "seats": 0,
+            "candidates": 81
+          },
+          {
+            "name": "EUROPE TERRITOIRES ÉCOLOGIE",
+            "kind": "party_or_association",
+            "list_number": 31,
+            "votes": 63482,
+            "seats": 0,
+            "candidates": 81
+          },
+          {
+            "name": "LA RUCHE CITOYENNE",
+            "kind": "party_or_association",
+            "list_number": 32,
+            "votes": 4038,
+            "seats": 0,
+            "candidates": 81
+          },
+          {
+            "name": "GAUCHE UNIE POUR LE MONDE DU TRAVAIL SOUTENUE PAR FABIEN ROUSSEL",
+            "kind": "party_or_association",
+            "list_number": 33,
+            "votes": 584067,
+            "seats": 0,
+            "candidates": 81
+          },
+          {
+            "name": "DEFENDRE LES ENFANTS",
+            "kind": "party_or_association",
+            "list_number": 34,
+            "votes": 5214,
+            "seats": 0,
+            "candidates": 81
+          },
+          {
+            "name": "ÉCOLOGIE AU CENTRE",
+            "kind": "party_or_association",
+            "list_number": 35,
+            "votes": 316136,
+            "seats": 0,
+            "candidates": 81
+          },
+          {
+            "name": "DEMOCRATIE REPRESENTATIVE",
+            "kind": "party_or_association",
+            "list_number": 36,
+            "votes": 749,
+            "seats": 0,
+            "candidates": 81
+          },
+          {
+            "name": "ESPERANTO LANGUE COMMUNE",
+            "kind": "party_or_association",
+            "list_number": 37,
+            "votes": 10349,
+            "seats": 0,
+            "candidates": 81
+          },
+          {
+            "name": "LIBERTÉ DÉMOCRATIQUE FRANÇAISE",
+            "kind": "party_or_association",
+            "list_number": 38,
+            "votes": 1007,
+            "seats": 0,
+            "candidates": 81
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "election_date",
+          "checked_on": "2026-12-30",
+          "comment": "Regular polling took place on 8 June in several overseas territories and French diplomatic posts in the Americas and on 9 June elsewhere.",
+          "source": "https://elections.europa.eu/fr/how-to-vote/fr/"
+        },
+        {
+          "field": "invalid_ballots",
+          "checked_on": "2026-12-30",
+          "comment": "The return separates 346,240 blank and 370,459 null votes. This field combines them.",
+          "source": "https://static.data.gouv.fr/resources/resultats-des-elections-europeennes-du-9-juin-2024/20240613-154909/resultats-definitifs-par-departement.csv"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-30",
+          "comment": "Each of the 107 reporting rows repeats the national seat counts. We total the votes and use the seat counts once. The general party_or_association category describes electoral lists without classifying their legal form.",
+          "source": "https://static.data.gouv.fr/resources/resultats-des-elections-europeennes-du-9-juin-2024/20240613-154909/resultats-definitifs-par-departement.csv"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-30",
+          "comment": "The correction of 14 June replaces a duplicate of list 33’s title in the list 34 entry with “DEFENDRE LES ENFANTS”. We use this corrected label, which also appears in the Ministry’s registration and result files and the DILA XML. List 34 received 5,214 votes and no seats.",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049707552"
+        }
+      ]
+    }
+  }
+}

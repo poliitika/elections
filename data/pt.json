@@ -7,7 +7,8 @@
     "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/lista_candidatos/2024_pe_listas_de_candidatos.pdf",
     "https://www.cne.pt/sites/default/files/dl/legis_lepe_atualiz-2022.pdf",
     "https://www.cne.pt/sites/default/files/dl/legis_lear_consolidada_2020-11.pdf",
-    "https://www.cne.pt/sites/default/files/dl/legis_pe_ato1976_atualizado2013.pdf"
+    "https://www.cne.pt/sites/default/files/dl/legis_pe_ato1976_atualizado2013.pdf",
+    "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv"
   ],
   "retrieved_on": "2026-12-30",
   "elections": {
@@ -196,6 +197,12 @@
           "checked_on": "2026-12-30",
           "comment": "The count includes the 21 regular candidates on each of 17 lists. The 121 substitutes listed separately are excluded.",
           "source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/lista_candidatos/2024_pe_listas_de_candidatos.pdf"
+        },
+        {
+          "field": "turnout_percent",
+          "checked_on": "2026-12-30",
+          "source": "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv",
+          "comment": "The European Parliament lists final turnout as 36.47%. We retain the official national figure of 36.63%, which agrees with 3,951,979 voters out of 10,789,781 registered. The reason for the difference remains unclear."
         }
       ]
     }

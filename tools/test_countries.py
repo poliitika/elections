@@ -36,12 +36,10 @@ class CountryTest(unittest.TestCase):
                         self.assertEqual(row['valid_ballot_basis'], 'credited_list_votes')
                         self.assertEqual(row['voters'] - row['valid_ballots'], 67751)
                         self.assertNotIn('invalid_ballots', row)
-                    elif key == 'lt:election:parliament:2008':
-                        self.assertEqual(row['voters'] - row['valid_ballots'] - row['invalid_ballots'], 10)
-                        self.assertIn('voters', {f['field'] for f in row['flags']})
-                    elif key in ('ee:election:assembly:1919', 'si:election:european-parliament:2024',
-                                 'hr:election:european-parliament:2024'):
-                        gap = {'ee': 396, 'si': 263, 'hr': 224}[cc]
+                    elif key in ('ee:election:assembly:1919', 'lt:election:parliament:2008',
+                                 'hr:election:european-parliament:2024', 'hu:election:european-parliament:2024',
+                                 'si:election:european-parliament:2024'):
+                        gap = {'ee': 396, 'lt': 10, 'hr': 224, 'hu': 4829, 'si': 263}[cc]
                         self.assertEqual(row['voters'] - row['valid_ballots'] - row['invalid_ballots'], gap)
                         self.assertIn('voters', {f['field'] for f in row['flags']})
                     else:
@@ -52,10 +50,12 @@ class CountryTest(unittest.TestCase):
                             self.assertEqual(terms[row['term_id']]['election_date'], row['election_date'])
 
     def test_european_list_results_2024(self):
-        for cc, lists, seats, candidates in [('at', 7, 20, 255), ('cz', 30, 21, 674),
-                                              ('dk', 11, 15, 169), ('hr', 25, 12, 300),
-                                              ('pt', 17, 21, 357), ('se', 122, 21, 1340),
-                                              ('si', 11, 9, 99), ('sk', 24, 15, 292)]:
+        for cc, lists, seats, candidates in [
+            ('at', 7, 20, 255), ('cz', 30, 21, 674), ('dk', 11, 15, 169),
+            ('es', 34, 61, 2074), ('fr', 38, 81, 3078), ('hr', 25, 12, 300),
+            ('hu', 11, 21, 306), ('pt', 17, 21, 357), ('se', 122, 21, 1340),
+            ('si', 11, 9, 99), ('sk', 24, 15, 292),
+        ]:
             with self.subTest(country=cc):
                 data = json.loads((ROOT / f'data/{cc}.json').read_text(encoding='utf-8'))
                 row = data['elections'][f'{cc}:election:european-parliament:2024']
@@ -71,8 +71,21 @@ class CountryTest(unittest.TestCase):
                 groups = results['other_lists']
                 self.assertEqual(len(groups), lists)
                 self.assertEqual(len({g['name'] for g in groups}), lists)
-                self.assertEqual(sum(g['votes'] for g in groups), row['valid_ballots'])
+                # Spanish law counts blank votes as valid.
+                blanks = 124655 if cc == 'es' else 0
+                self.assertEqual(sum(g['votes'] for g in groups) + blanks, row['valid_ballots'])
                 self.assertEqual(sum(g['seats'] for g in groups), seats)
+                if cc in ('es', 'fr', 'hu', 'pt'):
+                    self.assertEqual({g['list_number'] for g in groups}, set(range(1, lists + 1)))
+                    # Check the final seat against every eligible list's next quotient.
+                    last = min(Fraction(g['votes'], g['seats']) for g in groups if g['seats'])
+                    for g in groups:
+                        scaled = g['votes'] * 20
+                        if ((cc == 'fr' and scaled < row['valid_ballots'])
+                                or (cc == 'hu' and scaled <= row['valid_ballots'])):
+                            self.assertEqual(g['seats'], 0)
+                        elif g['seats'] < g['candidates']:
+                            self.assertLess(Fraction(g['votes'], g['seats'] + 1), last)
                 if cc == 'se':
                     # Several parties can nominate one candidate. Only winning lists have counts.
                     self.assertEqual(sum(g['candidates'] for g in groups if g['seats']), 350)

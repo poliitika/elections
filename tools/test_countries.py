@@ -565,7 +565,9 @@ class CountryTest(unittest.TestCase):
         lists = results['other_lists']
         self.assertEqual(len({g['name'] for g in lists}), len(lists))
         self.assertEqual(len(lists), 23)
-        self.assertTrue(all('list_number' not in g for g in lists))
+        self.assertIn('https://www.vestnesis.lv/ta/id/235797', data['sources'])
+        self.assertEqual([g['list_number'] for g in lists],
+                         [22, 11, 19, 4, 21, 1, 15, 12, 23, 9, 14, 8, 6, 5, 13, 10, 3, 18, 20, 2, 17, 7, 16])
         self.assertEqual(sum(g['votes'] for g in lists), row['valid_ballots'])
         self.assertEqual(sum(g['seats'] for g in lists), row['seats'])
         self.assertEqual(row['seats'], 100)

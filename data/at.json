@@ -1,0 +1,110 @@
+{
+  "country_code": "at",
+  "sources": [
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_europawahl_2024.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/endgueltiges_ergebnis_europawahl_26062024.xlsx",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_der_bundeswahlbehoerde_eu_wahl_2024.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/gesamtaufstellung_erzielte_vorzugsstimmen_eu_wahl_2024_parteien.xlsx",
+    "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000138&Artikel=23a&FassungVom=2024-06-09",
+    "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=2024-04-26",
+    "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=2024-06-09"
+  ],
+  "retrieved_on": "2026-12-30",
+  "elections": {
+    "at:election:european-parliament:2024": {
+      "election_date": "2024-06-09",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 6372205,
+      "voters": 3584456,
+      "turnout_percent": 56.25,
+      "valid_ballots": 3523935,
+      "candidates": 255,
+      "invalid_ballots": 60521,
+      "candidate_basis": "stood",
+      "electoral_districts": 1,
+      "voting_districts": 116,
+      "seats": 20,
+      "districts": {
+        "G00000": {
+          "name": "Österreich",
+          "allocated_seats": 20,
+          "elected_candidates": 20,
+          "turnout_denominator": 6372205,
+          "voters": 3584456,
+          "turnout_percent": 56.25,
+          "valid_ballots": 3523935,
+          "candidates": 255
+        }
+      },
+      "results": {
+        "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_europawahl_2024.pdf",
+        "candidates_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_der_bundeswahlbehoerde_eu_wahl_2024.pdf",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Österreichische Volkspartei",
+            "kind": "party",
+            "list_number": 1,
+            "votes": 864072,
+            "seats": 5,
+            "candidates": 42
+          },
+          {
+            "name": "Sozialdemokratische Partei Österreichs",
+            "kind": "party",
+            "list_number": 2,
+            "votes": 818287,
+            "seats": 5,
+            "candidates": 42
+          },
+          {
+            "name": "Freiheitliche Partei Österreichs (FPÖ) - Die Freiheitlichen",
+            "kind": "party",
+            "list_number": 3,
+            "votes": 893753,
+            "seats": 6,
+            "candidates": 42
+          },
+          {
+            "name": "Die Grünen - Die Grüne Alternative",
+            "kind": "party",
+            "list_number": 4,
+            "votes": 390504,
+            "seats": 2,
+            "candidates": 42
+          },
+          {
+            "name": "NEOS - Das Neue Europa",
+            "kind": "party",
+            "list_number": 5,
+            "votes": 357214,
+            "seats": 2,
+            "candidates": 42
+          },
+          {
+            "name": "DNA - Demokratisch - Neutral - Authentisch",
+            "kind": "party",
+            "list_number": 6,
+            "votes": 95859,
+            "seats": 0,
+            "candidates": 3
+          },
+          {
+            "name": "Kommunistische Partei Österreichs - KPÖ Plus",
+            "kind": "party",
+            "list_number": 7,
+            "votes": 104246,
+            "seats": 0,
+            "candidates": 42
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      }
+    }
+  }
+}

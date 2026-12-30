@@ -1,0 +1,807 @@
+{
+  "country_code": "se",
+  "sources": [
+    "https://data.val.se/filer/euval2024/parti/deltagande-partier.csv",
+    "https://data.val.se/filer/euval2024/parti/kandidaturer.zip",
+    "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/vallag-2005837_sfs-2005-837/",
+    "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf",
+    "https://www.val.se/download/18.162047b519a91d05331178aa/1718718968853/slutligt-valresultat-europaparlamentet-2024-vallokalernas-rostrakning.xlsx",
+    "https://www.val.se/valresultat-och-statistik/eu-val/valresultat-2024",
+    "https://www.val.se/valresultat-och-statistik/statistik-och-data/om-var-oppna-data",
+    "https://www.val.se/valresultat-och-statistik/statistik-och-data/radata-fran-eu-val"
+  ],
+  "retrieved_on": "2026-12-30",
+  "elections": {
+    "se:election:european-parliament:2024": {
+      "election_date": "2024-06-09",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 7942272,
+      "voters": 4240459,
+      "turnout_percent": 53.39,
+      "valid_ballots": 4198011,
+      "invalid_ballots": 42448,
+      "electoral_districts": 1,
+      "candidates": 1340,
+      "candidate_basis": "registered",
+      "seats": 21,
+      "districts": {
+        "00": {
+          "name": "Riket",
+          "allocated_seats": 21,
+          "elected_candidates": 21,
+          "turnout_denominator": 7942272,
+          "voters": 4240459,
+          "turnout_percent": 53.39,
+          "valid_ballots": 4198011,
+          "candidates": 1340
+        }
+      },
+      "results": {
+        "source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Arbetarepartiet-Socialdemokraterna",
+            "kind": "party",
+            "votes": 1039676,
+            "seats": 5,
+            "candidates": 35
+          },
+          {
+            "name": "Moderaterna",
+            "kind": "party",
+            "votes": 736079,
+            "seats": 4,
+            "candidates": 33
+          },
+          {
+            "name": "Miljöpartiet de gröna",
+            "kind": "party",
+            "votes": 581322,
+            "seats": 3,
+            "candidates": 40
+          },
+          {
+            "name": "Sverigedemokraterna",
+            "kind": "party",
+            "votes": 552920,
+            "seats": 3,
+            "candidates": 38
+          },
+          {
+            "name": "Vänsterpartiet",
+            "kind": "party",
+            "votes": 464166,
+            "seats": 2,
+            "candidates": 36
+          },
+          {
+            "name": "Centerpartiet",
+            "kind": "party",
+            "votes": 306227,
+            "seats": 2,
+            "candidates": 58
+          },
+          {
+            "name": "Kristdemokraterna",
+            "kind": "party",
+            "votes": 239530,
+            "seats": 1,
+            "candidates": 58
+          },
+          {
+            "name": "Liberalerna (tidigare Folkpartiet)",
+            "kind": "party",
+            "votes": 183675,
+            "seats": 1,
+            "candidates": 52
+          },
+          {
+            "name": "Folklistan",
+            "kind": "party",
+            "votes": 25901,
+            "seats": 0
+          },
+          {
+            "name": "Alternativ för Sverige",
+            "kind": "party",
+            "votes": 17049,
+            "seats": 0
+          },
+          {
+            "name": "Piratpartiet",
+            "kind": "party",
+            "votes": 15403,
+            "seats": 0
+          },
+          {
+            "name": "Medborgerlig Samling",
+            "kind": "party",
+            "votes": 12699,
+            "seats": 0
+          },
+          {
+            "name": "MoD - Mänskliga rättigheter och Demokrati",
+            "kind": "party",
+            "votes": 8057,
+            "seats": 0
+          },
+          {
+            "name": "Kristna Värdepartiet",
+            "kind": "party",
+            "votes": 3896,
+            "seats": 0
+          },
+          {
+            "name": "Värdigt Liv",
+            "kind": "party",
+            "votes": 2545,
+            "seats": 0
+          },
+          {
+            "name": "Swexit",
+            "kind": "party",
+            "votes": 2285,
+            "seats": 0
+          },
+          {
+            "name": "Partiet Nyans",
+            "kind": "party",
+            "votes": 1772,
+            "seats": 0
+          },
+          {
+            "name": "SKP",
+            "kind": "party",
+            "votes": 1629,
+            "seats": 0
+          },
+          {
+            "name": "Klimatalliansen",
+            "kind": "party",
+            "votes": 1200,
+            "seats": 0
+          },
+          {
+            "name": "Volt Sverige",
+            "kind": "party",
+            "votes": 388,
+            "seats": 0
+          },
+          {
+            "name": "Direktdemokraterna",
+            "kind": "party",
+            "votes": 275,
+            "seats": 0
+          },
+          {
+            "name": "Basinkomstpartiet",
+            "kind": "party",
+            "votes": 222,
+            "seats": 0
+          },
+          {
+            "name": "Klassiskt liberala partiet",
+            "kind": "party",
+            "votes": 161,
+            "seats": 0
+          },
+          {
+            "name": "Landsbygdspartiet Oberoende",
+            "kind": "party",
+            "votes": 95,
+            "seats": 0
+          },
+          {
+            "name": "Knapptryckarna",
+            "kind": "party",
+            "votes": 80,
+            "seats": 0
+          },
+          {
+            "name": "Enhet",
+            "kind": "party",
+            "votes": 75,
+            "seats": 0
+          },
+          {
+            "name": "KDP - Kunskapsdemokratiska partiet",
+            "kind": "party",
+            "votes": 73,
+            "seats": 0
+          },
+          {
+            "name": "Kalle ankapartiet",
+            "kind": "party",
+            "votes": 65,
+            "seats": 0
+          },
+          {
+            "name": "Ond Kyckling Partiet",
+            "kind": "party",
+            "votes": 64,
+            "seats": 0
+          },
+          {
+            "name": "För Allas Bästa",
+            "kind": "party",
+            "votes": 53,
+            "seats": 0
+          },
+          {
+            "name": "Pax",
+            "kind": "party",
+            "votes": 46,
+            "seats": 0
+          },
+          {
+            "name": "TRYGGHETSPARTIET",
+            "kind": "party",
+            "votes": 36,
+            "seats": 0
+          },
+          {
+            "name": "Valsamverkanspartiet",
+            "kind": "party",
+            "votes": 30,
+            "seats": 0
+          },
+          {
+            "name": "ANARKISTERNA",
+            "kind": "party",
+            "votes": 29,
+            "seats": 0
+          },
+          {
+            "name": "UT",
+            "kind": "party",
+            "votes": 26,
+            "seats": 0
+          },
+          {
+            "name": "Sverige ut ur EU/Frihetliga Rättvisepartiet (FRP)",
+            "kind": "party",
+            "votes": 19,
+            "seats": 0
+          },
+          {
+            "name": "AMORISTERNA",
+            "kind": "party",
+            "votes": 19,
+            "seats": 0
+          },
+          {
+            "name": "Socialisterna-Välfärdspartiet",
+            "kind": "party",
+            "votes": 15,
+            "seats": 0
+          },
+          {
+            "name": "Solens Frihetsparti",
+            "kind": "party",
+            "votes": 12,
+            "seats": 0
+          },
+          {
+            "name": "Kärlek",
+            "kind": "party",
+            "votes": 11,
+            "seats": 0
+          },
+          {
+            "name": "Europeiska Arbetarpartiet-EAP",
+            "kind": "party",
+            "votes": 9,
+            "seats": 0
+          },
+          {
+            "name": "FAMILJENS FRIHET",
+            "kind": "party",
+            "votes": 9,
+            "seats": 0
+          },
+          {
+            "name": "Origo",
+            "kind": "party",
+            "votes": 9,
+            "seats": 0
+          },
+          {
+            "name": "Mer Golf, Mindre Krångel",
+            "kind": "party",
+            "votes": 8,
+            "seats": 0
+          },
+          {
+            "name": "Yggdrasil",
+            "kind": "party",
+            "votes": 7,
+            "seats": 0
+          },
+          {
+            "name": "Fredspartiet",
+            "kind": "party",
+            "votes": 7,
+            "seats": 0
+          },
+          {
+            "name": "Förenade Demokratiska Partiet",
+            "kind": "party",
+            "votes": 6,
+            "seats": 0
+          },
+          {
+            "name": "GRÖNA DEMOKRATER",
+            "kind": "party",
+            "votes": 6,
+            "seats": 0
+          },
+          {
+            "name": "Bjornpartiet",
+            "kind": "party",
+            "votes": 6,
+            "seats": 0
+          },
+          {
+            "name": "Fria Wermland",
+            "kind": "party",
+            "votes": 5,
+            "seats": 0
+          },
+          {
+            "name": "Stram Kurs Sverige",
+            "kind": "party",
+            "votes": 5,
+            "seats": 0
+          },
+          {
+            "name": "Naturistpartiet",
+            "kind": "party",
+            "votes": 5,
+            "seats": 0
+          },
+          {
+            "name": "Globala partiet",
+            "kind": "party",
+            "votes": 5,
+            "seats": 0
+          },
+          {
+            "name": "Enade Sverige",
+            "kind": "party",
+            "votes": 4,
+            "seats": 0
+          },
+          {
+            "name": "Monisterna",
+            "kind": "party",
+            "votes": 4,
+            "seats": 0
+          },
+          {
+            "name": "Företaget Sverige",
+            "kind": "party",
+            "votes": 4,
+            "seats": 0
+          },
+          {
+            "name": "WILLY TIGER",
+            "kind": "party",
+            "votes": 4,
+            "seats": 0
+          },
+          {
+            "name": "Det minst dåliga partiet",
+            "kind": "party",
+            "votes": 4,
+            "seats": 0
+          },
+          {
+            "name": "Chillpartiet",
+            "kind": "party",
+            "votes": 4,
+            "seats": 0
+          },
+          {
+            "name": "Högerpartiet de konservativa",
+            "kind": "party",
+            "votes": 4,
+            "seats": 0
+          },
+          {
+            "name": "Socialliberalerna",
+            "kind": "party",
+            "votes": 4,
+            "seats": 0
+          },
+          {
+            "name": "Sympartiet",
+            "kind": "party",
+            "votes": 4,
+            "seats": 0
+          },
+          {
+            "name": "Common sense in Sweden",
+            "kind": "party",
+            "votes": 3,
+            "seats": 0
+          },
+          {
+            "name": "Ändrings partiet revolution",
+            "kind": "party",
+            "votes": 3,
+            "seats": 0
+          },
+          {
+            "name": "Sverigepartiet",
+            "kind": "party",
+            "votes": 3,
+            "seats": 0
+          },
+          {
+            "name": "Fritt val",
+            "kind": "party",
+            "votes": 3,
+            "seats": 0
+          },
+          {
+            "name": "Nix to the Six",
+            "kind": "party",
+            "votes": 3,
+            "seats": 0
+          },
+          {
+            "name": "Stora Norrlands oberoende Frihetsparti",
+            "kind": "party",
+            "votes": 3,
+            "seats": 0
+          },
+          {
+            "name": "MITT SVERIGE",
+            "kind": "party",
+            "votes": 3,
+            "seats": 0
+          },
+          {
+            "name": "Nationalsocialistiska reformistiska Partiet",
+            "kind": "party",
+            "votes": 3,
+            "seats": 0
+          },
+          {
+            "name": "FEL - Företagens EU länk",
+            "kind": "party",
+            "votes": 3,
+            "seats": 0
+          },
+          {
+            "name": "Majspartiet",
+            "kind": "party",
+            "votes": 2,
+            "seats": 0
+          },
+          {
+            "name": "Humanistisk demokrati (HD)",
+            "kind": "party",
+            "votes": 2,
+            "seats": 0
+          },
+          {
+            "name": "Sociallibertarianerna",
+            "kind": "party",
+            "votes": 2,
+            "seats": 0
+          },
+          {
+            "name": "Löddebygden",
+            "kind": "party",
+            "votes": 2,
+            "seats": 0
+          },
+          {
+            "name": "Nu får det fan vara nog",
+            "kind": "party",
+            "votes": 2,
+            "seats": 0
+          },
+          {
+            "name": "Upplysningspartiet",
+            "kind": "party",
+            "votes": 2,
+            "seats": 0
+          },
+          {
+            "name": "Klimatmissionen",
+            "kind": "party",
+            "votes": 2,
+            "seats": 0
+          },
+          {
+            "name": "Gula västarna",
+            "kind": "party",
+            "votes": 1,
+            "seats": 0
+          },
+          {
+            "name": "Mälaröarnas parti",
+            "kind": "party",
+            "votes": 1,
+            "seats": 0
+          },
+          {
+            "name": "Säkerhetspartiet",
+            "kind": "party",
+            "votes": 1,
+            "seats": 0
+          },
+          {
+            "name": "Vinningspartiet",
+            "kind": "party",
+            "votes": 1,
+            "seats": 0
+          },
+          {
+            "name": "En Vis Avskaffar Asylrätten!",
+            "kind": "party",
+            "votes": 1,
+            "seats": 0
+          },
+          {
+            "name": "Kapitalism med vänligt ansikte",
+            "kind": "party",
+            "votes": 1,
+            "seats": 0
+          },
+          {
+            "name": "Rastliberalerna",
+            "kind": "party",
+            "votes": 1,
+            "seats": 0
+          },
+          {
+            "name": "NY REFORM (NR)",
+            "kind": "party",
+            "votes": 1,
+            "seats": 0
+          },
+          {
+            "name": "Frihetsrörelsen",
+            "kind": "party",
+            "votes": 1,
+            "seats": 0
+          },
+          {
+            "name": "Partiet Folkomröstning",
+            "kind": "party",
+            "votes": 1,
+            "seats": 0
+          },
+          {
+            "name": "Enad Politik",
+            "kind": "party",
+            "votes": 1,
+            "seats": 0
+          },
+          {
+            "name": "Ny Demokrati",
+            "kind": "party",
+            "votes": 1,
+            "seats": 0
+          },
+          {
+            "name": "KSP",
+            "kind": "party",
+            "votes": 1,
+            "seats": 0
+          },
+          {
+            "name": "Neoteknokraterna",
+            "kind": "party",
+            "votes": 1,
+            "seats": 0
+          },
+          {
+            "name": "Invandrarpartiet",
+            "kind": "party",
+            "votes": 1,
+            "seats": 0
+          },
+          {
+            "name": "Upprorsdemokraterna",
+            "kind": "party",
+            "votes": 1,
+            "seats": 0
+          },
+          {
+            "name": "FN Parti art.27",
+            "kind": "party",
+            "votes": 1,
+            "seats": 0
+          },
+          {
+            "name": "Stinas Initiativ",
+            "kind": "party",
+            "votes": 1,
+            "seats": 0
+          },
+          {
+            "name": "TheSmartSoul",
+            "kind": "party",
+            "votes": 1,
+            "seats": 0
+          },
+          {
+            "name": "Dixi Et Salvavi Animam DESAM",
+            "kind": "party",
+            "votes": 1,
+            "seats": 0
+          },
+          {
+            "name": "Resurs Demokrati",
+            "kind": "party",
+            "votes": 1,
+            "seats": 0
+          },
+          {
+            "name": "Hur svårt kan det va?",
+            "kind": "party",
+            "votes": 1,
+            "seats": 0
+          },
+          {
+            "name": "Medborgarresan",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "Min röst",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "Nya Samhällspartiet",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "Nya Frihetspartiet",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "SVENSKARNA",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "FramtidsTro",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "NaturFilosoferna",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "Positivt Samhällsinitiativ (PSI)",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "OK",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "FOLKOMROSTA2021.SE",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "Rikspolitiska partiet",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "Svenska Rikslagen",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "EUSEC",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "Partiet Frihet",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "ANDOPARTIET",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "Svensk Jobbdemokrati",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "Enskild person/Riksdagen val",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "Reformpartiet",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "Politiskt Skifte",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "Fattigmans parti",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "Drivkraft",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "Eropean radical reflektion a european dream party ERR",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0
+        },
+        "candidates_source": "https://data.val.se/filer/euval2024/parti/kandidaturer.zip"
+      },
+      "flags": [
+        {
+          "field": "candidates",
+          "source": "https://data.val.se/filer/euval2024/parti/kandidaturer.zip",
+          "checked_on": "2026-12-30",
+          "comment": "Count the 1,340 distinct election candidate numbers on 1,390 valid rows, including consent without a printed ballot. These cover 1,385 candidate and party pairs. Five invalid rows are excluded."
+        },
+        {
+          "field": "results",
+          "source": "https://data.val.se/filer/euval2024/parti/deltagande-partier.csv",
+          "checked_on": "2026-12-30",
+          "comment": "The participation file gives 122 distinct party codes. Annex 4 assigns all valid votes to 100 of them. The 22 other participating parties have zero votes by subtraction."
+        }
+      ]
+    }
+  }
+}

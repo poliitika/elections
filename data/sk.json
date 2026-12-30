@@ -1,0 +1,261 @@
+{
+  "country_code": "sk",
+  "sources": [
+    "https://www.minv.sk/swift_data/source/statna_komisia_pre_volby/60_zapisnice_ep/EP24_n000St.pdf",
+    "https://www.minv.sk/?statnakomisia_zapisniceep24",
+    "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_1info/EP24_Numbers.pdf",
+    "https://www.minv.sk/?ep24-kandidati3",
+    "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/WEP24_ZmenyKL.pdf",
+    "https://static.slov-lex.sk/static/SK/ZZ/2014/180/20230604.html",
+    "https://static.slov-lex.sk/static/SK/ZZ/2014/180/20240601.html"
+  ],
+  "retrieved_on": "2026-12-30",
+  "elections": {
+    "sk:election:european-parliament:2024": {
+      "election_date": "2024-06-08",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 4377093,
+      "voters": 1505176,
+      "turnout_percent": 34.38,
+      "valid_envelopes": 1503639,
+      "valid_ballots": 1476968,
+      "candidates": 292,
+      "candidate_basis": "stood",
+      "electoral_districts": 1,
+      "voting_districts": 5930,
+      "seats": 15,
+      "districts": {
+        "1": {
+          "name": "Slovenská republika",
+          "allocated_seats": 15,
+          "elected_candidates": 15,
+          "turnout_denominator": 4377093,
+          "voters": 1505176,
+          "turnout_percent": 34.38,
+          "valid_envelopes": 1503639,
+          "valid_ballots": 1476968,
+          "candidates": 292
+        }
+      },
+      "results": {
+        "source": "https://www.minv.sk/swift_data/source/statna_komisia_pre_volby/60_zapisnice_ep/EP24_n000St.pdf",
+        "candidates_source": "https://www.minv.sk/?ep24-kandidati3",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Slovenský PATRIOT",
+            "kind": "party",
+            "list_number": 1,
+            "votes": 5412,
+            "seats": 0,
+            "candidates": 14
+          },
+          {
+            "name": "MySlovensko",
+            "kind": "party",
+            "list_number": 2,
+            "votes": 1214,
+            "seats": 0,
+            "candidates": 7
+          },
+          {
+            "name": "Demokrati",
+            "kind": "party",
+            "list_number": 3,
+            "votes": 69204,
+            "seats": 0,
+            "candidates": 15
+          },
+          {
+            "name": "Magyar Szövetség - Maďarská aliancia",
+            "kind": "party",
+            "list_number": 4,
+            "votes": 57350,
+            "seats": 0,
+            "candidates": 15
+          },
+          {
+            "name": "SDKÚ - DS - Slovenská demokratická a kresťanská únia - Demokratická strana",
+            "kind": "party",
+            "list_number": 5,
+            "votes": 416,
+            "seats": 0,
+            "candidates": 1
+          },
+          {
+            "name": "Spájame Občanov Slovenska - SOSK",
+            "kind": "party",
+            "list_number": 6,
+            "votes": 1143,
+            "seats": 0,
+            "candidates": 7
+          },
+          {
+            "name": "Pirátska strana - Slovensko",
+            "kind": "party",
+            "list_number": 7,
+            "votes": 0,
+            "seats": 0,
+            "candidates": 0
+          },
+          {
+            "name": "SPOLOČNE OBČANIA SLOVENSKA",
+            "kind": "party",
+            "list_number": 8,
+            "votes": 588,
+            "seats": 0,
+            "candidates": 3
+          },
+          {
+            "name": "Socialisti.sk",
+            "kind": "party",
+            "list_number": 9,
+            "votes": 1800,
+            "seats": 0,
+            "candidates": 15
+          },
+          {
+            "name": "Slovenská národná strana",
+            "kind": "party",
+            "list_number": 10,
+            "votes": 28102,
+            "seats": 0,
+            "candidates": 15
+          },
+          {
+            "name": "REPUBLIKA",
+            "kind": "party",
+            "list_number": 11,
+            "votes": 185137,
+            "seats": 2,
+            "candidates": 15
+          },
+          {
+            "name": "Slovenská ľudová strana Andreja Hlinku",
+            "kind": "party",
+            "list_number": 12,
+            "votes": 486,
+            "seats": 0,
+            "candidates": 15
+          },
+          {
+            "name": "SRDCE vlastenci a dôchodcovia - SLOVENSKÁ NÁRODNÁ JEDNOTA",
+            "kind": "party",
+            "list_number": 13,
+            "votes": 1274,
+            "seats": 0,
+            "candidates": 11
+          },
+          {
+            "name": "Kotlebovci - Ľudová strana Naše Slovensko",
+            "kind": "party",
+            "list_number": 14,
+            "votes": 7103,
+            "seats": 0,
+            "candidates": 15
+          },
+          {
+            "name": "ZDRAVÝ ROZUM",
+            "kind": "party",
+            "list_number": 15,
+            "votes": 13867,
+            "seats": 0,
+            "candidates": 15
+          },
+          {
+            "name": "Komunistická strana Slovenska",
+            "kind": "party",
+            "list_number": 16,
+            "votes": 2232,
+            "seats": 0,
+            "candidates": 15
+          },
+          {
+            "name": "Kresťanská únia",
+            "kind": "party",
+            "list_number": 17,
+            "votes": 9313,
+            "seats": 0,
+            "candidates": 14
+          },
+          {
+            "name": "SMER - sociálna demokracia",
+            "kind": "party",
+            "list_number": 18,
+            "votes": 365794,
+            "seats": 5,
+            "candidates": 15
+          },
+          {
+            "name": "Kresťanskodemokratické hnutie",
+            "kind": "party",
+            "list_number": 19,
+            "votes": 105602,
+            "seats": 1,
+            "candidates": 15
+          },
+          {
+            "name": "Sloboda a Solidarita",
+            "kind": "party",
+            "list_number": 20,
+            "votes": 72703,
+            "seats": 0,
+            "candidates": 15
+          },
+          {
+            "name": "Progresívne Slovensko",
+            "kind": "party",
+            "list_number": 21,
+            "votes": 410844,
+            "seats": 6,
+            "candidates": 15
+          },
+          {
+            "name": "SLOVENSKO, ZA ĽUDÍ",
+            "kind": "alliance",
+            "list_number": 22,
+            "votes": 29385,
+            "seats": 0,
+            "candidates": 15
+          },
+          {
+            "name": "HLAS - sociálna demokracia",
+            "kind": "party",
+            "list_number": 23,
+            "votes": 106076,
+            "seats": 1,
+            "candidates": 15
+          },
+          {
+            "name": "Volt Slovensko",
+            "kind": "party",
+            "list_number": 24,
+            "votes": 1923,
+            "seats": 0,
+            "candidates": 10
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "valid_envelopes",
+          "checked_on": "2026-12-30",
+          "comment": "The commission reports voters who submitted an envelope. The 1,537 other participants are outside this count. The difference of 26,671 between submitted envelopes and valid votes does not give a count of physical invalid papers.",
+          "source": "https://www.minv.sk/swift_data/source/statna_komisia_pre_volby/60_zapisnice_ep/EP24_n000St.pdf"
+        },
+        {
+          "field": "candidates",
+          "checked_on": "2026-12-30",
+          "comment": "The ministry published 308 registered positions. List 7 withdrew all 15 entries and position 15 on list 1 withdrew. The commission retained list 7 with zero credited votes.",
+          "source": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/WEP24_ZmenyKL.pdf"
+        }
+      ]
+    }
+  }
+}

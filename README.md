@@ -14,6 +14,23 @@ Historical municipal surveys cover Finland in [1918](docs/FI-1918-municipal.md),
 
 Each `data/<country_code>.json` contains an `elections` map. Use the full ID, which distinguishes elections held in the same year. `election_date` is the first regular polling day. `election_end_date`, where present, is the last day of the same poll. In the corresponding [parliamentary snapshot](https://github.com/poliitika/parliaments/tree/main/data), `term_id` points to `terms` and `assembly_id` points to `assemblies`.
 
+## European Parliament in 2024
+
+Each country below elected its members in one nationwide constituency. These votes do not start a national parliamentary term. Use the list totals in `results.other_lists`. Each source note explains candidate counts, ballot rules and the initial allocation. See also [Estonia](#estonia).
+
+| Country | Poll | Voters | Valid list votes | Candidates | Seats | Checks |
+| --- | --- | ---: | ---: | ---: | ---: | --- |
+| [Austria](data/at.json) | 9 June | 3,584,456 | 3,523,935 | 255 | 20 | [Sources](docs/AT-EP-2024.md) |
+| [Croatia](data/hr.json) | 9 June | 752,264 | 740,722 | 300 | 12 | [Sources](docs/HR-EP-2024.md) |
+| [Czechia](data/cz.json) | 7–8 June | 2,993,252 | 2,968,889 | 674 | 21 | [Sources](docs/CZ-EP-2024.md) |
+| [Denmark](data/dk.json) | 9 June | 2,505,381 | 2,447,783 | 169 | 15 | [Sources](docs/DK-EP-2024.md) |
+| [Portugal](data/pt.json) | 9 June | 3,951,979 | 3,874,771 | 357 | 21 | [Sources](docs/PT-EP-2024.md) |
+| [Slovakia](data/sk.json) | 8 June | 1,505,176 | 1,476,968 | 292 | 15 | [Sources](docs/SK-EP-2024.md) |
+| [Slovenia](data/si.json) | 9 June | 706,204 | 674,759 | 99 | 9 | [Sources](docs/SI-EP-2024.md) |
+| [Sweden](data/se.json) | 9 June | 4,240,459 | 4,198,011 | 1,340 | 21 | [Sources](docs/SE-EP-2024.md) |
+
+Denmark, Portugal and Sweden report registered candidates. The other five counts refer to candidates who stood. The Czech and Slovak `valid_envelopes` counts refer to returned official envelopes. In Croatia and Slovenia, the participant counts exceed the ballot counts by 224 and 263 respectively. In Sweden we count distinct candidate numbers nationally and give the number of eligible printed positions for each winning list. Individuals could stand on multiple lists. In Portugal regular places and substitutes are separate.
+
 ## Estonia
 
 The following coverage and counting rules apply to Estonia only.
@@ -120,5 +137,7 @@ With `jsonschema` installed, run `python3 -B -m unittest discover -s tools` from
 The [MIT + NO CLAUDE License](LICENSE) covers original contributions to this repository, including the selection and arrangement of data where protected. It does not restrict reuse of public-domain facts or change the terms of third-party material. See `sources` in each country file for the original sources.
 
 We selected and reformatted data from the Estonian State Electoral Office’s [election open data](https://www.valimised.ee/et/valimiste-arhiiv/valimiste-avaandmed) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). The source data remains under CC BY 4.0.
+
+The [2024 election notes](#european-parliament-in-2024) credit each national authority and document reuse terms and calculations.
 
 We calculated the Lithuanian ballot breakdowns from [VRK returns](docs/LT.md) under the [open data terms](https://pre-prod.vrk.lt/lt/atviri-duomenys). The calculations are our own. See the [Finnish Ministry of Justice](docs/FI.md) and [Latvian CVK](docs/LV.md) sources for each election. Latvia’s 2014, 2018 and 2022 open data carry CC0. Check the terms for each election separately.

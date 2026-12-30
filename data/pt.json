@@ -1,0 +1,203 @@
+{
+  "country_code": "pt",
+  "sources": [
+    "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/docs_geral/2024_pe_mapa_oficial_resultados_dr.pdf",
+    "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/docs_geral/2024_pe_resultados_distrito.pdf",
+    "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/docs_geral/2024_pe_sorteio_ordem_bv.pdf",
+    "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/lista_candidatos/2024_pe_listas_de_candidatos.pdf",
+    "https://www.cne.pt/sites/default/files/dl/legis_lepe_atualiz-2022.pdf",
+    "https://www.cne.pt/sites/default/files/dl/legis_lear_consolidada_2020-11.pdf",
+    "https://www.cne.pt/sites/default/files/dl/legis_pe_ato1976_atualizado2013.pdf"
+  ],
+  "retrieved_on": "2026-12-30",
+  "elections": {
+    "pt:election:european-parliament:2024": {
+      "election_date": "2024-06-09",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 10789781,
+      "voters": 3951979,
+      "turnout_percent": 36.63,
+      "valid_ballots": 3874771,
+      "candidates": 357,
+      "invalid_ballots": 77208,
+      "candidate_basis": "registered",
+      "electoral_districts": 1,
+      "seats": 21,
+      "districts": {
+        "1": {
+          "name": "Portugal",
+          "allocated_seats": 21,
+          "elected_candidates": 21,
+          "turnout_denominator": 10789781,
+          "voters": 3951979,
+          "turnout_percent": 36.63,
+          "valid_ballots": 3874771,
+          "candidates": 357
+        }
+      },
+      "results": {
+        "source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/docs_geral/2024_pe_mapa_oficial_resultados_dr.pdf",
+        "candidates_source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/lista_candidatos/2024_pe_listas_de_candidatos.pdf",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "LIVRE",
+            "kind": "party",
+            "list_number": 1,
+            "votes": 148572,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "Bloco de Esquerda",
+            "kind": "party",
+            "list_number": 2,
+            "votes": 168107,
+            "seats": 1,
+            "candidates": 21
+          },
+          {
+            "name": "Movimento Alternativa Socialista",
+            "kind": "party",
+            "list_number": 3,
+            "votes": 5016,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "Iniciativa Liberal",
+            "kind": "party",
+            "list_number": 4,
+            "votes": 358811,
+            "seats": 2,
+            "candidates": 21
+          },
+          {
+            "name": "PESSOAS-ANIMAIS-NATUREZA",
+            "kind": "party",
+            "list_number": 5,
+            "votes": 48006,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "Partido da Terra",
+            "kind": "party",
+            "list_number": 6,
+            "votes": 4558,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "Reagir Incluir Reciclar",
+            "kind": "party",
+            "list_number": 7,
+            "votes": 6407,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "ALTERNATIVA DEMOCRÁTICA NACIONAL",
+            "kind": "party",
+            "list_number": 8,
+            "votes": 54120,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "CHEGA",
+            "kind": "party",
+            "list_number": 9,
+            "votes": 387068,
+            "seats": 2,
+            "candidates": 21
+          },
+          {
+            "name": "AD - ALIANÇA DEMOCRÁTICA",
+            "kind": "alliance",
+            "list_number": 10,
+            "votes": 1229895,
+            "seats": 7,
+            "candidates": 21
+          },
+          {
+            "name": "Volt Portugal",
+            "kind": "party",
+            "list_number": 11,
+            "votes": 9445,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "Ergue-te",
+            "kind": "party",
+            "list_number": 12,
+            "votes": 8302,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "Partido Socialista",
+            "kind": "party",
+            "list_number": 13,
+            "votes": 1268915,
+            "seats": 8,
+            "candidates": 21
+          },
+          {
+            "name": "CDU - Coligação Democrática Unitária",
+            "kind": "alliance",
+            "list_number": 14,
+            "votes": 162630,
+            "seats": 1,
+            "candidates": 21
+          },
+          {
+            "name": "NOVA DIREITA",
+            "kind": "party",
+            "list_number": 15,
+            "votes": 6361,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "Partido Trabalhista Português",
+            "kind": "party",
+            "list_number": 16,
+            "votes": 4312,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "Nós, Cidadãos!",
+            "kind": "party",
+            "list_number": 17,
+            "votes": 4246,
+            "seats": 0,
+            "candidates": 21
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "invalid_ballots",
+          "checked_on": "2026-12-30",
+          "comment": "This total combines 47,477 blank votes and 29,731 null votes. The official return reports these separately.",
+          "source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/docs_geral/2024_pe_mapa_oficial_resultados_dr.pdf"
+        },
+        {
+          "field": "candidates",
+          "checked_on": "2026-12-30",
+          "comment": "The count includes the 21 regular candidates on each of 17 lists. The 121 substitutes listed separately are excluded.",
+          "source": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/lista_candidatos/2024_pe_listas_de_candidatos.pdf"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "country_code": "hr",
+  "sources": [
+    "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/rezultati/1/r_14_00_0000_000.json",
+    "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/izabrani/i_14_000_0000.pdf",
+    "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/kandidatura/k_14_000_0000.pdf",
+    "https://www.izbori.hr/arhiva-izbora/index.html#/app/eu-parlament-2024",
+    "https://www.izbori.hr/site/UserDocsImages/481",
+    "https://www.izbori.hr/site/UserDocsImages/2024/rezultati_eup.zip",
+    "https://www.zakon.hr/z/568/zakon-o-izboru-clanova-u-europski-parlament-iz-republike-hrvatske",
+    "https://narodne-novine.nn.hr/clanci/sluzbeni/2024_04_39_707.html",
+    "https://narodne-novine.nn.hr/clanci/sluzbeni/2024_04_39_708.html",
+    "https://narodne-novine.nn.hr/clanci/sluzbeni/2017_07_67_1577.html"
+  ],
+  "retrieved_on": "2026-12-30",
+  "elections": {
+    "hr:election:european-parliament:2024": {
+      "election_date": "2024-06-09",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 3524179,
+      "voters": 752264,
+      "turnout_percent": 21.35,
+      "valid_ballots": 740722,
+      "candidates": 300,
+      "invalid_ballots": 11318,
+      "electoral_districts": 1,
+      "voting_districts": 6751,
+      "candidate_basis": "stood",
+      "seats": 12,
+      "districts": {
+        "1": {
+          "name": "Republika Hrvatska",
+          "allocated_seats": 12,
+          "elected_candidates": 12,
+          "turnout_denominator": 3524179,
+          "voters": 752264,
+          "turnout_percent": 21.35,
+          "valid_ballots": 740722,
+          "candidates": 300
+        }
+      },
+      "results": {
+        "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/rezultati/1/r_14_00_0000_000.json",
+        "candidates_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/kandidatura/k_14_000_0000.pdf",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "AGRARNA STRANKA - POKRET ZA HRVATSKU POLJOPRIVREDU",
+            "kind": "party",
+            "list_number": 1,
+            "votes": 2819,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "A - HSP - Dražen Keleminec",
+            "kind": "party",
+            "list_number": 2,
+            "votes": 1386,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "DA",
+            "kind": "party",
+            "list_number": 3,
+            "votes": 959,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "DP",
+            "kind": "party",
+            "list_number": 4,
+            "votes": 65383,
+            "candidates": 12,
+            "seats": 1
+          },
+          {
+            "name": "HDZ",
+            "kind": "party",
+            "list_number": 5,
+            "votes": 256295,
+            "candidates": 12,
+            "seats": 6
+          },
+          {
+            "name": "HSGO",
+            "kind": "party",
+            "list_number": 6,
+            "votes": 973,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "HSU",
+            "kind": "party",
+            "list_number": 7,
+            "votes": 5225,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "Kandidacijska lista grupe birača - LADISLAV ILČIĆ",
+            "kind": "joint_list",
+            "list_number": 8,
+            "votes": 9085,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "IDS, NPS, SDSS, SOCIJALDEMOKRATI, HSLS, PGS, REFORMISTI, UNIJA, ISU - PIP, HNS, RI, DEMOKRATI",
+            "kind": "alliance",
+            "list_number": 9,
+            "votes": 41606,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "JAVNO DOBRO",
+            "kind": "party",
+            "list_number": 10,
+            "votes": 763,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "MOST, HRVATSKI SUVERENISTI, HSP",
+            "kind": "alliance",
+            "list_number": 11,
+            "votes": 29824,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "MOŽEMO! - POLITIČKA PLATFORMA",
+            "kind": "party",
+            "list_number": 12,
+            "votes": 43890,
+            "candidates": 12,
+            "seats": 1
+          },
+          {
+            "name": "OIP",
+            "kind": "party",
+            "list_number": 13,
+            "votes": 10219,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "POKRET ZA MODERNU HRVATSKU",
+            "kind": "party",
+            "list_number": 14,
+            "votes": 991,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "POKRET ZA ŽIVOTINJE",
+            "kind": "party",
+            "list_number": 15,
+            "votes": 3044,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "PH",
+            "kind": "party",
+            "list_number": 16,
+            "votes": 957,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "PRAVO I PRAVDA",
+            "kind": "party",
+            "list_number": 17,
+            "votes": 22214,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "RF",
+            "kind": "party",
+            "list_number": 18,
+            "votes": 4684,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "REPUBLIKA",
+            "kind": "party",
+            "list_number": 19,
+            "votes": 1086,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "RIČARD NEZAVISNI",
+            "kind": "party",
+            "list_number": 20,
+            "votes": 8708,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "Kandidacijska lista grupe birača - NINA SKOČAK",
+            "kind": "joint_list",
+            "list_number": 21,
+            "votes": 30127,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "SDP, \"DO i SIP\", CENTAR, HSS, GLAS",
+            "kind": "alliance",
+            "list_number": 22,
+            "votes": 192314,
+            "candidates": 12,
+            "seats": 4
+          },
+          {
+            "name": "SIP",
+            "kind": "party",
+            "list_number": 23,
+            "votes": 2259,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "UMIROVLJENICI ZAJEDNO, SU, BUZ, DSU",
+            "kind": "alliance",
+            "list_number": 24,
+            "votes": 4294,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "Zelena alternativa - ORaH",
+            "kind": "party",
+            "list_number": 25,
+            "votes": 1617,
+            "candidates": 12,
+            "seats": 0
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "voters",
+          "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/izabrani/i_14_000_0000.pdf",
+          "checked_on": "2026-12-30",
+          "comment": "The commission lists 752,264 voters and 752,040 ballot papers. The 224 difference occurs across 135 polling sites. The reported 11,318 invalid papers are included in the latter total."
+        }
+      ]
+    }
+  }
+}

@@ -39,8 +39,10 @@ class CountryTest(unittest.TestCase):
                     elif key == 'lt:election:parliament:2008':
                         self.assertEqual(row['voters'] - row['valid_ballots'] - row['invalid_ballots'], 10)
                         self.assertIn('voters', {f['field'] for f in row['flags']})
-                    elif key == 'ee:election:assembly:1919':
-                        self.assertEqual(row['voters'] - row['valid_ballots'] - row['invalid_ballots'], 396)
+                    elif key in ('ee:election:assembly:1919', 'si:election:european-parliament:2024',
+                                 'hr:election:european-parliament:2024'):
+                        gap = {'ee': 396, 'si': 263, 'hr': 224}[cc]
+                        self.assertEqual(row['voters'] - row['valid_ballots'] - row['invalid_ballots'], gap)
                         self.assertIn('voters', {f['field'] for f in row['flags']})
                     else:
                         self.assertEqual(row['valid_ballots'] + row['invalid_ballots'], row['voters'])
@@ -48,6 +50,34 @@ class CountryTest(unittest.TestCase):
                         self.assertTrue(row['term_id'].startswith(cc + ':parliament:'))
                         if terms is not None:
                             self.assertEqual(terms[row['term_id']]['election_date'], row['election_date'])
+
+    def test_european_list_results_2024(self):
+        for cc, lists, seats, candidates in [('at', 7, 20, 255), ('cz', 30, 21, 674),
+                                              ('dk', 11, 15, 169), ('hr', 25, 12, 300),
+                                              ('pt', 17, 21, 357), ('se', 122, 21, 1340),
+                                              ('si', 11, 9, 99), ('sk', 24, 15, 292)]:
+            with self.subTest(country=cc):
+                data = json.loads((ROOT / f'data/{cc}.json').read_text(encoding='utf-8'))
+                row = data['elections'][f'{cc}:election:european-parliament:2024']
+                self.assertEqual(row['list_vote_target'], 'list')
+                self.assertEqual(row['electoral_districts'], 1)
+                district, = row['districts'].values()
+                self.assertEqual(district['elected_candidates'], seats)
+                self.assertEqual(row['seats'], seats)
+                self.assertEqual(row['candidates'], candidates)
+                results = row['results']
+                for key in ('source', 'candidates_source'):
+                    self.assertIn(results[key], data['sources'])
+                groups = results['other_lists']
+                self.assertEqual(len(groups), lists)
+                self.assertEqual(len({g['name'] for g in groups}), lists)
+                self.assertEqual(sum(g['votes'] for g in groups), row['valid_ballots'])
+                self.assertEqual(sum(g['seats'] for g in groups), seats)
+                if cc == 'se':
+                    # Several parties can nominate one candidate. Only winning lists have counts.
+                    self.assertEqual(sum(g['candidates'] for g in groups if g['seats']), 350)
+                else:
+                    self.assertEqual(sum(g['candidates'] for g in groups), candidates)
 
     def test_two_day_parliamentary_polls(self):
         for cc, periods in [('fi', [('1966-03-20', '1966-03-21'), ('1970-03-15', '1970-03-16'),

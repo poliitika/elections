@@ -1,0 +1,149 @@
+{
+  "country_code": "si",
+  "retrieved_on": "2026-12-30",
+  "sources": [
+    "https://www.dvk-rs.si/fileadmin/user_upload/Zapisnik_o_ugotovitvi_izida_VEP_2024_Uradni_list_RS.pdf",
+    "https://dvk-rs.si/arhivi/ep2024/data/udelezba.json",
+    "https://dvk-rs.si/arhivi/ep2024/data/rezultati.json",
+    "https://dvk-rs.si/arhivi/ep2024/data/kandidati.json",
+    "https://dvk-rs.si/arhivi/ep2024/data/kandidati_rezultati.json",
+    "https://dvk-rs.si/arhivi/ep2024/data/mandati.csv",
+    "https://www.dvk-rs.si/volitve-in-referendumi/evropski-parlament/splosno-o-volitvah/",
+    "https://www.dvk-rs.si/fileadmin/user_upload/OBRAZEC_Soglasje_kandidata_VEP_2024.docx"
+  ],
+  "elections": {
+    "si:election:european-parliament:2024": {
+      "election_date": "2024-06-09",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 1689602,
+      "voters": 706204,
+      "turnout_percent": 41.8,
+      "valid_ballots": 674759,
+      "invalid_ballots": 31182,
+      "electoral_districts": 1,
+      "candidates": 99,
+      "candidate_basis": "stood",
+      "seats": 9,
+      "districts": {
+        "1": {
+          "name": "Slovenija",
+          "elected_candidates": 9,
+          "turnout_denominator": 1689602,
+          "voters": 706204,
+          "turnout_percent": 41.8,
+          "valid_ballots": 674759,
+          "candidates": 99
+        }
+      },
+      "results": {
+        "source": "https://dvk-rs.si/arhivi/ep2024/data/rezultati.json",
+        "candidates_source": "https://dvk-rs.si/arhivi/ep2024/data/kandidati.json",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "GIBANJE SVOBODA",
+            "kind": "party",
+            "list_number": 1,
+            "votes": 149200,
+            "seats": 2,
+            "candidates": 9
+          },
+          {
+            "name": "SLOVENSKA DEMOKRATSKA STRANKA - SDS",
+            "kind": "party",
+            "list_number": 2,
+            "votes": 206386,
+            "seats": 4,
+            "candidates": 9
+          },
+          {
+            "name": "VESNA - ZELENA STRANKA",
+            "kind": "party",
+            "list_number": 3,
+            "votes": 71023,
+            "seats": 1,
+            "candidates": 9
+          },
+          {
+            "name": "DEMOKRATIČNA STRANKA UPOKOJENCEV SLOVENIJE - DeSUS in DOBRA DRŽAVA",
+            "kind": "joint_list",
+            "list_number": 4,
+            "votes": 14980,
+            "seats": 0,
+            "candidates": 9
+          },
+          {
+            "name": "SLOVENSKA LJUDSKA STRANKA - SLS",
+            "kind": "party",
+            "list_number": 5,
+            "votes": 48637,
+            "seats": 0,
+            "candidates": 9
+          },
+          {
+            "name": "NOVA SLOVENIJA - KRŠČANSKI DEMOKRATI",
+            "kind": "party",
+            "list_number": 6,
+            "votes": 51812,
+            "seats": 1,
+            "candidates": 9
+          },
+          {
+            "name": "LEVICA",
+            "kind": "party",
+            "list_number": 7,
+            "votes": 32436,
+            "seats": 0,
+            "candidates": 9
+          },
+          {
+            "name": "ZELENI SLOVENIJE",
+            "kind": "party",
+            "list_number": 8,
+            "votes": 10865,
+            "seats": 0,
+            "candidates": 9
+          },
+          {
+            "name": "SOCIALNI DEMOKRATI - SD",
+            "kind": "party",
+            "list_number": 9,
+            "votes": 52390,
+            "seats": 1,
+            "candidates": 9
+          },
+          {
+            "name": "DRŽAVLJANSKO GIBANJE RESNI.CA",
+            "kind": "party",
+            "list_number": 10,
+            "votes": 26767,
+            "seats": 0,
+            "candidates": 9
+          },
+          {
+            "name": "NIČ OD TEGA, STRANKA PRILAGOJENA VSAKEMU, UTEMELJITELJICA NIČODTEGAIZMA, KI ZDRUŽUJE...",
+            "kind": "party",
+            "list_number": 11,
+            "votes": 10263,
+            "seats": 0,
+            "candidates": 9
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "voters",
+          "checked_on": "2026-12-30",
+          "source": "https://www.dvk-rs.si/fileadmin/user_upload/Zapisnik_o_ugotovitvi_izida_VEP_2024_Uradni_list_RS.pdf",
+          "comment": "The final report counts 706,204 participants and 705,941 ballot papers. It does not explain the difference of 263. The invalid count covers papers only."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,307 @@
+{
+  "country_code": "cz",
+  "sources": [
+    "https://www.volby.cz/pls/ep2024/ep11?xjazyk=CZ",
+    "https://www.volby.cz/pls/ep2024/vysledky",
+    "https://www.volby.cz/pls/ep2024/ep23?xjazyk=CZ",
+    "https://www.volby.cz/opendata/ep2024/xml/eprkl.xml",
+    "https://www.volby.cz/pls/ep2024/vysledky_kandid",
+    "https://www.volby.cz/opendata/ep2024/ep2024_opendata.htm",
+    "https://www.volby.cz/opendata/opendata.htm",
+    "https://csu.gov.cz/podminky_pro_vyuzivani_a_dalsi_zverejnovani_statistickych_udaju_csu",
+    "https://csu.gov.cz/legislativa-a-metody-prepoctu-volby-do-evropskeho-parlamentu",
+    "https://www.podnikatel.cz/zakony/zakon-o-volbach-do-evropskeho-parlamentu-a-o-zmene-nekterych-zakonu/zneni-20210101/uplne/"
+  ],
+  "retrieved_on": "2026-12-30",
+  "elections": {
+    "cz:election:european-parliament:2024": {
+      "election_date": "2024-06-07",
+      "election_end_date": "2024-06-08",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 8212628,
+      "voters": 2993252,
+      "turnout_percent": 36.45,
+      "valid_envelopes": 2991682,
+      "valid_ballots": 2968889,
+      "candidates": 674,
+      "electoral_districts": 1,
+      "voting_districts": 14714,
+      "candidate_basis": "stood",
+      "seats": 21,
+      "districts": {
+        "1": {
+          "name": "Česká republika",
+          "allocated_seats": 21,
+          "elected_candidates": 21,
+          "turnout_denominator": 8212628,
+          "voters": 2993252,
+          "turnout_percent": 36.45,
+          "valid_envelopes": 2991682,
+          "valid_ballots": 2968889,
+          "candidates": 674
+        }
+      },
+      "results": {
+        "source": "https://www.volby.cz/pls/ep2024/vysledky",
+        "candidates_source": "https://www.volby.cz/pls/ep2024/ep23?xjazyk=CZ",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Klub angažovaných nestraníků",
+            "kind": "party",
+            "list_number": 1,
+            "votes": 4561,
+            "candidates": 23,
+            "seats": 0
+          },
+          {
+            "name": "Liberální aliance nez. občanů",
+            "kind": "party",
+            "list_number": 2,
+            "votes": 6541,
+            "candidates": 26,
+            "seats": 0
+          },
+          {
+            "name": "SPD a Trikolora",
+            "kind": "alliance",
+            "list_number": 3,
+            "votes": 170172,
+            "candidates": 28,
+            "seats": 1
+          },
+          {
+            "name": "Mourek – politická strana",
+            "kind": "party",
+            "list_number": 4,
+            "votes": 6759,
+            "candidates": 28,
+            "seats": 0
+          },
+          {
+            "name": "LEPŠÍ ŽIVOT PRO LIDI",
+            "kind": "party",
+            "list_number": 5,
+            "votes": 10767,
+            "candidates": 9,
+            "seats": 0
+          },
+          {
+            "name": "PRO – Jindřicha Rajchla",
+            "kind": "alliance",
+            "list_number": 6,
+            "votes": 63959,
+            "candidates": 28,
+            "seats": 0
+          },
+          {
+            "name": "Urza.cz: Nechceme vaše hlasy",
+            "kind": "party",
+            "list_number": 7,
+            "votes": 2426,
+            "candidates": 1,
+            "seats": 0
+          },
+          {
+            "name": "Ref.o vstupu do EU bylo zman.",
+            "kind": "alliance",
+            "list_number": 8,
+            "votes": 2559,
+            "candidates": 15,
+            "seats": 0
+          },
+          {
+            "name": "PŘÍSAHA a MOTORISTÉ",
+            "kind": "alliance",
+            "list_number": 9,
+            "votes": 304623,
+            "candidates": 28,
+            "seats": 2
+          },
+          {
+            "name": "SEN 21 a Volt Česko",
+            "kind": "alliance",
+            "list_number": 10,
+            "votes": 9955,
+            "candidates": 25,
+            "seats": 0
+          },
+          {
+            "name": "Česká republika na 1. místě!",
+            "kind": "party",
+            "list_number": 11,
+            "votes": 6897,
+            "candidates": 24,
+            "seats": 0
+          },
+          {
+            "name": "Strana zelených",
+            "kind": "party",
+            "list_number": 12,
+            "votes": 46127,
+            "candidates": 28,
+            "seats": 0
+          },
+          {
+            "name": "ČSSD",
+            "kind": "alliance",
+            "list_number": 13,
+            "votes": 7579,
+            "candidates": 28,
+            "seats": 0
+          },
+          {
+            "name": "ANO 2011",
+            "kind": "party",
+            "list_number": 14,
+            "votes": 776158,
+            "candidates": 28,
+            "seats": 7
+          },
+          {
+            "name": "ALIANCE ZA NEZÁVISLOST ČR",
+            "kind": "alliance",
+            "list_number": 15,
+            "votes": 14910,
+            "candidates": 28,
+            "seats": 0
+          },
+          {
+            "name": "ANO LEPŠÍ EU S MIMOZEMŠŤANY",
+            "kind": "party",
+            "list_number": 16,
+            "votes": 6479,
+            "candidates": 23,
+            "seats": 0
+          },
+          {
+            "name": "SPOLU (ODS, KDU-ČSL, TOP 09)",
+            "kind": "alliance",
+            "list_number": 17,
+            "votes": 661250,
+            "candidates": 28,
+            "seats": 6
+          },
+          {
+            "name": "REFERENDUM - Hlas Lidu",
+            "kind": "party",
+            "list_number": 18,
+            "votes": 2036,
+            "candidates": 11,
+            "seats": 0
+          },
+          {
+            "name": "Svobodní",
+            "kind": "party",
+            "list_number": 19,
+            "votes": 52408,
+            "candidates": 28,
+            "seats": 0
+          },
+          {
+            "name": "Sociální demokracie",
+            "kind": "party",
+            "list_number": 20,
+            "votes": 55260,
+            "candidates": 28,
+            "seats": 0
+          },
+          {
+            "name": "Starostové a osobn. pro Evropu",
+            "kind": "alliance",
+            "list_number": 21,
+            "votes": 258431,
+            "candidates": 28,
+            "seats": 2
+          },
+          {
+            "name": "HLAS",
+            "kind": "party",
+            "list_number": 22,
+            "votes": 6328,
+            "candidates": 13,
+            "seats": 0
+          },
+          {
+            "name": "Česká pirátská strana",
+            "kind": "party",
+            "list_number": 23,
+            "votes": 184091,
+            "candidates": 28,
+            "seats": 1
+          },
+          {
+            "name": "PRO vystoupení z EU",
+            "kind": "alliance",
+            "list_number": 24,
+            "votes": 3912,
+            "candidates": 28,
+            "seats": 0
+          },
+          {
+            "name": "Nový směr",
+            "kind": "party",
+            "list_number": 25,
+            "votes": 1067,
+            "candidates": 15,
+            "seats": 0
+          },
+          {
+            "name": "STAČILO!, KSČM, SD-SN, ČSNS",
+            "kind": "alliance",
+            "list_number": 26,
+            "votes": 283935,
+            "candidates": 28,
+            "seats": 2
+          },
+          {
+            "name": "DSZ - ZA PRÁVA ZVÍŘAT",
+            "kind": "party",
+            "list_number": 27,
+            "votes": 12448,
+            "candidates": 28,
+            "seats": 0
+          },
+          {
+            "name": "Volte Pr.Blok www.cibulka.net",
+            "kind": "party",
+            "list_number": 28,
+            "votes": 3392,
+            "candidates": 10,
+            "seats": 0
+          },
+          {
+            "name": "SENIOŘI SOBĚ",
+            "kind": "party",
+            "list_number": 29,
+            "votes": 1563,
+            "candidates": 3,
+            "seats": 0
+          },
+          {
+            "name": "Levice",
+            "kind": "party",
+            "list_number": 30,
+            "votes": 2296,
+            "candidates": 28,
+            "seats": 0
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "valid_envelopes",
+          "source": "https://www.volby.cz/pls/ep2024/ep11?xjazyk=CZ",
+          "checked_on": "2026-12-30",
+          "comment": "Turnout counts voters issued official envelopes. There were 1,570 fewer official envelopes returned and 22,793 more returns than valid list votes. These differences do not count individual invalid ballot papers."
+        }
+      ]
+    }
+  }
+}

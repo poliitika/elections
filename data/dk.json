@@ -1,0 +1,133 @@
+{
+  "country_code": "dk",
+  "sources": [
+    "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/Media/638495482227986457/Partier%20og%20kandidater%20ved%20Europa-Parlamentsvalget%20s%C3%B8ndag%20den%209.%20juni%202024.pdf",
+    "https://results.elections.europa.eu/data-sheets/csv/2024-2029/election-results/parties.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/2024-2029/election-results/results-parties/results-parties-dk.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/2024-2029/election-results/seats-breakdown-parties/dk.csv",
+    "https://www.retsinformation.dk/eli/lta/2024/24/pdf",
+    "https://www.retsinformation.dk/eli/lta/2024/37/pdf",
+    "https://www.retsinformation.dk/eli/lta/2024/5/pdf",
+    "https://www.valg.im.dk/nyhedsarkiv/2024/apr/valg-til-europa-parlamentet-se-partierne-og-kandidaterne",
+    "https://www.valg.im.dk/nyhedsarkiv/2024/jun/europa-parlamentsvalget-den-9-juni-2024-saadan-fordelte-stemmerne-sig",
+    "https://www.valg.im.dk/valg/valg-til-europa-parlamentet"
+  ],
+  "retrieved_on": "2026-12-30",
+  "elections": {
+    "dk:election:european-parliament:2024": {
+      "election_date": "2024-06-09",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 4301255,
+      "voters": 2505381,
+      "turnout_percent": 58.2,
+      "valid_ballots": 2447783,
+      "invalid_ballots": 57598,
+      "electoral_districts": 1,
+      "candidates": 169,
+      "candidate_basis": "registered",
+      "seats": 15,
+      "districts": {
+        "DK": {
+          "name": "Danmark",
+          "allocated_seats": 15,
+          "elected_candidates": 15,
+          "turnout_denominator": 4301255,
+          "voters": 2505381,
+          "turnout_percent": 58.2,
+          "valid_ballots": 2447783,
+          "candidates": 169
+        }
+      },
+      "results": {
+        "source": "https://www.valg.im.dk/nyhedsarkiv/2024/jun/europa-parlamentsvalget-den-9-juni-2024-saadan-fordelte-stemmerne-sig",
+        "candidates_source": "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/Media/638495482227986457/Partier%20og%20kandidater%20ved%20Europa-Parlamentsvalget%20s%C3%B8ndag%20den%209.%20juni%202024.pdf",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Socialdemokratiet",
+            "kind": "party",
+            "votes": 381125,
+            "seats": 3,
+            "candidates": 10
+          },
+          {
+            "name": "Radikale Venstre",
+            "kind": "party",
+            "votes": 173355,
+            "seats": 1,
+            "candidates": 20
+          },
+          {
+            "name": "Det Konservative Folkeparti",
+            "kind": "party",
+            "votes": 216357,
+            "seats": 1,
+            "candidates": 20
+          },
+          {
+            "name": "SF - Socialistisk Folkeparti",
+            "kind": "party",
+            "votes": 426472,
+            "seats": 3,
+            "candidates": 20
+          },
+          {
+            "name": "Liberal Alliance",
+            "kind": "party",
+            "votes": 170199,
+            "seats": 1,
+            "candidates": 12
+          },
+          {
+            "name": "Moderaterne",
+            "kind": "party",
+            "votes": 145698,
+            "seats": 1,
+            "candidates": 12
+          },
+          {
+            "name": "Dansk Folkeparti",
+            "kind": "party",
+            "votes": 156014,
+            "seats": 1,
+            "candidates": 18
+          },
+          {
+            "name": "Venstre, Danmarks Liberale Parti",
+            "kind": "party",
+            "votes": 360212,
+            "seats": 2,
+            "candidates": 12
+          },
+          {
+            "name": "Danmarksdemokraterne - Inger Støjberg",
+            "kind": "party",
+            "votes": 180836,
+            "seats": 1,
+            "candidates": 18
+          },
+          {
+            "name": "Enhedslisten - De Rød-Grønne",
+            "kind": "party",
+            "votes": 172287,
+            "seats": 1,
+            "candidates": 14
+          },
+          {
+            "name": "Alternativet",
+            "kind": "party",
+            "votes": 65228,
+            "seats": 0,
+            "candidates": 13
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      }
+    }
+  }
+}

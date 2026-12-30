@@ -8,10 +8,207 @@
     "https://www.cne.pt/sites/default/files/dl/legis_lepe_atualiz-2022.pdf",
     "https://www.cne.pt/sites/default/files/dl/legis_lear_consolidada_2020-11.pdf",
     "https://www.cne.pt/sites/default/files/dl/legis_pe_ato1976_atualizado2013.pdf",
-    "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv"
+    "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv",
+    "https://www.cne.pt/sites/default/files/dl/2019_pe_especime_boletim_voto.pdf",
+    "https://www.cne.pt/sites/default/files/dl/2019_pe_mapa_resultados.pdf",
+    "https://www.cne.pt/sites/default/files/dl/2019_pe_resultados_distrito.pdf",
+    "https://www.cne.pt/sites/default/files/dl/2019_pe_sorteio_candidaturas.pdf",
+    "https://www.cne.pt/sites/default/files/dl/legis_lear_consolidada_2019_02_15.pdf",
+    "https://www.cne.pt/sites/default/files/dl/legis_lepe_2014_0.pdf",
+    "https://www.eleicoes.mai.gov.pt/europeias2019/candidatos.html",
+    "https://www.eleicoes.mai.gov.pt/europeias2019/static-data/candidates/PARTIES-CANDIDATES-EUR-PAGE-1-ELECTED-FALSE.json",
+    "https://www.eleicoes.mai.gov.pt/europeias2019/static-data/candidates/PARTIES-CANDIDATES-EUR-PAGE-1-ELECTED-TRUE.json"
   ],
   "retrieved_on": "2026-12-30",
   "elections": {
+    "pt:election:european-parliament:2019": {
+      "election_date": "2019-05-26",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 10757192,
+      "voters": 3307644,
+      "turnout_percent": 30.75,
+      "valid_ballots": 3078901,
+      "candidates": 357,
+      "invalid_ballots": 228743,
+      "candidate_basis": "registered",
+      "electoral_districts": 1,
+      "seats": 21,
+      "districts": {
+        "1": {
+          "name": "Portugal",
+          "allocated_seats": 21,
+          "elected_candidates": 21,
+          "turnout_denominator": 10757192,
+          "voters": 3307644,
+          "turnout_percent": 30.75,
+          "valid_ballots": 3078901,
+          "candidates": 357
+        }
+      },
+      "results": {
+        "source": "https://www.cne.pt/sites/default/files/dl/2019_pe_mapa_resultados.pdf",
+        "candidates_source": "https://www.eleicoes.mai.gov.pt/europeias2019/candidatos.html",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Partido Comunista dos Trabalhadores Portugueses",
+            "kind": "party",
+            "list_number": 1,
+            "votes": 27211,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "Partido Democrático Republicano",
+            "kind": "party",
+            "list_number": 2,
+            "votes": 15751,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "PESSOAS-ANIMAIS-NATUREZA",
+            "kind": "party",
+            "list_number": 3,
+            "votes": 168015,
+            "seats": 1,
+            "candidates": 21
+          },
+          {
+            "name": "Partido Socialista",
+            "kind": "party",
+            "list_number": 4,
+            "votes": 1104694,
+            "seats": 9,
+            "candidates": 21
+          },
+          {
+            "name": "Aliança",
+            "kind": "party",
+            "list_number": 5,
+            "votes": 61652,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "Partido Nacional Renovador",
+            "kind": "party",
+            "list_number": 6,
+            "votes": 16135,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "Nós, Cidadãos!",
+            "kind": "party",
+            "list_number": 7,
+            "votes": 34634,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "Partido Trabalhista Português",
+            "kind": "party",
+            "list_number": 8,
+            "votes": 8412,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "Partido Social Democrata",
+            "kind": "party",
+            "list_number": 9,
+            "votes": 725399,
+            "seats": 6,
+            "candidates": 21
+          },
+          {
+            "name": "Bloco de Esquerda",
+            "kind": "party",
+            "list_number": 10,
+            "votes": 325093,
+            "seats": 2,
+            "candidates": 21
+          },
+          {
+            "name": "Iniciativa Liberal",
+            "kind": "party",
+            "list_number": 11,
+            "votes": 29114,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "Movimento Alternativa Socialista",
+            "kind": "party",
+            "list_number": 12,
+            "votes": 6612,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "CDS - Partido Popular",
+            "kind": "party",
+            "list_number": 13,
+            "votes": 204792,
+            "seats": 1,
+            "candidates": 21
+          },
+          {
+            "name": "Partido Unido dos Reformados e Pensionistas",
+            "kind": "party",
+            "list_number": 14,
+            "votes": 13508,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "BASTA!",
+            "kind": "alliance",
+            "list_number": 15,
+            "votes": 49388,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "LIVRE",
+            "kind": "party",
+            "list_number": 16,
+            "votes": 60446,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "CDU - Coligação Democrática Unitária",
+            "kind": "alliance",
+            "list_number": 17,
+            "votes": 228045,
+            "seats": 2,
+            "candidates": 21
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "invalid_ballots",
+          "checked_on": "2026-12-30",
+          "comment": "This total combines 140,644 blank votes and 88,099 null votes. The official return reports these separately.",
+          "source": "https://www.cne.pt/sites/default/files/dl/2019_pe_mapa_resultados.pdf"
+        },
+        {
+          "field": "candidates",
+          "checked_on": "2026-12-30",
+          "comment": "The count includes 21 regular candidates on each of 17 lists. It excludes 126 substitutes listed separately.",
+          "source": "https://www.eleicoes.mai.gov.pt/europeias2019/candidatos.html"
+        }
+      ]
+    },
     "pt:election:european-parliament:2024": {
       "election_date": "2024-06-09",
       "list_vote_target": "list",

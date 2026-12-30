@@ -62,15 +62,20 @@ We compared winning lists’ vote shares and seats with the European Parliament�
 
 ## European Parliament in 2019
 
-The [28-country inventory](docs/EP-2019.md) gives the polling dates, turnout and allocation of all 751 initial seats. We verified 44 initial winners in five national constituencies.
+The [28-country inventory](docs/EP-2019.md) gives the polling dates, turnout and allocation of all 751 initial seats. We verified 94 initial winners in eight national constituencies.
 
 | Country | Poll | Voters | Valid ballots | Candidates | Seats | Checks |
 | --- | --- | ---: | ---: | ---: | ---: | --- |
+| [Czechia](data/cz.json) | 24–25 May | 2,388,304 | 2,370,765 | 841 | 21 | [ČSÚ returns and Commission notice](docs/CZ-EP-2019.md) |
 | [Estonia](data/ee.json) | 26 May | 332,859 | 332,104 | 66 | 6 | [Initial mandates](docs/CONTRIBUTING.md#european-parliament) |
 | [Finland](data/fi.json) | 26 May | 1,836,059 | 1,830,045 | 269 | 13 | [Ministry of Justice returns](docs/FI-EP-2019.md) |
 | [Latvia](data/lv.json) | 25 May | 474,390 | 470,460 | 246 | 8 | [CVK results under CC0](docs/LV-EP-2019.md) |
 | [Lithuania](data/lt.json) | 26 May | 1,332,020 | 1,259,954 | 301 | 11 | [VRK returns and preference votes](docs/LT-EP-2019.md) |
 | [Luxembourg](data/lu.json) | 26 May | 240,444 | 218,177 | 60 | 6 | [Government returns and proclamation](docs/LU-EP-2019.md) |
+| [Portugal](data/pt.json) | 26 May | 3,307,644 | 3,078,901 | 357 | 21 | [Official map and closed lists](docs/PT-EP-2019.md) |
+| [Slovenia](data/si.json) | 26 May | 492,618 | 482,075 | 103 | 8 | [DVK returns and seat file](docs/SI-EP-2019.md) |
+
+Czech turnout counts voters issued official envelopes. Of 844 nominations, 841 were valid. Portugal’s 357 regular candidates exclude 126 substitutes. In Slovenia the participation count exceeds the number of ballot papers by 161. The DVK reports 10,382 invalid papers.
 
 Luxembourg’s 218,177 valid papers contributed 1,256,624 votes across lists and candidates. The published shares add to 100.17% because their denominator matches the provisional vote total. We used the final counts.
 

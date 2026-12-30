@@ -43,8 +43,10 @@ class CountryTest(unittest.TestCase):
                         self.assertNotIn('invalid_ballots', row)
                     elif key in ('ee:election:assembly:1919', 'lt:election:parliament:2008',
                                  'hr:election:european-parliament:2024', 'hu:election:european-parliament:2024',
-                                 'si:election:european-parliament:2024', 'bg:election:european-parliament:2024'):
-                        gap = {'ee': 396, 'lt': 10, 'hr': 224, 'hu': 4829, 'si': 263, 'bg': -568}[cc]
+                                 'si:election:european-parliament:2019', 'si:election:european-parliament:2024',
+                                 'bg:election:european-parliament:2024'):
+                        gap = {'ee': 396, 'lt': 10, 'hr': 224, 'hu': 4829, 'bg': -568,
+                               'si': 161 if key.endswith(':2019') else 263}[cc]
                         self.assertEqual(row['voters'] - row['valid_ballots'] - row['invalid_ballots'], gap)
                         self.assertIn('voters', {f['field'] for f in row['flags']})
                     else:
@@ -131,14 +133,18 @@ class CountryTest(unittest.TestCase):
     def test_european_list_results_2014_and_2019(self):
         for cc, year, lists, seats, candidates, votes in [
                 ('fi', 2014, 14, 13, 251, 1728294), ('lv', 2014, 14, 8, 170, 440288),
+                ('cz', 2019, 39, 21, 841, 2370765),
                 ('fi', 2019, 17, 13, 269, 1830045), ('lt', 2019, 16, 11, 301, 1259954),
-                ('lu', 2019, 10, 6, 60, 1256624), ('lv', 2019, 16, 8, 246, 470460)]:
+                ('lu', 2019, 10, 6, 60, 1256624), ('lv', 2019, 16, 8, 246, 470460),
+                ('pt', 2019, 17, 21, 357, 3078901), ('si', 2019, 14, 8, 103, 482075)]:
             data = json.loads((ROOT / f'data/{cc}.json').read_text(encoding='utf-8'))
             row = data['elections'][f'{cc}:election:european-parliament:{year}']
             groups = row['results']['other_lists']
             self.assertEqual(len(groups), lists)
             self.assertEqual(len({g['name'] for g in groups}), lists)
             self.assertEqual(row['electoral_districts'], 1)
+            if cc == 'cz':
+                self.assertEqual({g['list_number'] for g in groups}, set(range(1, 41)) - {20})
             district, = row['districts'].values()
             for key, total in [('seats', seats), ('candidates', candidates), ('votes', votes)]:
                 self.assertEqual(sum(g[key] for g in groups) + row['results']['independents'][key], total)

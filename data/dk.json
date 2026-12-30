@@ -10,10 +10,147 @@
     "https://www.retsinformation.dk/eli/lta/2024/5/pdf",
     "https://www.valg.im.dk/nyhedsarkiv/2024/apr/valg-til-europa-parlamentet-se-partierne-og-kandidaterne",
     "https://www.valg.im.dk/nyhedsarkiv/2024/jun/europa-parlamentsvalget-den-9-juni-2024-saadan-fordelte-stemmerne-sig",
-    "https://www.valg.im.dk/valg/valg-til-europa-parlamentet"
+    "https://www.valg.im.dk/valg/valg-til-europa-parlamentet",
+    "https://www.valg.im.dk/valgmyndigheder/valg-og-folkeafstemninger-2009-2019/valg-til-europa-parlamentet-2019",
+    "https://www.valg.im.dk/nyhedsarkiv/2019/apr/kandidatlisterne-til-europa-parlamentsvalget-er-klar",
+    "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/media/18392/fortegnelse-over-opstillede-kandidatlister-partier-og-opstillede-kandidater-til-europa-parlamentsvalget-2019.pdf",
+    "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/media/18446/stemmeseddel-uden-skaeremaerker-epv2019.pdf",
+    "https://www.valg.im.dk/nyhedsarkiv/2019/maj/europa-parlamentsvalget-den-26-maj-2019-saadan-fordelte-stemmerne-sig",
+    "https://www.europarl.europa.eu/news/en/press-room/20200130IPR71407/parliament-s-composition-after-brexit",
+    "https://results.elections.europa.eu/data-sheets/csv/2019-2024/election-results/parties.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/2019-2024/election-results/results-parties/results-parties-dk.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/2019-2024/election-results/seats-breakdown-parties/dk.csv",
+    "https://www.retsinformation.dk/eli/lta/2019/140/pdf",
+    "https://www.retsinformation.dk/eli/lta/2014/1122/pdf",
+    "https://www.valg.im.dk/noegletal/valg-til-europa-parlamentet/tidligere-europa-parlamentsvalg",
+    "https://www.retsinformation.dk/eli/lta/2023/1093/pdf"
   ],
   "retrieved_on": "2026-12-30",
   "elections": {
+    "dk:election:european-parliament:2019": {
+      "election_date": "2019-05-26",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 4237550,
+      "voters": 2800029,
+      "turnout_percent": 66.08,
+      "valid_ballots": 2758855,
+      "candidates": 135,
+      "invalid_ballots": 41174,
+      "electoral_districts": 1,
+      "candidate_basis": "registered",
+      "seats": 13,
+      "districts": {
+        "DK": {
+          "name": "Danmark",
+          "allocated_seats": 13,
+          "elected_candidates": 13,
+          "turnout_denominator": 4237550,
+          "voters": 2800029,
+          "turnout_percent": 66.08,
+          "valid_ballots": 2758855,
+          "candidates": 135
+        }
+      },
+      "results": {
+        "source": "https://www.valg.im.dk/nyhedsarkiv/2019/maj/europa-parlamentsvalget-den-26-maj-2019-saadan-fordelte-stemmerne-sig",
+        "candidates_source": "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/media/18392/fortegnelse-over-opstillede-kandidatlister-partier-og-opstillede-kandidater-til-europa-parlamentsvalget-2019.pdf",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Socialdemokratiet",
+            "kind": "party",
+            "votes": 592645,
+            "seats": 3,
+            "candidates": 9
+          },
+          {
+            "name": "Radikale Venstre",
+            "kind": "party",
+            "votes": 277929,
+            "seats": 2,
+            "candidates": 20
+          },
+          {
+            "name": "Det Konservative Folkeparti",
+            "kind": "party",
+            "votes": 170544,
+            "seats": 1,
+            "candidates": 16
+          },
+          {
+            "name": "SF - Socialistisk Folkeparti",
+            "kind": "party",
+            "votes": 364895,
+            "seats": 2,
+            "candidates": 17
+          },
+          {
+            "name": "Liberal Alliance",
+            "kind": "party",
+            "votes": 60693,
+            "seats": 0,
+            "candidates": 10
+          },
+          {
+            "name": "Folkebevægelsen mod EU",
+            "kind": "party",
+            "votes": 102101,
+            "seats": 0,
+            "candidates": 18
+          },
+          {
+            "name": "Dansk Folkeparti",
+            "kind": "party",
+            "votes": 296978,
+            "seats": 1,
+            "candidates": 10
+          },
+          {
+            "name": "Venstre, Danmarks Liberale Parti",
+            "kind": "party",
+            "votes": 648203,
+            "seats": 3,
+            "candidates": 12
+          },
+          {
+            "name": "Enhedslisten - De Rød-Grønne",
+            "kind": "party",
+            "votes": 151903,
+            "seats": 1,
+            "candidates": 14
+          },
+          {
+            "name": "Alternativet",
+            "kind": "party",
+            "votes": 92964,
+            "seats": 0,
+            "candidates": 9
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "seats",
+          "source": "https://www.valg.im.dk/nyhedsarkiv/2019/maj/europa-parlamentsvalget-den-26-maj-2019-saadan-fordelte-stemmerne-sig",
+          "checked_on": "2026-12-30",
+          "comment": "Denmark filled 13 seats at the start of the term. The Ministry also named the recipient of the 14th seat, the fourth for Venstre, which took effect when the United Kingdom left the EU. The initial result excludes that deferred award."
+        }
+      ],
+      "additional_seat": {
+        "effective_on": "2020-02-01",
+        "other_list_name": "Venstre, Danmarks Liberale Parti",
+        "sources": [
+          "https://www.valg.im.dk/nyhedsarkiv/2019/maj/europa-parlamentsvalget-den-26-maj-2019-saadan-fordelte-stemmerne-sig",
+          "https://www.europarl.europa.eu/news/en/press-room/20200130IPR71407/parliament-s-composition-after-brexit"
+        ]
+      }
+    },
     "dk:election:european-parliament:2024": {
       "election_date": "2024-06-09",
       "list_vote_target": "list",

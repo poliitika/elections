@@ -62,22 +62,28 @@ We compared winning lists’ vote shares and seats with the European Parliament�
 
 ## European Parliament in 2019
 
-The [28-country inventory](docs/EP-2019.md) gives the polling dates, turnout and allocation of all 751 initial seats. We verified 251 initial winners in 12 national constituencies.
+The [28-country inventory](docs/EP-2019.md) gives the polling dates, turnout and allocation of all 751 initial seats. We verified 347 initial winners in 17 national constituencies. We also verified the distribution of 20 seats in Sweden.
 
 | Country | Poll | Voters | Valid ballots | Candidates | Seats | Checks |
 | --- | --- | ---: | ---: | ---: | ---: | --- |
 | [Austria](data/at.json) | 26 May | 3,834,662 | 3,779,764 | 260 | 18 | [Federal Electoral Authority declaration](docs/AT-EP-2019.md) |
+| [Bulgaria](data/bg.json) | 26 May | 2,095,575 | 2,015,341 | 318 | 17 | [CIK decisions and preferences](docs/BG-EP-2019.md) |
 | [Croatia](data/hr.json) | 26 May | 1,103,941 | 1,073,954 | 396 | 11 | [DIP returns and decision](docs/HR-EP-2019.md) |
 | [Czechia](data/cz.json) | 24–25 May | 2,388,304 | 2,370,765 | 841 | 21 | [ČSÚ returns and Commission notice](docs/CZ-EP-2019.md) |
+| [Denmark](data/dk.json) | 26 May | 2,800,029 | 2,758,855 | 135 | 13 | [Ministry count and ballot](docs/DK-EP-2019.md) |
 | [Estonia](data/ee.json) | 26 May | 332,859 | 332,104 | 66 | 6 | [Initial mandates](docs/CONTRIBUTING.md#european-parliament) |
 | [Finland](data/fi.json) | 26 May | 1,836,059 | 1,830,045 | 269 | 13 | [Ministry of Justice returns](docs/FI-EP-2019.md) |
 | [France](data/fr.json) | 25–26 May | 23,730,740 | 22,655,174 | 2,686 | 74 | [Ministry returns and proclamation](docs/FR-EP-2019.md) |
+| [Hungary](data/hu.json) | 26 May | 3,489,645 | 3,470,566 | 291 | 21 | [NVI results and gazette](docs/HU-EP-2019.md) |
 | [Latvia](data/lv.json) | 25 May | 474,390 | 470,460 | 246 | 8 | [CVK results under CC0](docs/LV-EP-2019.md) |
 | [Lithuania](data/lt.json) | 26 May | 1,332,020 | 1,259,954 | 301 | 11 | [VRK returns and preference votes](docs/LT-EP-2019.md) |
 | [Luxembourg](data/lu.json) | 26 May | 240,444 | 218,177 | 60 | 6 | [Government returns and proclamation](docs/LU-EP-2019.md) |
 | [Portugal](data/pt.json) | 26 May | 3,307,644 | 3,078,901 | 357 | 21 | [Official map and closed lists](docs/PT-EP-2019.md) |
+| [Romania](data/ro.json) | 26 May | 9,352,472 | 9,069,822 | 472 | 32 | [BEC register and allocation](docs/RO-EP-2019.md) |
+| [Slovakia](data/sk.json) | 25 May | 1,007,398 | 985,680 | 337 | 13 | [Statistical Office returns](docs/SK-EP-2019.md) |
 | [Slovenia](data/si.json) | 26 May | 492,618 | 482,075 | 103 | 8 | [DVK returns and seat file](docs/SI-EP-2019.md) |
 | [Spain](data/es.json) | 26 May | 22,619,984 | 22,426,066 | 1,728 | 54 | [Electoral board returns and corrections](docs/ES-EP-2019.md) |
+| [Sweden](data/se.json) | 26 May | 4,187,848 | 4,151,470 | 556 | 20 | [Allocation only](docs/SE-EP-2019.md) |
 
 Czech turnout counts voters issued official envelopes. Of 844 nominations, 841 were valid. Portugal’s 357 regular candidates exclude 126 substitutes. In Slovenia the participation count exceeds the number of ballot papers by 161. The DVK reports 10,382 invalid papers.
 
@@ -85,7 +91,11 @@ Luxembourg’s 218,177 valid papers contributed 1,256,624 votes across lists and
 
 Latvia applied its 5% threshold to 473,260 valid envelopes. Lithuania used the number of participants. In Croatia 1,103,941 register participants exceeded the number of ballot papers by 390. Spain counted 216,736 blank votes as valid, leaving 22,209,330 votes for lists. France counted blank and null ballots separately. The table counts registered candidates in France and regular registrations in Spain, excluding substitutes.
 
-The initial counts exclude all seats that took effect on 1 February 2020. Austria, Croatia, Estonia and Finland each gained one seat. The separate `additional_seat` identifies its recipient by `party_id` in Estonia and a unique `other_list_name` elsewhere. The source notes for France and Spain give the allocation of five further seats each.
+Bulgaria counted 61,029 valid votes for none of the above. The published valid total exceeds the sum of all options by 21. It also reports four more valid and invalid ballots combined than signatures. Hungary counted 1,304 fewer ballots than participants and Romania 8,235 fewer.
+
+Denmark reports registered nominations. In Slovakia 337 candidates remained after 12 withdrawals. Sweden counts 556 valid candidate numbers, including 18 without a printed position. Swedish candidate counts by list cover the eight lists that won seats. The archived returns omit the names of the winners.
+
+The initial counts exclude all seats that took effect on 1 February 2020. Austria, Croatia, Denmark, Estonia, Finland, Romania, Slovakia and Sweden each gained one seat. The separate `additional_seat` identifies its recipient by `party_id` in Estonia and a unique `other_list_name` elsewhere. The source notes for France and Spain give the allocation of five further seats each.
 
 ## European Parliament in 2014
 

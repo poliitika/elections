@@ -20,10 +20,149 @@
     "https://net.jogtar.hu/jogszabaly?docid=a0300113.tv",
     "https://net.jogtar.hu/jogszabaly?docid=a1300036.tv",
     "https://www.europarl.europa.eu/factsheets/en/sheet/21/the-european-parliament-electoral-procedures",
-    "https://www.valasztas.hu/impresszum"
+    "https://www.valasztas.hu/impresszum",
+    "https://www.valasztas.hu/ep2019",
+    "https://www.valasztas.hu/ep2019/osszesitett_eredmenyek",
+    "https://www.valasztas.hu/ep2019/mandatumok",
+    "https://portal-data.valasztas.hu/ep2019/data/config.json",
+    "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json",
+    "https://portal-data.valasztas.hu/ep2019/data/06091752/ver/euListakEsJeloltek.json",
+    "https://portal-data.valasztas.hu/ep2019/data/06091752/ver/Kodtablak.json",
+    "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/Szavazolap.json",
+    "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/HatarszamEredmenye.json",
+    "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/DHondtMatrix.json",
+    "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/epGyoztesek.json",
+    "https://portal-data.valasztas.hu/files/6928183ca02d130002a7afcd/Szavaz_k_rieredm_nyeklet_lt_se_xls_.xlsx",
+    "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/MegyeEredm.json",
+    "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ReszvetelKulkepv.json",
+    "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/KuviJkv.json",
+    "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/LevelJkv.json",
+    "https://www.valasztas.hu/ep2019/beszamolok",
+    "https://portal-data.valasztas.hu/files/69281828a02d130002a7afc6/ANemzetiV_laszt_siBizotts_geln_k_nekbesz_mol_jaaNemzetiV_laszt_siBizotts_gnakazE.pdf",
+    "https://magyarkozlony.hu/hivatalos-lapok/blC2ZA0IxnQnGPWZ5njz5d012d5dd8d6e/dokumentumok/8f3fb9b7a84ad53f3d778e26c24cba8ef59bef29/letoltes"
   ],
   "retrieved_on": "2026-12-30",
   "elections": {
+    "hu:election:european-parliament:2019": {
+      "election_date": "2019-05-26",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 8008353,
+      "voters": 3489645,
+      "turnout_percent": 43.58,
+      "valid_ballots": 3470566,
+      "candidates": 291,
+      "invalid_ballots": 17775,
+      "electoral_districts": 1,
+      "voting_districts": 10277,
+      "polling_places_abroad": 132,
+      "candidate_basis": "stood",
+      "seats": 21,
+      "districts": {
+        "1": {
+          "name": "Magyarország",
+          "allocated_seats": 21,
+          "elected_candidates": 21,
+          "turnout_denominator": 8008353,
+          "voters": 3489645,
+          "turnout_percent": 43.58,
+          "valid_ballots": 3470566,
+          "candidates": 291
+        }
+      },
+      "results": {
+        "source": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json",
+        "candidates_source": "https://portal-data.valasztas.hu/ep2019/data/06091752/ver/euListakEsJeloltek.json",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "MSZP-PÁRBESZÉD",
+            "kind": "alliance",
+            "list_number": 1,
+            "votes": 229551,
+            "candidates": 48,
+            "seats": 1
+          },
+          {
+            "name": "MKKP",
+            "kind": "party",
+            "list_number": 2,
+            "votes": 90912,
+            "candidates": 6,
+            "seats": 0
+          },
+          {
+            "name": "JOBBIK",
+            "kind": "party",
+            "list_number": 3,
+            "votes": 220184,
+            "candidates": 21,
+            "seats": 1
+          },
+          {
+            "name": "FIDESZ-KDNP",
+            "kind": "alliance",
+            "list_number": 4,
+            "votes": 1824220,
+            "candidates": 63,
+            "seats": 13
+          },
+          {
+            "name": "MOMENTUM",
+            "kind": "party",
+            "list_number": 5,
+            "votes": 344512,
+            "candidates": 21,
+            "seats": 2
+          },
+          {
+            "name": "DK",
+            "kind": "party",
+            "list_number": 6,
+            "votes": 557081,
+            "candidates": 36,
+            "seats": 4
+          },
+          {
+            "name": "MI HAZÁNK",
+            "kind": "party",
+            "list_number": 7,
+            "votes": 114156,
+            "candidates": 63,
+            "seats": 0
+          },
+          {
+            "name": "MUNKÁSPÁRT",
+            "kind": "party",
+            "list_number": 8,
+            "votes": 14452,
+            "candidates": 5,
+            "seats": 0
+          },
+          {
+            "name": "LMP",
+            "kind": "party",
+            "list_number": 9,
+            "votes": 75498,
+            "candidates": 28,
+            "seats": 0
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "voters",
+          "source": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json",
+          "checked_on": "2026-12-30",
+          "comment": "Participation includes 17,551 valid envelopes from missions and 57,777 accepted postal voting documents. The 3,488,341 counted papers fall short of participation by 1,304, comprising 1,296 domestically, five at missions and three by post. The invalid count covers 17,775 counted papers."
+        }
+      ]
+    },
     "hu:election:european-parliament:2024": {
       "election_date": "2024-06-09",
       "list_vote_target": "list",

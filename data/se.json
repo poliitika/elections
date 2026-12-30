@@ -8,10 +8,626 @@
     "https://www.val.se/download/18.162047b519a91d05331178aa/1718718968853/slutligt-valresultat-europaparlamentet-2024-vallokalernas-rostrakning.xlsx",
     "https://www.val.se/valresultat-och-statistik/eu-val/valresultat-2024",
     "https://www.val.se/valresultat-och-statistik/statistik-och-data/om-var-oppna-data",
-    "https://www.val.se/valresultat-och-statistik/statistik-och-data/radata-fran-eu-val"
+    "https://www.val.se/valresultat-och-statistik/statistik-och-data/radata-fran-eu-val",
+    "https://historik.val.se/val/ep2019/handskrivna/handskrivna.xls",
+    "https://historik.val.se/val/ep2019/slutresultat/E/rike/index.html",
+    "https://historik.val.se/val/ep2019/slutresultat/E/rike/personroster.html",
+    "https://historik.val.se/val/ep2019/slutresultat/E/rike/valda.html",
+    "https://historik.val.se/val/ep2019/statistik/ep2019_rostfordelning_per_kommun.xlsx",
+    "https://historik.val.se/val/ep2019/statistik/index.html",
+    "https://historik.val.se/val/ep2019/valsedlar/partier/deltagande_partier.skv",
+    "https://historik.val.se/val/ep2019/valsedlar/partier/deltagande_partier_per_valomrade.skv",
+    "https://historik.val.se/val/ep2019/valsedlar/partier/kandidaturer.skv",
+    "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv",
+    "https://www.boe.es/buscar/doc.php?id=DOUE-L-2018-81108",
+    "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/europaparlamentsval-nominerade-och-valda/pong/tabell-och-diagram/nominerade-och-valda-kandidater-i-europaparlamentsval/",
+    "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/europaparlamentsval-valresultat/pong/tabell-och-diagram/huvudresultat-2019/valet-till-europaparlamentet-2019-lansvis.-rostberattigade-rostande-och-giltiga-valsedlars-fordelning-efter-parti",
+    "https://www.val.se/det-svenska-valsystemet/grunderna-i-det-svenska-valsystemet/fria-hemliga-och-direkta-val",
+    "https://www.val.se/valresultat-och-statistik/eu-val/tidigare-valresultat"
   ],
   "retrieved_on": "2026-12-30",
   "elections": {
+    "se:election:european-parliament:2019": {
+      "election_date": "2019-05-26",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 7576917,
+      "voters": 4187848,
+      "turnout_percent": 55.27,
+      "valid_ballots": 4151470,
+      "invalid_ballots": 36378,
+      "electoral_districts": 1,
+      "candidates": 556,
+      "candidate_basis": "registered",
+      "seats": 20,
+      "districts": {
+        "00": {
+          "name": "Riket",
+          "allocated_seats": 20,
+          "elected_candidates": 20,
+          "turnout_denominator": 7576917,
+          "voters": 4187848,
+          "turnout_percent": 55.27,
+          "valid_ballots": 4151470,
+          "candidates": 556
+        }
+      },
+      "results": {
+        "source": "https://historik.val.se/val/ep2019/slutresultat/E/rike/index.html",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Arbetarepartiet-Socialdemokraterna",
+            "kind": "party",
+            "votes": 974589,
+            "seats": 5,
+            "candidates": 37
+          },
+          {
+            "name": "Moderaterna",
+            "kind": "party",
+            "votes": 698770,
+            "seats": 4,
+            "candidates": 32
+          },
+          {
+            "name": "Sverigedemokraterna",
+            "kind": "party",
+            "votes": 636877,
+            "seats": 3,
+            "candidates": 28
+          },
+          {
+            "name": "Miljöpartiet de gröna",
+            "kind": "party",
+            "votes": 478258,
+            "seats": 2,
+            "candidates": 40
+          },
+          {
+            "name": "Centerpartiet",
+            "kind": "party",
+            "votes": 447641,
+            "seats": 2,
+            "candidates": 57
+          },
+          {
+            "name": "Kristdemokraterna",
+            "kind": "party",
+            "votes": 357856,
+            "seats": 2,
+            "candidates": 43
+          },
+          {
+            "name": "Vänsterpartiet",
+            "kind": "party",
+            "votes": 282300,
+            "seats": 1,
+            "candidates": 38
+          },
+          {
+            "name": "Liberalerna (tidigare Folkpartiet)",
+            "kind": "party",
+            "votes": 171419,
+            "seats": 1,
+            "candidates": 50
+          },
+          {
+            "name": "Feministiskt initiativ",
+            "kind": "party",
+            "votes": 32143,
+            "seats": 0
+          },
+          {
+            "name": "Piratpartiet",
+            "kind": "party",
+            "votes": 26526,
+            "seats": 0
+          },
+          {
+            "name": "Alternativ för Sverige",
+            "kind": "party",
+            "votes": 19178,
+            "seats": 0
+          },
+          {
+            "name": "Medborgerlig Samling",
+            "kind": "party",
+            "votes": 6363,
+            "seats": 0
+          },
+          {
+            "name": "Partiet Vändpunkt",
+            "kind": "party",
+            "votes": 5171,
+            "seats": 0
+          },
+          {
+            "name": "Djurens parti",
+            "kind": "party",
+            "votes": 4105,
+            "seats": 0
+          },
+          {
+            "name": "Landsbygdspartiet Oberoende",
+            "kind": "party",
+            "votes": 2059,
+            "seats": 0
+          },
+          {
+            "name": "Kristna Värdepartiet",
+            "kind": "party",
+            "votes": 1596,
+            "seats": 0
+          },
+          {
+            "name": "Direktdemokraterna",
+            "kind": "party",
+            "votes": 1276,
+            "seats": 0
+          },
+          {
+            "name": "Sveriges Kommunistiska Parti (SKP)",
+            "kind": "party",
+            "votes": 974,
+            "seats": 0
+          },
+          {
+            "name": "Vi Socialkonservativa",
+            "kind": "party",
+            "votes": 715,
+            "seats": 0
+          },
+          {
+            "name": "Enhet",
+            "kind": "party",
+            "votes": 712,
+            "seats": 0
+          },
+          {
+            "name": "Klassiskt liberala partiet",
+            "kind": "party",
+            "votes": 702,
+            "seats": 0
+          },
+          {
+            "name": "Nordiska motståndsrörelsen",
+            "kind": "party",
+            "votes": 644,
+            "seats": 0
+          },
+          {
+            "name": "Mjölbypartiet",
+            "kind": "party",
+            "votes": 567,
+            "seats": 0
+          },
+          {
+            "name": "Basinkomstpartiet",
+            "kind": "party",
+            "votes": 213,
+            "seats": 0
+          },
+          {
+            "name": "Volt Sverige",
+            "kind": "party",
+            "votes": 146,
+            "seats": 0
+          },
+          {
+            "name": "SKÅNEPARTIET",
+            "kind": "party",
+            "votes": 117,
+            "seats": 0
+          },
+          {
+            "name": "Sverige ut ur EU/Frihetliga Rättvisepartiet (FRP)",
+            "kind": "party",
+            "votes": 103,
+            "seats": 0
+          },
+          {
+            "name": "Blankt",
+            "kind": "party",
+            "votes": 92,
+            "seats": 0
+          },
+          {
+            "name": "TRYGGHETSPARTIET",
+            "kind": "party",
+            "votes": 53,
+            "seats": 0
+          },
+          {
+            "name": "NY REFORM",
+            "kind": "party",
+            "votes": 50,
+            "seats": 0
+          },
+          {
+            "name": "SOCIALLIBERALERNA",
+            "kind": "party",
+            "votes": 35,
+            "seats": 0
+          },
+          {
+            "name": "Common sense in Sweden",
+            "kind": "party",
+            "votes": 33,
+            "seats": 0
+          },
+          {
+            "name": "Europeiska Arbetarpartiet-EAP",
+            "kind": "party",
+            "votes": 29,
+            "seats": 0
+          },
+          {
+            "name": "POPULISTERNA",
+            "kind": "party",
+            "votes": 24,
+            "seats": 0
+          },
+          {
+            "name": "Solens Frihetsparti",
+            "kind": "party",
+            "votes": 19,
+            "seats": 0
+          },
+          {
+            "name": "Folkhemmet Sverige",
+            "kind": "party",
+            "votes": 17,
+            "seats": 0
+          },
+          {
+            "name": "Folkstyret",
+            "kind": "party",
+            "votes": 11,
+            "seats": 0
+          },
+          {
+            "name": "Boningpartiet, Sveriges Rikes 3kr Bondesrepublikanerna, co-op, B.r.p.",
+            "kind": "party",
+            "votes": 8,
+            "seats": 0
+          },
+          {
+            "name": "Det nya partiet",
+            "kind": "party",
+            "votes": 7,
+            "seats": 0
+          },
+          {
+            "name": "iP-IDROTTSPARTIET-Rädda Stadshagens IP!",
+            "kind": "party",
+            "votes": 7,
+            "seats": 0
+          },
+          {
+            "name": "Vägvalet",
+            "kind": "party",
+            "votes": 6,
+            "seats": 0
+          },
+          {
+            "name": "Raggarpartiet",
+            "kind": "party",
+            "votes": 6,
+            "seats": 0
+          },
+          {
+            "name": "Ändrings partiet revolution",
+            "kind": "party",
+            "votes": 5,
+            "seats": 0
+          },
+          {
+            "name": "Initiativet",
+            "kind": "party",
+            "votes": 4,
+            "seats": 0
+          },
+          {
+            "name": "Demokraterna i Göteborg",
+            "kind": "party",
+            "votes": 4,
+            "seats": 0
+          },
+          {
+            "name": "Humandemokraterna",
+            "kind": "party",
+            "votes": 3,
+            "seats": 0
+          },
+          {
+            "name": "Valsamverkanspartiet",
+            "kind": "party",
+            "votes": 3,
+            "seats": 0
+          },
+          {
+            "name": "Norrlandspartiet",
+            "kind": "party",
+            "votes": 3,
+            "seats": 0
+          },
+          {
+            "name": "Äkta demokrati",
+            "kind": "party",
+            "votes": 3,
+            "seats": 0
+          },
+          {
+            "name": "numen kärlekspartiet",
+            "kind": "party",
+            "votes": 3,
+            "seats": 0
+          },
+          {
+            "name": "Nya bjornska partiet",
+            "kind": "party",
+            "votes": 3,
+            "seats": 0
+          },
+          {
+            "name": "Kärlek",
+            "kind": "party",
+            "votes": 3,
+            "seats": 0
+          },
+          {
+            "name": "Demokrati Sverige",
+            "kind": "party",
+            "votes": 2,
+            "seats": 0
+          },
+          {
+            "name": "NPP Nya Pensions Partiet",
+            "kind": "party",
+            "votes": 2,
+            "seats": 0
+          },
+          {
+            "name": "Technopartiet",
+            "kind": "party",
+            "votes": 2,
+            "seats": 0
+          },
+          {
+            "name": "Allians för Sverige",
+            "kind": "party",
+            "votes": 2,
+            "seats": 0
+          },
+          {
+            "name": "Kustkult",
+            "kind": "party",
+            "votes": 2,
+            "seats": 0
+          },
+          {
+            "name": "Final Partiet",
+            "kind": "party",
+            "votes": 1,
+            "seats": 0
+          },
+          {
+            "name": "Partiet Folkomröstning",
+            "kind": "party",
+            "votes": 1,
+            "seats": 0
+          },
+          {
+            "name": "Skolpartiet Göteborg",
+            "kind": "party",
+            "votes": 1,
+            "seats": 0
+          },
+          {
+            "name": "Generation Utveckling",
+            "kind": "party",
+            "votes": 1,
+            "seats": 0
+          },
+          {
+            "name": "Rosa Drömmar",
+            "kind": "party",
+            "votes": 1,
+            "seats": 0
+          },
+          {
+            "name": "Visiona",
+            "kind": "party",
+            "votes": 1,
+            "seats": 0
+          },
+          {
+            "name": "FN Parti art: 27",
+            "kind": "party",
+            "votes": 1,
+            "seats": 0
+          },
+          {
+            "name": "Sjöbopartiet",
+            "kind": "party",
+            "votes": 1,
+            "seats": 0
+          },
+          {
+            "name": "Sociala Partiet (SP)",
+            "kind": "party",
+            "votes": 1,
+            "seats": 0
+          },
+          {
+            "name": "Gula Partiet",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "Reformist Neutral Partiet",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "Demokratirörelsen",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "iGov.Direct®",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "Tryggare Sverige",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "Medborgarresan",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "LÅNGEN&CO",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "20% skattepartiet",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "Bg-Demokrati",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "Spektral demokrati",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "Modern Sweden",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "Utveckling och Progressiv för Sverige partiet (U.P.S)",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "nya Ny Demokrati",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "Sverigepartiet",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "Kosmopolitiska Partiet",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "Papepartiet",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "Vårt land - Sverige",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "Svensk Jobbdemokrati",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "ASYL.NUPARTIET",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "VALDI2018",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          },
+          {
+            "name": "LOTTOKRATIN",
+            "kind": "party",
+            "votes": 0,
+            "seats": 0
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0
+        },
+        "candidates_source": "https://historik.val.se/val/ep2019/valsedlar/partier/kandidaturer.skv"
+      },
+      "flags": [
+        {
+          "field": "turnout_denominator",
+          "source": "https://www.val.se/valresultat-och-statistik/eu-val/tidigare-valresultat",
+          "checked_on": "2026-12-30",
+          "comment": "The retrospective summary gives 7,579,917 eligible voters. The election return, all 290 municipalities combined and Statistics Sweden agree on 7,576,917, which reproduces the published 55.27% turnout."
+        },
+        {
+          "field": "candidates",
+          "source": "https://historik.val.se/val/ep2019/valsedlar/partier/kandidaturer.skv",
+          "checked_on": "2026-12-30",
+          "comment": "The 556 valid election candidate numbers include 538 entries with a list position and 18 consents without a printed position. We excluded six invalid entries. The archive has removed candidate names."
+        },
+        {
+          "field": "results",
+          "source": "https://historik.val.se/val/ep2019/valsedlar/partier/deltagande_partier.skv",
+          "checked_on": "2026-12-30",
+          "comment": "The participation file contains 103 rows for 87 party codes. The 32 named vote columns and 34 parties in the separate handwritten vote file account for all valid votes. The other 21 parties received zero by subtraction."
+        },
+        {
+          "field": "seats",
+          "source": "https://www.val.se/valresultat-och-statistik/eu-val/tidigare-valresultat",
+          "checked_on": "2026-12-30",
+          "comment": "The 20 initial seats exclude the additional seat awarded to Miljöpartiet de gröna on 1 February 2020 when the United Kingdom left the European Union."
+        }
+      ],
+      "additional_seat": {
+        "effective_on": "2020-02-01",
+        "other_list_name": "Miljöpartiet de gröna",
+        "sources": [
+          "https://www.val.se/valresultat-och-statistik/eu-val/tidigare-valresultat",
+          "https://www.boe.es/buscar/doc.php?id=DOUE-L-2018-81108"
+        ]
+      }
+    },
     "se:election:european-parliament:2024": {
       "election_date": "2024-06-09",
       "list_vote_target": "list",

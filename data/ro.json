@@ -15,10 +15,186 @@
     "https://www.ilegis.ro/ImaginiDinActe/284123/A324.jpg",
     "https://www.ilegis.ro/ImaginiDinActe/284123/A328.jpg",
     "https://www.ilegis.ro/ImaginiDinActe/284123/A329.jpg",
-    "https://www.ilegis.ro/ImaginiDinActe/284123/A330.jpg"
+    "https://www.ilegis.ro/ImaginiDinActe/284123/A330.jpg",
+    "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf",
+    "https://arquivo.pt/wayback/20240618041932id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/BEC_E_COM_SGN_GS_P.pdf",
+    "https://arquivo.pt/wayback/20190710142707id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/pv_470c.pdf",
+    "https://arquivo.pt/wayback/20190710142727id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/pv_522c.pdf",
+    "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
+    "https://arquivo.pt/wayback/20190710135757id_/http://europarlamentare2019.bec.ro/rezultate/",
+    "https://arquivo.pt/wayback/20190710135526id_/http://europarlamentare2019.bec.ro/comunicate-ale-biroului-electoral-central/",
+    "https://www.ilegis.ro/oficiale/index/act/140957",
+    "https://results.elections.europa.eu/en/national-results/romania/2019-2024/constitutive-session/",
+    "https://www.europarl.europa.eu/news/en/press-room/20200130IPR71407/redistribution-of-seats-in-the-european-parliament-after-brexit",
+    "https://www.legislation.gov.uk/eudn/2018/937/adopted"
   ],
   "retrieved_on": "2026-12-30",
   "elections": {
+    "ro:election:european-parliament:2019": {
+      "election_date": "2019-05-26",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 18267256,
+      "voters": 9352472,
+      "turnout_percent": 51.2,
+      "valid_ballots": 9069822,
+      "candidates": 472,
+      "invalid_ballots": 274415,
+      "electoral_districts": 1,
+      "candidate_basis": "stood",
+      "seats": 32,
+      "additional_seat": {
+        "effective_on": "2020-02-01",
+        "other_list_name": "PARTIDUL SOCIAL DEMOCRAT",
+        "sources": [
+          "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf",
+          "https://results.elections.europa.eu/en/national-results/romania/2019-2024/constitutive-session/",
+          "https://www.europarl.europa.eu/news/en/press-room/20200130IPR71407/redistribution-of-seats-in-the-european-parliament-after-brexit",
+          "https://www.legislation.gov.uk/eudn/2018/937/adopted"
+        ]
+      },
+      "districts": {
+        "1": {
+          "name": "România",
+          "elected_candidates": 32,
+          "turnout_denominator": 18267256,
+          "voters": 9352472,
+          "turnout_percent": 51.2,
+          "valid_ballots": 9069822,
+          "candidates": 472
+        }
+      },
+      "results": {
+        "source": "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf",
+        "candidates_source": "https://arquivo.pt/wayback/20190710142707id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/pv_470c.pdf",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "PARTIDUL SOCIAL DEMOCRAT",
+            "kind": "party_or_association",
+            "list_number": 1,
+            "votes": 2040765,
+            "seats": 8,
+            "candidates": 43
+          },
+          {
+            "name": "ALIANȚA 2020 USR PLUS",
+            "kind": "alliance",
+            "list_number": 2,
+            "votes": 2028236,
+            "seats": 8,
+            "candidates": 40
+          },
+          {
+            "name": "PARTIDUL PRO ROMÂNIA",
+            "kind": "party_or_association",
+            "list_number": 3,
+            "votes": 583916,
+            "seats": 2,
+            "candidates": 33
+          },
+          {
+            "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+            "kind": "party_or_association",
+            "list_number": 4,
+            "votes": 476777,
+            "seats": 2,
+            "candidates": 43
+          },
+          {
+            "name": "PARTIDUL NAȚIONAL LIBERAL",
+            "kind": "party_or_association",
+            "list_number": 5,
+            "votes": 2449068,
+            "seats": 10,
+            "candidates": 43
+          },
+          {
+            "name": "PARTIDUL ALIANȚA LIBERALILOR ȘI DEMOCRAȚILOR ALDE",
+            "kind": "party_or_association",
+            "list_number": 6,
+            "votes": 372760,
+            "seats": 0,
+            "candidates": 42
+          },
+          {
+            "name": "PARTIDUL PRODEMO",
+            "kind": "party_or_association",
+            "list_number": 7,
+            "votes": 53351,
+            "seats": 0,
+            "candidates": 26
+          },
+          {
+            "name": "PARTIDUL MIȘCAREA POPULARĂ",
+            "kind": "party_or_association",
+            "list_number": 8,
+            "votes": 522104,
+            "seats": 2,
+            "candidates": 43
+          },
+          {
+            "name": "PARTIDUL SOCIALIST ROMÂN",
+            "kind": "party_or_association",
+            "list_number": 9,
+            "votes": 40435,
+            "seats": 0,
+            "candidates": 28
+          },
+          {
+            "name": "PARTIDUL SOCIAL DEMOCRAT INDEPENDENT",
+            "kind": "party_or_association",
+            "list_number": 10,
+            "votes": 26439,
+            "seats": 0,
+            "candidates": 43
+          },
+          {
+            "name": "PARTIDUL ROMÂNIA UNITĂ",
+            "kind": "party_or_association",
+            "list_number": 11,
+            "votes": 51787,
+            "seats": 0,
+            "candidates": 30
+          },
+          {
+            "name": "UNIUNEA NAȚIONALĂ PENTRU PROGRESUL ROMÂNIEI",
+            "kind": "party_or_association",
+            "list_number": 12,
+            "votes": 54942,
+            "seats": 0,
+            "candidates": 43
+          },
+          {
+            "name": "BLOCUL UNITĂȚII NAȚIONALE — BUN",
+            "kind": "party_or_association",
+            "list_number": 13,
+            "votes": 20411,
+            "seats": 0,
+            "candidates": 12
+          }
+        ],
+        "independents": {
+          "votes": 348831,
+          "seats": 0,
+          "candidates": 3
+        }
+      },
+      "flags": [
+        {
+          "field": "invalid_ballots",
+          "checked_on": "2026-12-30",
+          "source": "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf",
+          "comment": "Section f reports 274,415 invalid ballots. Together with 9,069,822 valid votes this gives 8,235 fewer ballots than the 9,352,472 voters. The printed check allows this difference."
+        },
+        {
+          "field": "seats",
+          "checked_on": "2026-12-30",
+          "source": "https://arquivo.pt/wayback/20240618041810id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/06/PV_E_BEC_sgn_GS_P.pdf",
+          "comment": "The Central Electoral Bureau ranked all 33 awards. The first 32 took effect at the start of the term. The ninth award to list 1 was deferred until 1 February 2020."
+        }
+      ]
+    },
     "ro:election:european-parliament:2024": {
       "election_date": "2024-06-09",
       "list_vote_target": "list",

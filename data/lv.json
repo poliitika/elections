@@ -155,7 +155,17 @@
     "https://likumi.lv/ta/id/235785-par-instrukcijas-par-balsu-skaitisanu-velesanu-iecirknos-apstiprinasanu",
     "https://likumi.lv/ta/id/66524-par-5-saeimas-velesanam",
     "https://likumi.lv/ta/id/286158-par-velesanu-apgabalos-ievelamo-deputatu-skaita-noteiksanu",
-    "https://likumi.lv/ta/id/60004-par-papildinajumu-latvijas-republikas-likuma-par-5-saeimas-velesanam"
+    "https://likumi.lv/ta/id/60004-par-papildinajumu-latvijas-republikas-likuma-par-5-saeimas-velesanam",
+    "https://arhivs.cvk.lv/lv/ep-2024-kandidatu-saraksti/",
+    "https://arhivs.cvk.lv/lv/ep-2024-velesanu-rezultati/",
+    "https://data.gov.lv/dati/dataset/da829174-dea8-4c5e-8b17-91dc84df14ba/resource/03809e72-bfc4-407b-a1aa-913e367564cb/download/allresults-20240614105815_fixed_all_departments.json",
+    "https://data.gov.lv/dati/dataset/da829174-dea8-4c5e-8b17-91dc84df14ba/resource/2ea774a4-49bb-4f6b-8897-da57697cbd5d/download/allresults-20240614105815.json",
+    "https://data.gov.lv/dati/dataset/da829174-dea8-4c5e-8b17-91dc84df14ba/resource/44872b5b-f93c-4f05-b861-f1b44c9d8861/download/lists-20240409094452.json",
+    "https://data.gov.lv/dati/dataset/da829174-dea8-4c5e-8b17-91dc84df14ba/resource/6b9718e0-fce2-47de-bd0c-549da247661e/download/allactivity-20240609192440.json",
+    "https://data.gov.lv/dati/dataset/da829174-dea8-4c5e-8b17-91dc84df14ba/resource/8a62b45c-d3ea-4a38-9848-9c81ff0d40a4/download/listsandcandidatesstats-20240409094452.json",
+    "https://data.gov.lv/dati/dataset/da829174-dea8-4c5e-8b17-91dc84df14ba/resource/daf2d2c6-7671-40fb-8147-73bba030bc53/download/elected-20240614105815.json",
+    "https://likumi.lv/ta/id/84185-eiropas-parlamenta-velesanu-likums?version_date=08.06.2024",
+    "https://www.vestnesis.lv/op/2024/117.3"
   ],
   "retrieved_on": "2026-12-30",
   "elections": {
@@ -821,6 +831,172 @@
           "source": "https://www.cvk.lv/jaunums/cvk-apstiprina-15-saeimas-velesanu-rezultatus"
         }
       ]
+    },
+    "lv:election:european-parliament:2024": {
+      "election_date": "2024-06-08",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 1541102,
+      "voters": 521226,
+      "turnout_percent": 33.82,
+      "valid_ballots": 514585,
+      "valid_envelopes": 520367,
+      "electoral_districts": 1,
+      "candidates": 271,
+      "candidate_basis": "stood",
+      "seats": 9,
+      "districts": {
+        "1": {
+          "name": "Latvija",
+          "elected_candidates": 9,
+          "turnout_denominator": 1541102,
+          "voters": 521226,
+          "turnout_percent": 33.82,
+          "valid_envelopes": 520367,
+          "valid_ballots": 514585,
+          "candidates": 271
+        }
+      },
+      "results": {
+        "source": "https://data.gov.lv/dati/dataset/da829174-dea8-4c5e-8b17-91dc84df14ba/resource/03809e72-bfc4-407b-a1aa-913e367564cb/download/allresults-20240614105815_fixed_all_departments.json",
+        "candidates_source": "https://data.gov.lv/dati/dataset/da829174-dea8-4c5e-8b17-91dc84df14ba/resource/8a62b45c-d3ea-4a38-9848-9c81ff0d40a4/download/listsandcandidatesstats-20240409094452.json",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "\"Saskaņa\" sociāldemokrātiskā partija",
+            "kind": "party_or_association",
+            "list_number": 1,
+            "votes": 37096,
+            "seats": 1,
+            "candidates": 18
+          },
+          {
+            "name": "JKP Jaunā konservatīvā partija",
+            "kind": "party_or_association",
+            "list_number": 2,
+            "votes": 7799,
+            "seats": 0,
+            "candidates": 18
+          },
+          {
+            "name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+            "kind": "party_or_association",
+            "list_number": 3,
+            "votes": 114858,
+            "seats": 2,
+            "candidates": 18
+          },
+          {
+            "name": "LATVIJA PIRMAJĀ VIETĀ",
+            "kind": "party_or_association",
+            "list_number": 4,
+            "votes": 32034,
+            "seats": 1,
+            "candidates": 18
+          },
+          {
+            "name": "\"Latvijas attīstībai\"",
+            "kind": "party_or_association",
+            "list_number": 5,
+            "votes": 48696,
+            "seats": 1,
+            "candidates": 18
+          },
+          {
+            "name": "\"Centra Partija\"",
+            "kind": "party_or_association",
+            "list_number": 6,
+            "votes": 8925,
+            "seats": 0,
+            "candidates": 10
+          },
+          {
+            "name": "APVIENĪBA JAUNLATVIEŠI",
+            "kind": "party_or_association",
+            "list_number": 7,
+            "votes": 11067,
+            "seats": 0,
+            "candidates": 17
+          },
+          {
+            "name": "\"APVIENOTAIS SARAKSTS - Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija\"",
+            "kind": "party_or_association",
+            "list_number": 8,
+            "votes": 42551,
+            "seats": 1,
+            "candidates": 18
+          },
+          {
+            "name": "\"PROGRESĪVIE\"",
+            "kind": "party_or_association",
+            "list_number": 9,
+            "votes": 38752,
+            "seats": 1,
+            "candidates": 18
+          },
+          {
+            "name": "Politiskā partija \"Tautas varas spēks\"",
+            "kind": "party_or_association",
+            "list_number": 10,
+            "votes": 1779,
+            "seats": 0,
+            "candidates": 18
+          },
+          {
+            "name": "Kustība \"Par!\"",
+            "kind": "party_or_association",
+            "list_number": 11,
+            "votes": 1666,
+            "seats": 0,
+            "candidates": 18
+          },
+          {
+            "name": "\"SUVERĒNĀ VARA\"",
+            "kind": "party_or_association",
+            "list_number": 12,
+            "votes": 13623,
+            "seats": 0,
+            "candidates": 18
+          },
+          {
+            "name": "\"Tauta. Zeme. Valstiskums.\"",
+            "kind": "party_or_association",
+            "list_number": 13,
+            "votes": 3017,
+            "seats": 0,
+            "candidates": 17
+          },
+          {
+            "name": "Zaļo un Zemnieku savienība",
+            "kind": "party_or_association",
+            "list_number": 14,
+            "votes": 11852,
+            "seats": 0,
+            "candidates": 18
+          },
+          {
+            "name": "Jaunā VIENOTĪBA",
+            "kind": "party_or_association",
+            "list_number": 15,
+            "votes": 130563,
+            "seats": 2,
+            "candidates": 18
+          },
+          {
+            "name": "Politiskā partija \"Stabilitātei!\"",
+            "kind": "party_or_association",
+            "list_number": 16,
+            "votes": 10307,
+            "seats": 0,
+            "candidates": 11
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      }
     }
   }
 }

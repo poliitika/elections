@@ -1,0 +1,177 @@
+{
+  "country_code": "lu",
+  "retrieved_on": "2026-12-30",
+  "sources": [
+    "https://download.data.public.lu/resources/elections-legislatives-2024-donnees-officielles/20240624-100852/20240617-elec-ue-2024-tableau-resultats-officiels.xlsx",
+    "https://download.data.public.lu/resources/liste-des-candidats-pour-les-elections-europeennes-2024/20240606-090022/eur-2024-06-06-07-45-49-345.xml",
+    "https://data.legilux.public.lu/eli/etat/leg/recueil/elections/20230506/fr/pdf",
+    "https://elections.public.lu/fr/systeme-electoral/europeennes-mode-emploi/principes.html",
+    "https://elections.public.lu/fr/elections-europeennes/2024/resultats.html",
+    "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv"
+  ],
+  "elections": {
+    "lu:election:european-parliament:2024": {
+      "election_date": "2024-06-09",
+      "list_vote_target": "list_or_candidates",
+      "turnout_basis": "unverified",
+      "voters": 262676,
+      "turnout_percent": 82.29,
+      "valid_ballots": 238602,
+      "invalid_ballots": 24074,
+      "electoral_districts": 1,
+      "candidates": 78,
+      "candidate_basis": "registered",
+      "seats": 6,
+      "districts": {
+        "1": {
+          "name": "Le Grand-Duché de Luxembourg",
+          "elected_candidates": 6,
+          "valid_ballots": 238602,
+          "candidates": 78
+        }
+      },
+      "results": {
+        "source": "https://download.data.public.lu/resources/elections-legislatives-2024-donnees-officielles/20240624-100852/20240617-elec-ue-2024-tableau-resultats-officiels.xlsx",
+        "candidates_source": "https://download.data.public.lu/resources/liste-des-candidats-pour-les-elections-europeennes-2024/20240606-090022/eur-2024-06-06-07-45-49-345.xml",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Oppositiounsbeweegung Mir d’Vollek",
+            "kind": "party_or_association",
+            "list_number": 1,
+            "votes": 11819,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "VOLT Luxembourg",
+            "kind": "party_or_association",
+            "list_number": 2,
+            "votes": 14334,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "LSAP",
+            "kind": "party_or_association",
+            "list_number": 3,
+            "votes": 300649,
+            "seats": 1,
+            "candidates": 6
+          },
+          {
+            "name": "FOKUS.",
+            "kind": "party_or_association",
+            "list_number": 4,
+            "votes": 21863,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "KPL – d’Kommunisten",
+            "kind": "party_or_association",
+            "list_number": 5,
+            "votes": 13372,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "déi Konservativ – d’Fräiheetspartei",
+            "kind": "party_or_association",
+            "list_number": 6,
+            "votes": 8044,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "Déi Lénk",
+            "kind": "party_or_association",
+            "list_number": 7,
+            "votes": 43663,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "DP – DEMOKRATESCH PARTEI",
+            "kind": "party_or_association",
+            "list_number": 8,
+            "votes": 253102,
+            "seats": 1,
+            "candidates": 6
+          },
+          {
+            "name": "ADR",
+            "kind": "party_or_association",
+            "list_number": 9,
+            "votes": 162947,
+            "seats": 1,
+            "candidates": 6
+          },
+          {
+            "name": "Zesummen – d’Bréck",
+            "kind": "party_or_association",
+            "list_number": 10,
+            "votes": 6171,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "CSV",
+            "kind": "party_or_association",
+            "list_number": 11,
+            "votes": 317289,
+            "seats": 2,
+            "candidates": 6
+          },
+          {
+            "name": "déi gréng",
+            "kind": "party_or_association",
+            "list_number": 12,
+            "votes": 162767,
+            "seats": 1,
+            "candidates": 6
+          },
+          {
+            "name": "PIRATEN",
+            "kind": "party_or_association",
+            "list_number": 13,
+            "votes": 68170,
+            "seats": 0,
+            "candidates": 6
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "turnout_basis",
+          "source": "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv",
+          "checked_on": "2026-12-30",
+          "comment": "The European Parliament reports 82.29%. The official tally has no verified electorate. Do not divide its ballot count by registrations from the provisional report."
+        },
+        {
+          "field": "voters",
+          "source": "https://download.data.public.lu/resources/elections-legislatives-2024-donnees-officielles/20240624-100852/20240617-elec-ue-2024-tableau-resultats-officiels.xlsx",
+          "checked_on": "2026-12-30",
+          "comment": "The general tally omits Mamer bureau 13 from the Capellen sums. Its 218 ballots include 209 valid, 3 blank and 6 null. Including these figures would leave all six winners unchanged. The published totals stand."
+        },
+        {
+          "field": "invalid_ballots",
+          "source": "https://download.data.public.lu/resources/elections-legislatives-2024-donnees-officielles/20240624-100852/20240617-elec-ue-2024-tableau-resultats-officiels.xlsx",
+          "checked_on": "2026-12-30",
+          "comment": "Includes 12,280 blank and 11,794 null ballots."
+        },
+        {
+          "field": "results",
+          "source": "https://data.legilux.public.lu/eli/etat/leg/recueil/elections/20230506/fr/pdf",
+          "checked_on": "2026-12-30",
+          "comment": "Each voter could cast up to six votes across lists. The 1,384,190 votes include 875,064 list votes and 509,126 personal marks."
+        }
+      ]
+    }
+  }
+}

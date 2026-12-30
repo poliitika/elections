@@ -1,0 +1,218 @@
+{
+  "country_code": "nl",
+  "retrieved_on": "2026-12-30",
+  "sources": [
+    "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024",
+    "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+    "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
+    "https://www.kiesraad.nl/actueel/nieuws/2024/06/19/uitslag-europees-parlementsverkiezing-2024",
+    "https://www.kiesraad.nl/verkiezingen/europees-parlement/kandidaatstelling"
+  ],
+  "elections": {
+    "nl:election:european-parliament:2024": {
+      "election_date": "2024-06-06",
+      "list_vote_target": "candidate",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 13542363,
+      "voters": 6253467,
+      "turnout_percent": 46.2,
+      "valid_ballots": 6232198,
+      "candidates": 497,
+      "invalid_ballots": 21269,
+      "candidate_basis": "stood",
+      "electoral_districts": 1,
+      "seats": 31,
+      "districts": {
+        "1": {
+          "name": "Nederland",
+          "elected_candidates": 31,
+          "turnout_denominator": 13542363,
+          "voters": 6253467,
+          "turnout_percent": 46.2,
+          "valid_ballots": 6232198,
+          "candidates": 497
+        }
+      },
+      "results": {
+        "source": "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+        "candidates_source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "GROENLINKS / Partij van de Arbeid (PvdA)",
+            "kind": "party_or_association",
+            "list_number": 1,
+            "votes": 1314428,
+            "seats": 8,
+            "candidates": 20
+          },
+          {
+            "name": "VVD",
+            "kind": "party_or_association",
+            "list_number": 2,
+            "votes": 707141,
+            "seats": 4,
+            "candidates": 28
+          },
+          {
+            "name": "CDA - Europese Volkspartij",
+            "kind": "party_or_association",
+            "list_number": 3,
+            "votes": 589205,
+            "seats": 3,
+            "candidates": 27
+          },
+          {
+            "name": "Forum voor Democratie",
+            "kind": "party_or_association",
+            "list_number": 4,
+            "votes": 155187,
+            "seats": 0,
+            "candidates": 31
+          },
+          {
+            "name": "D66",
+            "kind": "party_or_association",
+            "list_number": 5,
+            "votes": 523650,
+            "seats": 3,
+            "candidates": 34
+          },
+          {
+            "name": "Partij voor de Dieren",
+            "kind": "party_or_association",
+            "list_number": 6,
+            "votes": 281600,
+            "seats": 1,
+            "candidates": 41
+          },
+          {
+            "name": "50PLUS",
+            "kind": "party_or_association",
+            "list_number": 7,
+            "votes": 58498,
+            "seats": 0,
+            "candidates": 50
+          },
+          {
+            "name": "PVV (Partij voor de Vrijheid)",
+            "kind": "party_or_association",
+            "list_number": 8,
+            "votes": 1057662,
+            "seats": 6,
+            "candidates": 20
+          },
+          {
+            "name": "JA21",
+            "kind": "party_or_association",
+            "list_number": 9,
+            "votes": 40570,
+            "seats": 0,
+            "candidates": 15
+          },
+          {
+            "name": "NL PLAN EU",
+            "kind": "party_or_association",
+            "list_number": 10,
+            "votes": 8360,
+            "seats": 0,
+            "candidates": 10
+          },
+          {
+            "name": "ChristenUnie",
+            "kind": "party_or_association",
+            "list_number": 11,
+            "votes": 180060,
+            "seats": 0,
+            "candidates": 19
+          },
+          {
+            "name": "Staatkundig Gereformeerde Partij (SGP)",
+            "kind": "party_or_association",
+            "list_number": 12,
+            "votes": 228036,
+            "seats": 1,
+            "candidates": 39
+          },
+          {
+            "name": "BBB",
+            "kind": "party_or_association",
+            "list_number": 13,
+            "votes": 336953,
+            "seats": 2,
+            "candidates": 21
+          },
+          {
+            "name": "Meer Directe Democratie",
+            "kind": "party_or_association",
+            "list_number": 14,
+            "votes": 11295,
+            "seats": 0,
+            "candidates": 5
+          },
+          {
+            "name": "SP (Socialistische Partij)",
+            "kind": "party_or_association",
+            "list_number": 15,
+            "votes": 136978,
+            "seats": 0,
+            "candidates": 30
+          },
+          {
+            "name": "vandeRegio",
+            "kind": "party_or_association",
+            "list_number": 16,
+            "votes": 2732,
+            "seats": 0,
+            "candidates": 14
+          },
+          {
+            "name": "Volt Nederland",
+            "kind": "party_or_association",
+            "list_number": 17,
+            "votes": 319483,
+            "seats": 2,
+            "candidates": 23
+          },
+          {
+            "name": "Belang Van Nederland (BVNL)",
+            "kind": "party_or_association",
+            "list_number": 18,
+            "votes": 23032,
+            "seats": 0,
+            "candidates": 12
+          },
+          {
+            "name": "NSC",
+            "kind": "party_or_association",
+            "list_number": 19,
+            "votes": 233564,
+            "seats": 1,
+            "candidates": 16
+          },
+          {
+            "name": "Piratenpartij - De Groenen",
+            "kind": "party_or_association",
+            "list_number": 20,
+            "votes": 23764,
+            "seats": 0,
+            "candidates": 42
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "invalid_ballots",
+          "checked_on": "2026-12-30",
+          "source": "https://www.kiesraad.nl/actueel/nieuws/2024/06/19/uitslag-europees-parlementsverkiezing-2024",
+          "comment": "This combines 9,662 blank and 11,607 invalid ballots. Neither count enters the electoral quota."
+        }
+      ]
+    }
+  }
+}

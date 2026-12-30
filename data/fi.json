@@ -69,9 +69,25 @@
     "https://www.finlex.fi/fi/lainsaadanto/1978/699",
     "https://www.finlex.fi/fi/lainsaadanto/1982/674",
     "https://www.finlex.fi/fi/lainsaadanto/1986/664",
-    "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1990/584"
+    "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1990/584",
+    "https://tulospalvelu.vaalit.fi/EPV-2024/en/ehd_maa.csv",
+    "https://tulospalvelu.vaalit.fi/EPV-2024/en/ehdtulos_kokomaa.html",
+    "https://tulospalvelu.vaalit.fi/EPV-2024/en/kokomaaval.html",
+    "https://tulospalvelu.vaalit.fi/EPV-2024/en/ladattavat_tiedostot.html",
+    "https://tulospalvelu.vaalit.fi/EPV-2024/en/ladattavat_tiedostot_ehd.html",
+    "https://tulospalvelu.vaalit.fi/EPV-2024/en/lasktila.html",
+    "https://tulospalvelu.vaalit.fi/EPV-2024/en/puo_maa.csv",
+    "https://tulospalvelu.vaalit.fi/EPV-2024/en/tulos_kokomaa.html",
+    "https://tulospalvelu.vaalit.fi/EPV-2024/en/vptulos_05.html",
+    "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_alu_maa.csv.zip",
+    "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_alu_maa.xml.zip",
+    "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.csv.zip",
+    "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip",
+    "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_puo_maa.csv.zip",
+    "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_puo_maa.xml.zip",
+    "https://tulospalvelu.vaalit.fi/EPV-2024/ohje/EPV2024_CSV_record_description_en.pdf"
   ],
-  "retrieved_on": "2026-12-29",
+  "retrieved_on": "2026-12-30",
   "elections": {
     "fi:election:parliament:1966": {
       "election_date": "1966-03-20",
@@ -3822,6 +3838,169 @@
           "district_seats": {"01": 0, "02": 0, "03": 0, "04": 0, "05": 0, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 0, "13": 0}
         }
       }
+    },
+    "fi:election:european-parliament:2024": {
+      "election_date": "2024-06-09",
+      "list_vote_target": "candidate",
+      "turnout_denominator": 4546589,
+      "turnout_basis": "all_registered",
+      "voters": 1835762,
+      "turnout_percent": 40.4,
+      "valid_ballots": 1829249,
+      "invalid_ballots": 6513,
+      "electoral_districts": 1,
+      "candidates": 232,
+      "candidate_basis": "registered",
+      "seats": 15,
+      "voting_districts": 1756,
+      "advance_voting": {
+        "source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_alu_maa.xml.zip",
+        "total": 1108573
+      },
+      "districts": {
+        "FI": {
+          "name": "Koko maa",
+          "allocated_seats": 15,
+          "elected_candidates": 15,
+          "turnout_denominator": 4546589,
+          "voters": 1835762,
+          "turnout_percent": 40.4,
+          "valid_ballots": 1829249,
+          "candidates": 232
+        }
+      },
+      "results": {
+        "source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_puo_maa.xml.zip",
+        "candidates_source": "https://tulospalvelu.vaalit.fi/EPV-2024/en/ehd_maa.csv",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Liberaalipuolue - Vapaus valita",
+            "kind": "party",
+            "list_number": 1,
+            "votes": 7139,
+            "seats": 0,
+            "candidates": 20
+          },
+          {
+            "name": "Suomen Kristillisdemokraatit (KD)",
+            "kind": "party",
+            "list_number": 2,
+            "votes": 75426,
+            "seats": 0,
+            "candidates": 10
+          },
+          {
+            "name": "Liike Nyt",
+            "kind": "party",
+            "list_number": 3,
+            "votes": 9641,
+            "seats": 0,
+            "candidates": 10
+          },
+          {
+            "name": "Perussuomalaiset",
+            "kind": "party",
+            "list_number": 4,
+            "votes": 139160,
+            "seats": 1,
+            "candidates": 20
+          },
+          {
+            "name": "Vasemmistoliitto",
+            "kind": "party",
+            "list_number": 5,
+            "votes": 316859,
+            "seats": 3,
+            "candidates": 20
+          },
+          {
+            "name": "Totuuspuolue",
+            "kind": "party",
+            "list_number": 6,
+            "votes": 807,
+            "seats": 0,
+            "candidates": 1
+          },
+          {
+            "name": "Suomen ruotsalainen kansanpuolue",
+            "kind": "party",
+            "list_number": 7,
+            "votes": 112245,
+            "seats": 1,
+            "candidates": 20
+          },
+          {
+            "name": "Suomen Keskusta",
+            "kind": "party",
+            "list_number": 8,
+            "votes": 215165,
+            "seats": 2,
+            "candidates": 20
+          },
+          {
+            "name": "Suomen Sosialidemokraattinen Puolue",
+            "kind": "party",
+            "list_number": 9,
+            "votes": 272034,
+            "seats": 2,
+            "candidates": 20
+          },
+          {
+            "name": "Suomen Kommunistinen Puolue",
+            "kind": "party",
+            "list_number": 10,
+            "votes": 2815,
+            "seats": 0,
+            "candidates": 20
+          },
+          {
+            "name": "Avoin Puolue",
+            "kind": "party",
+            "list_number": 11,
+            "votes": 1273,
+            "seats": 0,
+            "candidates": 11
+          },
+          {
+            "name": "Vapauden liitto",
+            "kind": "party",
+            "list_number": 12,
+            "votes": 16717,
+            "seats": 0,
+            "candidates": 20
+          },
+          {
+            "name": "Vihreä liitto",
+            "kind": "party",
+            "list_number": 13,
+            "votes": 206332,
+            "seats": 2,
+            "candidates": 20
+          },
+          {
+            "name": "Kansallinen Kokoomus",
+            "kind": "party",
+            "list_number": 14,
+            "votes": 453636,
+            "seats": 4,
+            "candidates": 20
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "advance_voting",
+          "checked_on": "2026-12-30",
+          "source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_alu_maa.xml.zip",
+          "comment": "The turnout count records 1,108,573 advance voters. The Ministry assigns 1,099,715 valid and 3,853 invalid ballots to advance counting. The 81 polling districts with joined-area set to 1 combined their 5,005 advance votes with election-day votes for counting."
+        }
+      ]
     }
   }
 }

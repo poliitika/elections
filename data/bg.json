@@ -1,0 +1,321 @@
+{
+  "country_code": "bg",
+  "sources": [
+    "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=218542",
+    "https://dv.parliament.bg/DVPics/2024/50_24/3913.pdf",
+    "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=218680",
+    "https://lex.bg/laws/ldoc/2136112596",
+    "https://elections.europa.eu/en/how-to-vote/bg/",
+    "https://results.elections.europa.eu/en/bulgaria/",
+    "https://bntnews.bg/news/koi-shte-sa-balgarskite-evrodeputati-1281872news.html"
+  ],
+  "retrieved_on": "2026-12-30",
+  "elections": {
+    "bg:election:european-parliament:2024": {
+      "election_date": "2024-06-09",
+      "list_vote_target": "list",
+      "turnout_basis": "unverified",
+      "voters": 2073730,
+      "turnout_percent": 33.78,
+      "valid_ballots": 2013060,
+      "invalid_ballots": 61238,
+      "electoral_districts": 1,
+      "candidates": 418,
+      "candidate_basis": "stood",
+      "seats": 17,
+      "districts": {
+        "1": {
+          "name": "България",
+          "elected_candidates": 17,
+          "voters": 2073730,
+          "valid_ballots": 2013060,
+          "candidates": 418
+        }
+      },
+      "results": {
+        "source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=218542",
+        "candidates_source": "https://dv.parliament.bg/DVPics/2024/50_24/3913.pdf",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "ПП ИМА ТАКЪВ НАРОД",
+            "kind": "party_or_association",
+            "list_number": 1,
+            "votes": 121572,
+            "candidates": 17,
+            "seats": 1
+          },
+          {
+            "name": "ПП ГЛАС НАРОДЕН",
+            "kind": "party_or_association",
+            "list_number": 2,
+            "votes": 6921,
+            "candidates": 7,
+            "seats": 0
+          },
+          {
+            "name": "СИНЯ БЪЛГАРИЯ",
+            "kind": "party_or_association",
+            "list_number": 3,
+            "votes": 24917,
+            "candidates": 17,
+            "seats": 0
+          },
+          {
+            "name": "НИЕ ГРАЖДАНИТЕ /БЪЛГАРСКАТА ПРОЛЕТ, КОЙ, БРСП, НАЦИЯ/",
+            "kind": "party_or_association",
+            "list_number": 4,
+            "votes": 4937,
+            "candidates": 17,
+            "seats": 0
+          },
+          {
+            "name": "ПОЛИТИЧЕСКА ПАРТИЯ БЪЛГАРСКИ ГЛАСЪ",
+            "kind": "party_or_association",
+            "list_number": 6,
+            "votes": 2821,
+            "candidates": 15,
+            "seats": 0
+          },
+          {
+            "name": "КОАЛИЦИЯ НА РОЗАТА",
+            "kind": "party_or_association",
+            "list_number": 7,
+            "votes": 2294,
+            "candidates": 17,
+            "seats": 0
+          },
+          {
+            "name": "ЦЕНТЪР",
+            "kind": "party_or_association",
+            "list_number": 8,
+            "votes": 20869,
+            "candidates": 13,
+            "seats": 0
+          },
+          {
+            "name": "СОЛИДАРНА БЪЛГАРИЯ",
+            "kind": "party_or_association",
+            "list_number": 9,
+            "votes": 24685,
+            "candidates": 17,
+            "seats": 0
+          },
+          {
+            "name": "ЕДИНЕНИЕ",
+            "kind": "party_or_association",
+            "list_number": 10,
+            "votes": 4302,
+            "candidates": 17,
+            "seats": 0
+          },
+          {
+            "name": "БНО",
+            "kind": "party_or_association",
+            "list_number": 11,
+            "votes": 983,
+            "candidates": 7,
+            "seats": 0
+          },
+          {
+            "name": "ВЪЗРАЖДАНЕ",
+            "kind": "party_or_association",
+            "list_number": 12,
+            "votes": 281434,
+            "candidates": 17,
+            "seats": 3
+          },
+          {
+            "name": "ПП МЕЧ",
+            "kind": "party_or_association",
+            "list_number": 13,
+            "votes": 51076,
+            "candidates": 11,
+            "seats": 0
+          },
+          {
+            "name": "КОАЛИЦИЯ ПРОДЪЛЖАВАМЕ ПРОМЯНАТА – ДЕМОКРАТИЧНА БЪЛГАРИЯ",
+            "kind": "party_or_association",
+            "list_number": 14,
+            "votes": 290865,
+            "candidates": 17,
+            "seats": 3
+          },
+          {
+            "name": "ПП НАРОДНА ПАРТИЯ ИСТИНАТА И САМО ИСТИНАТА",
+            "kind": "party_or_association",
+            "list_number": 15,
+            "votes": 1733,
+            "candidates": 5,
+            "seats": 0
+          },
+          {
+            "name": "БЪЛГАРСКИ ВЪЗХОД",
+            "kind": "party_or_association",
+            "list_number": 16,
+            "votes": 9510,
+            "candidates": 14,
+            "seats": 0
+          },
+          {
+            "name": "КП ГРАЖДАНСКИ БЛОК (ГБ)",
+            "kind": "party_or_association",
+            "list_number": 17,
+            "votes": 2310,
+            "candidates": 15,
+            "seats": 0
+          },
+          {
+            "name": "ПП ОБЩЕСТВО ЗА НОВА БЪЛГАРИЯ",
+            "kind": "party_or_association",
+            "list_number": 18,
+            "votes": 2073,
+            "candidates": 11,
+            "seats": 0
+          },
+          {
+            "name": "ЛЕВИЦАТА!",
+            "kind": "party_or_association",
+            "list_number": 19,
+            "votes": 10230,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "Партия на ЗЕЛЕНИТЕ",
+            "kind": "party_or_association",
+            "list_number": 20,
+            "votes": 17131,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "НИЕ ИДВАМЕ",
+            "kind": "party_or_association",
+            "list_number": 21,
+            "votes": 4999,
+            "candidates": 17,
+            "seats": 0
+          },
+          {
+            "name": "ГЕРБ-СДС",
+            "kind": "party_or_association",
+            "list_number": 22,
+            "votes": 474059,
+            "candidates": 17,
+            "seats": 5
+          },
+          {
+            "name": "БЪЛГАРСКИ НАЦИОНАЛЕН СЪЮЗ – НД",
+            "kind": "party_or_association",
+            "list_number": 23,
+            "votes": 1956,
+            "candidates": 17,
+            "seats": 0
+          },
+          {
+            "name": "БСП за БЪЛГАРИЯ",
+            "kind": "party_or_association",
+            "list_number": 24,
+            "votes": 141178,
+            "candidates": 17,
+            "seats": 2
+          },
+          {
+            "name": "ПП ВЕЛИЧИЕ",
+            "kind": "party_or_association",
+            "list_number": 25,
+            "votes": 81955,
+            "candidates": 11,
+            "seats": 0
+          },
+          {
+            "name": "ПП ВМРО – БЪЛГАРСКО НАЦИОНАЛНО ДВИЖЕНИЕ",
+            "kind": "party_or_association",
+            "list_number": 26,
+            "votes": 42022,
+            "candidates": 17,
+            "seats": 0
+          },
+          {
+            "name": "ПРЯКА ДЕМОКРАЦИЯ",
+            "kind": "party_or_association",
+            "list_number": 27,
+            "votes": 5257,
+            "candidates": 7,
+            "seats": 0
+          },
+          {
+            "name": "Движение за права и свободи – ДПС",
+            "kind": "party_or_association",
+            "list_number": 28,
+            "votes": 295092,
+            "candidates": 17,
+            "seats": 3
+          },
+          {
+            "name": "ЗЕЛЕНО ДВИЖЕНИЕ",
+            "kind": "party_or_association",
+            "list_number": 29,
+            "votes": 8347,
+            "candidates": 16,
+            "seats": 0
+          },
+          {
+            "name": "ЗА ВЕЛИКА БЪЛГАРИЯ",
+            "kind": "party_or_association",
+            "list_number": 30,
+            "votes": 1770,
+            "candidates": 6,
+            "seats": 0
+          },
+          {
+            "name": "БСДД – БЪЛГАРСКИ СЪЮЗ ЗА ДИРЕКТНА ДЕМОКРАЦИЯ",
+            "kind": "party_or_association",
+            "list_number": 31,
+            "votes": 895,
+            "candidates": 17,
+            "seats": 0
+          }
+        ],
+        "independents": {
+          "votes": 11057,
+          "candidates": 1,
+          "seats": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "turnout_basis",
+          "checked_on": "2026-12-30",
+          "source": "https://results.elections.europa.eu/en/bulgaria/",
+          "comment": "The European Parliament reports 33.78%. CIK counted 2,073,730 signatures, 6,170,472 names on the initial rolls and 121,556 additional entries on election day. Neither the initial rolls nor their sum with the additional entries reproduces that percentage."
+        },
+        {
+          "field": "voters",
+          "checked_on": "2026-12-30",
+          "source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=218542",
+          "comment": "CIK decision 3461-ЕП, part I, records 2,073,730 signatures and 2,074,220 ballots in the boxes. The published valid and invalid counts sum to 2,074,298, another 78 above the box count."
+        },
+        {
+          "field": "valid_ballots",
+          "checked_on": "2026-12-30",
+          "source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=218542",
+          "comment": "Of the 2,013,060 valid votes, 63,810 selected “Не подкрепям никого”. Only the 1,949,250 votes cast for lists or the independent candidate enter the national quota."
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-30",
+          "source": "https://dv.parliament.bg/DVPics/2024/50_24/3913.pdf",
+          "comment": "The 852,679 named preferences and 1,084,550 entries in parentheses for no preference fall 964 short of 1,938,193 list votes. All 30 sets of individual preference totals agree with their respective subtotals. List 29 skips preference code 112."
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-30",
+          "source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=218680",
+          "comment": "The first declaration names positions 2–6 on list 22 and 2, 4 and 5 on list 28. Bulgarian National Television reported the withdrawals of positions 22/1, 28/1 and 28/3 before the proclamation. The individual CIK decisions cited in the declaration have not been independently checked."
+        }
+      ]
+    }
+  }
+}

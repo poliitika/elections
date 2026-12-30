@@ -16,27 +16,37 @@ Each `data/<country_code>.json` contains an `elections` map. Use the full ID, wh
 
 ## European Parliament in 2024
 
-The [27-country inventory](docs/EP-2024.md) lists polling dates, turnout and all 720 seats. The [Estonian results](#estonia) and the eleven files below cover 304 initial winners. Each country in the table elected its members in one nationwide constituency. These votes do not start a national parliamentary term. Use the list totals in `results.other_lists`. Each source note explains candidate counts, ballot rules and the initial allocation.
+The [27-country inventory](docs/EP-2024.md) lists polling dates, turnout and all 720 seats. The [Estonian results](#estonia) and the nineteen files below cover 467 initial winners. Poland used 13 electoral districts. The other countries in the table allocated seats nationwide. These votes do not start a national parliamentary term. Use the list totals in `results.other_lists`. Each source note explains candidate counts, ballot rules and the initial allocation.
 
-| Country | Poll | Voters | Valid list votes | Candidates | Seats | Checks |
+| Country | Poll | Voters | Credited votes | Candidates | Seats | Checks |
 | --- | --- | ---: | ---: | ---: | ---: | --- |
 | [Austria](data/at.json) | 9 June | 3,584,456 | 3,523,935 | 255 | 20 | [Sources](docs/AT-EP-2024.md) |
+| [Bulgaria](data/bg.json) | 9 June | 2,073,730 | 1,949,250 | 418 | 17 | [Sources](docs/BG-EP-2024.md) |
 | [Croatia](data/hr.json) | 9 June | 752,264 | 740,722 | 300 | 12 | [Sources](docs/HR-EP-2024.md) |
 | [Czechia](data/cz.json) | 7–8 June | 2,993,252 | 2,968,889 | 674 | 21 | [Sources](docs/CZ-EP-2024.md) |
 | [Denmark](data/dk.json) | 9 June | 2,505,381 | 2,447,783 | 169 | 15 | [Sources](docs/DK-EP-2024.md) |
+| [Finland](data/fi.json) | 9 June | 1,835,762 | 1,829,249 | 232 | 15 | [Sources](docs/FI-EP-2024.md) |
 | [France](data/fr.json) | 8–9 June | 25,470,472 | 24,753,773 | 3,078 | 81 | [Sources](docs/FR-EP-2024.md) |
+| [Greece](data/gr.json) | 9 June | 4,062,095 | 3,976,086 | 1,168 | 21 | [Sources](docs/GR-EP-2024.md) |
 | [Hungary](data/hu.json) | 9 June | 4,640,398 | 4,569,620 | 306 | 21 | [Sources](docs/HU-EP-2024.md) |
+| [Latvia](data/lv.json) | 8 June | 521,226 | 514,585 | 271 | 9 | [Sources](docs/LV-EP-2024.md) |
+| [Lithuania](data/lt.json) | 9 June | 691,572 | 678,319 | 319 | 11 | [Sources](docs/LT-EP-2024.md) |
+| [Luxembourg](data/lu.json) | 9 June | 262,676 | 1,384,190 | 78 | 6 | [Sources](docs/LU-EP-2024.md) |
+| [Netherlands](data/nl.json) | 6 June | 6,253,467 | 6,232,198 | 497 | 31 | [Sources](docs/NL-EP-2024.md) |
+| [Poland](data/pl.json) | 9 June | 11,829,725 | 11,761,994 | 1,019 | 53 | [Sources](docs/PL-EP-2024.md) |
 | [Portugal](data/pt.json) | 9 June | 3,951,979 | 3,874,771 | 357 | 21 | [Sources](docs/PT-EP-2024.md) |
 | [Slovakia](data/sk.json) | 8 June | 1,505,176 | 1,476,968 | 292 | 15 | [Sources](docs/SK-EP-2024.md) |
 | [Slovenia](data/si.json) | 9 June | 706,204 | 674,759 | 99 | 9 | [Sources](docs/SI-EP-2024.md) |
 | [Spain](data/es.json) | 9 June | 17,652,007 | 17,402,783 | 2,074 | 61 | [Sources](docs/ES-EP-2024.md) |
 | [Sweden](data/se.json) | 9 June | 4,240,459 | 4,198,011 | 1,340 | 21 | [Sources](docs/SE-EP-2024.md) |
 
-Denmark, France, Portugal, Spain and Sweden report registered candidates. The other counts refer to candidates who stood. The Czech and Slovak `valid_envelopes` counts refer to returned official envelopes. The participant counts exceed the ballot counts by 224 in Croatia, 4,829 in Hungary and 263 in Slovenia. In Sweden we count distinct candidate numbers nationally and give the number of eligible printed positions for each winning list. Individuals could stand on multiple lists. Portugal and Spain count regular places separately from substitutes.
+Denmark, Finland, France, Luxembourg, Portugal, Spain and Sweden report registered candidates. The other counts refer to candidates who stood. The Czech, Latvian and Slovak `valid_envelopes` counts refer to returned official envelopes. The participant counts exceed the ballot counts by 224 in Croatia, 4,829 in Hungary and 263 in Slovenia. In Sweden we count distinct candidate numbers nationally and give the number of eligible printed positions for each winning list. Individuals could stand on multiple lists. Portugal and Spain count regular places separately from substitutes.
 
 In Spain the 17,527,438 valid ballots include 124,655 blank votes. The table shows votes credited to lists. The July correction moved 157 votes between two lists and left the seats unchanged. France reports blank and null votes separately. We include both in `invalid_ballots` and preserve the split in a flag.
 
-For the 70 winning lists in these eleven countries, the pairs of vote shares and seat counts agree with the European Parliament’s [published results](https://results.elections.europa.eu/en/tools/download-datasheets/). Compare percentages to two decimals, truncating in Croatia and Slovakia. Use the rows matching the ballot lists. Summing both coalitions and their members counts some seats twice. We use the national returns for the initial winners.
+Bulgaria includes 11,057 votes for an independent in the credited total. Another 63,810 ballots marked “none of the above” count as valid. The valid and invalid counts exceed the recorded signatures by 568. Luxembourg’s 238,602 valid ballots produced 1,384,190 votes. Here `list_vote_target` is `list_or_candidates`. Voters could support a whole list or distribute up to six votes across candidates.
+
+We compared winning lists’ vote shares and seats with the European Parliament’s [published results](https://results.elections.europa.eu/en/tools/download-datasheets/). Use valid envelopes for Latvia and all credited votes for Luxembourg. Finland reports one decimal place. Croatia and Slovakia truncate to two decimals. In Lithuania the European Parliament reports 8.09% and 5.41% for two winning lists where rounding shares of valid votes gives 8.10% and 5.42%. The seat counts agree. Use the rows matching the ballot lists. Summing both coalitions and their members counts some seats twice. We use the national returns for the initial winners.
 
 ## Estonia
 
@@ -73,7 +83,7 @@ In Finland from 1966 and Latvia from 1993, `district_votes` and `district_seats`
 - `other_lists` contains election-time lists without a verified registration ID. The `kind` can be `alliance`, `joint_list`, `party` or `party_or_association`. The last covers historical groups and the combined category in Estonia's 1992 source, as well as Latvian ballot lists and two Finnish categories, KESK/LKP in 1983 and Vihreät in 1987. In Finland in 2023, keep the 22 party labels and five joint lists separate. Parties can pool votes for seat allocation within a constituency.
 - `independents` gives the combined results of independent candidates. Where Finland groups other nominations together, `combined_nominations` replaces `independents`. It counts as one category when summing the results. It cannot identify a specific ballot list.
 
-Sum `votes` and `seats` across all three groups to reproduce credited votes and initial seats. Check for valid blank votes in [Spain](docs/ES-EP-2024.md). Sum `candidates` when the group counts are available. `results.candidates_source` cites the candidate counts. These count candidacies, not party members or distinct people across elections. The absence of an ID does not imply zero votes.
+Sum `votes` and `seats` across all three groups to reproduce credited votes and initial seats. See the [2024 election notes](#european-parliament-in-2024) for valid votes outside the lists and ballots with several votes. Sum `candidates` when the group counts are available. `results.candidates_source` cites the candidate counts. These count candidacies, not party members or distinct people across elections. The absence of an ID does not imply zero votes.
 
 Use the election's `name` for display, not the current register name. The same legal entity can run under different names. `seats` counts mandates won at the election, not later parliamentary membership. For a party's vote share, divide `votes` by `valid_ballots`.
 

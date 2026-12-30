@@ -23,7 +23,19 @@
     "https://www.retsinformation.dk/eli/lta/2019/140/pdf",
     "https://www.retsinformation.dk/eli/lta/2014/1122/pdf",
     "https://www.valg.im.dk/noegletal/valg-til-europa-parlamentet/tidligere-europa-parlamentsvalg",
-    "https://www.retsinformation.dk/eli/lta/2023/1093/pdf"
+    "https://www.retsinformation.dk/eli/lta/2023/1093/pdf",
+    "https://www.valg.im.dk/valgmyndigheder/valg-og-folkeafstemninger-2009-2019/valg-til-europa-parlamentet-2014",
+    "https://www.valg.im.dk/nyhedsarkiv/2014/apr/nu-er-kandidatlisterne-til-europa-parlamentsvalget-klar",
+    "https://www.valg.im.dk/media/18569/fortegnelse-over-opstillede-kandidatlister-og-kandidater-ep-valget-2014.pdf",
+    "https://www.valg.im.dk/media/18552/oversigt-over-tidsfristerne-ved-europa-parlamentsvalget-den-25-maj-2014.pdf",
+    "https://www.valg.im.dk/nyhedsarkiv/2014/maj/endelig-opgoerelse-af-europa-parlamentsvalget-den-25-maj-2014",
+    "https://www.valg.im.dk/media/18328/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-25-maj-2014.pdf",
+    "https://www.retsinformation.dk/eli/lta/2014/368/pdf",
+    "https://www.retsinformation.dk/eli/lta/2013/995/pdf",
+    "https://results.elections.europa.eu/data-sheets/csv/2014-2019/election-results/seats-breakdown-parties/dk.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/2014-2019/election-results/parties.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/2014-2019/election-results/results-parties/results-parties-dk.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv"
   ],
   "retrieved_on": "2026-12-30",
   "elections": {
@@ -265,6 +277,108 @@
           "candidates": 0
         }
       }
+    },
+    "dk:election:european-parliament:2014": {
+      "election_date": "2014-05-25",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 4141329,
+      "voters": 2332217,
+      "turnout_percent": 56.32,
+      "valid_ballots": 2276694,
+      "candidates": 100,
+      "invalid_ballots": 55523,
+      "electoral_districts": 1,
+      "candidate_basis": "stood",
+      "seats": 13,
+      "districts": {
+        "DK": {
+          "name": "Danmark",
+          "allocated_seats": 13,
+          "elected_candidates": 13,
+          "turnout_denominator": 4141329,
+          "voters": 2332217,
+          "turnout_percent": 56.32,
+          "valid_ballots": 2276694,
+          "candidates": 100
+        }
+      },
+      "results": {
+        "source": "https://www.valg.im.dk/nyhedsarkiv/2014/maj/endelig-opgoerelse-af-europa-parlamentsvalget-den-25-maj-2014",
+        "candidates_source": "https://www.valg.im.dk/media/18569/fortegnelse-over-opstillede-kandidatlister-og-kandidater-ep-valget-2014.pdf",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Socialdemokratiet",
+            "kind": "party",
+            "votes": 435245,
+            "seats": 3,
+            "candidates": 8
+          },
+          {
+            "name": "Radikale Venstre",
+            "kind": "party",
+            "votes": 148949,
+            "seats": 1,
+            "candidates": 7
+          },
+          {
+            "name": "Det Konservative Folkeparti",
+            "kind": "party",
+            "votes": 208262,
+            "seats": 1,
+            "candidates": 10
+          },
+          {
+            "name": "SF - Socialistisk Folkeparti",
+            "kind": "party",
+            "votes": 249305,
+            "seats": 1,
+            "candidates": 20
+          },
+          {
+            "name": "Liberal Alliance",
+            "kind": "party",
+            "votes": 65480,
+            "seats": 0,
+            "candidates": 9
+          },
+          {
+            "name": "Folkebevægelsen mod EU",
+            "kind": "party",
+            "votes": 183724,
+            "seats": 1,
+            "candidates": 20
+          },
+          {
+            "name": "Dansk Folkeparti",
+            "kind": "party",
+            "votes": 605889,
+            "seats": 4,
+            "candidates": 10
+          },
+          {
+            "name": "Venstre, Danmarks Liberale Parti",
+            "kind": "party",
+            "votes": 379840,
+            "seats": 2,
+            "candidates": 16
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "results",
+          "source": "https://www.valg.im.dk/nyhedsarkiv/2014/maj/endelig-opgoerelse-af-europa-parlamentsvalget-den-25-maj-2014",
+          "checked_on": "2026-12-30",
+          "comment": "The Ministry announcement differs by one letter in the first name of the second winner on list V. The approved ballot list and Statistics Denmark table 18 agree on the spelling and position 13. The snapshot uses that spelling."
+        }
+      ]
     }
   }
 }

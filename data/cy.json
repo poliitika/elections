@@ -2,6 +2,8 @@
   "country_code": "cy",
   "retrieved_on": "2026-12-30",
   "sources": [
+    "https://arquivo.pt/wayback/20240617182046id_/http://www.cylaw.org/nomoi/enop/non-ind/2004_1_10/full.html",
+    "https://arquivo.pt/wayback/20241026132249id_/http://www.cylaw.org/nomoi/enop/non-ind/1979_1_72/full.html",
     "https://elections.europa.eu/en/how-to-vote/cy/",
     "https://news.rik.cy/el/article/2019/4/23/3-maiou-2019-e-upobole-upopsephioteton-gia-tis-euroekloges-2019-8052102/",
     "https://news.rik.cy/el/article/2019/5/26/anoixan-oi-kalpes-gia-ten-anadeixe-ton-6-eurobouleuton/",
@@ -14,31 +16,174 @@
     "https://news.rik.cy/el/article/2024/6/11/binteo-anakerukhthekan-oi-6-neoi-kuprioi-eurobouleutes/",
     "https://nicosia.europarl.europa.eu/el",
     "https://reporter.com.cy/article/2024/6/10/780072/auta-einai-ta-telika-apotelesmata-ton-euroeklogon/",
+    "https://results.elections.europa.eu/data-sheets/csv/2014-2019/election-results/parties.csv",
     "https://results.elections.europa.eu/data-sheets/csv/2019-2024/election-results/parties.csv",
     "https://results.elections.europa.eu/data-sheets/csv/2019-2024/election-results/results-parties/results-parties-cy.csv",
     "https://results.elections.europa.eu/data-sheets/csv/2019-2024/election-results/seats-breakdown-parties/cy.csv",
     "https://results.elections.europa.eu/data-sheets/csv/2024-2029/election-results/results-parties/results-parties-cy.csv",
     "https://results.elections.europa.eu/data-sheets/csv/2024-2029/election-results/seats-breakdown-parties/cy.csv",
+    "https://results.elections.europa.eu/data-sheets/json/2014-2019/election-results/cy.json",
+    "https://results.elections.europa.eu/data-sheets/json/turnout.json",
+    "https://results.elections.moi.gov.cy/english/european_elections_2014_85/islandwide",
+    "https://results.elections.moi.gov.cy/greek/european_elections_2014_85/islandwide",
     "https://results.elections.moi.gov.cy/greek/european_elections_2019_112/islandwide",
     "https://results.elections.moi.gov.cy/greek/european_elections_2024_163/islandwide",
     "https://riknews-live-3b6a59f16159442b91f0247e09-b5029b8.divio-media.org/documents/D_5322140.mp4",
+    "https://www.data.gov.cy/el/dataset/episima-apotelesmata-eyroeklogon-2014",
     "https://www.data.gov.cy/el/dataset/episima-apotelesmata-eyroeklogon-2019",
     "https://www.data.gov.cy/el/dataset/episima-apotelesmata-eyroeklogon-2024",
     "https://www.data.gov.cy/el/resource/episima-apotelesmata-eyroeklogon-2024-ana-kalpi",
     "https://www.data.gov.cy/el/resource/episima-apotelesmata-eyroeklogon-2024-ana-kalpi-txt",
+    "https://www.data.gov.cy/sites/default/files/%CE%91%CF%80%CE%BF%CF%84%CE%B5%CE%BB%CE%B5%CF%83%CE%BC%CE%B1%CF%84%CE%B1%20%CE%95%CF%85%CF%81%CF%89%CE%B5%CE%BA%CE%BB%CE%BF%CE%B3%CF%89%CE%BD%20%202014.xlsx",
+    "https://www.data.gov.cy/sites/default/files/%CE%91%CF%80%CE%BF%CF%84%CE%B5%CE%BB%CE%B5%CF%83%CE%BC%CE%B1%CF%84%CE%B1%20%CE%95%CF%85%CF%81%CF%89%CE%B5%CE%BA%CE%BB%CE%BF%CE%B3%CF%89%CE%BD%20%202014_0.csv",
     "https://www.data.gov.cy/sites/default/files/%CE%95%CE%A5%CE%A1%CE%A9%CE%95%CE%9A%CE%9B%CE%9F%CE%93%CE%95%CE%A3_2024_%CE%A4%CE%95%CE%9B%CE%99%CE%9A%CE%91_%CE%91%CE%A0%CE%9F%CE%A4%CE%95%CE%9B%CE%95%CE%A3%CE%9C%CE%91%CE%A4%CE%91_%CE%91%CE%9D%CE%91_%CE%9A%CE%91%CE%9B%CE%A0%CE%97_0.csv",
+    "https://www.data.gov.cy/sites/default/files/%CE%95%CF%85%CF%81%CF%89%CE%B5%CE%BA%CE%BB%CE%BF%CE%B3%CE%AD%CF%82%202014%20-%20results.txt",
     "https://www.data.gov.cy/sites/default/files/Book2.csv",
     "https://www.data.gov.cy/sites/default/files/ElectionsResults2019.json",
     "https://www.data.gov.cy/sites/default/files/results%20EU.txt",
     "https://www.data.gov.cy/sites/default/files/results.txt",
+    "https://www.europarl.europa.eu/meps/en/directory/10",
+    "https://www.europarl.europa.eu/meps/en/directory/8",
+    "https://www.europarl.europa.eu/meps/en/directory/9",
+    "https://www.sigmalive.com/euroekloges/euroelectionnews/129586/euroekloges-kypros-oi-stavroi-protimisis-stis-kalpes",
+    "https://www.sigmalive.com/news/local/129553/euroekloges-oi-6-eklelegmenoi-eurovouleftes-tis-kyprou",
     "https://www.sigmalive.com/news/politics/1215382/ypovallontai-tin-tetarti-oi-ypopsifiotites-gia-tis-euroekloges",
     "https://www.sigmalive.com/news/politics/1215510/premiera-diplon-eklogon-me-ypovoli-ypopsifiotiton-gia-euroekloges",
     "https://www.sigmalive.com/news/politics/1227983/dyo-stavrous-protimisis-gia-tis-ekloges-anadeiksis-melon-eurokoinovouliou",
+    "https://www.sigmalive.com/news/politics/122882/syndyasmoi-kai-onomata-ypopsifion-gia-tis-euroekloges",
     "https://www.sigmalive.com/news/politics/1229374/afta-einai-ta-telika-apotelesmata-gia-tis-euroekloges",
     "https://www.sigmalive.com/news/politics/569851/live-anakiryxthikan-oi-eksi-eurovouleftes-ta-pososta-ton-kommaton",
+    "https://www.sigmalive.com/news/politics/570084/aftoi-einai-oi-eksi-neoeklegentes-eurovouleftes-tis-kd",
     "https://www.sigmalive.com/news/politics/euroekloges/565971/euroekloges-ypovlithikan-oi-72-ypopsifiotites"
   ],
   "elections": {
+    "cy:election:european-parliament:2014": {
+      "election_date": "2014-05-25",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 606916,
+      "voters": 266891,
+      "turnout_percent": 43.97,
+      "valid_ballots": 258914,
+      "candidates": 61,
+      "invalid_ballots": 7977,
+      "electoral_districts": 1,
+      "candidate_basis": "stood",
+      "seats": 6,
+      "districts": {
+        "0": {
+          "name": "ΠΑΓΚΥΠΡΙΑ",
+          "elected_candidates": 6,
+          "turnout_denominator": 606916,
+          "voters": 266891,
+          "turnout_percent": 43.97,
+          "valid_ballots": 258914,
+          "candidates": 61
+        }
+      },
+      "results": {
+        "source": "https://results.elections.moi.gov.cy/greek/european_elections_2014_85/islandwide",
+        "candidates_source": "https://www.sigmalive.com/euroekloges/euroelectionnews/129586/euroekloges-kypros-oi-stavroi-protimisis-stis-kalpes",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "ΔΗΜΟΚΡΑΤΙΚΟΣ ΣΥΝΑΓΕΡΜΟΣ",
+            "kind": "party_or_association",
+            "votes": 97732,
+            "seats": 2,
+            "candidates": 6
+          },
+          {
+            "name": "ΑΚΕΛ - ΑΡΙΣΤΕΡΑ - ΝΕΕΣ ΔΥΝΑΜΕΙΣ",
+            "kind": "party_or_association",
+            "votes": 69852,
+            "seats": 2,
+            "candidates": 6
+          },
+          {
+            "name": "ΔΗΜΟΚΡΑΤΙΚΟ ΚΟΜΜΑ",
+            "kind": "party_or_association",
+            "votes": 28044,
+            "seats": 1,
+            "candidates": 6
+          },
+          {
+            "name": "ΕΔΕΚ - ΟΙΚΟΛΟΓΟΙ",
+            "kind": "party_or_association",
+            "votes": 19894,
+            "seats": 1,
+            "candidates": 6
+          },
+          {
+            "name": "ΣΥΜΜΑΧΙΑ ΠΟΛΙΤΩΝ",
+            "kind": "party_or_association",
+            "votes": 17549,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "ΜΗΝΥΜΑ ΕΛΠΙΔΑΣ",
+            "kind": "party_or_association",
+            "votes": 9907,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "ΕΘΝΙΚΟ ΛΑΪΚΟ ΜΕΤΩΠΟ (Ε.ΛΑ.Μ)",
+            "kind": "party_or_association",
+            "votes": 6957,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "ΚΟΜΜΑ ΓΙΑ ΤΑ ΖΩΑ ΚΥΠΡΟΥ",
+            "kind": "party_or_association",
+            "votes": 2288,
+            "seats": 0,
+            "candidates": 3
+          },
+          {
+            "name": "ΔΡΑΣΥ -  EYLEM",
+            "kind": "party_or_association",
+            "votes": 2220,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "ΣΟΣΙΑΛΙΣΤΙΚΟ ΚΟΜΜΑ ΚΥΠΡΟΥ",
+            "kind": "party_or_association",
+            "votes": 278,
+            "seats": 0,
+            "candidates": 2
+          }
+        ],
+        "independents": {
+          "votes": 4193,
+          "seats": 0,
+          "candidates": 8
+        }
+      },
+      "flags": [
+        {
+          "field": "invalid_ballots",
+          "checked_on": "2026-12-30",
+          "source": "https://www.data.gov.cy/sites/default/files/%CE%95%CF%85%CF%81%CF%89%CE%B5%CE%BA%CE%BB%CE%BF%CE%B3%CE%AD%CF%82%202014%20-%20results.txt",
+          "comment": "The Ministry counted 5,102 invalid and 2,875 blank papers separately. Their sum gives the 7,977 ballots outside the valid total."
+        },
+        {
+          "field": "candidates",
+          "checked_on": "2026-12-30",
+          "source": "https://www.sigmalive.com/euroekloges/euroelectionnews/129586/euroekloges-kypros-oi-stavroi-protimisis-stis-kalpes",
+          "comment": "The report repeats the last six lists and the independent returns. Counting each once gives 53 list candidates and eight independents, consistent with the nominations."
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-30",
+          "source": "https://results.elections.europa.eu/data-sheets/json/2014-2019/election-results/cy.json",
+          "comment": "The European Parliament assigns one seat to CY02. Its short label identifies EDEK. The national count gives the complete EDEK and Greens list label."
+        }
+      ]
+    },
     "cy:election:european-parliament:2019": {
       "election_date": "2019-05-26",
       "list_vote_target": "list",

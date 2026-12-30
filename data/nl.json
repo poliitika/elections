@@ -3,12 +3,21 @@
   "retrieved_on": "2026-12-30",
   "sources": [
     "https://data.overheid.nl/dataset/verkiezingsuitslag-europees-parlement-2019",
+    "https://data.overheid.nl/dataset/verkiezingsuitslag-van-het-europees-parlement-2014",
     "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
     "https://data.overheid.nl/sites/default/files/dataset/2648b2ac-c254-4e63-9fe3-a3868acd919c/resources/EMLbestandenEP2019.zip",
+    "https://data.overheid.nl/sites/default/files/dataset/58f9ad84-ee16-467e-ac89-4ca0747f5747/resources/EML_bestanden_EP2014.zip",
+    "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv",
+    "https://www.europarl.europa.eu/legal-notice/en/",
     "https://www.europarl.europa.eu/news/en/press-room/20200130IPR71407/parliament-s-composition-after-brexit",
+    "https://www.kiesraad.nl/actueel/nieuws/2014/04/14/geldigheid-kandidatenlijsten-europees-parlementsverkiezing-vastgesteld",
+    "https://www.kiesraad.nl/actueel/nieuws/2014/05/30/uitslag-verkiezing-leden-europees-parlement-van-22-mei-2014",
     "https://www.kiesraad.nl/actueel/nieuws/2019/06/04/officiele-uitslag-europees-parlementsverkiezing-2019",
     "https://www.kiesraad.nl/actueel/nieuws/2020/02/06/verdeling-drie-extra-zetels-europees-parlement",
     "https://www.kiesraad.nl/actueel/nieuws/2024/06/19/uitslag-europees-parlementsverkiezing-2024",
+    "https://www.kiesraad.nl/documenten/2014/04/14/proces-verbaal-kandidatenlijsten-europees-parlement-2014",
+    "https://www.kiesraad.nl/documenten/2014/05/30/proces-verbaal-verkiezingsuitslag-europees-parlement-2014",
+    "https://www.kiesraad.nl/documenten/2014/staatscourant/staatscourant-publicatie-kandidatenlijsten-europees-parlementsverkiezing/staatscourant-publicatie-28-4-2014-kandidatenlijsten-voor-europees-parlementsverkiezing",
     "https://www.kiesraad.nl/documenten/2019/4/26/staatscourant-publicatie-vastgestelde-kandidatenlijsten-europees-parlementsverkiezing-2019",
     "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019",
     "https://www.kiesraad.nl/documenten/2020/02/06/proces-verbaal-zitting-kiesraad-6-februari-2020",
@@ -406,6 +415,215 @@
           "checked_on": "2026-12-30",
           "source": "https://www.kiesraad.nl/actueel/nieuws/2024/06/19/uitslag-europees-parlementsverkiezing-2024",
           "comment": "This combines 9,662 blank and 11,607 invalid ballots. Neither count enters the electoral quota."
+        }
+      ]
+    },
+    "nl:election:european-parliament:2014": {
+      "election_date": "2014-05-22",
+      "list_vote_target": "candidate",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 12815496,
+      "voters": 4782251,
+      "turnout_percent": 37.3,
+      "valid_ballots": 4753746,
+      "candidates": 345,
+      "invalid_ballots": 28505,
+      "candidate_basis": "stood",
+      "electoral_districts": 1,
+      "seats": 26,
+      "districts": {
+        "1": {
+          "name": "Nederland",
+          "elected_candidates": 26,
+          "turnout_denominator": 12815496,
+          "voters": 4782251,
+          "turnout_percent": 37.3,
+          "valid_ballots": 4753746,
+          "candidates": 345
+        }
+      },
+      "results": {
+        "source": "https://data.overheid.nl/sites/default/files/dataset/58f9ad84-ee16-467e-ac89-4ca0747f5747/resources/EML_bestanden_EP2014.zip",
+        "candidates_source": "https://www.kiesraad.nl/documenten/2014/staatscourant/staatscourant-publicatie-kandidatenlijsten-europees-parlementsverkiezing/staatscourant-publicatie-28-4-2014-kandidatenlijsten-voor-europees-parlementsverkiezing",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "CDA - Europese Volkspartij",
+            "kind": "party_or_association",
+            "list_number": 1,
+            "votes": 721766,
+            "seats": 5,
+            "candidates": 31
+          },
+          {
+            "name": "PVV (Partij voor de Vrijheid)",
+            "kind": "party_or_association",
+            "list_number": 2,
+            "votes": 633114,
+            "seats": 4,
+            "candidates": 10
+          },
+          {
+            "name": "P.v.d.A./Europese Sociaaldemocraten",
+            "kind": "party_or_association",
+            "list_number": 3,
+            "votes": 446763,
+            "seats": 3,
+            "candidates": 47
+          },
+          {
+            "name": "VVD",
+            "kind": "party_or_association",
+            "list_number": 4,
+            "votes": 571176,
+            "seats": 3,
+            "candidates": 20
+          },
+          {
+            "name": "Democraten 66 (D66) - ALDE",
+            "kind": "party_or_association",
+            "list_number": 5,
+            "votes": 735825,
+            "seats": 4,
+            "candidates": 36
+          },
+          {
+            "name": "GROENLINKS",
+            "kind": "party_or_association",
+            "list_number": 6,
+            "votes": 331594,
+            "seats": 2,
+            "candidates": 22
+          },
+          {
+            "name": "SP (Socialistische Partij)",
+            "kind": "party_or_association",
+            "list_number": 7,
+            "votes": 458079,
+            "seats": 2,
+            "candidates": 25
+          },
+          {
+            "name": "ChristenUnie-SGP",
+            "kind": "party_or_association",
+            "list_number": 8,
+            "votes": 364843,
+            "seats": 2,
+            "candidates": 20
+          },
+          {
+            "name": "Artikel50",
+            "kind": "party_or_association",
+            "list_number": 9,
+            "votes": 24069,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "IQ, de Rechten-Plichten-Partij",
+            "kind": "party_or_association",
+            "list_number": 10,
+            "votes": 1705,
+            "seats": 0,
+            "candidates": 1
+          },
+          {
+            "name": "Piratenpartij",
+            "kind": "party_or_association",
+            "list_number": 11,
+            "votes": 40216,
+            "seats": 0,
+            "candidates": 10
+          },
+          {
+            "name": "50PLUS",
+            "kind": "party_or_association",
+            "list_number": 12,
+            "votes": 175343,
+            "seats": 0,
+            "candidates": 18
+          },
+          {
+            "name": "De Groenen",
+            "kind": "party_or_association",
+            "list_number": 13,
+            "votes": 10883,
+            "seats": 0,
+            "candidates": 12
+          },
+          {
+            "name": "Anti  EU(ro)  Partij",
+            "kind": "party_or_association",
+            "list_number": 14,
+            "votes": 12290,
+            "seats": 0,
+            "candidates": 5
+          },
+          {
+            "name": "Liberaal Democratische Partij",
+            "kind": "party_or_association",
+            "list_number": 15,
+            "votes": 6349,
+            "seats": 0,
+            "candidates": 12
+          },
+          {
+            "name": "JEZUS LEEFT",
+            "kind": "party_or_association",
+            "list_number": 16,
+            "votes": 9507,
+            "seats": 0,
+            "candidates": 9
+          },
+          {
+            "name": "ikkiesvooreerlijk.eu",
+            "kind": "party_or_association",
+            "list_number": 17,
+            "votes": 6796,
+            "seats": 0,
+            "candidates": 11
+          },
+          {
+            "name": "Partij voor de Dieren",
+            "kind": "party_or_association",
+            "list_number": 18,
+            "votes": 200254,
+            "seats": 1,
+            "candidates": 27
+          },
+          {
+            "name": "Aandacht en Eenvoud",
+            "kind": "party_or_association",
+            "list_number": 19,
+            "votes": 3174,
+            "seats": 0,
+            "candidates": 8
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "invalid_ballots",
+          "checked_on": "2026-12-30",
+          "source": "https://www.kiesraad.nl/actueel/nieuws/2014/05/30/uitslag-verkiezing-leden-europees-parlement-van-22-mei-2014",
+          "comment": "The 16,786 blank and 11,719 invalid ballots are combined. Neither count enters the electoral quota."
+        },
+        {
+          "field": "seats",
+          "checked_on": "2026-12-30",
+          "source": "https://www.kiesraad.nl/documenten/2014/05/30/proces-verbaal-verkiezingsuitslag-europees-parlement-2014",
+          "comment": "Lists 1 and 8 shared seven seats in combination A. Lists 3 and 6 shared five in combination B. The results show the final split of these seats and retain each list’s own votes."
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-30",
+          "source": "https://data.overheid.nl/sites/default/files/dataset/58f9ad84-ee16-467e-ac89-4ca0747f5747/resources/EML_bestanden_EP2014.zip",
+          "comment": "Resultaat_EP2014.eml.xml numbers winners within each list. Eleven numbers differ from the original ballot positions. The nomination file and Staatscourant give the original order."
         }
       ]
     }

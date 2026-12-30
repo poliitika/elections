@@ -39,10 +39,158 @@
     "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/LevelJkv.json",
     "https://www.valasztas.hu/ep2019/beszamolok",
     "https://portal-data.valasztas.hu/files/69281828a02d130002a7afc6/ANemzetiV_laszt_siBizotts_geln_k_nekbesz_mol_jaaNemzetiV_laszt_siBizotts_gnakazE.pdf",
-    "https://magyarkozlony.hu/hivatalos-lapok/blC2ZA0IxnQnGPWZ5njz5d012d5dd8d6e/dokumentumok/8f3fb9b7a84ad53f3d778e26c24cba8ef59bef29/letoltes"
+    "https://magyarkozlony.hu/hivatalos-lapok/blC2ZA0IxnQnGPWZ5njz5d012d5dd8d6e/dokumentumok/8f3fb9b7a84ad53f3d778e26c24cba8ef59bef29/letoltes",
+    "https://magyarkozlony.hu/hivatalos-lapok/9fae4164ae8b7fa237512ab1579fdd1501a75e35/dokumentumok/00c4b67eae59409b51afcd1b42d94c1277ce65eb/letoltes",
+    "https://magyarkozlony.hu/hivatalos-lapok/4216d2136d94564c6b77eda473fda33d55341ad0/dokumentumok/99e5b1d4d8f5697d67dd03bdd10eb060179965c9/letoltes",
+    "https://magyarkozlony.hu/hivatalos-lapok/c6cb17be1816fb0baaebeab01dc13679d5713272/dokumentumok/6d95edc013b5876016b9f64e42303322fdfd6dc5/letoltes",
+    "https://static.valasztas.hu/dyn/ep14/szavossz/hu/emjk.html",
+    "https://static.valasztas.hu/dyn/ep14/szavossz/hu/emjk99.html",
+    "https://static.valasztas.hu/dyn/ep14/szavossz/hu/ter.html",
+    "https://static.valasztas.hu/dyn/ep14/szavossz/hu/hatar.html",
+    "https://static.valasztas.hu/dyn/ep14/szavossz/hu/eredm.html",
+    "https://static.valasztas.hu/dyn/ep14/szavossz/hu/mand.html",
+    "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_11.html",
+    "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_12.html",
+    "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_13.html",
+    "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_14.html",
+    "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_15.html",
+    "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_17.html",
+    "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_18.html",
+    "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l2_21.html",
+    "https://static.valasztas.hu/dyn/ep14/szavossz/hu/lis11.html",
+    "https://static.valasztas.hu/dyn/ep14/szavossz/hu/lis12.html",
+    "https://static.valasztas.hu/dyn/ep14/szavossz/hu/lis13.html",
+    "https://static.valasztas.hu/dyn/ep14/szavossz/hu/lis14.html",
+    "https://static.valasztas.hu/dyn/ep14/szavossz/hu/lis15.html",
+    "https://static.valasztas.hu/dyn/ep14/szavossz/hu/lis18.html",
+    "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l1.html"
   ],
   "retrieved_on": "2026-12-30",
   "elections": {
+    "hu:election:european-parliament:2014": {
+      "election_date": "2014-05-25",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 8041386,
+      "voters": 2329304,
+      "turnout_percent": 28.97,
+      "valid_ballots": 2319493,
+      "candidates": 274,
+      "invalid_ballots": 9046,
+      "electoral_districts": 1,
+      "voting_districts": 10386,
+      "polling_places_abroad": 96,
+      "candidate_basis": "stood",
+      "seats": 21,
+      "districts": {
+        "1": {
+          "name": "Magyarország",
+          "allocated_seats": 21,
+          "elected_candidates": 21,
+          "turnout_denominator": 8041386,
+          "voters": 2329304,
+          "turnout_percent": 28.97,
+          "valid_ballots": 2319493,
+          "candidates": 274
+        }
+      },
+      "results": {
+        "source": "https://magyarkozlony.hu/hivatalos-lapok/9fae4164ae8b7fa237512ab1579fdd1501a75e35/dokumentumok/00c4b67eae59409b51afcd1b42d94c1277ce65eb/letoltes",
+        "candidates_source": "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l1.html",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "MSZP",
+            "kind": "party",
+            "list_number": 1,
+            "votes": 252751,
+            "seats": 2,
+            "candidates": 20
+          },
+          {
+            "name": "SMS",
+            "kind": "party",
+            "list_number": 2,
+            "votes": 9279,
+            "seats": 0,
+            "candidates": 36
+          },
+          {
+            "name": "FIDESZ-KDNP",
+            "kind": "alliance",
+            "list_number": 3,
+            "votes": 1193991,
+            "seats": 12,
+            "candidates": 63
+          },
+          {
+            "name": "A HAZA NEM ELADÓ",
+            "kind": "party",
+            "list_number": 4,
+            "votes": 12119,
+            "seats": 0,
+            "candidates": 27
+          },
+          {
+            "name": "JOBBIK",
+            "kind": "party",
+            "list_number": 5,
+            "votes": 340287,
+            "seats": 3,
+            "candidates": 36
+          },
+          {
+            "name": "LMP",
+            "kind": "party",
+            "list_number": 6,
+            "votes": 116904,
+            "seats": 1,
+            "candidates": 17
+          },
+          {
+            "name": "EGYÜTT-PM",
+            "kind": "alliance",
+            "list_number": 7,
+            "votes": 168076,
+            "seats": 1,
+            "candidates": 33
+          },
+          {
+            "name": "DEMOKRATIKUS KOALÍCIÓ",
+            "kind": "party",
+            "list_number": 11,
+            "votes": 226086,
+            "seats": 2,
+            "candidates": 42
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "voters",
+          "checked_on": "2026-12-30",
+          "comment": "Participation exceeds the 2,328,539 stamped papers by 765. Domestic participants exceed stamped papers by 696, including 183 unstamped papers. Missions reported 69 invalid voting documents in addition to the 6,253 valid documents.",
+          "source": "https://magyarkozlony.hu/hivatalos-lapok/9fae4164ae8b7fa237512ab1579fdd1501a75e35/dokumentumok/00c4b67eae59409b51afcd1b42d94c1277ce65eb/letoltes"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-30",
+          "comment": "The last column of the allocation table on page 10374 gives draw number 8 for DK. The register, national return and electronic allocation table all report 11. The 226,086 votes and two seats agree.",
+          "source": "https://magyarkozlony.hu/hivatalos-lapok/9fae4164ae8b7fa237512ab1579fdd1501a75e35/dokumentumok/00c4b67eae59409b51afcd1b42d94c1277ce65eb/letoltes"
+        },
+        {
+          "field": "candidates",
+          "checked_on": "2026-12-30",
+          "comment": "Eight accepted lists have 274 entries. Two non-winning positions on different lists have the same spelling. The count excludes 50 entries on rejected lists 8–10.",
+          "source": "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l1.html"
+        }
+      ]
+    },
     "hu:election:european-parliament:2019": {
       "election_date": "2019-05-26",
       "list_vote_target": "list",

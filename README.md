@@ -116,17 +116,21 @@ The initial counts exclude all seats that took effect on 1 February 2020. Austri
 
 ## European Parliament in 2014
 
-The [28-country inventory](docs/EP-2014.md) lists polling dates, turnout and all 751 initial seats. We verified 333 initial winners in 19 countries. In Estonia and Finland a personal vote counted towards a candidate’s electoral group. Latvia allocated seats to lists using a threshold of 5% of the 443,802 valid envelopes. Croatia counts participants here and papers in the turnout inventory. Sweden’s candidate total counts printed positions.
+The [28-country inventory](docs/EP-2014.md) lists polling dates, turnout and all 751 initial seats. We verified 466 initial winners in 23 countries. In Estonia and Finland a personal vote counted towards a candidate’s electoral group. Latvia allocated seats to lists using a threshold of 5% of the 443,802 valid envelopes. Croatia counts participants here and papers in the turnout inventory. Sweden’s candidate total counts printed positions. Belgium counts principal positions only. The French poll began on 24 May in some overseas territories and at polling stations in the Americas.
 
 | Country | Poll | Voters | Valid ballots | Candidates | Seats | Checks |
 | --- | --- | ---: | ---: | ---: | ---: | --- |
 | [Austria](data/at.json) | 25 May | 2,909,497 | 2,823,561 | 348 | 18 | [National returns](docs/AT-EP-2014.md) |
+| [Belgium](data/be.json) | 25 May | 7,125,161 | 6,690,711 | 179 | 21 | [National returns](docs/BE-EP-2014.md) |
+| [Bulgaria](data/bg.json) | 25 May | 2,361,943 | 2,239,430 | 313 | 17 | [National returns](docs/BG-EP-2014.md) |
 | [Croatia](data/hr.json) | 25 May | 951,300 | 921,904 | 275 | 11 | [National returns](docs/HR-EP-2014.md) |
 | [Cyprus](data/cy.json) | 25 May | 266,891 | 258,914 | 61 | 6 | [National returns](docs/CY-EP-2014.md) |
 | [Czechia](data/cz.json) | 23–24 May | 1,528,250 | 1,515,492 | 849 | 21 | [National returns](docs/CZ-EP-2014.md) |
 | [Denmark](data/dk.json) | 25 May | 2,332,217 | 2,276,694 | 100 | 13 | [National returns](docs/DK-EP-2014.md) |
 | [Estonia](data/ee.json) | 25 May | 329,766 | 328,493 | 88 | 6 | [Initial mandates](docs/CONTRIBUTING.md#european-parliament) |
 | [Finland](data/fi.json) | 25 May | 1,738,037 | 1,728,294 | 251 | 13 | [Ministry of Justice returns](docs/FI-EP-2014.md) |
+| [France](data/fr.json) | 24–25 May | 19,747,893 | 18,955,761 | 3,753 | 74 | [National returns](docs/FR-EP-2014.md) |
+| [Greece](data/gr.json) | 25 May | 5,941,636 | 5,715,985 | 1,298 | 21 | [National returns](docs/GR-EP-2014.md) |
 | [Hungary](data/hu.json) | 25 May | 2,329,304 | 2,319,493 | 274 | 21 | [National returns](docs/HU-EP-2014.md) |
 | [Ireland](data/ie.json) | 23 May | 1,701,942 | 1,656,518 | 41 | 11 | [National returns](docs/IE-EP-2014.md) |
 | [Latvia](data/lv.json) | 24 May | 445,225 | 440,288 | 170 | 8 | [CVK returns and Decision 50](docs/LV-EP-2014.md) |

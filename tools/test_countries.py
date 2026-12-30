@@ -51,10 +51,11 @@ class CountryTest(unittest.TestCase):
                                  'hu:election:european-parliament:2019', 'hu:election:european-parliament:2024',
                                  'si:election:european-parliament:2014',
                                  'si:election:european-parliament:2019', 'si:election:european-parliament:2024',
+                                 'bg:election:european-parliament:2014',
                                  'bg:election:european-parliament:2019', 'bg:election:european-parliament:2024'):
                         gap = {'ee': 396, 'lt': 10, 'hr': {'2014': 320, '2019': 390, '2024': 224}.get(key[-4:]),
                                'hu': {'2014': 765, '2019': 1304, '2024': 4829}.get(key[-4:]),
-                               'bg': -4 if key.endswith(':2019') else -568,
+                               'bg': {'2014': -23, '2019': -4, '2024': -568}.get(key[-4:]),
                                'si': {'2014': 314, '2019': 161, '2024': 263}.get(key[-4:])}[cc]
                         self.assertEqual(row['voters'] - row['valid_ballots'] - row['invalid_ballots'], gap)
                         self.assertIn('voters', {f['field'] for f in row['flags']})
@@ -77,8 +78,8 @@ class CountryTest(unittest.TestCase):
             ('ro', 2024, 12, 33, 494), ('se', 2024, 122, 21, 1340), ('si', 2024, 11, 9, 99), ('sk', 2024, 24, 15, 292),
             ('be', 2019, 21, 21, 158), ('gb', 2019, 25, 73, 591), ('ie', 2019, 12, 11, 59),
             ('it', 2019, 18, 73, 1076), ('pl', 2019, 9, 51, 866),
-            ('at', 2014, 9, 18, 348), ('cz', 2014, 38, 21, 849), ('es', 2014, 39, 54, 2106),
-            ('ie', 2014, 10, 11, 41), ('lu', 2014, 9, 6, 54), ('pl', 2014, 12, 51, 1277), ('pt', 2014, 16, 21, 336),
+            ('at', 2014, 9, 18, 348), ('be', 2014, 24, 21, 179), ('cz', 2014, 38, 21, 849), ('es', 2014, 39, 54, 2106),
+            ('fr', 2014, 101, 74, 3753), ('ie', 2014, 10, 11, 41), ('lu', 2014, 9, 6, 54), ('pl', 2014, 12, 51, 1277), ('pt', 2014, 16, 21, 336),
             ('si', 2014, 16, 8, 118),
         ]:
             with self.subTest(country=cc, year=year):
@@ -89,7 +90,7 @@ class CountryTest(unittest.TestCase):
                     self.assertNotIn('list_vote_target', row)
                 else:
                     self.assertEqual(row['list_vote_target'], 'list_or_candidates' if cc == 'lu' else target)
-                self.assertEqual(row['electoral_districts'], {'be': 3, 'gb': 12, 'ie': 3, 'it': 5, 'pl': 13}.get(cc, 1))
+                self.assertEqual(row['electoral_districts'], {'be': 3, 'fr': 8 if year == 2014 else 1, 'gb': 12, 'ie': 3, 'it': 5, 'pl': 13}.get(cc, 1))
                 self.assertEqual(len(row['districts']), row['electoral_districts'])
                 self.assertEqual(sum(d['elected_candidates'] for d in row['districts'].values()), seats)
                 self.assertEqual(row['seats'], seats)
@@ -117,9 +118,12 @@ class CountryTest(unittest.TestCase):
                     other = {'es': 361567 if year == 2014 else 124655, 'bg': 63810}.get(cc, 0)
                     self.assertEqual(credited + other, row['valid_ballots'])
                 if cc == 'be':
-                    # One label spans two colleges and four pairs of labels share list numbers.
-                    self.assertEqual(sum(v > 0 for g in groups for v in g['district_candidates'].values()), 22)
-                    self.assertEqual(len({g['list_number'] for g in groups}), 17)
+                    # One label spans two colleges. Some lists share numbers across colleges.
+                    self.assertEqual(sum(v > 0 for g in groups for v in g['district_candidates'].values()),
+                                     25 if year == 2014 else 22)
+                    self.assertEqual(len({g['list_number'] for g in groups}), 21 if year == 2014 else 17)
+                    if year == 2014:
+                        self.assertEqual(row['valid_ballots'], 6690711)
                 if year == 2019:
                     self.assertEqual(row['valid_ballots'], {'be': 6732157, 'gb': 17199701, 'ie': 1678003,
                                                             'it': 26784578, 'pl': 13647311}[cc])
@@ -137,7 +141,7 @@ class CountryTest(unittest.TestCase):
                     self.assertEqual(row['candidate_basis'], 'list_entries')
                     self.assertEqual(sum(v > 0 for g in groups for v in g['district_candidates'].values()),
                                      78 if year == 2019 else 59)
-                if cc in ('be', 'gb', 'ie', 'it', 'pl'):
+                if row['electoral_districts'] > 1:
                     local_groups = groups + [independent]
                     for field, local in [('votes', 'valid_ballots'), ('seats', 'elected_candidates'),
                                          ('candidates', 'candidates')]:
@@ -147,7 +151,21 @@ class CountryTest(unittest.TestCase):
                         for code, district in row['districts'].items():
                             self.assertEqual(sum(g['district_' + field][code] for g in local_groups), district[local])
                 self.assertEqual(sum(g['seats'] for g in groups) + independent['seats'], seats)
-                if cc in ('es', 'fr', 'hu', 'pt'):
+                if cc == 'fr' and year == 2014:
+                    self.assertEqual(row['valid_ballots'], 18955761)
+                    self.assertEqual(sum(v > 0 for g in groups for v in g['district_candidates'].values()), 193)
+                    for code, seats_here in enumerate((10, 9, 9, 10, 13, 5, 15, 3), 1):
+                        district = row['districts'][str(code)]
+                        self.assertEqual(district['elected_candidates'], seats_here)
+                        last = min(Fraction(g['district_votes'][str(code)], g['district_seats'][str(code)])
+                                   for g in groups if g['district_seats'][str(code)])
+                        for g in groups:
+                            votes, won = g['district_votes'][str(code)], g['district_seats'][str(code)]
+                            if votes * 20 < district['valid_ballots']:
+                                self.assertEqual(won, 0)
+                            else:
+                                self.assertLess(Fraction(votes, won + 1), last)
+                elif cc in ('es', 'fr', 'hu', 'pt'):
                     self.assertEqual({g['list_number'] for g in groups}, set(range(1, lists + 1)))
                     # Check the final seat against every eligible list's next quotient.
                     last = min(Fraction(g['votes'], g['seats']) for g in groups if g['seats'])
@@ -192,8 +210,9 @@ class CountryTest(unittest.TestCase):
 
     def test_european_list_results_2014_and_2019(self):
         for cc, year, lists, seats, candidates, votes in [
-                ('cy', 2014, 10, 6, 61, 258914), ('dk', 2014, 8, 13, 100, 2276694),
-                ('fi', 2014, 14, 13, 251, 1728294), ('hr', 2014, 25, 11, 275, 921904),
+                ('bg', 2014, 21, 17, 313, 2239430), ('cy', 2014, 10, 6, 61, 258914), ('dk', 2014, 8, 13, 100, 2276694),
+                ('fi', 2014, 14, 13, 251, 1728294), ('gr', 2014, 43, 21, 1298, 5715985),
+                ('hr', 2014, 25, 11, 275, 921904),
                 ('hu', 2014, 8, 21, 274, 2319493), ('lv', 2014, 14, 8, 170, 440288),
                 ('mt', 2014, 7, 6, 32, 251851), ('nl', 2014, 19, 26, 345, 4753746),
                 ('se', 2014, 22, 20, 376, 3716778), ('sk', 2014, 29, 13, 332, 560603),
@@ -218,7 +237,7 @@ class CountryTest(unittest.TestCase):
             if cc == 'cz':
                 self.assertEqual({g['list_number'] for g in groups}, set(range(1, 41)) - {20})
             if cc in ('bg', 'cy', 'mt', 'ro'):
-                people, votes_cast = {'bg': (6, 73317), 'cy': (8, 4193) if year == 2014 else (3, 1815),
+                people, votes_cast = {'bg': (3, 21213) if year == 2014 else (6, 73317), 'cy': (8, 4193) if year == 2014 else (3, 1815),
                                       'mt': (0, 0) if year == 2014 else (5, 2674), 'ro': (3, 348831)}[cc]
                 self.assertEqual(row['results']['independents'], dict(candidates=people, votes=votes_cast, seats=0))
             district, = row['districts'].values()
@@ -237,7 +256,7 @@ class CountryTest(unittest.TestCase):
                     total = 218177
                 if key == 'votes' and cc == 'es':
                     total += 216736  # Blank ballots count as valid.
-                if key == 'votes' and cc == 'bg':
+                if key == 'votes' and cc == 'bg' and year == 2019:
                     total += 61029 + 21  # None of the above and the published discrepancy.
                     self.assertIn('valid_ballots', {f['field'] for f in row['flags']})
                 field = 'valid_ballots' if key == 'votes' else key

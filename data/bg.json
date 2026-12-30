@@ -12,10 +12,254 @@
     "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138242",
     "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv",
     "https://results.elections.europa.eu/data-sheets/csv/2019-2024/election-results/results-parties/results-parties-bg.csv",
-    "https://results.elections.europa.eu/data-sheets/csv/2019-2024/election-results/seats-breakdown-parties/bg.csv"
+    "https://results.elections.europa.eu/data-sheets/csv/2019-2024/election-results/seats-breakdown-parties/bg.csv",
+    "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=82965",
+    "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=85357",
+    "https://dv.parliament.bg/DVPics/2014/45_14/prilojenie%20CIK.pdf",
+    "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=85428",
+    "https://arquivo.pt/wayback/20230217142134id_/https://results.cik.bg/ep2014/rezultati/",
+    "https://results.elections.europa.eu/data-sheets/json/turnout.json",
+    "https://results.elections.europa.eu/data-sheets/json/2014-2019/election-results/bg.json",
+    "https://results.elections.europa.eu/data-sheets/csv/2014-2019/election-results/parties.csv",
+    "https://bntnews.bg/bg/a/251365-tsik-obyavyava-poimenno-evrodeputatite",
+    "https://bntnews.bg/bg/a/v-ochakvane-na-nominatsiyata-za-blgarski-evrokomisar",
+    "https://bntnews.bg/bg/a/gerb-i-sds-obyavikha-listata-si-za-evropeyskite-izbori",
+    "https://arquivo.pt/wayback/20140914040856id_/http://www.europarl.europa.eu/meps/pt/directory.html?filter=P&leg=0",
+    "https://arquivo.pt/wayback/20150816165714id_/http://www.europarl.europa.eu/meps/pt/full-list.html?filter=P&leg=",
+    "https://www.europarl.europa.eu/meps/en/directory/8",
+    "https://www.europarl.europa.eu/meps/en/directory/9",
+    "https://www.europarl.europa.eu/meps/en/directory/10"
   ],
   "retrieved_on": "2026-12-30",
   "elections": {
+    "bg:election:european-parliament:2014": {
+      "election_date": "2014-05-25",
+      "list_vote_target": "list",
+      "turnout_basis": "unverified",
+      "voters": 2361943,
+      "turnout_percent": 35.84,
+      "valid_ballots": 2239430,
+      "invalid_ballots": 122536,
+      "electoral_districts": 1,
+      "candidates": 313,
+      "candidate_basis": "stood",
+      "seats": 17,
+      "districts": {
+        "1": {
+          "name": "България",
+          "elected_candidates": 17,
+          "voters": 2361943,
+          "valid_ballots": 2239430,
+          "candidates": 313
+        }
+      },
+      "results": {
+        "source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=85357",
+        "candidates_source": "https://arquivo.pt/wayback/20230217142134id_/https://results.cik.bg/ep2014/rezultati/",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "БЪЛГАРСКАТА ЛЕВИЦА",
+            "kind": "party_or_association",
+            "list_number": 1,
+            "votes": 11014,
+            "candidates": 17,
+            "seats": 0
+          },
+          {
+            "name": "ПП ГЛАС НАРОДЕН",
+            "kind": "party_or_association",
+            "list_number": 2,
+            "votes": 22440,
+            "candidates": 17,
+            "seats": 0
+          },
+          {
+            "name": "ПАРТИЯ НА ЗЕЛЕНИТЕ",
+            "kind": "party_or_association",
+            "list_number": 3,
+            "votes": 5218,
+            "candidates": 14,
+            "seats": 0
+          },
+          {
+            "name": "ПП ЗЕЛЕНА ПАРТИЯ",
+            "kind": "party_or_association",
+            "list_number": 4,
+            "votes": 7989,
+            "candidates": 17,
+            "seats": 0
+          },
+          {
+            "name": "Християндемократическа партия на България",
+            "kind": "party_or_association",
+            "list_number": 6,
+            "votes": 2964,
+            "candidates": 8,
+            "seats": 0
+          },
+          {
+            "name": "БЪЛГАРСКА НАЦИОНАЛНО-ПАТРИОТИЧНА ПАРТИЯ",
+            "kind": "party_or_association",
+            "list_number": 8,
+            "votes": 3000,
+            "candidates": 4,
+            "seats": 0
+          },
+          {
+            "name": "СИНЬО ЕДИНСТВО",
+            "kind": "party_or_association",
+            "list_number": 9,
+            "votes": 10786,
+            "candidates": 17,
+            "seats": 0
+          },
+          {
+            "name": "РЕФОРМАТОРСКИ БЛОК",
+            "kind": "party_or_association",
+            "list_number": 10,
+            "votes": 144532,
+            "candidates": 17,
+            "seats": 1
+          },
+          {
+            "name": "ПП НАЦИОНАЛЕН ФРОНТ ЗА СПАСЕНИЕ НА БЪЛГАРИЯ(ПП НФСБ)",
+            "kind": "party_or_association",
+            "list_number": 11,
+            "votes": 68376,
+            "candidates": 17,
+            "seats": 0
+          },
+          {
+            "name": "ПП БАСТА",
+            "kind": "party_or_association",
+            "list_number": 12,
+            "votes": 7330,
+            "candidates": 14,
+            "seats": 0
+          },
+          {
+            "name": "АБВ - АЛТЕРНАТИВА ЗА БЪЛГАРСКО ВЪЗРАЖДАНЕ",
+            "kind": "party_or_association",
+            "list_number": 13,
+            "votes": 90061,
+            "candidates": 17,
+            "seats": 0
+          },
+          {
+            "name": "КОАЛИЦИЯ ЗА БЪЛГАРИЯ",
+            "kind": "party_or_association",
+            "list_number": 15,
+            "votes": 424037,
+            "candidates": 17,
+            "seats": 4
+          },
+          {
+            "name": "Коалиция КОД - Антония Първанова, Илиана Раева - ОБ, НДСВ, СДП",
+            "kind": "party_or_association",
+            "list_number": 17,
+            "votes": 20487,
+            "candidates": 17,
+            "seats": 0
+          },
+          {
+            "name": "ПП ГЕРБ",
+            "kind": "party_or_association",
+            "list_number": 18,
+            "votes": 680838,
+            "candidates": 17,
+            "seats": 6
+          },
+          {
+            "name": "ПП АТАКА",
+            "kind": "party_or_association",
+            "list_number": 20,
+            "votes": 66210,
+            "candidates": 17,
+            "seats": 0
+          },
+          {
+            "name": "СЪЮЗ НА КОМУНИСТИТЕ В БЪЛГАРИЯ",
+            "kind": "party_or_association",
+            "list_number": 21,
+            "votes": 3217,
+            "candidates": 2,
+            "seats": 0
+          },
+          {
+            "name": "БКП",
+            "kind": "party_or_association",
+            "list_number": 25,
+            "votes": 9318,
+            "candidates": 17,
+            "seats": 0
+          },
+          {
+            "name": "ЗЕЛЕНИТЕ",
+            "kind": "party_or_association",
+            "list_number": 27,
+            "votes": 12547,
+            "candidates": 16,
+            "seats": 0
+          },
+          {
+            "name": "БЪЛГАРИЯ БЕЗ ЦЕНЗУРА,ВМРО,ЗНС,ГЕРГЬОВДЕН",
+            "kind": "party_or_association",
+            "list_number": 28,
+            "votes": 238629,
+            "candidates": 17,
+            "seats": 2
+          },
+          {
+            "name": "ДПС - Движение за права и свободи",
+            "kind": "party_or_association",
+            "list_number": 29,
+            "votes": 386725,
+            "candidates": 17,
+            "seats": 4
+          },
+          {
+            "name": "Коалиция НАЦИОНАЛИСТИЧЕСКИ ПАРТИИ НА БЪЛГАРИЯ (НПБ)",
+            "kind": "party_or_association",
+            "list_number": 30,
+            "votes": 2499,
+            "candidates": 14,
+            "seats": 0
+          }
+        ],
+        "independents": {
+          "votes": 21213,
+          "candidates": 3,
+          "seats": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "turnout_basis",
+          "checked_on": "2026-12-30",
+          "source": "https://results.elections.europa.eu/data-sheets/json/turnout.json",
+          "comment": "The European Parliament reports turnout of 35.84%. Dividing the signature count by the initial rolls gives 36.10%, or 35.79% after adding election-day entries. The denominator remains unverified."
+        },
+        {
+          "field": "voters",
+          "checked_on": "2026-12-30",
+          "source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=85357",
+          "comment": "CIK records 2,361,943 signatures and 2,361,966 ballots in the boxes. The combined valid and invalid count matches the box total, 23 above the signatures."
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-30",
+          "source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=85428",
+          "comment": "The initial declaration omits position 2 on list 29 and includes position 5. We retain all original positions and the declared awards. The separate decision explaining that omission remains unchecked."
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-30",
+          "source": "https://results.elections.europa.eu/data-sheets/json/2014-2019/election-results/bg.json",
+          "comment": "The European Parliament gives 18.93% for BG04 and 16.29% for the remaining lists and independents. Rounding the national counts to two decimal places gives 18.94% and 16.28% respectively."
+        }
+      ]
+    },
     "bg:election:european-parliament:2019": {
       "election_date": "2019-05-26",
       "list_vote_target": "list",

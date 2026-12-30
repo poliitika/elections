@@ -4,11 +4,13 @@
     "https://elections.europa.eu/en/how-to-vote/be/",
     "https://elections.fgov.be/candidats-comment-etre-candidat/parlement-europeen",
     "https://elections.fgov.be/electeurs-comment-voter/vote-papier",
+    "https://elections.fgov.be/elections-du-25-mai-2014-tableaux-des-resultats",
     "https://elections.fgov.be/elections-du-26-mai-2019-tableaux-des-resultats",
     "https://elections.fgov.be/elections-du-9-juin-2024-tableaux-des-resultats",
     "https://elections.fgov.be/informations-generales-depouillement-repartition-des-sieges-et-designation-des-elus/parlement",
     "https://elections.fgov.be/informations-generales-resultats/brochures-officielles-des-resultats",
     "https://elections.fgov.be/legislation-structure-et-fonctionnement-electoral-et-parlementaire-belges/depouillement-repartition",
+    "https://elections.fgov.be/legislation/lois",
     "https://elections.fgov.be/sites/2019.elections.fgov.be/files/inline-files/EU_K_v2.xlsx",
     "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/Brochure%20Officielle_EU_2024.pdf",
     "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/EU1_CdtParCanton_2024.xlsx",
@@ -43,18 +45,33 @@
     "https://elections.fgov.be/sites/default/files/inline-files/EU7_CdtParCanton.xlsx",
     "https://elections.fgov.be/sites/default/files/inline-files/EU8_CdtParCanton.xlsx",
     "https://elections.fgov.be/sites/default/files/inline-files/EU9_CdtParCanton.xlsx",
+    "https://elections.fgov.be/sites/default/files/inline-files/EU_12025_Elus.xls",
+    "https://elections.fgov.be/sites/default/files/inline-files/EU_21004_VotesNom.xls",
+    "https://elections.fgov.be/sites/default/files/inline-files/EU_25072_VotesNom.xls",
+    "https://elections.fgov.be/sites/default/files/inline-files/EU_53053_VotesNom.xls",
+    "https://elections.fgov.be/sites/default/files/inline-files/EU_62063_VotesNom.xls",
+    "https://elections.fgov.be/sites/default/files/inline-files/EU_63023_Elus.xls",
+    "https://elections.fgov.be/sites/default/files/inline-files/EU_81001_VotesNom.xls",
+    "https://elections.fgov.be/sites/default/files/inline-files/EU_92094_Elus.xls",
+    "https://elections.fgov.be/sites/default/files/inline-files/EU_92094_VotesNom.xls",
     "https://elections.fgov.be/sites/default/files/inline-files/EU_CEListes.xlsx",
     "https://elections.fgov.be/sites/default/files/inline-files/EU_CEListesRoyaume.xlsx",
+    "https://elections.fgov.be/sites/default/files/inline-files/EU_CEetSieges.xls",
     "https://elections.fgov.be/sites/default/files/inline-files/EU_L12025.xlsx",
     "https://elections.fgov.be/sites/default/files/inline-files/EU_L63023.xlsx",
     "https://elections.fgov.be/sites/default/files/inline-files/EU_L92094.xlsx",
+    "https://elections.fgov.be/sites/default/files/inline-files/EU_TauxParticip.xls",
     "https://elections.fgov.be/sites/default/files/inline-files/EU_TauxParticip.xlsx",
     "https://ibz.be/fr/declaration-de-confidentialite",
     "https://resultatselection.belgium.be/fr/XmlOverview/Index",
+    "https://resultatselection.belgium.be/xml/2014_ParlementEurope.xml",
     "https://resultatselection.belgium.be/xml/2019_ParlementEurope.xml",
     "https://results.elections.europa.eu/data-sheets/csv/2019-2024/election-results/parties.csv",
     "https://results.elections.europa.eu/data-sheets/csv/2019-2024/election-results/results-parties/results-parties-be.csv",
-    "https://results.elections.europa.eu/data-sheets/csv/2019-2024/election-results/seats-breakdown-parties/be.csv"
+    "https://results.elections.europa.eu/data-sheets/csv/2019-2024/election-results/seats-breakdown-parties/be.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv",
+    "https://www.ejustice.just.fgov.be/eli/loi/1989/03/23/1989000145/justel",
+    "https://www.europarl.europa.eu/legal-notice/en/"
   ],
   "retrieved_on": "2026-12-30",
   "elections": {
@@ -1199,6 +1216,650 @@
           "checked_on": "2026-12-30",
           "source": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/Brochure%20Officielle_EU_2024.pdf",
           "comment": "The heading on p. 227 says 20. The page lists 22 names, all of whom agree with the 13 Dutch, eight French and one German college winners in section IV."
+        }
+      ]
+    },
+    "be:election:european-parliament:2014": {
+      "election_date": "2014-05-25",
+      "list_vote_target": "list",
+      "turnout_denominator": 7948854,
+      "turnout_basis": "all_registered",
+      "voters": 7125161,
+      "turnout_percent": 89.64,
+      "valid_ballots": 6690711,
+      "invalid_ballots": 434450,
+      "electoral_districts": 3,
+      "candidates": 179,
+      "candidate_basis": "stood",
+      "seats": 21,
+      "districts": {
+        "L12025": {
+          "name": "Nederlands Kiescollege",
+          "allocated_seats": 12,
+          "elected_candidates": 12,
+          "valid_ballots": 4212069,
+          "candidates": 84
+        },
+        "L92094": {
+          "name": "Collège électoral français",
+          "allocated_seats": 8,
+          "elected_candidates": 8,
+          "valid_ballots": 2440046,
+          "candidates": 89
+        },
+        "L63023": {
+          "name": "Collège électoral germanophone",
+          "allocated_seats": 1,
+          "elected_candidates": 1,
+          "valid_ballots": 38596,
+          "candidates": 6
+        }
+      },
+      "results": {
+        "source": "https://elections.fgov.be/sites/default/files/inline-files/EU_CEetSieges.xls",
+        "candidates_source": "https://resultatselection.belgium.be/xml/2014_ParlementEurope.xml",
+        "district_votes_source": "https://elections.fgov.be/sites/default/files/inline-files/EU_CEetSieges.xls",
+        "district_candidates_source": "https://resultatselection.belgium.be/xml/2014_ParlementEurope.xml",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "MR",
+            "kind": "party_or_association",
+            "list_number": 1,
+            "votes": 661332,
+            "district_votes": {
+              "L12025": 0,
+              "L92094": 661332,
+              "L63023": 0
+            },
+            "seats": 3,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 3,
+              "L63023": 0
+            },
+            "candidates": 8,
+            "district_candidates": {
+              "L12025": 0,
+              "L92094": 8,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "PFF",
+            "kind": "party_or_association",
+            "list_number": 1,
+            "votes": 6197,
+            "district_votes": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 6197
+            },
+            "seats": 0,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 0
+            },
+            "candidates": 1,
+            "district_candidates": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 1
+            }
+          },
+          {
+            "name": "GROEN",
+            "kind": "party_or_association",
+            "list_number": 2,
+            "votes": 447391,
+            "district_votes": {
+              "L12025": 447391,
+              "L92094": 0,
+              "L63023": 0
+            },
+            "seats": 1,
+            "district_seats": {
+              "L12025": 1,
+              "L92094": 0,
+              "L63023": 0
+            },
+            "candidates": 12,
+            "district_candidates": {
+              "L12025": 12,
+              "L92094": 0,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "VLAAMS BELANG",
+            "kind": "party_or_association",
+            "list_number": 3,
+            "votes": 284856,
+            "district_votes": {
+              "L12025": 284856,
+              "L92094": 0,
+              "L63023": 0
+            },
+            "seats": 1,
+            "district_seats": {
+              "L12025": 1,
+              "L92094": 0,
+              "L63023": 0
+            },
+            "candidates": 12,
+            "district_candidates": {
+              "L12025": 12,
+              "L92094": 0,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "PRO DG",
+            "kind": "party_or_association",
+            "list_number": 4,
+            "votes": 5106,
+            "district_votes": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 5106
+            },
+            "seats": 0,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 0
+            },
+            "candidates": 1,
+            "district_candidates": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 1
+            }
+          },
+          {
+            "name": "VIVANT",
+            "kind": "party_or_association",
+            "list_number": 5,
+            "votes": 3319,
+            "district_votes": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 3319
+            },
+            "seats": 0,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 0
+            },
+            "candidates": 1,
+            "district_candidates": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 1
+            }
+          },
+          {
+            "name": "FDF",
+            "kind": "party_or_association",
+            "list_number": 6,
+            "votes": 82540,
+            "district_votes": {
+              "L12025": 0,
+              "L92094": 82540,
+              "L63023": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 0
+            },
+            "candidates": 8,
+            "district_candidates": {
+              "L12025": 0,
+              "L92094": 8,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "open vld",
+            "kind": "party_or_association",
+            "list_number": 7,
+            "votes": 859099,
+            "district_votes": {
+              "L12025": 859099,
+              "L92094": 0,
+              "L63023": 0
+            },
+            "seats": 3,
+            "district_seats": {
+              "L12025": 3,
+              "L92094": 0,
+              "L63023": 0
+            },
+            "candidates": 12,
+            "district_candidates": {
+              "L12025": 12,
+              "L92094": 0,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "ECOLO",
+            "kind": "party_or_association",
+            "list_number": 9,
+            "votes": 291625,
+            "district_votes": {
+              "L12025": 0,
+              "L92094": 285196,
+              "L63023": 6429
+            },
+            "seats": 1,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 1,
+              "L63023": 0
+            },
+            "candidates": 9,
+            "district_candidates": {
+              "L12025": 0,
+              "L92094": 8,
+              "L63023": 1
+            }
+          },
+          {
+            "name": "PS",
+            "kind": "party_or_association",
+            "list_number": 10,
+            "votes": 714645,
+            "district_votes": {
+              "L12025": 0,
+              "L92094": 714645,
+              "L63023": 0
+            },
+            "seats": 3,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 3,
+              "L63023": 0
+            },
+            "candidates": 8,
+            "district_candidates": {
+              "L12025": 0,
+              "L92094": 8,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "SP",
+            "kind": "party_or_association",
+            "list_number": 10,
+            "votes": 5835,
+            "district_votes": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 5835
+            },
+            "seats": 0,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 0
+            },
+            "candidates": 1,
+            "district_candidates": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 1
+            }
+          },
+          {
+            "name": "SP.A",
+            "kind": "party_or_association",
+            "list_number": 12,
+            "votes": 555348,
+            "district_votes": {
+              "L12025": 555348,
+              "L92094": 0,
+              "L63023": 0
+            },
+            "seats": 1,
+            "district_seats": {
+              "L12025": 1,
+              "L92094": 0,
+              "L63023": 0
+            },
+            "candidates": 12,
+            "district_candidates": {
+              "L12025": 12,
+              "L92094": 0,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "N-VA",
+            "kind": "party_or_association",
+            "list_number": 13,
+            "votes": 1123355,
+            "district_votes": {
+              "L12025": 1123355,
+              "L92094": 0,
+              "L63023": 0
+            },
+            "seats": 4,
+            "district_seats": {
+              "L12025": 4,
+              "L92094": 0,
+              "L63023": 0
+            },
+            "candidates": 12,
+            "district_candidates": {
+              "L12025": 12,
+              "L92094": 0,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "CDH",
+            "kind": "party_or_association",
+            "list_number": 14,
+            "votes": 277246,
+            "district_votes": {
+              "L12025": 0,
+              "L92094": 277246,
+              "L63023": 0
+            },
+            "seats": 1,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 1,
+              "L63023": 0
+            },
+            "candidates": 8,
+            "district_candidates": {
+              "L12025": 0,
+              "L92094": 8,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "CSP",
+            "kind": "party_or_association",
+            "list_number": 14,
+            "votes": 11710,
+            "district_votes": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 11710
+            },
+            "seats": 1,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 1
+            },
+            "candidates": 1,
+            "district_candidates": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 1
+            }
+          },
+          {
+            "name": "CD&V",
+            "kind": "party_or_association",
+            "list_number": 15,
+            "votes": 840783,
+            "district_votes": {
+              "L12025": 840783,
+              "L92094": 0,
+              "L63023": 0
+            },
+            "seats": 2,
+            "district_seats": {
+              "L12025": 2,
+              "L92094": 0,
+              "L63023": 0
+            },
+            "candidates": 12,
+            "district_candidates": {
+              "L12025": 12,
+              "L92094": 0,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "Parti Populaire",
+            "kind": "party_or_association",
+            "list_number": 16,
+            "votes": 145909,
+            "district_votes": {
+              "L12025": 0,
+              "L92094": 145909,
+              "L63023": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 0
+            },
+            "candidates": 8,
+            "district_candidates": {
+              "L12025": 0,
+              "L92094": 8,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "PVDA+",
+            "kind": "party_or_association",
+            "list_number": 17,
+            "votes": 101237,
+            "district_votes": {
+              "L12025": 101237,
+              "L92094": 0,
+              "L63023": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 0
+            },
+            "candidates": 12,
+            "district_candidates": {
+              "L12025": 12,
+              "L92094": 0,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "PTB-GO!",
+            "kind": "party_or_association",
+            "list_number": 18,
+            "votes": 133811,
+            "district_votes": {
+              "L12025": 0,
+              "L92094": 133811,
+              "L63023": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 0
+            },
+            "candidates": 8,
+            "district_candidates": {
+              "L12025": 0,
+              "L92094": 8,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "Stand Up USE",
+            "kind": "party_or_association",
+            "list_number": 20,
+            "votes": 7970,
+            "district_votes": {
+              "L12025": 0,
+              "L92094": 7970,
+              "L63023": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 0
+            },
+            "candidates": 8,
+            "district_candidates": {
+              "L12025": 0,
+              "L92094": 8,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "MG",
+            "kind": "party_or_association",
+            "list_number": 22,
+            "votes": 4705,
+            "district_votes": {
+              "L12025": 0,
+              "L92094": 4705,
+              "L63023": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 0
+            },
+            "candidates": 8,
+            "district_candidates": {
+              "L12025": 0,
+              "L92094": 8,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "VEGA",
+            "kind": "party_or_association",
+            "list_number": 24,
+            "votes": 15208,
+            "district_votes": {
+              "L12025": 0,
+              "L92094": 15208,
+              "L63023": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 0
+            },
+            "candidates": 8,
+            "district_candidates": {
+              "L12025": 0,
+              "L92094": 8,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "LA DROITE",
+            "kind": "party_or_association",
+            "list_number": 26,
+            "votes": 38813,
+            "district_votes": {
+              "L12025": 0,
+              "L92094": 38813,
+              "L63023": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 0
+            },
+            "candidates": 8,
+            "district_candidates": {
+              "L12025": 0,
+              "L92094": 8,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "DEBOUT LES BELGES",
+            "kind": "party_or_association",
+            "list_number": 28,
+            "votes": 72671,
+            "district_votes": {
+              "L12025": 0,
+              "L92094": 72671,
+              "L63023": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 0
+            },
+            "candidates": 1,
+            "district_candidates": {
+              "L12025": 0,
+              "L92094": 1,
+              "L63023": 0
+            }
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0,
+          "district_votes": {
+            "L12025": 0,
+            "L92094": 0,
+            "L63023": 0
+          },
+          "district_seats": {
+            "L12025": 0,
+            "L92094": 0,
+            "L63023": 0
+          },
+          "district_candidates": {
+            "L12025": 0,
+            "L92094": 0,
+            "L63023": 0
+          }
+        }
+      },
+      "flags": [
+        {
+          "field": "voters",
+          "checked_on": "2026-12-30",
+          "source": "https://elections.fgov.be/sites/default/files/inline-files/EU_TauxParticip.xls",
+          "comment": "Column F totals 7,125,164, three above the sum of valid and blank or invalid ballots in canton 83012. Column E totals 7,125,187. We retained 7,125,161 from the national XML, which agrees with all 209 canton XML returns and the workbook’s ballot categories."
+        },
+        {
+          "field": "districts",
+          "checked_on": "2026-12-30",
+          "source": "https://resultatselection.belgium.be/xml/2014_ParlementEurope.xml",
+          "comment": "Three electoral colleges allocated seats. Nine canton returns include both Dutch and French lists. Turnout is national."
+        },
+        {
+          "field": "candidates",
+          "checked_on": "2026-12-30",
+          "source": "https://resultatselection.belgium.be/xml/2014_ParlementEurope.xml",
+          "comment": "The 179 principal positions on 25 college lists were eligible for initial seats. The 157 substitute positions are excluded."
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-30",
+          "source": "https://resultatselection.belgium.be/xml/2014_ParlementEurope.xml",
+          "comment": "Number 9 has the same label in the French and German colleges, giving 24 national rows. Seven canton returns abbreviate Dutch list 3 to its initials. The full label follows the college return."
         }
       ]
     }

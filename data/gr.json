@@ -124,9 +124,384 @@
     "https://www.dsanet.gr/Epikairothta/Nomothesia/n4255_14.htm",
     "https://www.nomoskopio.gr/n_4255_14_6.php",
     "https://www.protothema.gr/euroekloges-2019/article/887933/apotelesmata-euroekloges-2019-ta-epomena-vimata-meta-tis-26-maiou/",
-    "https://www.protothema.gr/euroekloges-2019/article/889947/poia-einai-ta-40-kommata-pou-tha-summetashoun-stis-euroekloges-kai-poia-kopikan-apo-ton-areio-pago/"
+    "https://www.protothema.gr/euroekloges-2019/article/889947/poia-einai-ta-40-kommata-pou-tha-summetashoun-stis-euroekloges-kai-poia-kopikan-apo-ton-areio-pago/",
+    "https://ekloges-prev.singularlogic.eu/may2014/e/public/index.html",
+    "https://ekloges-prev.singularlogic.eu/may2014/dyn/e/epik_1.js",
+    "https://ekloges-prev.singularlogic.eu/may2014/stat/e/epik_1.js",
+    "https://ekloges-prev.singularlogic.eu/may2014/stat/e/statics.js",
+    "https://ekloges-prev.singularlogic.eu/may2014/dyn/e/ep_1.js",
+    "https://ekloges-prev.singularlogic.eu/may2014/dyn/e/party_2.js",
+    "https://ekloges-prev.singularlogic.eu/may2014/stat/e/cd_0.js",
+    "https://ekloges-prev.singularlogic.eu/may2014/dyn/e/epik_ec_1.js",
+    "https://ekloges-prev.singularlogic.eu/may2014/dyn/e/21.js",
+    "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv"
   ],
   "elections": {
+    "gr:election:european-parliament:2014": {
+      "election_date": "2014-05-25",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 10013834,
+      "voters": 5941636,
+      "turnout_percent": 59.33,
+      "valid_ballots": 5715985,
+      "candidates": 1298,
+      "invalid_ballots": 225651,
+      "electoral_districts": 1,
+      "candidate_basis": "stood",
+      "voting_districts": 22612,
+      "seats": 21,
+      "districts": {
+        "1": {
+          "name": "Επικράτεια",
+          "elected_candidates": 21,
+          "turnout_denominator": 10013834,
+          "voters": 5941636,
+          "turnout_percent": 59.33,
+          "valid_ballots": 5715985,
+          "candidates": 1298
+        }
+      },
+      "results": {
+        "source": "https://ekloges-prev.singularlogic.eu/may2014/dyn/e/epik_1.js",
+        "candidates_source": "https://ekloges-prev.singularlogic.eu/may2014/stat/e/cd_0.js",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Νέα Δημοκρατία",
+            "kind": "party_or_association",
+            "votes": 1298948,
+            "seats": 5,
+            "candidates": 42
+          },
+          {
+            "name": "ΣΥΝΑΣΠΙΣΜΟΣ ΡΙΖΟΣΠΑΣΤΙΚΗΣ ΑΡΙΣΤΕΡΑΣ-ΣΥΡΙΖΑ",
+            "kind": "party_or_association",
+            "votes": 1518376,
+            "seats": 6,
+            "candidates": 42
+          },
+          {
+            "name": "Λαικός Σύνδεσμος - Χρυσή Αυγή",
+            "kind": "party_or_association",
+            "votes": 536913,
+            "seats": 3,
+            "candidates": 42
+          },
+          {
+            "name": "Δημοκρατική Αριστερά - Προοδευτική Συνεργασία",
+            "kind": "party_or_association",
+            "votes": 68630,
+            "seats": 0,
+            "candidates": 42
+          },
+          {
+            "name": "Κ.Κ.Ε. - ΚΟΜΜΟΥΝΙΣΤΙΚΟ ΚΟΜΜΑ ΕΛΛΑΔΑΣ",
+            "kind": "party_or_association",
+            "votes": 349342,
+            "seats": 2,
+            "candidates": 42
+          },
+          {
+            "name": "Ενωση Κεντρώων",
+            "kind": "party_or_association",
+            "votes": 36804,
+            "seats": 0,
+            "candidates": 42
+          },
+          {
+            "name": "Αντικαπιταλιστική Αριστερή Συνεργασία (ΑΝΤ.ΑΡ.ΣΥ.Α.)",
+            "kind": "party_or_association",
+            "votes": 41299,
+            "seats": 0,
+            "candidates": 42
+          },
+          {
+            "name": "ΟΡΓΑΝΩΣΗ ΚΟΜΜΟΥΝΙΣΤΩΝ ΔΙΕΘΝΙΣΤΩΝ ΕΛΛΑΔΑΣ",
+            "kind": "party_or_association",
+            "votes": 3045,
+            "seats": 0,
+            "candidates": 20
+          },
+          {
+            "name": "Α.Σ.Κ.Ε.",
+            "kind": "party_or_association",
+            "votes": 3627,
+            "seats": 0,
+            "candidates": 10
+          },
+          {
+            "name": "Σύνδεσμος Εθνικής Ενότητας",
+            "kind": "party_or_association",
+            "votes": 17146,
+            "seats": 0,
+            "candidates": 42
+          },
+          {
+            "name": "ΚΟΙΝΩΝΙΑ",
+            "kind": "party_or_association",
+            "votes": 34487,
+            "seats": 0,
+            "candidates": 42
+          },
+          {
+            "name": "Κ.Ε.ΑΝ. ΚΙΝΗΜΑ ΕΘΝΙΚΗΣ ΑΝΤΙΣΤΑΣΗΣ",
+            "kind": "party_or_association",
+            "votes": 2383,
+            "seats": 0,
+            "candidates": 23
+          },
+          {
+            "name": "ΚΟΜΜΑ ΙΣΟΤΗΤΑΣ ΕΙΡΗΝΗΣ ΚΑΙ ΦΙΛΙΑΣ",
+            "kind": "party_or_association",
+            "votes": 42792,
+            "seats": 0,
+            "candidates": 38
+          },
+          {
+            "name": "ΛΑΪΚΟΣ ΟΡΘΟΔΟΞΟΣ ΣΥΝΑΓΕΡΜΟΣ (ΛΑ.Ο.Σ.)",
+            "kind": "party_or_association",
+            "votes": 154029,
+            "seats": 0,
+            "candidates": 41
+          },
+          {
+            "name": "Κόμμα Ελλήνων Κυνηγών (Φύση - Κυνήγι - Ψάρεμα - Παράδοση)",
+            "kind": "party_or_association",
+            "votes": 56851,
+            "seats": 0,
+            "candidates": 37
+          },
+          {
+            "name": "ΕΘΝΙΚΗ ΑΥΓΗ",
+            "kind": "party_or_association",
+            "votes": 62,
+            "seats": 0,
+            "candidates": 11
+          },
+          {
+            "name": "ΤΟ ΠΟΤΑΜΙ",
+            "kind": "party_or_association",
+            "votes": 377662,
+            "seats": 2,
+            "candidates": 42
+          },
+          {
+            "name": "ΑΝ.ΑΝ.ΑΡΙΣΤ., ΑΝ.ΔΕΞΙΑ, ΑΝ.ΠΑΣΟΚ, ΑΝ.Ν.Δ., ΟΧΙ ΣΤΟΝ ΠΟΛΕΜΟ Κ. ΕΠΙΧ.ΧΑΡ.ΟΙΚ.ΧΑΡ.ΧΡΕΗ ΣΩΖΩ ΖΩΕΣ ΠΑΝ.ΕΡΓ.ΚΙΝ.ΕΛΛ. ΠΑ.Ε.Κ.Ε.",
+            "kind": "party_or_association",
+            "votes": 63,
+            "seats": 0,
+            "candidates": 3
+          },
+          {
+            "name": "ΕΕΚ ΤΡΟΤΣΚΙΣΤΕΣ - ΕΡΓΑΤΙΚΟ ΕΠΑΝΑΣΤΑΤΙΚΟ ΚΟΜΜΑ",
+            "kind": "party_or_association",
+            "votes": 4496,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "ΛΕΥΚΟ",
+            "kind": "party_or_association",
+            "votes": 8899,
+            "seats": 0,
+            "candidates": 2
+          },
+          {
+            "name": "Δημ. Βεργής Ελληνες ΟΙΚΟΛΟΓΟΙ",
+            "kind": "party_or_association",
+            "votes": 5608,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "ΕΝΙΑΙΟ ΠΑΛΑΙΚΟ ΜΕΤΩΠΟ (Ε.ΠΑ.Μ)",
+            "kind": "party_or_association",
+            "votes": 49334,
+            "seats": 0,
+            "candidates": 42
+          },
+          {
+            "name": "Ο.Α.Κ.Κ.Ε. Οργάνωση για την Ανασυγκρότηση του ΚΚΕ",
+            "kind": "party_or_association",
+            "votes": 2872,
+            "seats": 0,
+            "candidates": 22
+          },
+          {
+            "name": "ΕΛΕΥΘΕΡΙΑ",
+            "kind": "party_or_association",
+            "votes": 12,
+            "seats": 0,
+            "candidates": 10
+          },
+          {
+            "name": "ΕΘΝΙΚΟ ΜΕΤΩΠΟ",
+            "kind": "party_or_association",
+            "votes": 8783,
+            "seats": 0,
+            "candidates": 38
+          },
+          {
+            "name": "ΠΡΑΣΙΝΟΙ-Αλληλεγγύη, Δημιουργία, Οικολογία",
+            "kind": "party_or_association",
+            "votes": 28365,
+            "seats": 0,
+            "candidates": 42
+          },
+          {
+            "name": "ΜΑΡΞΙΣΤΙΚΟ-ΛΕΝΙΝΙΣΤΙΚΟ ΚΚΕ",
+            "kind": "party_or_association",
+            "votes": 10771,
+            "seats": 0,
+            "candidates": 14
+          },
+          {
+            "name": "ΚΟΛΛΑΤΟΣ-ΑΝΕΞΑΡΤΗΤΟ ΠΟΛΙΤΙΚΟ ΚΙΝΗΜΑ-Οικολογικό Ελληνικό",
+            "kind": "party_or_association",
+            "votes": 8978,
+            "seats": 0,
+            "candidates": 4
+          },
+          {
+            "name": "ΕΛΠΙΔΑ ΠΟΛΙΤΕΙΑΣ",
+            "kind": "party_or_association",
+            "votes": 6801,
+            "seats": 0,
+            "candidates": 14
+          },
+          {
+            "name": "ΠΑΝΑΘΗΝΑΪΚΟ ΚΙΝΗΜΑ",
+            "kind": "party_or_association",
+            "votes": 42252,
+            "seats": 0,
+            "candidates": 33
+          },
+          {
+            "name": "Ευρωπαϊκή Ελεύθερη Συμμαχία - Ουράνιο Τόξο",
+            "kind": "party_or_association",
+            "votes": 5737,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "ΣΧΕΔΙΟ Β΄",
+            "kind": "party_or_association",
+            "votes": 11307,
+            "seats": 0,
+            "candidates": 42
+          },
+          {
+            "name": "Σοσιαλιστικό Κόμμα",
+            "kind": "party_or_association",
+            "votes": 11106,
+            "seats": 0,
+            "candidates": 40
+          },
+          {
+            "name": "έλληνες ευρωπαίοι πολίτες",
+            "kind": "party_or_association",
+            "votes": 82381,
+            "seats": 0,
+            "candidates": 32
+          },
+          {
+            "name": "κοινωνία αξιών",
+            "kind": "party_or_association",
+            "votes": 20856,
+            "seats": 0,
+            "candidates": 33
+          },
+          {
+            "name": "Αγροτικό.Κτηνοτροφικό.Κόμμα Ελλάδας (Α.Κ.Κ.ΕΛ)",
+            "kind": "party_or_association",
+            "votes": 32356,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "ελιά ΔΗΜΟΚΡΑΤΙΚΗ ΠΑΡΑΤΑΞΗ [(ΠΑ.ΣΟ.Κ)-Συμφ. για τη Ν. Ελλάδα-Δυν. Ελλάδα-Μεταρ/κή Αριστ.-Ν. Μετ/στές-ΠΟΛ. 2012-ΠΡΩΤ/ΛΙΑ Β΄]",
+            "kind": "party_or_association",
+            "votes": 458514,
+            "seats": 2,
+            "candidates": 42
+          },
+          {
+            "name": "ΓΕΦΥΡΕΣ ΔΗΜΙΟΥΡΓΙΑ, ΞΑΝΑ! ΘΑΝΟΣ ΤΖΗΜΕΡΟΣ/ΔΡΑΣΗ, ΘΟΔΩΡΟΣ ΣΚΥΛΑΚΑΚΗΣ",
+            "kind": "party_or_association",
+            "votes": 51738,
+            "seats": 0,
+            "candidates": 42
+          },
+          {
+            "name": "ΔΡΑΧΜΗ [ΔΡΑΧΜΗ, Ελληνική Δημοκρατική Κίνηση Πέντε Αστέρων - Πατριωτικό Κοινωνικό Κίνημα - Ελληνικό Κοινωνικό Κίνημα]",
+            "kind": "party_or_association",
+            "votes": 8724,
+            "seats": 0,
+            "candidates": 30
+          },
+          {
+            "name": "ΟΙΚΟΛΟΓΟΙ ΠΡΑΣΙΝΟΙ - ΚΟΜΜΑ ΠΕΙΡΑΤΩΝ ΕΛΛΑΔΑΣ",
+            "kind": "party_or_association",
+            "votes": 51703,
+            "seats": 0,
+            "candidates": 42
+          },
+          {
+            "name": "ΕΝΩΣΗ ΓΙΑ ΤΗΝ ΠΑΤΡΙΔΑ ΚΑΙ ΤΟΝ ΛΑΟ [ΕΝ.ΓΙΑ ΤΗΝ ΠΑΤΡ.ΚΑΙ ΤΟΝ ΛΑΟ-Νέα Μεταρ. Ριζοσπ. Αν.-Χριστ/κό Κ. Ελλ.-Πατρ. Δίκτ. Αφύπν.]",
+            "kind": "party_or_association",
+            "votes": 59482,
+            "seats": 0,
+            "candidates": 42
+          },
+          {
+            "name": "ΠΑΤΡΙΩΤΙΚΗ ΕΝΩΣΗ-ΕΛΛ. ΛΑΪΚ. ΣΥΣΠ. (ΕΛ.ΛΑ.Σ.) [ΚΟΜ. ΕΘΝ. ΣΩΤ. (Κ.Ε.ΣΩ)-ΕΘΝ. ΛΑΪΚ. ΣΧΗΜ. (Ε.ΛΑ.Σ)-Κίν. Πολ/κής Αλήθ. (ΚΙ.Π.ΑΛ.)]",
+            "kind": "party_or_association",
+            "votes": 4614,
+            "seats": 0,
+            "candidates": 18
+          },
+          {
+            "name": "Ανεξάρτητοι Ελληνες - Πάνος Καμμένος",
+            "kind": "party_or_association",
+            "votes": 197837,
+            "seats": 1,
+            "candidates": 42
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "turnout_denominator",
+          "checked_on": "2026-12-30",
+          "comment": "The 10 November preference file reports 10,013,287 electors. The 6 November national vote return and the sum of the 57 area returns give 10,013,834, a difference of 547.",
+          "source": "https://ekloges-prev.singularlogic.eu/may2014/dyn/e/epik_ec_1.js"
+        },
+        {
+          "field": "turnout_percent",
+          "checked_on": "2026-12-30",
+          "comment": "The European Parliament series gives 59.97%. The national return gives 5,941,636 participants out of 10,013,834 electors, or 59.33%.",
+          "source": "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv"
+        },
+        {
+          "field": "invalid_ballots",
+          "checked_on": "2026-12-30",
+          "comment": "The national return separates 157,094 invalid and 68,557 blank ballots.",
+          "source": "https://ekloges-prev.singularlogic.eu/may2014/dyn/e/epik_1.js"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-30",
+          "comment": "The archive gives 43 lists in display order. We could not verify official list numbers for the ballot.",
+          "source": "https://ekloges-prev.singularlogic.eu/may2014/stat/e/statics.js"
+        }
+      ]
+    },
     "gr:election:european-parliament:2019": {
       "election_date": "2019-05-26",
       "list_vote_target": "list",

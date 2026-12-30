@@ -33,7 +33,20 @@
     "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038456680",
     "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038496347",
     "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275",
-    "https://www.europarl.europa.eu/news/en/press-room/20200130IPR71407/redistribution-of-seats-in-the-european-parliament-after-brexit"
+    "https://www.europarl.europa.eu/news/en/press-room/20200130IPR71407/redistribution-of-seats-in-the-european-parliament-after-brexit",
+    "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000338793/2014-05-25",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000028792529",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000028792542",
+    "https://www.data.gouv.fr/datasets/elections-europeennes-2014-fichier-des-listes-et-des-candidats",
+    "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+    "https://www.data.gouv.fr/datasets/elections-europeennes-2014-resultats-par-communes",
+    "https://static.data.gouv.fr/resources/elections-europeennes-2014-resultats-par-communes/d6817473-7c6b-4a41-955c-b620c86e7fd7/20140531-034437/euro-2014-resultats-communes-c.xlsx",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621",
+    "https://www.data.gouv.fr/datasets/legi-codes-lois-et-reglements-consolides",
+    "https://echanges.dila.gouv.fr/OPENDATA/LEGI/",
+    "https://www.etalab.gouv.fr/wp-content/uploads/2014/05/Licence_Ouverte.pdf",
+    "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/2014-2019/election-results/seats-breakdown-parties/fr.csv"
   ],
   "retrieved_on": "2026-12-30",
   "elections": {
@@ -740,6 +753,3892 @@
           "checked_on": "2026-12-30",
           "comment": "The correction of 14 June replaces a duplicate of list 33’s title in the list 34 entry with “DEFENDRE LES ENFANTS”. We use this corrected label, which also appears in the Ministry’s registration and result files and the DILA XML. List 34 received 5,214 votes and no seats.",
           "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049707552"
+        }
+      ]
+    },
+    "fr:election:european-parliament:2014": {
+      "election_date": "2014-05-24",
+      "election_end_date": "2014-05-25",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 46544712,
+      "voters": 19747893,
+      "turnout_percent": 42.43,
+      "valid_ballots": 18955761,
+      "candidates": 3753,
+      "invalid_ballots": 792132,
+      "candidate_basis": "registered",
+      "electoral_districts": 8,
+      "seats": 74,
+      "districts": {
+        "1": {
+          "name": "Nord-Ouest",
+          "allocated_seats": 10,
+          "elected_candidates": 10,
+          "turnout_denominator": 6602270,
+          "voters": 2837669,
+          "turnout_percent": 42.98,
+          "valid_ballots": 2719141,
+          "candidates": 440
+        },
+        "2": {
+          "name": "Ouest",
+          "allocated_seats": 9,
+          "elected_candidates": 9,
+          "turnout_denominator": 6353572,
+          "voters": 2855509,
+          "turnout_percent": 44.94,
+          "valid_ballots": 2724712,
+          "candidates": 450
+        },
+        "3": {
+          "name": "Est",
+          "allocated_seats": 9,
+          "elected_candidates": 9,
+          "turnout_denominator": 5882396,
+          "voters": 2538339,
+          "turnout_percent": 43.15,
+          "valid_ballots": 2428400,
+          "candidates": 414
+        },
+        "4": {
+          "name": "Sud-Ouest",
+          "allocated_seats": 10,
+          "elected_candidates": 10,
+          "turnout_denominator": 6482882,
+          "voters": 3078367,
+          "turnout_percent": 47.48,
+          "valid_ballots": 2941074,
+          "candidates": 500
+        },
+        "5": {
+          "name": "Sud-Est",
+          "allocated_seats": 13,
+          "elected_candidates": 13,
+          "turnout_denominator": 7982510,
+          "voters": 3429265,
+          "turnout_percent": 42.96,
+          "valid_ballots": 3318163,
+          "candidates": 598
+        },
+        "6": {
+          "name": "Massif-Central Centre",
+          "allocated_seats": 5,
+          "elected_candidates": 5,
+          "turnout_denominator": 3371274,
+          "voters": 1553394,
+          "turnout_percent": 46.08,
+          "valid_ballots": 1472998,
+          "candidates": 250
+        },
+        "7": {
+          "name": "Ile-de-France et Français HF",
+          "allocated_seats": 15,
+          "elected_candidates": 15,
+          "turnout_denominator": 8087036,
+          "voters": 3152285,
+          "turnout_percent": 38.98,
+          "valid_ballots": 3066011,
+          "candidates": 930
+        },
+        "8": {
+          "name": "Outre-Mer",
+          "allocated_seats": 3,
+          "elected_candidates": 3,
+          "turnout_denominator": 1782772,
+          "voters": 303065,
+          "turnout_percent": 17.0,
+          "valid_ballots": 285262,
+          "candidates": 171
+        }
+      },
+      "results": {
+        "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621",
+        "candidates_source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+        "district_votes_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621",
+        "district_candidates_source": "https://static.data.gouv.fr/resources/elections-europeennes-2014-fichier-des-listes-et-des-candidats/31c3319c-2da2-4810-917d-20c7489573f4/20140507-035938/euro-2014-listes-et-candidats.xlsx",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "LUTTE OUVRIERE FAIRE ENTENDRE LE CAMP DES TRAVAILLEURS",
+            "kind": "party_or_association",
+            "votes": 212748,
+            "district_votes": {
+              "1": 45673,
+              "2": 33212,
+              "3": 32917,
+              "4": 25264,
+              "5": 29872,
+              "6": 19740,
+              "7": 26070,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 142,
+            "district_candidates": {
+              "1": 20,
+              "2": 18,
+              "3": 18,
+              "4": 20,
+              "5": 26,
+              "6": 10,
+              "7": 30,
+              "8": 0
+            }
+          },
+          {
+            "name": "LISTE EUROPE ECOLOGIE",
+            "kind": "party_or_association",
+            "votes": 948389,
+            "district_votes": {
+              "1": 194595,
+              "2": 282167,
+              "3": 155694,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 296766,
+              "8": 19167
+            },
+            "seats": 4,
+            "district_seats": {
+              "1": 1,
+              "2": 1,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 2,
+              "8": 0
+            },
+            "candidates": 95,
+            "district_candidates": {
+              "1": 20,
+              "2": 18,
+              "3": 18,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 30,
+              "8": 9
+            }
+          },
+          {
+            "name": "FÉMINISTES POUR UNE EUROPE SOLIDAIRE",
+            "kind": "party_or_association",
+            "votes": 22821,
+            "district_votes": {
+              "1": 1974,
+              "2": 0,
+              "3": 0,
+              "4": 6746,
+              "5": 3371,
+              "6": 1016,
+              "7": 8852,
+              "8": 862
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 115,
+            "district_candidates": {
+              "1": 20,
+              "2": 0,
+              "3": 0,
+              "4": 20,
+              "5": 26,
+              "6": 10,
+              "7": 30,
+              "8": 9
+            }
+          },
+          {
+            "name": "RADICALEMENT CITOYEN",
+            "kind": "party_or_association",
+            "votes": 1291,
+            "district_votes": {
+              "1": 1291,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 20,
+            "district_candidates": {
+              "1": 20,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "CITOYENS DU VOTE BLANC",
+            "kind": "party_or_association",
+            "votes": 110090,
+            "district_votes": {
+              "1": 17876,
+              "2": 26718,
+              "3": 11050,
+              "4": 21732,
+              "5": 0,
+              "6": 15592,
+              "7": 17122,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 116,
+            "district_candidates": {
+              "1": 20,
+              "2": 18,
+              "3": 18,
+              "4": 20,
+              "5": 0,
+              "6": 10,
+              "7": 30,
+              "8": 0
+            }
+          },
+          {
+            "name": "POUR UNE EUROPE DES TRAVAILLEURES ET DES PEUPLES ENVOYONS VALSER L'AUSTERITE ET LE GOUVERNEMENT!",
+            "kind": "party_or_association",
+            "votes": 12426,
+            "district_votes": {
+              "1": 12426,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 20,
+            "district_candidates": {
+              "1": 20,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "EUROPE DÉCROISSANCE NORD-OUEST",
+            "kind": "party_or_association",
+            "votes": 1018,
+            "district_votes": {
+              "1": 1018,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 20,
+            "district_candidates": {
+              "1": 20,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "UPR NORD-OUEST",
+            "kind": "party_or_association",
+            "votes": 11517,
+            "district_votes": {
+              "1": 11517,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 20,
+            "district_candidates": {
+              "1": 20,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "NON A L'AUSTÉRITÉ. POUR L'HUMAIN D'ABORD LISTE DU FRONT DE GAUCHE",
+            "kind": "party_or_association",
+            "votes": 173531,
+            "district_votes": {
+              "1": 173531,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 20,
+            "district_candidates": {
+              "1": 20,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "NOUS CITOYENS",
+            "kind": "party_or_association",
+            "votes": 266343,
+            "district_votes": {
+              "1": 40508,
+              "2": 35758,
+              "3": 31353,
+              "4": 27032,
+              "5": 49638,
+              "6": 15979,
+              "7": 66075,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 142,
+            "district_candidates": {
+              "1": 20,
+              "2": 18,
+              "3": 18,
+              "4": 20,
+              "5": 26,
+              "6": 10,
+              "7": 30,
+              "8": 0
+            }
+          },
+          {
+            "name": "UDI MODEM LES EUROPÉENS. LISTE SOUTENUE PAR FRANÇOIS BAYROU ET JEAN-LOUIS BORLOO",
+            "kind": "party_or_association",
+            "votes": 535199,
+            "district_votes": {
+              "1": 255108,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 280091,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 2,
+            "district_seats": {
+              "1": 1,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 1,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 46,
+            "district_candidates": {
+              "1": 20,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 26,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "CHOISIR NOTRE EUROPE",
+            "kind": "party_or_association",
+            "votes": 2650357,
+            "district_votes": {
+              "1": 320250,
+              "2": 425722,
+              "3": 321563,
+              "4": 462737,
+              "5": 394114,
+              "6": 233079,
+              "7": 437678,
+              "8": 55214
+            },
+            "seats": 13,
+            "district_seats": {
+              "1": 1,
+              "2": 2,
+              "3": 1,
+              "4": 2,
+              "5": 2,
+              "6": 1,
+              "7": 3,
+              "8": 1
+            },
+            "candidates": 151,
+            "district_candidates": {
+              "1": 20,
+              "2": 18,
+              "3": 18,
+              "4": 20,
+              "5": 26,
+              "6": 10,
+              "7": 30,
+              "8": 9
+            }
+          },
+          {
+            "name": "NOUVELLE DONNE",
+            "kind": "party_or_association",
+            "votes": 549734,
+            "district_votes": {
+              "1": 65642,
+              "2": 96064,
+              "3": 59340,
+              "4": 88465,
+              "5": 104407,
+              "6": 41905,
+              "7": 93911,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 142,
+            "district_candidates": {
+              "1": 20,
+              "2": 18,
+              "3": 18,
+              "4": 20,
+              "5": 26,
+              "6": 10,
+              "7": 30,
+              "8": 0
+            }
+          },
+          {
+            "name": "ESPÉRANTO LANGUE COMMUNE EQUITABLE POUR L'EUROPE",
+            "kind": "party_or_association",
+            "votes": 28778,
+            "district_votes": {
+              "1": 4730,
+              "2": 4405,
+              "3": 4710,
+              "4": 4705,
+              "5": 5898,
+              "6": 3390,
+              "7": 0,
+              "8": 940
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 121,
+            "district_candidates": {
+              "1": 20,
+              "2": 18,
+              "3": 18,
+              "4": 20,
+              "5": 26,
+              "6": 10,
+              "7": 0,
+              "8": 9
+            }
+          },
+          {
+            "name": "POUR LA FRANCE, AGIR EN EUROPE AVEC JÉRÔME LAVRILLEUX",
+            "kind": "party_or_association",
+            "votes": 509939,
+            "district_votes": {
+              "1": 509939,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 2,
+            "district_seats": {
+              "1": 2,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 20,
+            "district_candidates": {
+              "1": 20,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "LISTE BLEU MARINE. OUI A LA FRANCE, NON A BRUXELLES",
+            "kind": "party_or_association",
+            "votes": 914222,
+            "district_votes": {
+              "1": 914222,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 5,
+            "district_seats": {
+              "1": 5,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 20,
+            "district_candidates": {
+              "1": 20,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "EUROPE CITOYENNE",
+            "kind": "party_or_association",
+            "votes": 127849,
+            "district_votes": {
+              "1": 11859,
+              "2": 0,
+              "3": 9057,
+              "4": 25560,
+              "5": 0,
+              "6": 7574,
+              "7": 71887,
+              "8": 1912
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 107,
+            "district_candidates": {
+              "1": 20,
+              "2": 0,
+              "3": 18,
+              "4": 20,
+              "5": 0,
+              "6": 10,
+              "7": 30,
+              "8": 9
+            }
+          },
+          {
+            "name": "PARTI FÉDÉRALISTE EUROPÉEN",
+            "kind": "party_or_association",
+            "votes": 12441,
+            "district_votes": {
+              "1": 4224,
+              "2": 955,
+              "3": 0,
+              "4": 272,
+              "5": 5864,
+              "6": 190,
+              "7": 888,
+              "8": 48
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 133,
+            "district_candidates": {
+              "1": 20,
+              "2": 18,
+              "3": 0,
+              "4": 20,
+              "5": 26,
+              "6": 10,
+              "7": 30,
+              "8": 9
+            }
+          },
+          {
+            "name": "DEBOUT LA FRANCE ! NI SYSTÈME NI EXTRÊMES  AVEC NICOLAS DUPONT-AIGNAN",
+            "kind": "party_or_association",
+            "votes": 113097,
+            "district_votes": {
+              "1": 113097,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 20,
+            "district_candidates": {
+              "1": 20,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "COMMUNISTES",
+            "kind": "party_or_association",
+            "votes": 4547,
+            "district_votes": {
+              "1": 1394,
+              "2": 846,
+              "3": 285,
+              "4": 0,
+              "5": 771,
+              "6": 462,
+              "7": 789,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 122,
+            "district_candidates": {
+              "1": 20,
+              "2": 18,
+              "3": 18,
+              "4": 0,
+              "5": 26,
+              "6": 10,
+              "7": 30,
+              "8": 0
+            }
+          },
+          {
+            "name": "LES PIRATES POUR UNE EUROPE DES CITOYENS",
+            "kind": "party_or_association",
+            "votes": 6075,
+            "district_votes": {
+              "1": 6075,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 20,
+            "district_candidates": {
+              "1": 20,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "FORCE VIE NORD OUEST",
+            "kind": "party_or_association",
+            "votes": 12192,
+            "district_votes": {
+              "1": 12192,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 20,
+            "district_candidates": {
+              "1": 20,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "FORCE VIE",
+            "kind": "party_or_association",
+            "votes": 126516,
+            "district_votes": {
+              "1": 0,
+              "2": 39482,
+              "3": 12844,
+              "4": 23050,
+              "5": 14175,
+              "6": 234,
+              "7": 36731,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 122,
+            "district_candidates": {
+              "1": 0,
+              "2": 18,
+              "3": 18,
+              "4": 20,
+              "5": 26,
+              "6": 10,
+              "7": 30,
+              "8": 0
+            }
+          },
+          {
+            "name": "LA FRANCE SE RÉVEILLE",
+            "kind": "party_or_association",
+            "votes": 4444,
+            "district_votes": {
+              "1": 0,
+              "2": 4444,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 18,
+            "district_candidates": {
+              "1": 0,
+              "2": 18,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "MOUVEMENT SOCIALISTE ALTERNATIF (MSA)",
+            "kind": "party_or_association",
+            "votes": 543,
+            "district_votes": {
+              "1": 0,
+              "2": 543,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 18,
+            "district_candidates": {
+              "1": 0,
+              "2": 18,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "DEBOUT LA FRANCE ! NI SYSTÈME, NI EXTRÊMES AVEC NICOLAS DUPONT-AIGNAN",
+            "kind": "party_or_association",
+            "votes": 98635,
+            "district_votes": {
+              "1": 0,
+              "2": 98635,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 18,
+            "district_candidates": {
+              "1": 0,
+              "2": 18,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "POUR LA FRANCE, AGIR EN EUROPE AVEC ALAIN CADEC",
+            "kind": "party_or_association",
+            "votes": 535059,
+            "district_votes": {
+              "1": 0,
+              "2": 535059,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 3,
+            "district_seats": {
+              "1": 0,
+              "2": 3,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 18,
+            "district_candidates": {
+              "1": 0,
+              "2": 18,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "POUR UNE FRANCE ROYALE AU COEUR DE L'EUROPE",
+            "kind": "party_or_association",
+            "votes": 3127,
+            "district_votes": {
+              "1": 0,
+              "2": 455,
+              "3": 773,
+              "4": 401,
+              "5": 397,
+              "6": 321,
+              "7": 780,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 122,
+            "district_candidates": {
+              "1": 0,
+              "2": 18,
+              "3": 18,
+              "4": 20,
+              "5": 26,
+              "6": 10,
+              "7": 30,
+              "8": 0
+            }
+          },
+          {
+            "name": "NOUS TE FERONS EUROPE !",
+            "kind": "party_or_association",
+            "votes": 83041,
+            "district_votes": {
+              "1": 0,
+              "2": 83041,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 18,
+            "district_candidates": {
+              "1": 0,
+              "2": 18,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "FRONT DE GAUCHE - ROMPRE AVEC L'AUSTERITE POUR REFONDER L'EUROPE",
+            "kind": "party_or_association",
+            "votes": 141341,
+            "district_votes": {
+              "1": 0,
+              "2": 141341,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 18,
+            "district_candidates": {
+              "1": 0,
+              "2": 18,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "DÉMOCRATIE RÉELLE",
+            "kind": "party_or_association",
+            "votes": 4081,
+            "district_votes": {
+              "1": 0,
+              "2": 1158,
+              "3": 0,
+              "4": 669,
+              "5": 1374,
+              "6": 0,
+              "7": 880,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 94,
+            "district_candidates": {
+              "1": 0,
+              "2": 18,
+              "3": 0,
+              "4": 20,
+              "5": 26,
+              "6": 0,
+              "7": 30,
+              "8": 0
+            }
+          },
+          {
+            "name": "LISTE BLEU MARINE- NON A BRUXELLES, OUI A LA FRANCE",
+            "kind": "party_or_association",
+            "votes": 526019,
+            "district_votes": {
+              "1": 0,
+              "2": 526019,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 2,
+            "district_seats": {
+              "1": 0,
+              "2": 2,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 18,
+            "district_candidates": {
+              "1": 0,
+              "2": 18,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "DECROISSANCE OUEST",
+            "kind": "party_or_association",
+            "votes": 1347,
+            "district_votes": {
+              "1": 0,
+              "2": 1347,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 18,
+            "district_candidates": {
+              "1": 0,
+              "2": 18,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "UDI MODEM LES EUROPEENS. LISTE SOUTENUE PAR FRANÇOIS BAYROU ET JEAN-LOUIS BORLOO",
+            "kind": "party_or_association",
+            "votes": 1102027,
+            "district_votes": {
+              "1": 0,
+              "2": 334963,
+              "3": 0,
+              "4": 253069,
+              "5": 0,
+              "6": 146482,
+              "7": 367513,
+              "8": 0
+            },
+            "seats": 4,
+            "district_seats": {
+              "1": 0,
+              "2": 1,
+              "3": 0,
+              "4": 1,
+              "5": 0,
+              "6": 0,
+              "7": 2,
+              "8": 0
+            },
+            "candidates": 78,
+            "district_candidates": {
+              "1": 0,
+              "2": 18,
+              "3": 0,
+              "4": 20,
+              "5": 0,
+              "6": 10,
+              "7": 30,
+              "8": 0
+            }
+          },
+          {
+            "name": "FEMINISTES POUR UNE EUROPE SOLIDAIRE",
+            "kind": "party_or_association",
+            "votes": 4298,
+            "district_votes": {
+              "1": 0,
+              "2": 2634,
+              "3": 1664,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 36,
+            "district_candidates": {
+              "1": 0,
+              "2": 18,
+              "3": 18,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "UPR OUEST",
+            "kind": "party_or_association",
+            "votes": 9712,
+            "district_votes": {
+              "1": 0,
+              "2": 9712,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 18,
+            "district_candidates": {
+              "1": 0,
+              "2": 18,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "LA BRETAGNE POUR UNE EUROPE SOCIALE - BREIZHIZ DORN-HA-DORN GANT POBLOU EUROPA",
+            "kind": "party_or_association",
+            "votes": 27432,
+            "district_votes": {
+              "1": 0,
+              "2": 27432,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 18,
+            "district_candidates": {
+              "1": 0,
+              "2": 18,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "POUR UNE EUROPE DES TRAVAILLEURS ET DES PEUPLES, ENVOYONS VALSER L'AUSTERITE ET LE GOUVERNEMENT",
+            "kind": "party_or_association",
+            "votes": 12600,
+            "district_votes": {
+              "1": 0,
+              "2": 12600,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 18,
+            "district_candidates": {
+              "1": 0,
+              "2": 18,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "POUR LA FRANCE, AGIR EN EUROPE AVEC NADINE MORANO",
+            "kind": "party_or_association",
+            "votes": 551809,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 551809,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 3,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 3,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 18,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 18,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "EST DÉCROISSANCE 2014",
+            "kind": "party_or_association",
+            "votes": 922,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 922,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 18,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 18,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "PARTI FÉDÉRALISTE EUROPÉEN GRAND EST",
+            "kind": "party_or_association",
+            "votes": 5371,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 5371,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 18,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 18,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "POUR UNE EUROPE DES TRAVAILLEURES ET DES PEUPLES ENVOYONS VALSER L'AUSTÉRITÉ ET LE GOUVERNEMENT!",
+            "kind": "party_or_association",
+            "votes": 8124,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 8124,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 18,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 18,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "UDI  MODEM LES EUROPEENS. LISTE SOUTENUE PAR FRANÇOIS BAYROU ET JEAN-LOUIS BORLOO",
+            "kind": "party_or_association",
+            "votes": 223280,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 223280,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 1,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 1,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 18,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 18,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "ALLIANCE ECOLOGISTE INDEPENDANTE",
+            "kind": "party_or_association",
+            "votes": 211759,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 56787,
+              "4": 0,
+              "5": 71153,
+              "6": 30480,
+              "7": 53246,
+              "8": 93
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 93,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 18,
+              "4": 0,
+              "5": 26,
+              "6": 10,
+              "7": 30,
+              "8": 9
+            }
+          },
+          {
+            "name": "LISTE BLEU MARINE - NON A BRUXELLES, OUI A LA FRANCE",
+            "kind": "party_or_association",
+            "votes": 1610241,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 703809,
+              "4": 0,
+              "5": 0,
+              "6": 356098,
+              "7": 521093,
+              "8": 29241
+            },
+            "seats": 9,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 4,
+              "4": 0,
+              "5": 0,
+              "6": 2,
+              "7": 3,
+              "8": 0
+            },
+            "candidates": 67,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 18,
+              "4": 0,
+              "5": 0,
+              "6": 10,
+              "7": 30,
+              "8": 9
+            }
+          },
+          {
+            "name": "POUR L'UNION, UNE GÉNÉRATION D'ACTION!",
+            "kind": "party_or_association",
+            "votes": 382,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 382,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 18,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 18,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "DEBOUT LA FRANCE ! NI SYSTEME, NI EXTREMES AVEC NICOLAS DUPONT-AIGNAN",
+            "kind": "party_or_association",
+            "votes": 101020,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 101020,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 18,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 18,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "UPR EST",
+            "kind": "party_or_association",
+            "votes": 8377,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 8377,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 18,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 18,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "ROMPRE ET REFONDER L'EUROPE LISTE FRONT DE GAUCHE SOUTENUE PAR JEAN-LUC MELENCHON",
+            "kind": "party_or_association",
+            "votes": 127269,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 127269,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 18,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 18,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "EUSKADI EUROPAN",
+            "kind": "party_or_association",
+            "votes": 7396,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 7396,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 20,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 20,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "BLEU MARINE OUI A LA FRANCE NON A BRUXELLES",
+            "kind": "party_or_association",
+            "votes": 726797,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 726797,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 3,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 3,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 20,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 20,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "PROGRAMME LIBERTAIRE POUR UNE EUROPE EXEMPLAIRE CONTRE LE SEXISME ET LA PRÉCARITÉ",
+            "kind": "party_or_association",
+            "votes": 499,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 499,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 20,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 20,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "FRONT DE GAUCHE",
+            "kind": "party_or_association",
+            "votes": 362284,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 252197,
+              "5": 0,
+              "6": 110087,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 1,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 1,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 30,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 20,
+              "5": 0,
+              "6": 10,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "SO PIRATE",
+            "kind": "party_or_association",
+            "votes": 14432,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 14432,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 20,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 20,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "POUR UNE EUROPE DES TRAVAILLEURS ET DES PEUPLES, ENVOYONS VALSER L'AUSTÉRITÉ ET LE GOUVERNEMENT",
+            "kind": "party_or_association",
+            "votes": 15799,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 15799,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 20,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 20,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "EUROPE ECOLOGIE",
+            "kind": "party_or_association",
+            "votes": 748053,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 337554,
+              "5": 309168,
+              "6": 101331,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 2,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 1,
+              "5": 1,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 56,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 20,
+              "5": 26,
+              "6": 10,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "POUR LA FRANCE, AGIR EN EUROPE AVEC MICHÈLE ALLIOT-MARIE",
+            "kind": "party_or_association",
+            "votes": 544551,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 544551,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 2,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 2,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 20,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 20,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "UPR SUD-OUEST",
+            "kind": "party_or_association",
+            "votes": 8048,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 8048,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 20,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 20,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "DEBOUT LA FRANCE ! NI SYSTEME, NI EXTREMES, AVEC NICOLAS DUPONT-AIGNAN",
+            "kind": "party_or_association",
+            "votes": 96634,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 91885,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 4749
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 29,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 20,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 9
+            }
+          },
+          {
+            "name": "LISTE ANTIREMPLACISTE - NON AU GRAND REMPLACEMENT",
+            "kind": "party_or_association",
+            "votes": 1337,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 1337,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 20,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 20,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "OCCITANIE, POUR UNE EUROPE DES PEUPLES / OCCITÀNIA, PER UNA EURÒPA DELS PÒBLES",
+            "kind": "party_or_association",
+            "votes": 877,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 877,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 20,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 20,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "POUR LA FRANCE, AGIR EN EUROPE AVEC RENAUD MUSELIER",
+            "kind": "party_or_association",
+            "votes": 743343,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 743343,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 3,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 3,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 26,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 26,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "PARTI PIRATE SUD-EST",
+            "kind": "party_or_association",
+            "votes": 2130,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 2130,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 26,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 26,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "RÉGIONS ET PEUPLES SOLIDAIRES",
+            "kind": "party_or_association",
+            "votes": 25165,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 24920,
+              "6": 245,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 36,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 26,
+              "6": 10,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "POUR UNE EUROPE UTILE AUX FRANÇAIS",
+            "kind": "party_or_association",
+            "votes": 355,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 355,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 26,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 26,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "FRONT NATIONAL",
+            "kind": "party_or_association",
+            "votes": 935182,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 935182,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 5,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 5,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 26,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 26,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "L'EUROPE DE LA FINANCE, ÇA SUFFIT ! PLACE AU PEUPLE !",
+            "kind": "party_or_association",
+            "votes": 197754,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 197754,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 1,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 1,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 26,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 26,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "UPR SUD-EST",
+            "kind": "party_or_association",
+            "votes": 13865,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 13865,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 26,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 26,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "MAYAUD HORS BORDS",
+            "kind": "party_or_association",
+            "votes": 98,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 98,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 26,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 26,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "DEBOUT LA FRANCE ! NI SYSTÈME, NI EXTRÊMES AVEC NICOLAS DUPONT-AIGNANT",
+            "kind": "party_or_association",
+            "votes": 130223,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 130223,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 26,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 26,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "EUROPE DECROISSANCE",
+            "kind": "party_or_association",
+            "votes": 1351,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 316,
+              "7": 1035,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 40,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 10,
+              "7": 30,
+              "8": 0
+            }
+          },
+          {
+            "name": "POUR LA FRANCE, AGIR EN EUROPE AVEC BRICE HORTEFEUX",
+            "kind": "party_or_association",
+            "votes": 314959,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 314959,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 2,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 2,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 10,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 10,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "SYNDICAT DE LUTTE CONTRE LES BANQUES",
+            "kind": "party_or_association",
+            "votes": 129,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 129,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 10,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 10,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "PIRATONS L'EUROPE",
+            "kind": "party_or_association",
+            "votes": 560,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 560,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 10,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 10,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "DEBOUT LA FRANCE ! NI SYSTEME, NI EXTRÊMES, AVEC NICOLAS DUPONT-AIGNAN",
+            "kind": "party_or_association",
+            "votes": 67729,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 67729,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 10,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 10,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "UPR MASSIF-CENTRAL-CENTRE",
+            "kind": "party_or_association",
+            "votes": 4731,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 4731,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 10,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 10,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "DÉMOCRATIE REELLE",
+            "kind": "party_or_association",
+            "votes": 369,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 369,
+              "7": 0,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 10,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 10,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "REGIONS ET PEUPLES SOLIDAIRES",
+            "kind": "party_or_association",
+            "votes": 594,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 594,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 30,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 30,
+              "8": 0
+            }
+          },
+          {
+            "name": "EUROPE SOLIDAIRE",
+            "kind": "party_or_association",
+            "votes": 3766,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 3766,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 30,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 30,
+              "8": 0
+            }
+          },
+          {
+            "name": "CANNABIS SANS FRONTIERE STOP LA PROHIBITION",
+            "kind": "party_or_association",
+            "votes": 7176,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 7176,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 30,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 30,
+              "8": 0
+            }
+          },
+          {
+            "name": "POUR LA FRANCE, AGIR EN EUROPE AVEC ALAIN LAMASSOURE",
+            "kind": "party_or_association",
+            "votes": 667991,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 667991,
+              "8": 0
+            },
+            "seats": 4,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 4,
+              "8": 0
+            },
+            "candidates": 30,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 30,
+              "8": 0
+            }
+          },
+          {
+            "name": "ENSEMBLE POUR UNE EUROPE EQUITABLE",
+            "kind": "party_or_association",
+            "votes": 1400,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 1400,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 30,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 30,
+              "8": 0
+            }
+          },
+          {
+            "name": "ESPÉRANTO LANGUE COMMUNE ÉQUITABLE POUR L'EUROPE",
+            "kind": "party_or_association",
+            "votes": 4337,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 4337,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 30,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 30,
+              "8": 0
+            }
+          },
+          {
+            "name": "DEBOUT LA FRANCE ! NI SYSTÈME, NI EXTRÊMES, AVEC NICOLAS DUPONT-AIGNAN",
+            "kind": "party_or_association",
+            "votes": 117103,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 117103,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 30,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 30,
+              "8": 0
+            }
+          },
+          {
+            "name": "STOP A L'EUROPE DE LA FINANCE-L'HUMAIN D'ABORD ! FRONT DE GAUCHE",
+            "kind": "party_or_association",
+            "votes": 198534,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 198534,
+              "8": 0
+            },
+            "seats": 1,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 1,
+              "8": 0
+            },
+            "candidates": 30,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 30,
+              "8": 0
+            }
+          },
+          {
+            "name": "POUR UNE EUROPE LIBRE",
+            "kind": "party_or_association",
+            "votes": 4334,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 4334,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 30,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 30,
+              "8": 0
+            }
+          },
+          {
+            "name": "UPR-IDF",
+            "kind": "party_or_association",
+            "votes": 17864,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 17864,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 30,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 30,
+              "8": 0
+            }
+          },
+          {
+            "name": "L'EUROPE DE MARRAKECH À ISTANBUL",
+            "kind": "party_or_association",
+            "votes": 234,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 234,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 30,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 30,
+              "8": 0
+            }
+          },
+          {
+            "name": "EUROPIRATES D'IDF",
+            "kind": "party_or_association",
+            "votes": 14596,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 14596,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 30,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 30,
+              "8": 0
+            }
+          },
+          {
+            "name": "PARTI EUROPÉEN",
+            "kind": "party_or_association",
+            "votes": 945,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 945,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 30,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 30,
+              "8": 0
+            }
+          },
+          {
+            "name": "POUR UNE EUROPE DES TRAVAILLEURES ET DES PEUPLES, ENVOYONS VALSER L'AUSTÉRITÉ ET LE GOUVERNEMENT !",
+            "kind": "party_or_association",
+            "votes": 25821,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 25821,
+              "8": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 30,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 30,
+              "8": 0
+            }
+          },
+          {
+            "name": "ALLIANCE DES RÉGIONALISTES, ECOLOGISTES ET PROGRESSISTES DES OUTRE-MER REGIONS ET PEUPLES SOLIDAIRES",
+            "kind": "party_or_association",
+            "votes": 4467,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 4467
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 9,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 9
+            }
+          },
+          {
+            "name": "L'UNION POUR LES OUTREMER",
+            "kind": "party_or_association",
+            "votes": 52017,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 52017
+            },
+            "seats": 1,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 1
+            },
+            "candidates": 9,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 9
+            }
+          },
+          {
+            "name": "UDI MODEM LES EUROPÉNNES. LISTE SOUTENUE PAR FRANÇOIS BAYROU ET JEAN-LOUIS BORLOO",
+            "kind": "party_or_association",
+            "votes": 24059,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 24059
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 9,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 9
+            }
+          },
+          {
+            "name": "UPR OUTRE-MER",
+            "kind": "party_or_association",
+            "votes": 2793,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 2793
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 9,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 9
+            }
+          },
+          {
+            "name": "MOUVEMENT CITOYENS REUNIONNAIS",
+            "kind": "party_or_association",
+            "votes": 827,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 827
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 9,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 9
+            }
+          },
+          {
+            "name": "LUTTE OUVRIERE ET COMBAT OUVRIER",
+            "kind": "party_or_association",
+            "votes": 9743,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 9743
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 9,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 9
+            }
+          },
+          {
+            "name": "ULTRAMARINS ET ULTRAMARINES, MERCI !",
+            "kind": "party_or_association",
+            "votes": 225,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 225
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 9,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 9
+            }
+          },
+          {
+            "name": "100 000 VOTES CONTESTATAIRES ET CONSTRUCTIFS D'OUTR-MER EN EUROPE",
+            "kind": "party_or_association",
+            "votes": 1545,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 1545
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 9,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 9
+            }
+          },
+          {
+            "name": "SYNERGIE EUROPE OUTRE-MER",
+            "kind": "party_or_association",
+            "votes": 1192,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 1192
+            },
+            "seats": 0,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "candidates": 9,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 9
+            }
+          },
+          {
+            "name": "POUR LA FRANCE DES OUTRE-MER, AGIR EN EUROPE AVEC L'UMP",
+            "kind": "party_or_association",
+            "votes": 76168,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 76168
+            },
+            "seats": 1,
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 1
+            },
+            "candidates": 9,
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 9
+            }
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0,
+          "district_votes": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0,
+            "7": 0,
+            "8": 0
+          },
+          "district_seats": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0,
+            "7": 0,
+            "8": 0
+          },
+          "district_candidates": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0,
+            "7": 0,
+            "8": 0
+          }
+        }
+      },
+      "flags": [
+        {
+          "field": "results",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029009621",
+          "checked_on": "2026-12-30",
+          "comment": "List numbers are local to the eight constituencies. The snapshot groups identical Ministry ballot labels and retains separate district counts. The proclamation varies the wording of eight labels. All 193 constituency and list number pairs agree on votes."
         }
       ]
     }

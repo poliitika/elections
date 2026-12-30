@@ -15,9 +15,151 @@
     "https://download.data.public.lu/resources/elections-europeennes-2019/20190611-141534/eur-2019-06-06-09-41-51-498.xlsx",
     "https://download.data.public.lu/resources/elections-europeennes-2019/20190611-141631/eur-2019-06-06-09-41-33-998.xml",
     "https://elections.public.lu/dam-assets/fr/elections-europeennes/2019/Proces-verbal-de-recensement-general-26-mai-2019.pdf",
-    "https://elections.public.lu/fr/elections-europeennes/2019/resultats-officiels.html"
+    "https://elections.public.lu/fr/elections-europeennes/2019/resultats-officiels.html",
+    "https://data.legilux.public.lu/eli/etat/leg/memorial/2013/a223/fr/pdf",
+    "https://elections.public.lu/fr/elections-europeennes/2014/resultats-officiels.html",
+    "https://elections.public.lu/dam-assets/fr/elections-europeennes/2014/resultats-officiels/RECENSEMENT_GENERAL_2014.pdf",
+    "https://elections.public.lu/fr/elections-europeennes/2014/resultats.html",
+    "https://data.public.lu/api/1/datasets/elections-europeennes-2014-donnees-officieuses/",
+    "https://elections.public.lu/opendata/europeennes/2014/2014-europeennes.xml"
   ],
   "elections": {
+    "lu:election:european-parliament:2014": {
+      "election_date": "2014-05-25",
+      "list_vote_target": "list_or_candidates",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 264433,
+      "voters": 226218,
+      "turnout_percent": 85.55,
+      "valid_ballots": 203772,
+      "invalid_ballots": 22446,
+      "electoral_districts": 1,
+      "voting_districts": 636,
+      "candidates": 54,
+      "candidate_basis": "stood",
+      "seats": 6,
+      "districts": {
+        "1": {
+          "name": "Le Grand-Duché de Luxembourg",
+          "elected_candidates": 6,
+          "turnout_denominator": 264433,
+          "voters": 226218,
+          "turnout_percent": 85.55,
+          "valid_ballots": 203772,
+          "candidates": 54
+        }
+      },
+      "results": {
+        "source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2014/resultats-officiels/RECENSEMENT_GENERAL_2014.pdf",
+        "candidates_source": "https://elections.public.lu/opendata/europeennes/2014/2014-europeennes.xml",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "LSAP - d'Sozialisten",
+            "kind": "party_or_association",
+            "list_number": 1,
+            "votes": 137504,
+            "seats": 1,
+            "candidates": 6
+          },
+          {
+            "name": "DP - Demokratesch Partei",
+            "kind": "party_or_association",
+            "list_number": 2,
+            "votes": 173255,
+            "seats": 1,
+            "candidates": 6
+          },
+          {
+            "name": "CSV - Chrëschtlech-Sozial Vollekspartei",
+            "kind": "party_or_association",
+            "list_number": 3,
+            "votes": 441578,
+            "seats": 3,
+            "candidates": 6
+          },
+          {
+            "name": "ADR - Alternativ Demokratesch Reformpartei",
+            "kind": "party_or_association",
+            "list_number": 4,
+            "votes": 88298,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "déi gréng",
+            "kind": "party_or_association",
+            "list_number": 5,
+            "votes": 176073,
+            "seats": 1,
+            "candidates": 6
+          },
+          {
+            "name": "KPL - d'Kommunisten",
+            "kind": "party_or_association",
+            "list_number": 6,
+            "votes": 17506,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "déi Lénk",
+            "kind": "party_or_association",
+            "list_number": 7,
+            "votes": 67544,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "PID - Partei fir Integral Demokratie",
+            "kind": "party_or_association",
+            "list_number": 8,
+            "votes": 21303,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "Piratepartei",
+            "kind": "party_or_association",
+            "list_number": 9,
+            "votes": 49553,
+            "seats": 0,
+            "candidates": 6
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "invalid_ballots",
+          "source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2014/resultats-officiels/RECENSEMENT_GENERAL_2014.pdf",
+          "checked_on": "2026-12-30",
+          "comment": "Includes 12,728 blank and 9,718 null ballots."
+        },
+        {
+          "field": "voting_districts",
+          "source": "https://elections.public.lu/opendata/europeennes/2014/2014-europeennes.xml",
+          "checked_on": "2026-12-30",
+          "comment": "The election-night return reports all 636 polling bureaus. The final national count supplies the ballot and vote totals."
+        },
+        {
+          "field": "results",
+          "source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2014/resultats-officiels/RECENSEMENT_GENERAL_2014.pdf",
+          "checked_on": "2026-12-30",
+          "comment": "The final count on 3 June replaces the election-night totals of 226,217 voters, 203,770 valid ballots and 1,172,749 votes. All six initial winners stayed the same."
+        },
+        {
+          "field": "results",
+          "source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2014/resultats-officiels/RECENSEMENT_GENERAL_2014.pdf",
+          "checked_on": "2026-12-30",
+          "comment": "The 1,172,614 votes include 714,804 votes from list boxes and 457,810 personal marks. Preference votes count only personal marks."
+        }
+      ]
+    },
     "lu:election:european-parliament:2019": {
       "election_date": "2019-05-26",
       "list_vote_target": "list_or_candidates",

@@ -47,12 +47,13 @@ class CountryTest(unittest.TestCase):
                     elif key in ('ee:election:assembly:1919', 'lt:election:parliament:2008',
                                  'hr:election:european-parliament:2019', 'hr:election:european-parliament:2024',
                                  'hu:election:european-parliament:2019', 'hu:election:european-parliament:2024',
+                                 'si:election:european-parliament:2014',
                                  'si:election:european-parliament:2019', 'si:election:european-parliament:2024',
                                  'bg:election:european-parliament:2019', 'bg:election:european-parliament:2024'):
                         gap = {'ee': 396, 'lt': 10, 'hr': 390 if key.endswith(':2019') else 224,
                                'hu': 1304 if key.endswith(':2019') else 4829,
                                'bg': -4 if key.endswith(':2019') else -568,
-                               'si': 161 if key.endswith(':2019') else 263}[cc]
+                               'si': {'2014': 314, '2019': 161, '2024': 263}.get(key[-4:])}[cc]
                         self.assertEqual(row['voters'] - row['valid_ballots'] - row['invalid_ballots'], gap)
                         self.assertIn('voters', {f['field'] for f in row['flags']})
                     else:
@@ -74,6 +75,8 @@ class CountryTest(unittest.TestCase):
             ('ro', 2024, 12, 33, 494), ('se', 2024, 122, 21, 1340), ('si', 2024, 11, 9, 99), ('sk', 2024, 24, 15, 292),
             ('be', 2019, 21, 21, 158), ('gb', 2019, 25, 73, 591), ('ie', 2019, 12, 11, 59),
             ('it', 2019, 18, 73, 1076), ('pl', 2019, 9, 51, 866),
+            ('at', 2014, 9, 18, 348), ('cz', 2014, 38, 21, 849),
+            ('lu', 2014, 9, 6, 54), ('si', 2014, 16, 8, 118),
         ]:
             with self.subTest(country=cc, year=year):
                 data = json.loads((ROOT / f'data/{cc}.json').read_text(encoding='utf-8'))
@@ -102,7 +105,8 @@ class CountryTest(unittest.TestCase):
                                  totals.get(cc, (0, 0, 0)))
                 credited = sum(g['votes'] for g in groups) + independent['votes']
                 if cc == 'lu':
-                    self.assertEqual((row['valid_ballots'], credited), (238602, 1384190))
+                    expected = {2014: (203772, 1172614), 2024: (238602, 1384190)}
+                    self.assertEqual((row['valid_ballots'], credited), expected[year])
                     self.assertLessEqual(credited, 6 * row['valid_ballots'])
                 else:
                     # Valid blank votes in Spain and a "none of the above" choice in Bulgaria.

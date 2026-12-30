@@ -21,10 +21,130 @@
     "https://results.elections.europa.eu/en/national-results/austria/2019-2024/constitutive-session/",
     "https://results.elections.europa.eu/en/national-results/austria/2019-2024/outgoing-parliament/",
     "https://www.europarl.europa.eu/news/en/press-room/20200130IPR71407/redistribution-of-seats-in-the-european-parliament-after-brexit",
-    "https://www.legislation.gov.uk/eudn/2018/937/adopted"
+    "https://www.legislation.gov.uk/eudn/2018/937/adopted",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_6_juni_2014.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/endgueltiges_ergebnis_mit_briefwahl.zip",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_kandidaten.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/euw_2014_vorzugsstimmen.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/stimmzettel_muster.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/wahlkalender_eu_wahl_2014_letztfassung_mit_aenderungen.pdf",
+    "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000138&Artikel=23a&FassungVom=2014-05-25",
+    "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=2014-04-11",
+    "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=2014-05-25"
   ],
   "retrieved_on": "2026-12-30",
   "elections": {
+    "at:election:european-parliament:2014": {
+      "election_date": "2014-05-25",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 6410602,
+      "voters": 2909497,
+      "turnout_percent": 45.39,
+      "valid_ballots": 2823561,
+      "candidates": 348,
+      "invalid_ballots": 85936,
+      "candidate_basis": "stood",
+      "electoral_districts": 1,
+      "voting_districts": 117,
+      "seats": 18,
+      "districts": {
+        "G00000": {
+          "name": "Österreich",
+          "allocated_seats": 18,
+          "elected_candidates": 18,
+          "turnout_denominator": 6410602,
+          "voters": 2909497,
+          "turnout_percent": 45.39,
+          "valid_ballots": 2823561,
+          "candidates": 348
+        }
+      },
+      "results": {
+        "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_6_juni_2014.pdf",
+        "candidates_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_kandidaten.pdf",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Österreichische Volkspartei - Liste Othmar Karas",
+            "kind": "party",
+            "list_number": 1,
+            "votes": 761896,
+            "seats": 5,
+            "candidates": 42
+          },
+          {
+            "name": "Sozialdemokratische Partei Österreichs",
+            "kind": "party",
+            "list_number": 2,
+            "votes": 680180,
+            "seats": 5,
+            "candidates": 42
+          },
+          {
+            "name": "Freiheitliche Partei Österreichs (FPÖ) - Die Freiheitlichen",
+            "kind": "party",
+            "list_number": 4,
+            "votes": 556835,
+            "seats": 4,
+            "candidates": 42
+          },
+          {
+            "name": "Die Grünen - Die Grüne Alternative",
+            "kind": "party",
+            "list_number": 5,
+            "votes": 410089,
+            "seats": 3,
+            "candidates": 42
+          },
+          {
+            "name": "BZÖ - Liste Mag. Werthmann",
+            "kind": "party",
+            "list_number": 6,
+            "votes": 13208,
+            "seats": 0,
+            "candidates": 42
+          },
+          {
+            "name": "NEOS Das Neue Österreich und Liberales Forum",
+            "kind": "party",
+            "list_number": 7,
+            "votes": 229781,
+            "seats": 1,
+            "candidates": 41
+          },
+          {
+            "name": "Die Reformkonservativen - Liste Ewald Stadler",
+            "kind": "party",
+            "list_number": 8,
+            "votes": 33224,
+            "seats": 0,
+            "candidates": 42
+          },
+          {
+            "name": "Europa Anders - KPÖ, Piratenpartei, Wandel und Unabhängige",
+            "kind": "party",
+            "list_number": 9,
+            "votes": 60451,
+            "seats": 0,
+            "candidates": 40
+          },
+          {
+            "name": "EU-Austritt, Direkte Demokratie, Neutralität (EU-Stop)",
+            "kind": "party",
+            "list_number": 10,
+            "votes": 77897,
+            "seats": 0,
+            "candidates": 15
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      }
+    },
     "at:election:european-parliament:2019": {
       "election_date": "2019-05-26",
       "list_vote_target": "list",

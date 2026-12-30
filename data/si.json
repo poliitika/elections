@@ -23,9 +23,203 @@
     "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/kandidiranje_dz_2018/kandidiranje_2019/Obr.-EP-5---Soglasje-kandidata.doc",
     "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/kandidiranje_dz_2018/kandidiranje_vep_2019/Volitve---zlozenka-angleska-za-splet---2019.pdf",
     "https://www.dvk-rs.si/novica/potrditev-kandidatnih-list-za-volitev-v-evropski-parlament-obvestilo-za-javnost/",
-    "https://www.dvk-rs.si/volitve-in-referendumi/evropski-parlament/volitve-evropskega-parlamenta/volitve-v-evropski-parlament-2019/"
+    "https://www.dvk-rs.si/volitve-in-referendumi/evropski-parlament/volitve-evropskega-parlamenta/volitve-v-evropski-parlament-2019/",
+    "https://www.dvk-rs.si/volitve-in-referendumi/evropski-parlament/volitve-evropskega-parlamenta/volitve-v-evropski-parlament-2014/",
+    "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2014/Porocilo-o-izidu-volitev-poslancev-iz-Republike-Slovenije-v-Evropski-parlament---2014.pdf",
+    "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2014/volitve-v-ep-2014-izzidi-glasovanja-po-voliscih.xlsx",
+    "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2014/kandidiranje_2014/OBREP-3-A----soglasje-kandidata.doc",
+    "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2014/kandidiranje_2014/Volitve_EP_2014_zlozenka_ang.pdf",
+    "https://dvk-rs.si/arhivi/ep2014/",
+    "https://dvk-rs.si/arhivi/ep2014/udel_ve.html",
+    "https://dvk-rs.si/arhivi/ep2014/rez_sl.html",
+    "https://dvk-rs.si/arhivi/ep2014/rez_ve.html",
+    "https://dvk-rs.si/arhivi/ep2014/rez_vo1.html",
+    "https://dvk-rs.si/arhivi/ep2014/rez_vo2.html",
+    "https://dvk-rs.si/arhivi/ep2014/rez_vo3.html",
+    "https://dvk-rs.si/arhivi/ep2014/rez_vo4.html",
+    "https://dvk-rs.si/arhivi/ep2014/rez_vo5.html",
+    "https://dvk-rs.si/arhivi/ep2014/rez_vo6.html",
+    "https://dvk-rs.si/arhivi/ep2014/rez_vo7.html",
+    "https://dvk-rs.si/arhivi/ep2014/rez_vo8.html",
+    "https://dvk-rs.si/arhivi/ep2014/rez_kan.html",
+    "https://dvk-rs.si/arhivi/ep2014/en/rez_kan.html",
+    "https://www.dvk-rs.si/pravno-obvestilo/",
+    "https://www.cne.pt/sites/default/files/dl/legis_pe_ato1976_atualizado2013.pdf"
   ],
   "elections": {
+    "si:election:european-parliament:2014": {
+      "election_date": "2014-05-25",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 1710856,
+      "voters": 419975,
+      "turnout_percent": 24.55,
+      "valid_ballots": 402071,
+      "invalid_ballots": 17590,
+      "electoral_districts": 1,
+      "candidates": 118,
+      "candidate_basis": "stood",
+      "seats": 8,
+      "districts": {
+        "1": {
+          "name": "Slovenija",
+          "elected_candidates": 8,
+          "turnout_denominator": 1710856,
+          "voters": 419975,
+          "turnout_percent": 24.55,
+          "valid_ballots": 402071,
+          "candidates": 118
+        }
+      },
+      "results": {
+        "source": "https://dvk-rs.si/arhivi/ep2014/rez_sl.html",
+        "candidates_source": "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2014/volitve-v-ep-2014-izzidi-glasovanja-po-voliscih.xlsx",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "KACIN - KONKRETNO",
+            "kind": "party_or_association",
+            "list_number": 1,
+            "votes": 19762,
+            "seats": 0,
+            "candidates": 8
+          },
+          {
+            "name": "DRŽAVLJANSKA LISTA IN ZAVEZNIŠTVO LIBERALCEV IN DEMOKRATOV ZA EVROPO",
+            "kind": "party_or_association",
+            "list_number": 2,
+            "votes": 4600,
+            "seats": 0,
+            "candidates": 8
+          },
+          {
+            "name": "KOALICIJA ZDRUŽENA LEVICA (DEMOKRATIČNA STRANKA DELA – DSD, INICIATIVA ZA DEMOKRATIČNI SOCIALIZEM – IDS IN STRANKA ZA EKOSOCIALIZEM IN TRAJNOSTNI RAZVOJ SLOVENIJE – TRS)",
+            "kind": "joint_list",
+            "list_number": 3,
+            "votes": 21985,
+            "seats": 0,
+            "candidates": 8
+          },
+          {
+            "name": "SLOVENSKA NACIONALNA STRANKA - SNS",
+            "kind": "party",
+            "list_number": 4,
+            "votes": 16210,
+            "seats": 0,
+            "candidates": 8
+          },
+          {
+            "name": "VERJAMEM! LISTA DR. IGORJA ŠOLTESA",
+            "kind": "party_or_association",
+            "list_number": 5,
+            "votes": 41525,
+            "seats": 1,
+            "candidates": 8
+          },
+          {
+            "name": "NSi in SLS",
+            "kind": "joint_list",
+            "list_number": 6,
+            "votes": 66760,
+            "seats": 2,
+            "candidates": 8
+          },
+          {
+            "name": "SOCIALNI DEMOKRATI IN STRANKA EVROPSKIH SOCIALISTOV",
+            "kind": "party",
+            "list_number": 7,
+            "votes": 32484,
+            "seats": 1,
+            "candidates": 8
+          },
+          {
+            "name": "SLOVENSKA DEMOKRATSKA STRANKA – SDS",
+            "kind": "party",
+            "list_number": 8,
+            "votes": 99643,
+            "seats": 3,
+            "candidates": 8
+          },
+          {
+            "name": "SLOVENSKI NAROD",
+            "kind": "party_or_association",
+            "list_number": 9,
+            "votes": 1432,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "PIRATSKA STRANKA SLOVENIJE",
+            "kind": "party",
+            "list_number": 10,
+            "votes": 10273,
+            "seats": 0,
+            "candidates": 1
+          },
+          {
+            "name": "SOLIDARNOST",
+            "kind": "party_or_association",
+            "list_number": 11,
+            "votes": 6715,
+            "seats": 0,
+            "candidates": 8
+          },
+          {
+            "name": "ZELENI SLOVENIJE",
+            "kind": "party_or_association",
+            "list_number": 12,
+            "votes": 3335,
+            "seats": 0,
+            "candidates": 8
+          },
+          {
+            "name": "DeSUS - DEMOKRATIČNA STRANKA UPOKOJENCEV SLOVENIJE",
+            "kind": "party",
+            "list_number": 13,
+            "votes": 32662,
+            "seats": 1,
+            "candidates": 8
+          },
+          {
+            "name": "SANJSKA SLUŽBA",
+            "kind": "party_or_association",
+            "list_number": 14,
+            "votes": 14228,
+            "seats": 0,
+            "candidates": 7
+          },
+          {
+            "name": "POZITIVNA SLOVENIJA",
+            "kind": "party_or_association",
+            "list_number": 15,
+            "votes": 26649,
+            "seats": 0,
+            "candidates": 8
+          },
+          {
+            "name": "ZARES",
+            "kind": "party_or_association",
+            "list_number": 16,
+            "votes": 3808,
+            "seats": 0,
+            "candidates": 8
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "voters",
+          "checked_on": "2026-12-30",
+          "source": "https://dvk-rs.si/arhivi/ep2014/udel_ve.html",
+          "comment": "DVK counts 419,975 participants and 419,661 ballot papers. The archive does not explain the difference of 314. The invalid count covers papers only."
+        }
+      ]
+    },
     "si:election:european-parliament:2019": {
       "election_date": "2019-05-26",
       "list_vote_target": "list",

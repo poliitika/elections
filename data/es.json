@@ -34,10 +34,394 @@
     "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953",
     "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8954",
     "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2020-1104",
-    "https://www.cne.pt/sites/default/files/dl/legis_pe_ato1976_atualizado2013.pdf"
+    "https://www.cne.pt/sites/default/files/dl/legis_pe_ato1976_atualizado2013.pdf",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-3464",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672&p=20120922&tn=1",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+    "https://www.boe.es/boe/dias/2014/04/29/pdfs/BOE-A-2014-4577.pdf",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4984",
+    "https://www.boe.es/boe/dias/2014/05/10/pdfs/BOE-A-2014-4984.pdf",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6233",
+    "https://www.boe.es/boe/dias/2014/06/12/pdfs/BOE-A-2014-6233.pdf",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234",
+    "https://www.boe.es/boe/dias/2014/06/12/pdfs/BOE-A-2014-6234.pdf",
+    "https://results.elections.europa.eu/data-sheets/csv/2014-2019/election-results/results-parties/results-parties-es.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/2014-2019/election-results/seats-breakdown-parties/es.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/2014-2019/election-results/parties.csv",
+    "https://www.boe.es/informacion/aviso_legal/index.php"
   ],
   "retrieved_on": "2026-12-30",
   "elections": {
+    "es:election:european-parliament:2014": {
+      "election_date": "2014-05-25",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 36514084,
+      "voters": 15998141,
+      "turnout_percent": 43.81,
+      "valid_ballots": 15710216,
+      "invalid_ballots": 287925,
+      "electoral_districts": 1,
+      "candidates": 2106,
+      "candidate_basis": "registered",
+      "seats": 54,
+      "districts": {
+        "ES": {
+          "name": "España",
+          "allocated_seats": 54,
+          "elected_candidates": 54,
+          "turnout_denominator": 36514084,
+          "voters": 15998141,
+          "turnout_percent": 43.81,
+          "valid_ballots": 15710216,
+          "candidates": 2106
+        }
+      },
+      "results": {
+        "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6233",
+        "candidates_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Iniciativa Feminista",
+            "kind": "party_or_association",
+            "votes": 23140,
+            "seats": 0,
+            "list_number": 1,
+            "candidates": 54
+          },
+          {
+            "name": "Partido Socialista Obrero Español",
+            "kind": "party_or_association",
+            "votes": 3614232,
+            "seats": 14,
+            "list_number": 2,
+            "candidates": 54
+          },
+          {
+            "name": "Partido Popular",
+            "kind": "party_or_association",
+            "votes": 4098339,
+            "seats": 16,
+            "list_number": 3,
+            "candidates": 54
+          },
+          {
+            "name": "Coalición por Europa",
+            "kind": "party_or_association",
+            "votes": 851971,
+            "seats": 3,
+            "list_number": 4,
+            "candidates": 54
+          },
+          {
+            "name": "Foro de Ciudadanos",
+            "kind": "party_or_association",
+            "votes": 32962,
+            "seats": 0,
+            "list_number": 5,
+            "candidates": 54
+          },
+          {
+            "name": "Unión Progreso y Democracia",
+            "kind": "party_or_association",
+            "votes": 1022232,
+            "seats": 4,
+            "list_number": 6,
+            "candidates": 54
+          },
+          {
+            "name": "Partido Animalista contra el Maltrato Animal",
+            "kind": "party_or_association",
+            "votes": 177499,
+            "seats": 0,
+            "list_number": 7,
+            "candidates": 54
+          },
+          {
+            "name": "L’ Esquerra pel Dret a Decidir",
+            "kind": "party_or_association",
+            "votes": 630072,
+            "seats": 2,
+            "list_number": 8,
+            "candidates": 54
+          },
+          {
+            "name": "Ciudadanos-Partido de La Ciudadanía",
+            "kind": "party_or_association",
+            "votes": 497146,
+            "seats": 2,
+            "list_number": 9,
+            "candidates": 54
+          },
+          {
+            "name": "Impulso Social",
+            "kind": "party_or_association",
+            "votes": 17879,
+            "seats": 0,
+            "list_number": 10,
+            "candidates": 54
+          },
+          {
+            "name": "Agrupación de Electores Recortes Cero",
+            "kind": "party_or_association",
+            "votes": 30827,
+            "seats": 0,
+            "list_number": 11,
+            "candidates": 54
+          },
+          {
+            "name": "Primavera Europea",
+            "kind": "party_or_association",
+            "votes": 302266,
+            "seats": 1,
+            "list_number": 12,
+            "candidates": 54
+          },
+          {
+            "name": "Extremadura Unida",
+            "kind": "party_or_association",
+            "votes": 8821,
+            "seats": 0,
+            "list_number": 13,
+            "candidates": 54
+          },
+          {
+            "name": "Partido Humanista",
+            "kind": "party_or_association",
+            "votes": 14896,
+            "seats": 0,
+            "list_number": 14,
+            "candidates": 54
+          },
+          {
+            "name": "VOX",
+            "kind": "party_or_association",
+            "votes": 246833,
+            "seats": 0,
+            "list_number": 15,
+            "candidates": 54
+          },
+          {
+            "name": "Partido de la Libertad Individual",
+            "kind": "party_or_association",
+            "votes": 9670,
+            "seats": 0,
+            "list_number": 16,
+            "candidates": 54
+          },
+          {
+            "name": "Falange Española de las JONS",
+            "kind": "party_or_association",
+            "votes": 21687,
+            "seats": 0,
+            "list_number": 17,
+            "candidates": 54
+          },
+          {
+            "name": "Partido Comunista de los Pueblos de España",
+            "kind": "party_or_association",
+            "votes": 29324,
+            "seats": 0,
+            "list_number": 18,
+            "candidates": 54
+          },
+          {
+            "name": "Partido X, Partido del Futuro",
+            "kind": "party_or_association",
+            "votes": 100561,
+            "seats": 0,
+            "list_number": 19,
+            "candidates": 54
+          },
+          {
+            "name": "Agrupación de Electores DER (Discapacitados y Enfermedades Raras)",
+            "kind": "party_or_association",
+            "votes": 32833,
+            "seats": 0,
+            "list_number": 20,
+            "candidates": 54
+          },
+          {
+            "name": "Salamanca-Zamora-León Prepal",
+            "kind": "party_or_association",
+            "votes": 6759,
+            "seats": 0,
+            "list_number": 21,
+            "candidates": 54
+          },
+          {
+            "name": "Izquierda Unida, Iniciativa per Catalunya Verds, Esquerra Unida i Alternativa, Anova-Irmandade Nacionalista, Espazo Ecosocialista Galego, Batzarre-Asamblea de Izquierdas, Federación Los Verdes, Opció Verda-Els Verds, Gira Madrid-Los Verdes, Construyendo la Izquierda-Alternativa Socialista, Ezkerreko Ekimena-Etorkizuna Iratzarri: La Izquierda Plural",
+            "kind": "party_or_association",
+            "votes": 1575308,
+            "seats": 6,
+            "list_number": 22,
+            "candidates": 54
+          },
+          {
+            "name": "Los Pueblos Deciden",
+            "kind": "party_or_association",
+            "votes": 326464,
+            "seats": 1,
+            "list_number": 23,
+            "candidates": 54
+          },
+          {
+            "name": "Extremeños por Europa Coalición Electoral Ipex Prex Crex",
+            "kind": "party_or_association",
+            "votes": 5967,
+            "seats": 0,
+            "list_number": 24,
+            "candidates": 54
+          },
+          {
+            "name": "Partido Andalucista",
+            "kind": "party_or_association",
+            "votes": 49523,
+            "seats": 0,
+            "list_number": 25,
+            "candidates": 54
+          },
+          {
+            "name": "Movimiento Corriente Roja",
+            "kind": "party_or_association",
+            "votes": 4980,
+            "seats": 0,
+            "list_number": 26,
+            "candidates": 54
+          },
+          {
+            "name": "Escaños en Blanco",
+            "kind": "party_or_association",
+            "votes": 115682,
+            "seats": 0,
+            "list_number": 27,
+            "candidates": 54
+          },
+          {
+            "name": "Por la República, por la Ruptura con la Unión Europea",
+            "kind": "party_or_association",
+            "votes": 8309,
+            "seats": 0,
+            "list_number": 28,
+            "candidates": 54
+          },
+          {
+            "name": "Podemos",
+            "kind": "party_or_association",
+            "votes": 1253837,
+            "seats": 5,
+            "list_number": 29,
+            "candidates": 54
+          },
+          {
+            "name": "Alternativa Republicana",
+            "kind": "party_or_association",
+            "votes": 8593,
+            "seats": 0,
+            "list_number": 30,
+            "candidates": 54
+          },
+          {
+            "name": "Partido da Terra",
+            "kind": "party_or_association",
+            "votes": 9940,
+            "seats": 0,
+            "list_number": 31,
+            "candidates": 54
+          },
+          {
+            "name": "Solidaridad y Autogestión Internacionalista",
+            "kind": "party_or_association",
+            "votes": 6929,
+            "seats": 0,
+            "list_number": 32,
+            "candidates": 54
+          },
+          {
+            "name": "La España en Marcha",
+            "kind": "party_or_association",
+            "votes": 17035,
+            "seats": 0,
+            "list_number": 33,
+            "candidates": 54
+          },
+          {
+            "name": "Confederación Pirata-European Pirates",
+            "kind": "party_or_association",
+            "votes": 38690,
+            "seats": 0,
+            "list_number": 34,
+            "candidates": 54
+          },
+          {
+            "name": "Democracia Nacional",
+            "kind": "party_or_association",
+            "votes": 13079,
+            "seats": 0,
+            "list_number": 35,
+            "candidates": 54
+          },
+          {
+            "name": "Proyecto Europa",
+            "kind": "party_or_association",
+            "votes": 11502,
+            "seats": 0,
+            "list_number": 36,
+            "candidates": 54
+          },
+          {
+            "name": "Movimiento de Renovación Democrática Ciudadana, Movimiento Red",
+            "kind": "party_or_association",
+            "votes": 105666,
+            "seats": 0,
+            "list_number": 37,
+            "candidates": 54
+          },
+          {
+            "name": "Movimiento Social Republicano",
+            "kind": "party_or_association",
+            "votes": 8909,
+            "seats": 0,
+            "list_number": 38,
+            "candidates": 54
+          },
+          {
+            "name": "Ciudadanos Libres Unidos",
+            "kind": "party_or_association",
+            "votes": 18287,
+            "seats": 0,
+            "list_number": 39,
+            "candidates": 54
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "valid_ballots",
+          "checked_on": "2026-12-30",
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6233",
+          "comment": "The 15,710,216 valid ballots include 361,567 blank votes. The 39 lists received 15,348,649 votes."
+        },
+        {
+          "field": "candidates",
+          "checked_on": "2026-12-30",
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4984",
+          "comment": "The 7 May corrections include a new version of list 33. All 39 national lists have 54 primary positions. The total excludes substitutes and territorial versions."
+        },
+        {
+          "field": "seats",
+          "checked_on": "2026-12-30",
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6234",
+          "comment": "The proclamation places list 8 position 2 and list 22 position 5 at ranks 40 and 41. Exact national quotients put them in the reverse order. Both won initial seats and the within-list orders agree."
+        }
+      ]
+    },
     "es:election:european-parliament:2019": {
       "election_date": "2019-05-26",
       "list_vote_target": "list",

@@ -17,10 +17,203 @@
     "https://www.cne.pt/sites/default/files/dl/legis_lepe_2014_0.pdf",
     "https://www.eleicoes.mai.gov.pt/europeias2019/candidatos.html",
     "https://www.eleicoes.mai.gov.pt/europeias2019/static-data/candidates/PARTIES-CANDIDATES-EUR-PAGE-1-ELECTED-FALSE.json",
-    "https://www.eleicoes.mai.gov.pt/europeias2019/static-data/candidates/PARTIES-CANDIDATES-EUR-PAGE-1-ELECTED-TRUE.json"
+    "https://www.eleicoes.mai.gov.pt/europeias2019/static-data/candidates/PARTIES-CANDIDATES-EUR-PAGE-1-ELECTED-TRUE.json",
+    "https://www.cne.pt/sites/default/files/dl/pe_2014_mapa_resultados_dr_0.pdf",
+    "https://www.cne.pt/sites/default/files/dl/pe_2014_mapa_resultados_retificacao.pdf",
+    "https://www.cne.pt/sites/default/files/dl/2014_pe_resultados_distrito.pdf",
+    "https://www.cne.pt/sites/default/files/dl/pe_2014_sorteio_candidaturas.pdf",
+    "https://www.cne.pt/sites/default/files/dl/legis_lear_2012_0.pdf",
+    "https://www.eleicoes.mai.gov.pt/europeias2014/candidatos.html",
+    "https://www.eleicoes.mai.gov.pt/europeias2014/static-data/candidates/PARTIES-CANDIDATES-EUR-PAGE-1.json"
   ],
   "retrieved_on": "2026-12-30",
   "elections": {
+    "pt:election:european-parliament:2014": {
+      "election_date": "2014-05-25",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 9753568,
+      "voters": 3284453,
+      "turnout_percent": 33.67,
+      "valid_ballots": 3040772,
+      "candidates": 336,
+      "invalid_ballots": 243681,
+      "candidate_basis": "registered",
+      "electoral_districts": 1,
+      "seats": 21,
+      "districts": {
+        "1": {
+          "name": "Portugal",
+          "allocated_seats": 21,
+          "elected_candidates": 21,
+          "turnout_denominator": 9753568,
+          "voters": 3284453,
+          "turnout_percent": 33.67,
+          "valid_ballots": 3040772,
+          "candidates": 336
+        }
+      },
+      "results": {
+        "source": "https://www.cne.pt/sites/default/files/dl/pe_2014_mapa_resultados_dr_0.pdf",
+        "candidates_source": "https://www.eleicoes.mai.gov.pt/europeias2014/candidatos.html",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Partido Socialista",
+            "kind": "party",
+            "list_number": 1,
+            "votes": 1034249,
+            "seats": 8,
+            "candidates": 21
+          },
+          {
+            "name": "Nova Democracia",
+            "kind": "party",
+            "list_number": 2,
+            "votes": 23082,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "Partido da Terra",
+            "kind": "party",
+            "list_number": 3,
+            "votes": 234788,
+            "seats": 2,
+            "candidates": 21
+          },
+          {
+            "name": "Movimento Alternativa Socialista",
+            "kind": "party",
+            "list_number": 4,
+            "votes": 12497,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "Partido pelos Animais e pela Natureza",
+            "kind": "party",
+            "list_number": 5,
+            "votes": 56431,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "Partido Operário de Unidade Socialista",
+            "kind": "party",
+            "list_number": 6,
+            "votes": 3666,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "Partido Trabalhista Português",
+            "kind": "party",
+            "list_number": 7,
+            "votes": 22542,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "LIVRE",
+            "kind": "party",
+            "list_number": 8,
+            "votes": 71495,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "Bloco de Esquerda",
+            "kind": "party",
+            "list_number": 9,
+            "votes": 149764,
+            "seats": 1,
+            "candidates": 21
+          },
+          {
+            "name": "Partido Comunista dos Trabalhadores Portugueses",
+            "kind": "party",
+            "list_number": 10,
+            "votes": 54708,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "Portugal Pro Vida",
+            "kind": "party",
+            "list_number": 11,
+            "votes": 12008,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "Partido Democrático do Atlântico",
+            "kind": "party",
+            "list_number": 12,
+            "votes": 5298,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "Partido Nacional Renovador",
+            "kind": "party",
+            "list_number": 13,
+            "votes": 14887,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "CDU – Coligação Democrática Unitária",
+            "kind": "alliance",
+            "list_number": 14,
+            "votes": 416925,
+            "seats": 3,
+            "candidates": 21
+          },
+          {
+            "name": "Aliança Portugal",
+            "kind": "alliance",
+            "list_number": 15,
+            "votes": 910647,
+            "seats": 7,
+            "candidates": 21
+          },
+          {
+            "name": "Partido Popular Monárquico",
+            "kind": "party",
+            "list_number": 16,
+            "votes": 17785,
+            "seats": 0,
+            "candidates": 21
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "voters",
+          "checked_on": "2026-12-30",
+          "comment": "Declaration 35/2014 corrects the voter count in Official Map 1/2014 from 3,284,452 to 3,284,453. The district totals confirm the correction.",
+          "source": "https://www.cne.pt/sites/default/files/dl/pe_2014_mapa_resultados_retificacao.pdf"
+        },
+        {
+          "field": "invalid_ballots",
+          "checked_on": "2026-12-30",
+          "comment": "This total combines 143,957 blank votes and 99,724 null votes. The official return reports these separately.",
+          "source": "https://www.cne.pt/sites/default/files/dl/pe_2014_mapa_resultados_dr_0.pdf"
+        },
+        {
+          "field": "candidates",
+          "checked_on": "2026-12-30",
+          "comment": "Each of the 16 lists had 21 regular candidates. The count excludes 113 substitutes.",
+          "source": "https://www.eleicoes.mai.gov.pt/europeias2014/candidatos.html"
+        }
+      ]
+    },
     "pt:election:european-parliament:2019": {
       "election_date": "2019-05-26",
       "list_vote_target": "list",

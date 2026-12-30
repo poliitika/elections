@@ -75,8 +75,9 @@ class CountryTest(unittest.TestCase):
             ('ro', 2024, 12, 33, 494), ('se', 2024, 122, 21, 1340), ('si', 2024, 11, 9, 99), ('sk', 2024, 24, 15, 292),
             ('be', 2019, 21, 21, 158), ('gb', 2019, 25, 73, 591), ('ie', 2019, 12, 11, 59),
             ('it', 2019, 18, 73, 1076), ('pl', 2019, 9, 51, 866),
-            ('at', 2014, 9, 18, 348), ('cz', 2014, 38, 21, 849),
-            ('lu', 2014, 9, 6, 54), ('si', 2014, 16, 8, 118),
+            ('at', 2014, 9, 18, 348), ('cz', 2014, 38, 21, 849), ('es', 2014, 39, 54, 2106),
+            ('lu', 2014, 9, 6, 54), ('pl', 2014, 12, 51, 1277), ('pt', 2014, 16, 21, 336),
+            ('si', 2014, 16, 8, 118),
         ]:
             with self.subTest(country=cc, year=year):
                 data = json.loads((ROOT / f'data/{cc}.json').read_text(encoding='utf-8'))
@@ -110,7 +111,7 @@ class CountryTest(unittest.TestCase):
                     self.assertLessEqual(credited, 6 * row['valid_ballots'])
                 else:
                     # Valid blank votes in Spain and a "none of the above" choice in Bulgaria.
-                    other = {'es': 124655, 'bg': 63810}.get(cc, 0)
+                    other = {'es': 361567 if year == 2014 else 124655, 'bg': 63810}.get(cc, 0)
                     self.assertEqual(credited + other, row['valid_ballots'])
                 if cc == 'be':
                     # One label spans two colleges and four pairs of labels share list numbers.
@@ -189,6 +190,7 @@ class CountryTest(unittest.TestCase):
     def test_european_list_results_2014_and_2019(self):
         for cc, year, lists, seats, candidates, votes in [
                 ('fi', 2014, 14, 13, 251, 1728294), ('lv', 2014, 14, 8, 170, 440288),
+                ('sk', 2014, 29, 13, 332, 560603),
                 ('at', 2019, 7, 18, 260, 3779764), ('bg', 2019, 21, 17, 318, 1954291),
                 ('cy', 2019, 13, 6, 72, 280935),
                 ('cz', 2019, 39, 21, 841, 2370765), ('dk', 2019, 10, 13, 135, 2758855),

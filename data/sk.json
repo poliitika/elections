@@ -24,10 +24,325 @@
     "https://results.elections.europa.eu/en/national-results/slovakia/2019-2024/constitutive-session/",
     "https://results.elections.europa.eu/en/national-results/slovakia/2019-2024/outgoing-parliament/",
     "https://www.europarl.europa.eu/news/en/press-room/20200130IPR71407/redistribution-of-seats-in-the-european-parliament-after-brexit",
-    "https://www.legislation.gov.uk/eudn/2018/937/adopted"
+    "https://www.legislation.gov.uk/eudn/2018/937/adopted",
+    "https://arquivo.pt/wayback/20240617155204id_/https://volby.statistics.sk/ep/ep2014/EP-dv/home-sk.html",
+    "https://static.slov-lex.sk/static/SK/ZZ/2013/431/vyhlasene_znenie.html",
+    "https://static.slov-lex.sk/static/SK/ZZ/2003/331/20140101.html",
+    "https://arquivo.pt/wayback/20240617171718id_/https://volby.statistics.sk/ep/ep2014/EP-dv/zoznam_pol_stran.html",
+    "https://arquivo.pt/wayback/20240617171722id_/https://volby.statistics.sk/ep/ep2014/EP-dv/reg_kandidat.html",
+    "https://arquivo.pt/wayback/20240617180656id_/https://volby.statistics.sk/opendata/eup/2014/EUP_2014_tab10.csv",
+    "https://arquivo.pt/wayback/20240617180700id_/https://volby.statistics.sk/opendata/eup/2014/EUP_2014_tab11.csv",
+    "https://arquivo.pt/wayback/20240617180652id_/https://volby.statistics.sk/opendata/eup/2014/EUP_2014_tab09.csv",
+    "https://arquivo.pt/wayback/20240617180648id_/https://volby.statistics.sk/opendata/eup/2014/EUP_2014_tab08.csv",
+    "https://arquivo.pt/wayback/20240617180634id_/https://volby.statistics.sk/opendata/eup/2014/EUP_2014_tab05.csv",
+    "https://arquivo.pt/wayback/20240617180641id_/https://volby.statistics.sk/opendata/eup/2014/EUP_2014_tab06.csv",
+    "https://arquivo.pt/wayback/20240617180644id_/https://volby.statistics.sk/opendata/eup/2014/EUP_2014_tab07.csv",
+    "https://arquivo.pt/wayback/20240617150152id_/https://volby.statistics.sk/ep/ep2014/EP-dv/Tabulka4_sk.html",
+    "https://arquivo.pt/wayback/20240617145121id_/https://volby.statistics.sk/ep/ep2014/EP-dv/Tabulka5_sk.html",
+    "https://arquivo.pt/wayback/20240617180630id_/https://volby.statistics.sk/opendata/eup/2014/EUP_2014_tab04.csv",
+    "https://arquivo.pt/wayback/20240617180620id_/https://volby.statistics.sk/opendata/eup/2014/EUP_2014_tab02.csv",
+    "https://arquivo.pt/wayback/20240617180625id_/https://volby.statistics.sk/opendata/eup/2014/EUP_2014_tab03.csv"
   ],
   "retrieved_on": "2026-12-30",
   "elections": {
+    "sk:election:european-parliament:2014": {
+      "election_date": "2014-05-24",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 4414433,
+      "voters": 576437,
+      "turnout_percent": 13.05,
+      "valid_envelopes": 575876,
+      "valid_ballots": 560603,
+      "candidates": 332,
+      "candidate_basis": "stood",
+      "electoral_districts": 1,
+      "voting_districts": 5946,
+      "seats": 13,
+      "districts": {
+        "1": {
+          "name": "Slovenská republika",
+          "allocated_seats": 13,
+          "elected_candidates": 13,
+          "turnout_denominator": 4414433,
+          "voters": 576437,
+          "turnout_percent": 13.05,
+          "valid_envelopes": 575876,
+          "valid_ballots": 560603,
+          "candidates": 332
+        }
+      },
+      "results": {
+        "source": "https://arquivo.pt/wayback/20240617180648id_/https://volby.statistics.sk/opendata/eup/2014/EUP_2014_tab08.csv",
+        "candidates_source": "https://arquivo.pt/wayback/20240617171722id_/https://volby.statistics.sk/ep/ep2014/EP-dv/reg_kandidat.html",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "NOVA, Konzervatívni demokrati Slovenska, Občianska konzervatívna strana",
+            "kind": "alliance",
+            "list_number": 1,
+            "votes": 38316,
+            "seats": 1,
+            "candidates": 13
+          },
+          {
+            "name": "Kresťanskodemokratické hnutie",
+            "kind": "party",
+            "list_number": 2,
+            "votes": 74108,
+            "seats": 2,
+            "candidates": 13
+          },
+          {
+            "name": "SMER - sociálna demokracia",
+            "kind": "party",
+            "list_number": 3,
+            "votes": 135089,
+            "seats": 4,
+            "candidates": 13
+          },
+          {
+            "name": "Slovenská ľudová strana",
+            "kind": "party",
+            "list_number": 4,
+            "votes": 2590,
+            "seats": 0,
+            "candidates": 13
+          },
+          {
+            "name": "Národ a Spravodlivosť - naša strana",
+            "kind": "party",
+            "list_number": 5,
+            "votes": 7763,
+            "seats": 0,
+            "candidates": 9
+          },
+          {
+            "name": "Magnificat Slovakia",
+            "kind": "party",
+            "list_number": 6,
+            "votes": 6646,
+            "seats": 0,
+            "candidates": 2
+          },
+          {
+            "name": "Demokratická občianska strana",
+            "kind": "party",
+            "list_number": 7,
+            "votes": 1273,
+            "seats": 0,
+            "candidates": 13
+          },
+          {
+            "name": "7 STATOČNÝCH REGIONÁLNA STRANA SLOVENSKA",
+            "kind": "party",
+            "list_number": 8,
+            "votes": 2696,
+            "seats": 0,
+            "candidates": 13
+          },
+          {
+            "name": "Maďarská kresťanskodemokratická aliancia - Magyar Kereszténydemokrata Szövetség",
+            "kind": "party",
+            "list_number": 9,
+            "votes": 1170,
+            "seats": 0,
+            "candidates": 5
+          },
+          {
+            "name": "Strana TIP",
+            "kind": "party",
+            "list_number": 10,
+            "votes": 20730,
+            "seats": 0,
+            "candidates": 13
+          },
+          {
+            "name": "Ľudová strana Naše Slovensko",
+            "kind": "party",
+            "list_number": 11,
+            "votes": 9749,
+            "seats": 0,
+            "candidates": 9
+          },
+          {
+            "name": "EURÓPSKA DEMOKRATICKÁ STRANA",
+            "kind": "party",
+            "list_number": 12,
+            "votes": 3739,
+            "seats": 0,
+            "candidates": 13
+          },
+          {
+            "name": "NOVÝ PARLAMENT",
+            "kind": "party",
+            "list_number": 13,
+            "votes": 900,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "MOST-HÍD",
+            "kind": "party",
+            "list_number": 14,
+            "votes": 32708,
+            "seats": 1,
+            "candidates": 13
+          },
+          {
+            "name": "Kresťanská SLOVENSKÁ NÁRODNÁ STRANA",
+            "kind": "party",
+            "list_number": 15,
+            "votes": 3631,
+            "seats": 0,
+            "candidates": 13
+          },
+          {
+            "name": "Strana demokratického Slovenska",
+            "kind": "party",
+            "list_number": 16,
+            "votes": 8378,
+            "seats": 0,
+            "candidates": 13
+          },
+          {
+            "name": "Strana zelených",
+            "kind": "party",
+            "list_number": 17,
+            "votes": 2623,
+            "seats": 0,
+            "candidates": 8
+          },
+          {
+            "name": "VZDOR - strana práce",
+            "kind": "party",
+            "list_number": 18,
+            "votes": 1769,
+            "seats": 0,
+            "candidates": 13
+          },
+          {
+            "name": "OBYČAJNÍ ĽUDIA a nezávislé osobnosti",
+            "kind": "party",
+            "list_number": 19,
+            "votes": 41829,
+            "seats": 1,
+            "candidates": 13
+          },
+          {
+            "name": "PRÁVO A SPRAVODLIVOSŤ",
+            "kind": "party",
+            "list_number": 20,
+            "votes": 9322,
+            "seats": 0,
+            "candidates": 12
+          },
+          {
+            "name": "Sloboda a Solidarita",
+            "kind": "party",
+            "list_number": 21,
+            "votes": 37376,
+            "seats": 1,
+            "candidates": 13
+          },
+          {
+            "name": "Strana moderného Slovenska",
+            "kind": "party",
+            "list_number": 22,
+            "votes": 2851,
+            "seats": 0,
+            "candidates": 13
+          },
+          {
+            "name": "Komunistická strana Slovenska",
+            "kind": "party",
+            "list_number": 23,
+            "votes": 8518,
+            "seats": 0,
+            "candidates": 13
+          },
+          {
+            "name": "ÚSVIT",
+            "kind": "party",
+            "list_number": 24,
+            "votes": 2773,
+            "seats": 0,
+            "candidates": 13
+          },
+          {
+            "name": "Strana občianskej ľavice",
+            "kind": "party",
+            "list_number": 25,
+            "votes": 1311,
+            "seats": 0,
+            "candidates": 8
+          },
+          {
+            "name": "Slovenská národná strana",
+            "kind": "party",
+            "list_number": 26,
+            "votes": 20244,
+            "seats": 0,
+            "candidates": 13
+          },
+          {
+            "name": "Slovenská demokratická a kresťanská únia - Demokratická strana",
+            "kind": "party",
+            "list_number": 27,
+            "votes": 43467,
+            "seats": 2,
+            "candidates": 13
+          },
+          {
+            "name": "PRIAMA DEMOKRACIA, Kresťanská ľudová strana",
+            "kind": "alliance",
+            "list_number": 28,
+            "votes": 2405,
+            "seats": 0,
+            "candidates": 13
+          },
+          {
+            "name": "Strana maďarskej komunity - Magyar Közösség Pártja",
+            "kind": "party",
+            "list_number": 29,
+            "votes": 36629,
+            "seats": 1,
+            "candidates": 13
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "valid_envelopes",
+          "checked_on": "2026-12-30",
+          "source": "https://arquivo.pt/wayback/20240617180656id_/https://volby.statistics.sk/opendata/eup/2014/EUP_2014_tab10.csv",
+          "comment": "Of 576,437 participants, 575,876 returned an envelope. The difference of 15,273 between returned envelopes and valid votes does not establish a count of physical invalid papers."
+        },
+        {
+          "field": "candidates",
+          "checked_on": "2026-12-30",
+          "source": "https://arquivo.pt/wayback/20240617171722id_/https://volby.statistics.sk/ep/ep2014/EP-dv/reg_kandidat.html",
+          "comment": "The register includes 333 positions. The nomination at position 6 on list 11 was revoked. Under § 16(4) that position remained on the ballot. We count 332 candidates standing."
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-30",
+          "source": "https://arquivo.pt/wayback/20240617180630id_/https://volby.statistics.sk/opendata/eup/2014/EUP_2014_tab04.csv",
+          "comment": "The preference file repeats the label of list 8 for list 1 and changes its leading number on list 8. The register, list totals, preference percentages and both geographic preference tables confirm the original groupings."
+        },
+        {
+          "field": "valid_ballots",
+          "checked_on": "2026-12-30",
+          "source": "https://arquivo.pt/wayback/20240617180634id_/https://volby.statistics.sk/opendata/eup/2014/EUP_2014_tab05.csv",
+          "comment": "The first municipal row has a blank total. Its list votes sum to 174, as the participation table confirms. All 2,926 municipal breakdowns together reproduce 560,603 valid votes."
+        }
+      ]
+    },
     "sk:election:european-parliament:2019": {
       "election_date": "2019-05-25",
       "list_vote_target": "list",

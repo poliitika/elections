@@ -62,7 +62,7 @@ We compared winning lists’ vote shares and seats with the European Parliament�
 
 ## European Parliament in 2019
 
-The [28-country inventory](docs/EP-2019.md) gives the polling dates, turnout and allocation of all 751 initial seats. We verified 582 initial winners in 26 countries.
+The [28-country inventory](docs/EP-2019.md) gives the polling dates, turnout and allocation of all 751 initial seats. We verified 655 initial winners in 27 countries.
 
 | Country | Poll | Voters | Valid ballots | Candidates | Seats | Checks |
 | --- | --- | ---: | ---: | ---: | ---: | --- |
@@ -92,6 +92,9 @@ The [28-country inventory](docs/EP-2019.md) gives the polling dates, turnout and
 | [Slovenia](data/si.json) | 26 May | 492,618 | 482,075 | 103 | 8 | [DVK returns and seat file](docs/SI-EP-2019.md) |
 | [Spain](data/es.json) | 26 May | 22,619,984 | 22,426,066 | 1,728 | 54 | [Electoral board returns and corrections](docs/ES-EP-2019.md) |
 | [Sweden](data/se.json) | 26 May | 4,187,848 | 4,151,470 | 556 | 20 | [National decision and ballot](docs/SE-EP-2019.md) |
+| [United Kingdom](data/gb.json) | 23 May | Unknown | 17,199,701 | 591 | 73 | [Regional returns and nominations](docs/GB-EP-2019.md) |
+
+The United Kingdom elected 70 members by closed lists in eleven regions and three by single transferable vote in Northern Ireland. The 17,199,701 valid votes include 572,447 first preferences in Northern Ireland. The European Parliament reports turnout of 37.18%. Published participation totals differ.
 
 The Cyprus Ministry of the Interior published the [2019 returns](https://www.data.gov.cy/el/dataset/episima-apotelesmata-eyroeklogon-2019) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We combined invalid and blank papers and summed preference marks across six reporting areas. In Greece we checked every area return. The Ministry’s archive covers all polling stations but lacks final certification.
 
@@ -132,7 +135,7 @@ The following coverage and counting rules apply to Estonia only.
 
 For the 2019 European Parliament election, `seats` counts the six seats at the opening of the term. The seventh seat took effect on 2020-02-01 after the UK's withdrawal. `additional_seat` records its date, party ID and evidence. Count it once from that date, not as a second election or as a seventh initial seat.
 
-`list_vote_target` records what a voter selected on the ballot. In 1919 voters selected a list. Prewar Riigikogu voters selected a list and could mark a candidate preference. In the 2009 European election voters chose a list or an independent, so candidates on party lists have no individual vote count. In the other Estonian elections here voters selected a candidate.
+`list_vote_target` records what a voter selected on the ballot. When the rules differ within an election, read the field on each district instead. The [United Kingdom in 2019](docs/GB-EP-2019.md) uses both `list` and `candidate`. In 1919 voters selected a list. Prewar Riigikogu voters selected a list and could mark a candidate preference. In the 2009 European election voters chose a list or an independent, so candidates on party lists have no individual vote count. In the other Estonian elections here voters selected a candidate.
 
 ## Municipal councils
 

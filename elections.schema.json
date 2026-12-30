@@ -64,6 +64,9 @@
           }
         ],
         "dependentSchemas": {
+          "list_vote_target": {
+            "properties": {"districts": {"additionalProperties": {"properties": {"list_vote_target": false}}}}
+          },
           "valid_ballot_basis": {
             "required": ["term_id", "list_vote_target", "flags"],
             "oneOf": [{"required": ["mixed_member"]}, {"required": ["results"]}],
@@ -286,6 +289,7 @@
               "dependentRequired": {"turnout_percent": ["turnout_denominator"]},
               "properties": {
                 "name": {"type": "string", "pattern": "\\S"},
+                "list_vote_target": {"enum": ["candidate", "list"], "description": "Use on each district instead of the election when voting rules differ by district."},
                 "allocated_seats": {"type": "integer", "minimum": 1, "description": "Seats apportioned before voting."},
                 "elected_candidates": {"type": "integer", "minimum": 0, "description": "Number of elected candidates returned from this district, including seats assigned nationally."},
                 "turnout_denominator": {"type": "integer", "minimum": 1},

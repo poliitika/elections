@@ -2,29 +2,191 @@
   "country_code": "cy",
   "retrieved_on": "2026-12-30",
   "sources": [
-    "https://results.elections.moi.gov.cy/greek/european_elections_2024_163/islandwide",
-    "https://www.data.gov.cy/el/dataset/episima-apotelesmata-eyroeklogon-2024",
-    "https://www.data.gov.cy/el/resource/episima-apotelesmata-eyroeklogon-2024-ana-kalpi-txt",
-    "https://www.data.gov.cy/el/resource/episima-apotelesmata-eyroeklogon-2024-ana-kalpi",
-    "https://www.data.gov.cy/sites/default/files/results%20EU.txt",
-    "https://www.data.gov.cy/sites/default/files/%CE%95%CE%A5%CE%A1%CE%A9%CE%95%CE%9A%CE%9B%CE%9F%CE%93%CE%95%CE%A3_2024_%CE%A4%CE%95%CE%9B%CE%99%CE%9A%CE%91_%CE%91%CE%A0%CE%9F%CE%A4%CE%95%CE%9B%CE%95%CE%A3%CE%9C%CE%91%CE%A4%CE%91_%CE%91%CE%9D%CE%91_%CE%9A%CE%91%CE%9B%CE%A0%CE%97_0.csv",
     "https://elections.europa.eu/en/how-to-vote/cy/",
-    "https://results.elections.europa.eu/data-sheets/csv/2024-2029/election-results/results-parties/results-parties-cy.csv",
-    "https://results.elections.europa.eu/data-sheets/csv/2024-2029/election-results/seats-breakdown-parties/cy.csv",
-    "https://nicosia.europarl.europa.eu/el",
-    "https://www.sigmalive.com/news/politics/1227983/dyo-stavrous-protimisis-gia-tis-ekloges-anadeiksis-melon-eurokoinovouliou",
-    "https://www.sigmalive.com/news/politics/1215382/ypovallontai-tin-tetarti-oi-ypopsifiotites-gia-tis-euroekloges",
-    "https://www.sigmalive.com/news/politics/1215510/premiera-diplon-eklogon-me-ypovoli-ypopsifiotiton-gia-euroekloges",
+    "https://news.rik.cy/el/article/2019/4/23/3-maiou-2019-e-upobole-upopsephioteton-gia-tis-euroekloges-2019-8052102/",
+    "https://news.rik.cy/el/article/2019/5/26/anoixan-oi-kalpes-gia-ten-anadeixe-ton-6-eurobouleuton/",
+    "https://news.rik.cy/el/article/2019/5/27/anakeruxe-kuprion-eurobouleuton-kai-episema-telika-apotelesmata/",
+    "https://news.rik.cy/el/article/2019/5/4/aporriphthekan-oi-enstaseis-kata-ton-upopsephioteton-gia-tis-euroekloges/",
     "https://news.rik.cy/el/article/2024/4/24/euroekloges-upoblethekan-oi-upopsephiotetes-binteo/",
     "https://news.rik.cy/el/article/2024/4/25/kamia-enstase-enantion-upopsephion-eurobouleuton-1512103/",
     "https://news.rik.cy/el/article/2024/4/26/etoimo-to-psephodeltio-gia-tis-euroekloges-tes-9es-iouniou-1155075/",
     "https://news.rik.cy/el/article/2024/6/10/kuprioi-eurobouleutes-apotelesmata-eklogon-2024/",
     "https://news.rik.cy/el/article/2024/6/11/binteo-anakerukhthekan-oi-6-neoi-kuprioi-eurobouleutes/",
-    "https://riknews-live-3b6a59f16159442b91f0247e09-b5029b8.divio-media.org/documents/D_5322140.mp4",
+    "https://nicosia.europarl.europa.eu/el",
     "https://reporter.com.cy/article/2024/6/10/780072/auta-einai-ta-telika-apotelesmata-ton-euroeklogon/",
-    "https://www.sigmalive.com/news/politics/1229374/afta-einai-ta-telika-apotelesmata-gia-tis-euroekloges"
+    "https://results.elections.europa.eu/data-sheets/csv/2019-2024/election-results/parties.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/2019-2024/election-results/results-parties/results-parties-cy.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/2019-2024/election-results/seats-breakdown-parties/cy.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/2024-2029/election-results/results-parties/results-parties-cy.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/2024-2029/election-results/seats-breakdown-parties/cy.csv",
+    "https://results.elections.moi.gov.cy/greek/european_elections_2019_112/islandwide",
+    "https://results.elections.moi.gov.cy/greek/european_elections_2024_163/islandwide",
+    "https://riknews-live-3b6a59f16159442b91f0247e09-b5029b8.divio-media.org/documents/D_5322140.mp4",
+    "https://www.data.gov.cy/el/dataset/episima-apotelesmata-eyroeklogon-2019",
+    "https://www.data.gov.cy/el/dataset/episima-apotelesmata-eyroeklogon-2024",
+    "https://www.data.gov.cy/el/resource/episima-apotelesmata-eyroeklogon-2024-ana-kalpi",
+    "https://www.data.gov.cy/el/resource/episima-apotelesmata-eyroeklogon-2024-ana-kalpi-txt",
+    "https://www.data.gov.cy/sites/default/files/%CE%95%CE%A5%CE%A1%CE%A9%CE%95%CE%9A%CE%9B%CE%9F%CE%93%CE%95%CE%A3_2024_%CE%A4%CE%95%CE%9B%CE%99%CE%9A%CE%91_%CE%91%CE%A0%CE%9F%CE%A4%CE%95%CE%9B%CE%95%CE%A3%CE%9C%CE%91%CE%A4%CE%91_%CE%91%CE%9D%CE%91_%CE%9A%CE%91%CE%9B%CE%A0%CE%97_0.csv",
+    "https://www.data.gov.cy/sites/default/files/Book2.csv",
+    "https://www.data.gov.cy/sites/default/files/ElectionsResults2019.json",
+    "https://www.data.gov.cy/sites/default/files/results%20EU.txt",
+    "https://www.data.gov.cy/sites/default/files/results.txt",
+    "https://www.sigmalive.com/news/politics/1215382/ypovallontai-tin-tetarti-oi-ypopsifiotites-gia-tis-euroekloges",
+    "https://www.sigmalive.com/news/politics/1215510/premiera-diplon-eklogon-me-ypovoli-ypopsifiotiton-gia-euroekloges",
+    "https://www.sigmalive.com/news/politics/1227983/dyo-stavrous-protimisis-gia-tis-ekloges-anadeiksis-melon-eurokoinovouliou",
+    "https://www.sigmalive.com/news/politics/1229374/afta-einai-ta-telika-apotelesmata-gia-tis-euroekloges",
+    "https://www.sigmalive.com/news/politics/569851/live-anakiryxthikan-oi-eksi-eurovouleftes-ta-pososta-ton-kommaton",
+    "https://www.sigmalive.com/news/politics/euroekloges/565971/euroekloges-ypovlithikan-oi-72-ypopsifiotites"
   ],
   "elections": {
+    "cy:election:european-parliament:2019": {
+      "election_date": "2019-05-26",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 641181,
+      "voters": 288483,
+      "turnout_percent": 44.99,
+      "valid_ballots": 280935,
+      "candidates": 72,
+      "invalid_ballots": 7548,
+      "electoral_districts": 1,
+      "candidate_basis": "stood",
+      "seats": 6,
+      "districts": {
+        "0": {
+          "name": "ΠΑΓΚΥΠΡΙΑ",
+          "elected_candidates": 6,
+          "turnout_denominator": 641181,
+          "voters": 288483,
+          "turnout_percent": 44.99,
+          "valid_ballots": 280935,
+          "candidates": 72
+        }
+      },
+      "results": {
+        "source": "https://www.data.gov.cy/sites/default/files/ElectionsResults2019.json",
+        "candidates_source": "https://www.data.gov.cy/sites/default/files/Book2.csv",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "ΔΗΜΟΚΡΑΤΙΚΟΣ ΣΥΝΑΓΕΡΜΟΣ",
+            "kind": "party_or_association",
+            "votes": 81539,
+            "seats": 2,
+            "candidates": 6
+          },
+          {
+            "name": "ΑΚΕΛ - ΑΡΙΣΤΕΡΑ - ΝΕΕΣ ΔΥΝΑΜΕΙΣ",
+            "kind": "party_or_association",
+            "votes": 77241,
+            "seats": 2,
+            "candidates": 6
+          },
+          {
+            "name": "ΔΗΜΟΚΡΑΤΙΚΟ ΚΟΜΜΑ",
+            "kind": "party_or_association",
+            "votes": 38756,
+            "seats": 1,
+            "candidates": 6
+          },
+          {
+            "name": "ΕΔΕΚ ΚΙΝΗΜΑ ΣΟΣΙΑΛΔΗΜΟΚΡΑΤΩΝ",
+            "kind": "party_or_association",
+            "votes": 29715,
+            "seats": 1,
+            "candidates": 6
+          },
+          {
+            "name": "ΕΘΝΙΚΟ ΛΑΪΚΟ ΜΕΤΩΠΟ",
+            "kind": "party_or_association",
+            "votes": 23167,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "ΔΗΜΟΚΡΑΤΙΚΗ ΠΑΡΑΤΑΞΗ",
+            "kind": "party_or_association",
+            "votes": 10673,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "ΣΥΜΜΑΧΙΑ - ΟΙΚΟΛΟΓΟΙ",
+            "kind": "party_or_association",
+            "votes": 9232,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "ΚΙΝΗΜΑ ΓΙΑΣΕΜΙ",
+            "kind": "party_or_association",
+            "votes": 4786,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "ΚΟΜΜΑ ΓΙΑ ΤΑ ΖΩΑ ΚΥΠΡΟΥ",
+            "kind": "party_or_association",
+            "votes": 2208,
+            "seats": 0,
+            "candidates": 5
+          },
+          {
+            "name": "ΠΑΤΡΙΩΤΙΚΟ ΚΙΝΗΜΑ",
+            "kind": "party_or_association",
+            "votes": 607,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "ΕΘΝΙΚΙΣΤΙΚΟ ΑΠΕΛΕΥΘΕΡΩΤΙΚΟ ΚΙΝΗΜΑ",
+            "kind": "party_or_association",
+            "votes": 569,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "ΟΡΓΑΝΩΣΗ ΑΓΩΝΙΣΤΩΝ ΔΙΚΑΙΟΣΥΝΗΣ",
+            "kind": "party_or_association",
+            "votes": 457,
+            "seats": 0,
+            "candidates": 2
+          },
+          {
+            "name": "ΣΟΣΙΑΛΙΣΤΙΚΟ ΚΟΜΜΑ ΚΥΠΡΟΥ",
+            "kind": "party_or_association",
+            "votes": 170,
+            "seats": 0,
+            "candidates": 2
+          }
+        ],
+        "independents": {
+          "votes": 1815,
+          "seats": 0,
+          "candidates": 3
+        }
+      },
+      "flags": [
+        {
+          "field": "invalid_ballots",
+          "comment": "The Ministry separates 5,510 invalid ballots and 2,038 blank ballots. Their sum gives the 7,548 ballots outside the valid count.",
+          "checked_on": "2026-12-30",
+          "source": "https://www.data.gov.cy/sites/default/files/ElectionsResults2019.json"
+        },
+        {
+          "field": "voters",
+          "comment": "The Voted fields at the 1,078 centres sum to 282,617. The Ministry’s national text return gives 288,483 as 282,617 plus 5,866. The six reporting areas and the sum of valid, invalid and blank ballots confirm the larger total.",
+          "checked_on": "2026-12-30",
+          "source": "https://www.data.gov.cy/sites/default/files/results.txt"
+        },
+        {
+          "field": "results",
+          "comment": "The European Parliament lists 3.77% for the remaining nine entries. This equals 100% minus the seven displayed shares. Dividing the remaining votes by all valid ballots gives 3.78% after rounding. We keep the original national counts.",
+          "checked_on": "2026-12-30",
+          "source": "https://results.elections.europa.eu/data-sheets/csv/2019-2024/election-results/results-parties/results-parties-cy.csv"
+        }
+      ]
+    },
     "cy:election:european-parliament:2024": {
       "election_date": "2024-06-09",
       "list_vote_target": "list",

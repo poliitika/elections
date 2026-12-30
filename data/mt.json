@@ -2,21 +2,141 @@
   "country_code": "mt",
   "retrieved_on": "2026-12-30",
   "sources": [
-    "https://tvmnews.mt/news/indikazzjonijiet-eletti-s-sitt-ewroparlamentari/",
-    "https://results.elections.europa.eu/en/national-results/malta/2024-2029/",
-    "https://results.elections.europa.eu/data-sheets/json/2024-2029/election-results/mt.json",
-    "https://results.elections.europa.eu/data-sheets/json/turnout.json",
-    "https://legislation.mt/eli/cap/467/eng/pdf",
-    "https://legislation.mt/eli/cap/354/eng/pdf",
-    "https://elections.europa.eu/en/how-to-vote/mt/",
-    "https://timesofmalta.com/article/who-malta-39-mep-candidates.1091721",
-    "https://timesofmalta.com/article/malta-2024-mep-european-parliament-elections-live-blog-results.1093707",
     "https://datawrapper.dwcdn.net/E5IUT/3/",
     "https://datawrapper.dwcdn.net/E5IUT/3/dataset.csv",
+    "https://elections.europa.eu/en/how-to-vote/mt/",
+    "https://legislation.mt/eli/cap/354/eng/pdf",
+    "https://legislation.mt/eli/cap/467/eng/pdf",
+    "https://newsbook.com.mt/en/maltas-6-meps-confirmed/",
+    "https://results.elections.europa.eu/data-sheets/json/2019-2024/election-results/mt.json",
+    "https://results.elections.europa.eu/data-sheets/json/2024-2029/election-results/mt.json",
+    "https://results.elections.europa.eu/data-sheets/json/turnout.json",
+    "https://results.elections.europa.eu/en/national-results/malta/2024-2029/",
+    "https://timesofmalta.com/article/live-maltas-european-election-results-reactions-as-they-happen.710954",
+    "https://timesofmalta.com/article/malta-2024-mep-european-parliament-elections-live-blog-results.1093707",
+    "https://timesofmalta.com/article/who-malta-39-mep-candidates.1091721",
+    "https://tvmnews.mt/news/indikazzjonijiet-eletti-s-sitt-ewroparlamentari/",
+    "https://valletta.europarl.europa.eu/home/meps.html",
     "https://www.maltatoday.com.mt/news/national/129623/its_results_day_follow_the_european_elections_live_from_the_counting_hall1",
-    "https://valletta.europarl.europa.eu/home/meps.html"
+    "https://www.um.edu.mt/__data/assets/excel_doc/0020/402590/MEPdetailedcounts2019.xlsx",
+    "https://www.um.edu.mt/r/projects/maltaelections/elections/mep",
+    "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/mepelections2019",
+    "https://www.um.edu.mt/r/projects/maltaelections/rightspermissions"
   ],
   "elections": {
+    "mt:election:european-parliament:2019": {
+      "election_date": "2019-05-25",
+      "list_vote_target": "candidate",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 371456,
+      "voters": 270022,
+      "turnout_percent": 72.7,
+      "valid_ballots": 260212,
+      "candidates": 41,
+      "invalid_ballots": 9810,
+      "electoral_districts": 1,
+      "candidate_basis": "stood",
+      "seats": 6,
+      "districts": {
+        "MT": {
+          "name": "Malta",
+          "elected_candidates": 6,
+          "turnout_denominator": 371456,
+          "voters": 270022,
+          "turnout_percent": 72.7,
+          "valid_ballots": 260212,
+          "candidates": 41
+        }
+      },
+      "results": {
+        "source": "https://www.um.edu.mt/__data/assets/excel_doc/0020/402590/MEPdetailedcounts2019.xlsx",
+        "candidates_source": "https://www.um.edu.mt/__data/assets/excel_doc/0020/402590/MEPdetailedcounts2019.xlsx",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Partit Laburista",
+            "kind": "party",
+            "votes": 141267,
+            "seats": 4,
+            "candidates": 14
+          },
+          {
+            "name": "Partit Nazzjonalista",
+            "kind": "party",
+            "votes": 98611,
+            "seats": 2,
+            "candidates": 10
+          },
+          {
+            "name": "Imperium Europa",
+            "kind": "party",
+            "votes": 8238,
+            "seats": 0,
+            "candidates": 1
+          },
+          {
+            "name": "Partit Demokratiku",
+            "kind": "party",
+            "votes": 5276,
+            "seats": 0,
+            "candidates": 4
+          },
+          {
+            "name": "Alternattiva Demokratika",
+            "kind": "party",
+            "votes": 1866,
+            "seats": 0,
+            "candidates": 2
+          },
+          {
+            "name": "Alleanza Bidla",
+            "kind": "party",
+            "votes": 1186,
+            "seats": 0,
+            "candidates": 2
+          },
+          {
+            "name": "Moviment Patrijotti Maltin",
+            "kind": "party",
+            "votes": 771,
+            "seats": 0,
+            "candidates": 2
+          },
+          {
+            "name": "Brain Not Ego",
+            "kind": "party",
+            "votes": 323,
+            "seats": 0,
+            "candidates": 1
+          }
+        ],
+        "independents": {
+          "votes": 2674,
+          "seats": 0,
+          "candidates": 5
+        }
+      },
+      "flags": [
+        {
+          "field": "results",
+          "comment": "Votes count first preferences only. The six seats follow the single transferable vote outcome through count 39.",
+          "checked_on": "2026-12-30",
+          "source": "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/mepelections2019"
+        },
+        {
+          "field": "districts",
+          "comment": "MT is a local key for Malta’s single national electoral division.",
+          "checked_on": "2026-12-30",
+          "source": "https://legislation.mt/eli/cap/467/eng/pdf"
+        },
+        {
+          "field": "results",
+          "comment": "The European Parliament reports 5.06% for the residual group. Its 13,192 first preferences out of 260,212 valid ballots round to 5.07%. Retained the individual count totals.",
+          "checked_on": "2026-12-30",
+          "source": "https://results.elections.europa.eu/data-sheets/json/2019-2024/election-results/mt.json"
+        }
+      ]
+    },
     "mt:election:european-parliament:2024": {
       "election_date": "2024-06-08",
       "list_vote_target": "candidate",

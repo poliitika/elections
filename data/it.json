@@ -2,40 +2,669 @@
   "country_code": "it",
   "sources": [
     "https://elections.europa.eu/en/how-to-vote/it/",
+    "https://results.elections.europa.eu/data-sheets/csv/2019-2024/election-results/parties.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/2019-2024/election-results/seats-breakdown-parties/it.csv",
     "https://results.elections.europa.eu/data-sheets/csv/2024-2029/election-results/parties.csv",
     "https://results.elections.europa.eu/data-sheets/csv/2024-2029/election-results/results-parties/results-parties-it.csv",
     "https://results.elections.europa.eu/data-sheets/csv/2024-2029/election-results/seats-breakdown-parties/it.csv",
     "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv",
     "https://www.corriere.it/elezioni/2024/europee/italia/candidati-e-vincitori/",
+    "https://www.cortedicassazione.it/it/dettaglio_elezioni.page?contentId=ELE22916",
     "https://www.cortedicassazione.it/it/note_legali.page",
     "https://www.cortedicassazione.it/page/it/elezione_dei_membri_del_parlamento_europeo_spettanti_allitalia__verbale_30_7_2024?contentId=ELE33484",
+    "https://www.cortedicassazione.it/page/it/elezioni_parlamento_europeo_2019_it_1?contentId=ELE22814",
     "https://www.cortedicassazione.it/page/it/elezioni_parlamento_europeo_2024_it_1?contentId=ELE32489",
     "https://www.cortedicassazione.it/page/it/elezioni_parlamento_europeo_2024_it_2?contentId=ELE32739",
     "https://www.cortedicassazione.it/page/it/verbale_delle_operazioni_delluffcio_elettorale_nazionale_presso_la_corte_suprema_di_cassazione__7_luglio_2024?contentId=ELE33488",
+    "https://www.cortedicassazione.it/resources/cms/documents/10mega_Verbale__Allegati_Parlamento_europeo_2019_pec.pdf",
+    "https://www.cortedicassazione.it/resources/cms/documents/20190621_VERBALE_UEN.pdf",
+    "https://www.cortedicassazione.it/resources/cms/documents/20190701_VERBALE_UEN.pdf",
     "https://www.cortedicassazione.it/resources/cms/documents/VERBALE_UEN_3_7_24.pdf",
     "https://www.cortedicassazione.it/resources/cms/documents/Verbale_30_7_2024.pdf",
     "https://www.cortedicassazione.it/resources/cms/documents/verbale_11_7_2024_UEN.pdf",
     "https://www.cortedicassazione.it/resources/cms/documents/verbale_e_prospetti.pdf",
+    "https://www.europarl.europa.eu/news/en/press-room/20200130IPR71407/redistribution-of-seats-in-the-european-parliament-after-brexit",
+    "https://www.gazzettaufficiale.it/eli/gu/2019/03/25/71/sg/pdf",
+    "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
     "https://www.gazzettaufficiale.it/eli/gu/2024/04/11/85/sg/pdf",
     "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+    "https://www.gazzettaufficiale.it/eli/id/2019/06/25/19A04228/sg",
     "https://www.gazzettaufficiale.it/eli/id/2024/04/11/24A01902/sg",
     "https://www.gazzettaufficiale.it/eli/id/2024/04/11/24A01903/sg",
     "https://www.gazzettaufficiale.it/eli/id/2024/07/06/24A03496/sg",
     "https://www.idea.int/data-tools/data/country?country=110&database_theme=293",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941-04-22;633~art5!vig=2019-05-26",
     "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941-04-22;633~art5!vig=2024-06-08",
     "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18!vig=2024-06-08",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art1!vig=2019-05-26",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art12!vig=2019-05-26",
     "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art12!vig=2024-06-08",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art14!vig=2019-05-26",
     "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art14!vig=2024-06-08",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art2!vig=2019-05-26",
     "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art2!vig=2024-06-08",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art20!vig=2019-05-26",
     "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art20!vig=2024-06-08",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art21!vig=2019-05-26",
     "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art21!vig=2024-06-08",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art22!vig=2019-05-26",
     "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art22!vig=2024-06-08",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art23!vig=2019-05-26",
     "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art23!vig=2024-06-08",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art24!vig=2019-05-26",
     "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art24!vig=2024-06-08",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art41!vig=2019-05-26",
     "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art41!vig=2024-06-08"
   ],
   "retrieved_on": "2026-12-30",
   "elections": {
+    "it:election:european-parliament:2019": {
+      "election_date": "2019-05-26",
+      "list_vote_target": "list",
+      "turnout_basis": "unverified",
+      "turnout_percent": 54.5,
+      "valid_ballots": 26784578,
+      "electoral_districts": 5,
+      "candidates": 1076,
+      "candidate_basis": "list_entries",
+      "seats": 73,
+      "districts": {
+        "I": {
+          "name": "Italia nord-occidentale",
+          "allocated_seats": 20,
+          "elected_candidates": 20,
+          "valid_ballots": 7866773,
+          "candidates": 276
+        },
+        "II": {
+          "name": "Italia nord-orientale",
+          "allocated_seats": 14,
+          "elected_candidates": 14,
+          "valid_ballots": 5823760,
+          "candidates": 220
+        },
+        "III": {
+          "name": "Italia centrale",
+          "allocated_seats": 14,
+          "elected_candidates": 14,
+          "valid_ballots": 5539475,
+          "candidates": 214
+        },
+        "IV": {
+          "name": "Italia meridionale",
+          "allocated_seats": 17,
+          "elected_candidates": 17,
+          "valid_ballots": 5505735,
+          "candidates": 248
+        },
+        "V": {
+          "name": "Italia insulare",
+          "allocated_seats": 8,
+          "elected_candidates": 8,
+          "valid_ballots": 2048835,
+          "candidates": 118
+        }
+      },
+      "results": {
+        "source": "https://www.cortedicassazione.it/resources/cms/documents/10mega_Verbale__Allegati_Parlamento_europeo_2019_pec.pdf",
+        "candidates_source": "https://www.cortedicassazione.it/resources/cms/documents/10mega_Verbale__Allegati_Parlamento_europeo_2019_pec.pdf",
+        "district_votes_source": "https://www.cortedicassazione.it/resources/cms/documents/10mega_Verbale__Allegati_Parlamento_europeo_2019_pec.pdf",
+        "district_candidates_source": "https://www.cortedicassazione.it/resources/cms/documents/10mega_Verbale__Allegati_Parlamento_europeo_2019_pec.pdf",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "LEGA SALVINI PREMIER",
+            "kind": "party_or_association",
+            "votes": 9175385,
+            "district_votes": {
+              "I": 3194004,
+              "II": 2381616,
+              "III": 1848001,
+              "IV": 1291514,
+              "V": 460250
+            },
+            "seats": 28,
+            "district_seats": {
+              "I": 9,
+              "II": 7,
+              "III": 6,
+              "IV": 4,
+              "V": 2
+            },
+            "candidates": 76,
+            "district_candidates": {
+              "I": 20,
+              "II": 15,
+              "III": 15,
+              "IV": 18,
+              "V": 8
+            }
+          },
+          {
+            "name": "PARTITO DEMOCRATICO",
+            "kind": "party_or_association",
+            "votes": 6090772,
+            "district_votes": {
+              "I": 1849792,
+              "II": 1388550,
+              "III": 1488400,
+              "IV": 984566,
+              "V": 379464
+            },
+            "seats": 19,
+            "district_seats": {
+              "I": 5,
+              "II": 4,
+              "III": 4,
+              "IV": 4,
+              "V": 2
+            },
+            "candidates": 76,
+            "district_candidates": {
+              "I": 20,
+              "II": 15,
+              "III": 15,
+              "IV": 18,
+              "V": 8
+            }
+          },
+          {
+            "name": "AUTONOMIE PER L'EUROPA",
+            "kind": "party_or_association",
+            "votes": 17724,
+            "district_votes": {
+              "I": 17724,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "candidates": 3,
+            "district_candidates": {
+              "I": 3,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            }
+          },
+          {
+            "name": "MOVIMENTO 5 STELLE",
+            "kind": "party_or_association",
+            "votes": 4569260,
+            "district_votes": {
+              "I": 873930,
+              "II": 599172,
+              "III": 882966,
+              "IV": 1603095,
+              "V": 610097
+            },
+            "seats": 14,
+            "district_seats": {
+              "I": 2,
+              "II": 2,
+              "III": 2,
+              "IV": 6,
+              "V": 2
+            },
+            "candidates": 76,
+            "district_candidates": {
+              "I": 20,
+              "II": 15,
+              "III": 15,
+              "IV": 18,
+              "V": 8
+            }
+          },
+          {
+            "name": "FORZA ITALIA",
+            "kind": "party_or_association",
+            "votes": 2351986,
+            "district_votes": {
+              "I": 691172,
+              "II": 339049,
+              "III": 345934,
+              "IV": 674529,
+              "V": 301302
+            },
+            "seats": 6,
+            "district_seats": {
+              "I": 2,
+              "II": 0,
+              "III": 1,
+              "IV": 2,
+              "V": 1
+            },
+            "candidates": 76,
+            "district_candidates": {
+              "I": 20,
+              "II": 15,
+              "III": 15,
+              "IV": 18,
+              "V": 8
+            }
+          },
+          {
+            "name": "SÜDTIROLER VOLKSPARTEI (SVP)",
+            "kind": "party_or_association",
+            "votes": 142265,
+            "district_votes": {
+              "I": 0,
+              "II": 142265,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "seats": 1,
+            "district_seats": {
+              "I": 0,
+              "II": 1,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "candidates": 6,
+            "district_candidates": {
+              "I": 0,
+              "II": 6,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            }
+          },
+          {
+            "name": "FRATELLI D'ITALIA",
+            "kind": "party_or_association",
+            "votes": 1726251,
+            "district_votes": {
+              "I": 443727,
+              "II": 333394,
+              "III": 386061,
+              "IV": 414776,
+              "V": 148293
+            },
+            "seats": 5,
+            "district_seats": {
+              "I": 2,
+              "II": 0,
+              "III": 1,
+              "IV": 1,
+              "V": 1
+            },
+            "candidates": 76,
+            "district_candidates": {
+              "I": 20,
+              "II": 15,
+              "III": 15,
+              "IV": 18,
+              "V": 8
+            }
+          },
+          {
+            "name": "+EUROPA - ITALIA IN COMUNE - PDE ITALIA",
+            "kind": "party_or_association",
+            "votes": 833492,
+            "district_votes": {
+              "I": 249939,
+              "II": 202474,
+              "III": 167060,
+              "IV": 173668,
+              "V": 40351
+            },
+            "seats": 0,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "candidates": 76,
+            "district_candidates": {
+              "I": 20,
+              "II": 15,
+              "III": 15,
+              "IV": 18,
+              "V": 8
+            }
+          },
+          {
+            "name": "FEDERAZIONE DEI VERDI",
+            "kind": "party_or_association",
+            "votes": 621755,
+            "district_votes": {
+              "I": 193632,
+              "II": 186008,
+              "III": 120444,
+              "IV": 94379,
+              "V": 27292
+            },
+            "seats": 0,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "candidates": 76,
+            "district_candidates": {
+              "I": 20,
+              "II": 15,
+              "III": 15,
+              "IV": 18,
+              "V": 8
+            }
+          },
+          {
+            "name": "\"SINISTRA\": RIFONDAZIONE COMUNISTA - SINISTRA EUROPEA, SINISTRA ITALIANA",
+            "kind": "party_or_association",
+            "votes": 469911,
+            "district_votes": {
+              "I": 116540,
+              "II": 84510,
+              "III": 123238,
+              "IV": 111864,
+              "V": 33759
+            },
+            "seats": 0,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "candidates": 76,
+            "district_candidates": {
+              "I": 20,
+              "II": 15,
+              "III": 15,
+              "IV": 18,
+              "V": 8
+            }
+          },
+          {
+            "name": "PARTITO COMUNISTA",
+            "kind": "party_or_association",
+            "votes": 235564,
+            "district_votes": {
+              "I": 64385,
+              "II": 45389,
+              "III": 69423,
+              "IV": 44704,
+              "V": 11663
+            },
+            "seats": 0,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "candidates": 76,
+            "district_candidates": {
+              "I": 20,
+              "II": 15,
+              "III": 15,
+              "IV": 18,
+              "V": 8
+            }
+          },
+          {
+            "name": "PARTITO ANIMALISTA ITALIANO",
+            "kind": "party_or_association",
+            "votes": 159800,
+            "district_votes": {
+              "I": 51075,
+              "II": 34655,
+              "III": 31336,
+              "IV": 32976,
+              "V": 9758
+            },
+            "seats": 0,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "candidates": 41,
+            "district_candidates": {
+              "I": 8,
+              "II": 8,
+              "III": 9,
+              "IV": 9,
+              "V": 7
+            }
+          },
+          {
+            "name": "POPOLO DELLA FAMIGLIA - ALTERNATIVA POPOLARE",
+            "kind": "party_or_association",
+            "votes": 114435,
+            "district_votes": {
+              "I": 35666,
+              "II": 26932,
+              "III": 19622,
+              "IV": 21333,
+              "V": 10882
+            },
+            "seats": 0,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "candidates": 64,
+            "district_candidates": {
+              "I": 18,
+              "II": 9,
+              "III": 14,
+              "IV": 15,
+              "V": 8
+            }
+          },
+          {
+            "name": "CASAPOUND ITALIA - DESTRE UNITE",
+            "kind": "party_or_association",
+            "votes": 88992,
+            "district_votes": {
+              "I": 25703,
+              "II": 18063,
+              "III": 25416,
+              "IV": 14627,
+              "V": 5183
+            },
+            "seats": 0,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "candidates": 71,
+            "district_candidates": {
+              "I": 19,
+              "II": 15,
+              "III": 15,
+              "IV": 14,
+              "V": 8
+            }
+          },
+          {
+            "name": "POPOLARI PER L'ITALIA",
+            "kind": "party_or_association",
+            "votes": 80546,
+            "district_votes": {
+              "I": 26111,
+              "II": 11809,
+              "III": 11808,
+              "IV": 26068,
+              "V": 4750
+            },
+            "seats": 0,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "candidates": 72,
+            "district_candidates": {
+              "I": 17,
+              "II": 15,
+              "III": 15,
+              "IV": 17,
+              "V": 8
+            }
+          },
+          {
+            "name": "PARTITO PIRATA",
+            "kind": "party_or_association",
+            "votes": 60701,
+            "district_votes": {
+              "I": 20026,
+              "II": 14748,
+              "III": 13038,
+              "IV": 9478,
+              "V": 3411
+            },
+            "seats": 0,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "candidates": 56,
+            "district_candidates": {
+              "I": 17,
+              "II": 8,
+              "III": 11,
+              "IV": 13,
+              "V": 7
+            }
+          },
+          {
+            "name": "FORZA NUOVA",
+            "kind": "party_or_association",
+            "votes": 40738,
+            "district_votes": {
+              "I": 13347,
+              "II": 10125,
+              "III": 6728,
+              "IV": 8158,
+              "V": 2380
+            },
+            "seats": 0,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "candidates": 70,
+            "district_candidates": {
+              "I": 14,
+              "II": 15,
+              "III": 15,
+              "IV": 18,
+              "V": 8
+            }
+          },
+          {
+            "name": "PPA MOVIMENTO POLITICO PENSIERO AZIONE",
+            "kind": "party_or_association",
+            "votes": 5001,
+            "district_votes": {
+              "I": 0,
+              "II": 5001,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "candidates": 9,
+            "district_candidates": {
+              "I": 0,
+              "II": 9,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            }
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0,
+          "district_votes": {
+            "I": 0,
+            "II": 0,
+            "III": 0,
+            "IV": 0,
+            "V": 0
+          },
+          "district_seats": {
+            "I": 0,
+            "II": 0,
+            "III": 0,
+            "IV": 0,
+            "V": 0
+          },
+          "district_candidates": {
+            "I": 0,
+            "II": 0,
+            "III": 0,
+            "IV": 0,
+            "V": 0
+          }
+        }
+      },
+      "flags": [
+        {
+          "field": "turnout_basis",
+          "checked_on": "2026-12-30",
+          "source": "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv",
+          "comment": "The European Parliament reports 54.5% as final. The electorate, number voting and invalid ballots remain unverified."
+        },
+        {
+          "field": "candidates",
+          "checked_on": "2026-12-30",
+          "source": "https://www.cortedicassazione.it/resources/cms/documents/10mega_Verbale__Allegati_Parlamento_europeo_2019_pec.pdf",
+          "comment": "The 1,076 entries on 78 district lists include repeat placements. Pages 17–32 report two linked pairs separately within their district."
+        },
+        {
+          "field": "seats",
+          "checked_on": "2026-12-30",
+          "source": "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
+          "comment": "The 24 June declaration marks three of the 76 seats as deferred until the UK withdrawal. The initial result excludes the second FI seat in III, the fifth Lega seat in IV and the FdI seat in II."
+        }
+      ]
+    },
     "it:election:european-parliament:2024": {
       "election_date": "2024-06-08",
       "election_end_date": "2024-06-09",

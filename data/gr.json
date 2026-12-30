@@ -2,62 +2,18 @@
   "country_code": "gr",
   "retrieved_on": "2026-12-30",
   "sources": [
-    "https://ekloges.ypes.gr/current/e/home/",
-    "https://ekloges.ypes.gr/current/e/home/parties/",
-    "https://ekloges.ypes.gr/current/e/home/seats/",
-    "https://ekloges.ypes.gr/current/dyn1/e/epik_1.js",
-    "https://ekloges.ypes.gr/current/stat/e/epik_1.js",
-    "https://ekloges.ypes.gr/current/e/home/dist/model.el.js?v=p4uE4irc_YnhzvDZ-MkLTtv2Op7_p3PbxDbIptwy5dU",
-    "https://ekloges.ypes.gr/current/stat/e/cd_0.js",
-    "https://ekloges.ypes.gr/current/dyn/e/epik_ec_1.js",
+    "https://ekloges-prev.singularlogic.eu/2019/dyn/e/21.js",
+    "https://ekloges-prev.singularlogic.eu/2019/dyn/e/ep_1.js",
+    "https://ekloges-prev.singularlogic.eu/2019/dyn/e/epik_ec_1.js",
+    "https://ekloges-prev.singularlogic.eu/2019/dyn/e/party_2.js",
+    "https://ekloges-prev.singularlogic.eu/2019/dyn1/e/epik_1.js",
+    "https://ekloges-prev.singularlogic.eu/2019/e/home/dist/model.el.js?v=Z-P8uJvhstG9yzbnJBFZJRipXGHV-g-GwamPdoumOK8",
+    "https://ekloges-prev.singularlogic.eu/2019/e/home/index.html",
+    "https://ekloges-prev.singularlogic.eu/2019/stat/e/cd_0.js",
+    "https://ekloges-prev.singularlogic.eu/2019/stat/e/epik_1.js",
+    "https://ekloges.ypes.gr/",
     "https://ekloges.ypes.gr/current/dyn/e/21.js",
-    "https://www.areiospagos.gr/ekloges_2024_euro/ekloges_support_euro_2024.htm",
-    "https://www.areiospagos.gr/ekloges_2024_euro/%CE%91%CE%9D%CE%91%CE%9A%CE%97%CE%A1%CE%A5%CE%9E%CE%97%20%CE%95%CE%A5%CE%A1%CE%A9%CE%95%CE%9A%CE%9B%CE%9F%CE%93%CE%95%CE%A3%201_2024_signed.pdf",
-    "https://www.areiospagos.gr/ekloges_2024_euro/69%202024%20%CE%91%CE%A0%CE%9F%CE%A6%CE%91%CE%A3%CE%97%20%CE%92%CE%84%20%CE%94%CE%99%CE%9F%CE%A1%CE%98%CE%A9%CE%A4%CE%99%CE%9A%CE%97%20%CE%91%CE%9D%CE%91%CE%9A%CE%97%CE%A1%CE%A5%CE%9E%CE%97%CE%A3.pdf",
-    "https://www.areiospagos.gr/ekloges_2024_euro/76%202024%20%CE%91%CE%A0%CE%9F%CE%A6%CE%91%CE%A3%CE%97%20%CE%91%CE%9D%CE%91%CE%9A%CE%97%CE%A1%CE%A5%CE%9E%CE%97%CE%A3%20%CE%91%CE%A0%CE%9F%CE%A4%CE%95%CE%9B%CE%95%CE%A3%CE%9C%CE%91%CE%A4%CE%A9%CE%9D%20IOYNIOY%202024__signed.pdf",
-    "https://www.areiospagos.gr/ekloges_2024_euro/%CE%BD.%205083_2024_%CE%91%CE%84%2012_%CE%95%CF%85%CF%81%CF%89%CE%B5%CE%BA%CE%BB%CE%BF%CE%B3%CE%AD%CF%82_%CE%B5%CF%80%CE%B9%CF%83%CF%84%CE%BF%CE%BB%CE%B9%CE%BA%CE%AE%20%CF%88%CE%AE%CF%86%CE%BF%CF%82.pdf",
-    "https://elections.europa.eu/en/how-to-vote/gr/",
-    "https://www.cne.pt/sites/default/files/dl/legis_pe_ato1976_atualizado2013.pdf",
-    "https://ekloges.ypes.gr/current/dyn/e/party_2.js",
-    "https://ekloges.ypes.gr/current/dyn/e/party_4.js",
-    "https://ekloges.ypes.gr/current/dyn/e/party_106.js",
-    "https://ekloges.ypes.gr/current/dyn/e/party_3.js",
-    "https://ekloges.ypes.gr/current/dyn/e/party_108.js",
-    "https://ekloges.ypes.gr/current/dyn/e/party_131.js",
-    "https://ekloges.ypes.gr/current/dyn/e/party_123.js",
-    "https://ekloges.ypes.gr/current/dyn/e/party_122.js",
-    "https://ekloges.ypes.gr/current/dyn/e/party_158.js",
-    "https://ekloges.ypes.gr/current/dyn/e/party_44.js",
-    "https://ekloges.ypes.gr/current/dyn/e/party_160.js",
-    "https://ekloges.ypes.gr/current/dyn/e/party_15.js",
-    "https://ekloges.ypes.gr/current/dyn/e/party_113.js",
-    "https://ekloges.ypes.gr/current/dyn/e/party_10.js",
-    "https://ekloges.ypes.gr/current/dyn/e/party_78.js",
-    "https://ekloges.ypes.gr/current/dyn/e/party_66.js",
-    "https://ekloges.ypes.gr/current/dyn/e/party_11.js",
-    "https://ekloges.ypes.gr/current/dyn/e/party_16.js",
-    "https://ekloges.ypes.gr/current/dyn/e/party_73.js",
-    "https://ekloges.ypes.gr/current/dyn/e/party_161.js",
-    "https://ekloges.ypes.gr/current/dyn/e/party_162.js",
-    "https://ekloges.ypes.gr/current/dyn/e/party_163.js",
-    "https://ekloges.ypes.gr/current/dyn/e/party_76.js",
-    "https://ekloges.ypes.gr/current/dyn/e/party_129.js",
-    "https://ekloges.ypes.gr/current/dyn/e/party_164.js",
-    "https://ekloges.ypes.gr/current/dyn/e/party_165.js",
-    "https://ekloges.ypes.gr/current/dyn/e/party_166.js",
-    "https://ekloges.ypes.gr/current/dyn/e/party_167.js",
-    "https://ekloges.ypes.gr/current/dyn/e/party_168.js",
-    "https://ekloges.ypes.gr/current/dyn/e/party_169.js",
-    "https://ekloges.ypes.gr/current/dyn/e/party_141.js",
     "https://ekloges.ypes.gr/current/dyn/e/ep_1.js",
-    "https://ekloges.ypes.gr/current/dyn/e/ep_2.js",
-    "https://ekloges.ypes.gr/current/dyn/e/ep_3.js",
-    "https://ekloges.ypes.gr/current/dyn/e/ep_4.js",
-    "https://ekloges.ypes.gr/current/dyn/e/ep_5.js",
-    "https://ekloges.ypes.gr/current/dyn/e/ep_6.js",
-    "https://ekloges.ypes.gr/current/dyn/e/ep_7.js",
-    "https://ekloges.ypes.gr/current/dyn/e/ep_8.js",
-    "https://ekloges.ypes.gr/current/dyn/e/ep_9.js",
     "https://ekloges.ypes.gr/current/dyn/e/ep_10.js",
     "https://ekloges.ypes.gr/current/dyn/e/ep_11.js",
     "https://ekloges.ypes.gr/current/dyn/e/ep_12.js",
@@ -68,6 +24,7 @@
     "https://ekloges.ypes.gr/current/dyn/e/ep_17.js",
     "https://ekloges.ypes.gr/current/dyn/e/ep_18.js",
     "https://ekloges.ypes.gr/current/dyn/e/ep_19.js",
+    "https://ekloges.ypes.gr/current/dyn/e/ep_2.js",
     "https://ekloges.ypes.gr/current/dyn/e/ep_20.js",
     "https://ekloges.ypes.gr/current/dyn/e/ep_21.js",
     "https://ekloges.ypes.gr/current/dyn/e/ep_22.js",
@@ -78,6 +35,7 @@
     "https://ekloges.ypes.gr/current/dyn/e/ep_27.js",
     "https://ekloges.ypes.gr/current/dyn/e/ep_28.js",
     "https://ekloges.ypes.gr/current/dyn/e/ep_29.js",
+    "https://ekloges.ypes.gr/current/dyn/e/ep_3.js",
     "https://ekloges.ypes.gr/current/dyn/e/ep_30.js",
     "https://ekloges.ypes.gr/current/dyn/e/ep_31.js",
     "https://ekloges.ypes.gr/current/dyn/e/ep_32.js",
@@ -87,6 +45,7 @@
     "https://ekloges.ypes.gr/current/dyn/e/ep_36.js",
     "https://ekloges.ypes.gr/current/dyn/e/ep_37.js",
     "https://ekloges.ypes.gr/current/dyn/e/ep_38.js",
+    "https://ekloges.ypes.gr/current/dyn/e/ep_4.js",
     "https://ekloges.ypes.gr/current/dyn/e/ep_40.js",
     "https://ekloges.ypes.gr/current/dyn/e/ep_41.js",
     "https://ekloges.ypes.gr/current/dyn/e/ep_43.js",
@@ -96,6 +55,7 @@
     "https://ekloges.ypes.gr/current/dyn/e/ep_47.js",
     "https://ekloges.ypes.gr/current/dyn/e/ep_48.js",
     "https://ekloges.ypes.gr/current/dyn/e/ep_49.js",
+    "https://ekloges.ypes.gr/current/dyn/e/ep_5.js",
     "https://ekloges.ypes.gr/current/dyn/e/ep_50.js",
     "https://ekloges.ypes.gr/current/dyn/e/ep_51.js",
     "https://ekloges.ypes.gr/current/dyn/e/ep_52.js",
@@ -104,13 +64,459 @@
     "https://ekloges.ypes.gr/current/dyn/e/ep_55.js",
     "https://ekloges.ypes.gr/current/dyn/e/ep_56.js",
     "https://ekloges.ypes.gr/current/dyn/e/ep_57.js",
+    "https://ekloges.ypes.gr/current/dyn/e/ep_6.js",
     "https://ekloges.ypes.gr/current/dyn/e/ep_60.js",
     "https://ekloges.ypes.gr/current/dyn/e/ep_61.js",
     "https://ekloges.ypes.gr/current/dyn/e/ep_62.js",
     "https://ekloges.ypes.gr/current/dyn/e/ep_63.js",
-    "https://ekloges.ypes.gr/current/dyn/e/ep_64.js"
+    "https://ekloges.ypes.gr/current/dyn/e/ep_64.js",
+    "https://ekloges.ypes.gr/current/dyn/e/ep_7.js",
+    "https://ekloges.ypes.gr/current/dyn/e/ep_8.js",
+    "https://ekloges.ypes.gr/current/dyn/e/ep_9.js",
+    "https://ekloges.ypes.gr/current/dyn/e/epik_ec_1.js",
+    "https://ekloges.ypes.gr/current/dyn/e/party_10.js",
+    "https://ekloges.ypes.gr/current/dyn/e/party_106.js",
+    "https://ekloges.ypes.gr/current/dyn/e/party_108.js",
+    "https://ekloges.ypes.gr/current/dyn/e/party_11.js",
+    "https://ekloges.ypes.gr/current/dyn/e/party_113.js",
+    "https://ekloges.ypes.gr/current/dyn/e/party_122.js",
+    "https://ekloges.ypes.gr/current/dyn/e/party_123.js",
+    "https://ekloges.ypes.gr/current/dyn/e/party_129.js",
+    "https://ekloges.ypes.gr/current/dyn/e/party_131.js",
+    "https://ekloges.ypes.gr/current/dyn/e/party_141.js",
+    "https://ekloges.ypes.gr/current/dyn/e/party_15.js",
+    "https://ekloges.ypes.gr/current/dyn/e/party_158.js",
+    "https://ekloges.ypes.gr/current/dyn/e/party_16.js",
+    "https://ekloges.ypes.gr/current/dyn/e/party_160.js",
+    "https://ekloges.ypes.gr/current/dyn/e/party_161.js",
+    "https://ekloges.ypes.gr/current/dyn/e/party_162.js",
+    "https://ekloges.ypes.gr/current/dyn/e/party_163.js",
+    "https://ekloges.ypes.gr/current/dyn/e/party_164.js",
+    "https://ekloges.ypes.gr/current/dyn/e/party_165.js",
+    "https://ekloges.ypes.gr/current/dyn/e/party_166.js",
+    "https://ekloges.ypes.gr/current/dyn/e/party_167.js",
+    "https://ekloges.ypes.gr/current/dyn/e/party_168.js",
+    "https://ekloges.ypes.gr/current/dyn/e/party_169.js",
+    "https://ekloges.ypes.gr/current/dyn/e/party_2.js",
+    "https://ekloges.ypes.gr/current/dyn/e/party_3.js",
+    "https://ekloges.ypes.gr/current/dyn/e/party_4.js",
+    "https://ekloges.ypes.gr/current/dyn/e/party_44.js",
+    "https://ekloges.ypes.gr/current/dyn/e/party_66.js",
+    "https://ekloges.ypes.gr/current/dyn/e/party_73.js",
+    "https://ekloges.ypes.gr/current/dyn/e/party_76.js",
+    "https://ekloges.ypes.gr/current/dyn/e/party_78.js",
+    "https://ekloges.ypes.gr/current/dyn1/e/epik_1.js",
+    "https://ekloges.ypes.gr/current/e/home/",
+    "https://ekloges.ypes.gr/current/e/home/dist/model.el.js?v=p4uE4irc_YnhzvDZ-MkLTtv2Op7_p3PbxDbIptwy5dU",
+    "https://ekloges.ypes.gr/current/e/home/parties/",
+    "https://ekloges.ypes.gr/current/e/home/seats/",
+    "https://ekloges.ypes.gr/current/stat/e/cd_0.js",
+    "https://ekloges.ypes.gr/current/stat/e/epik_1.js",
+    "https://elections.europa.eu/en/how-to-vote/gr/",
+    "https://results.elections.europa.eu/en/national-results/greece/2019-2024/constitutive-session/",
+    "https://www.areiospagos.gr/ekloges_2024_euro/%CE%91%CE%9D%CE%91%CE%9A%CE%97%CE%A1%CE%A5%CE%9E%CE%97%20%CE%95%CE%A5%CE%A1%CE%A9%CE%95%CE%9A%CE%9B%CE%9F%CE%93%CE%95%CE%A3%201_2024_signed.pdf",
+    "https://www.areiospagos.gr/ekloges_2024_euro/%CE%BD.%205083_2024_%CE%91%CE%84%2012_%CE%95%CF%85%CF%81%CF%89%CE%B5%CE%BA%CE%BB%CE%BF%CE%B3%CE%AD%CF%82_%CE%B5%CF%80%CE%B9%CF%83%CF%84%CE%BF%CE%BB%CE%B9%CE%BA%CE%AE%20%CF%88%CE%AE%CF%86%CE%BF%CF%82.pdf",
+    "https://www.areiospagos.gr/ekloges_2024_euro/69%202024%20%CE%91%CE%A0%CE%9F%CE%A6%CE%91%CE%A3%CE%97%20%CE%92%CE%84%20%CE%94%CE%99%CE%9F%CE%A1%CE%98%CE%A9%CE%A4%CE%99%CE%9A%CE%97%20%CE%91%CE%9D%CE%91%CE%9A%CE%97%CE%A1%CE%A5%CE%9E%CE%97%CE%A3.pdf",
+    "https://www.areiospagos.gr/ekloges_2024_euro/76%202024%20%CE%91%CE%A0%CE%9F%CE%A6%CE%91%CE%A3%CE%97%20%CE%91%CE%9D%CE%91%CE%9A%CE%97%CE%A1%CE%A5%CE%9E%CE%97%CE%A3%20%CE%91%CE%A0%CE%9F%CE%A4%CE%95%CE%9B%CE%95%CE%A3%CE%9C%CE%91%CE%A4%CE%A9%CE%9D%20IOYNIOY%202024__signed.pdf",
+    "https://www.areiospagos.gr/ekloges_2024_euro/ekloges_support_euro_2024.htm",
+    "https://www.areiospagos.gr/ekloges_main.htm",
+    "https://www.cne.pt/sites/default/files/dl/legis_pe_ato1976_atualizado2013.pdf",
+    "https://www.dsanet.gr/Epikairothta/Nomothesia/n4255_14.htm",
+    "https://www.nomoskopio.gr/n_4255_14_6.php",
+    "https://www.protothema.gr/euroekloges-2019/article/887933/apotelesmata-euroekloges-2019-ta-epomena-vimata-meta-tis-26-maiou/",
+    "https://www.protothema.gr/euroekloges-2019/article/889947/poia-einai-ta-40-kommata-pou-tha-summetashoun-stis-euroekloges-kai-poia-kopikan-apo-ton-areio-pago/"
   ],
   "elections": {
+    "gr:election:european-parliament:2019": {
+      "election_date": "2019-05-26",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 10088325,
+      "voters": 5920355,
+      "turnout_percent": 58.69,
+      "valid_ballots": 5656119,
+      "candidates": 1195,
+      "invalid_ballots": 264236,
+      "electoral_districts": 1,
+      "candidate_basis": "stood",
+      "voting_districts": 22675,
+      "seats": 21,
+      "districts": {
+        "1": {
+          "name": "Επικράτεια",
+          "elected_candidates": 21,
+          "turnout_denominator": 10088325,
+          "voters": 5920355,
+          "turnout_percent": 58.69,
+          "valid_ballots": 5656119,
+          "candidates": 1195
+        }
+      },
+      "results": {
+        "source": "https://ekloges-prev.singularlogic.eu/2019/dyn1/e/epik_1.js",
+        "candidates_source": "https://ekloges-prev.singularlogic.eu/2019/stat/e/cd_0.js",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "ΣΥΝΑΣΠΙΣΜΟΣ ΡΙΖΟΣΠΑΣΤΙΚΗΣ ΑΡΙΣΤΕΡΑΣ",
+            "kind": "party_or_association",
+            "list_number": 1,
+            "votes": 1343595,
+            "seats": 6,
+            "candidates": 42
+          },
+          {
+            "name": "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ",
+            "kind": "party_or_association",
+            "list_number": 2,
+            "votes": 1873137,
+            "seats": 8,
+            "candidates": 42
+          },
+          {
+            "name": "ΛΑΪΚΟΣ ΣΥΝΔΕΣΜΟΣ - ΧΡΥΣΗ ΑΥΓΗ",
+            "kind": "party_or_association",
+            "list_number": 3,
+            "votes": 275734,
+            "seats": 2,
+            "candidates": 23
+          },
+          {
+            "name": "Κίνημα Αλλαγής (ΠΑΣΟΚ-ΚΙΔΗΣΟ-Ένωση Δημ. Εθνικής Μεταρρύθμισης Ε.Δ.Ε.Μ.-Ανανεωτική Αριστερά-Προοδευτικό Κέντρο-Κινήσεις Πολιτών)",
+            "kind": "party_or_association",
+            "list_number": 4,
+            "votes": 436726,
+            "seats": 2,
+            "candidates": 42
+          },
+          {
+            "name": "ΚΟΜΜΟΥΝΙΣΤΙΚΟ ΚΟΜΜΑ ΕΛΛΑΔΑΣ",
+            "kind": "party_or_association",
+            "list_number": 5,
+            "votes": 302603,
+            "seats": 2,
+            "candidates": 42
+          },
+          {
+            "name": "ΠΟΤΑΜΙ",
+            "kind": "party_or_association",
+            "list_number": 6,
+            "votes": 85934,
+            "seats": 0,
+            "candidates": 42
+          },
+          {
+            "name": "ΑΝΕΞΑΡΤΗΤΟΙ ΕΛΛΗΝΕΣ ΠΑΝΟΣ ΚΑΜΜΕΝΟΣ",
+            "kind": "party_or_association",
+            "list_number": 7,
+            "votes": 45148,
+            "seats": 0,
+            "candidates": 42
+          },
+          {
+            "name": "ΕΝΩΣΗ ΚΕΝΤΡΩΩΝ",
+            "kind": "party_or_association",
+            "list_number": 8,
+            "votes": 82084,
+            "seats": 0,
+            "candidates": 42
+          },
+          {
+            "name": "ΠΟΛΙΤΕΣ του ΗΛΙΑ ΨΗΝΑΚΗ",
+            "kind": "party_or_association",
+            "list_number": 9,
+            "votes": 51398,
+            "seats": 0,
+            "candidates": 11
+          },
+          {
+            "name": "ΕΛΛΗΝΙΚΗ ΛΥΣΗ - ΚΥΡΙΑΚΟΣ ΒΕΛΟΠΟΥΛΟΣ",
+            "kind": "party_or_association",
+            "list_number": 10,
+            "votes": 236347,
+            "seats": 1,
+            "candidates": 42
+          },
+          {
+            "name": "ΚΟΜΜΑ ΙΣΟΤΗΤΑΣ ΕΙΡΗΝΗΣ ΚΑΙ ΦΙΛΙΑΣ",
+            "kind": "party_or_association",
+            "list_number": 11,
+            "votes": 40211,
+            "seats": 0,
+            "candidates": 42
+          },
+          {
+            "name": "ΔΗΜΙΟΥΡΓΙΑ ΞΑΝΑ - ΘΑΝΟΣ ΤΖΗΜΕΡΟΣ",
+            "kind": "party_or_association",
+            "list_number": 12,
+            "votes": 39217,
+            "seats": 0,
+            "candidates": 30
+          },
+          {
+            "name": "ΛΕΥΚΟ - ΛΑΪΚΕΣ ΕΥΡΩΠΑΪΚΕΣ ΚΟΙΝΩΝΙΚΕΣ ΟΜΑΔΕΣ PESG - PEOPLE΄S EUROPEAN SOCIAL GROUPS",
+            "kind": "party_or_association",
+            "list_number": 13,
+            "votes": 10264,
+            "seats": 0,
+            "candidates": 4
+          },
+          {
+            "name": "ΜΑΡΞΙΣΤΙΚΟ - ΛΕΝΙΝΙΣΤΙΚΟ ΚΟΜΜΟΥΝΙΣΤΙΚΟ ΚΟΜΜΑ ΕΛΛΑΔΑΣ",
+            "kind": "party_or_association",
+            "list_number": 14,
+            "votes": 12231,
+            "seats": 0,
+            "candidates": 22
+          },
+          {
+            "name": "Ελεύθερη Πατρίδα",
+            "kind": "party_or_association",
+            "list_number": 15,
+            "votes": 41269,
+            "seats": 0,
+            "candidates": 33
+          },
+          {
+            "name": "ΕΘΝΙΚΟ ΜΕΤΩΠΟ-ΠΑΤΡΙΩΤΙΚΟΣ ΣΥΝΔΕΣΜΟΣ-ΛΙΟΝΤΑΡΙΑ ΣΥΝΕΡΓΕΙΑ ΓΙΑ ΤΗΝ ΕΛΛΑΔΑ",
+            "kind": "party_or_association",
+            "list_number": 16,
+            "votes": 10742,
+            "seats": 0,
+            "candidates": 29
+          },
+          {
+            "name": "ΕΝΥΠΕΚΚ - ΟΡΘΙΑ ΕΛΛΑΔΑ",
+            "kind": "party_or_association",
+            "list_number": 17,
+            "votes": 22341,
+            "seats": 0,
+            "candidates": 37
+          },
+          {
+            "name": "ΕΛΛΗΝΩΝ ΣΥΝΕΛΕΥΣΙΣ",
+            "kind": "party_or_association",
+            "list_number": 18,
+            "votes": 29509,
+            "seats": 0,
+            "candidates": 42
+          },
+          {
+            "name": "ΔΗΜΟΣΘΕΝΗΣ ΒΕΡΓΗΣ - ΕΛΛΗΝΕΣ ΟΙΚΟΛΟΓΟΙ",
+            "kind": "party_or_association",
+            "list_number": 19,
+            "votes": 11511,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "ΟΡΓΑΝΩΣΗ ΚΟΜΜΟΥΝΙΣΤΩΝ ΔΙΕΘΝΙΣΤΩΝ ΕΛΛΑΔΑΣ (Ο.Κ.Δ.Ε.)",
+            "kind": "party_or_association",
+            "list_number": 20,
+            "votes": 4803,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "ΕΛΛΑΔΑ Ο ΑΛΛΟΣ ΔΡΟΜΟΣ ΝΟΤΗΣ ΜΑΡΙΑΣ",
+            "kind": "party_or_association",
+            "list_number": 21,
+            "votes": 70347,
+            "seats": 0,
+            "candidates": 41
+          },
+          {
+            "name": "ΕΛΛΗΝΙΚΟ ΟΡΑΜΑ",
+            "kind": "party_or_association",
+            "list_number": 22,
+            "votes": 1976,
+            "seats": 0,
+            "candidates": 3
+          },
+          {
+            "name": "Νέα Ελληνική Ορμή",
+            "kind": "party_or_association",
+            "list_number": 23,
+            "votes": 12278,
+            "seats": 0,
+            "candidates": 35
+          },
+          {
+            "name": "Αγροτικό.Κτηνοτροφικό.Κόμμα.Ελλάδας (Α.Κ.Κ.ΕΛ.)",
+            "kind": "party_or_association",
+            "list_number": 24,
+            "votes": 32014,
+            "seats": 0,
+            "candidates": 30
+          },
+          {
+            "name": "ΚΟΜΜΑ ΝΕΩΝ",
+            "kind": "party_or_association",
+            "list_number": 25,
+            "votes": 18458,
+            "seats": 0,
+            "candidates": 5
+          },
+          {
+            "name": "ΝΕΑ ΔΕΞΙΑ",
+            "kind": "party_or_association",
+            "list_number": 26,
+            "votes": 37540,
+            "seats": 0,
+            "candidates": 34
+          },
+          {
+            "name": "ΟΙΚΟΛΟΓΙΑ ΠΡΑΣΙΝΟΙ - ΑΛΛΗΛΕΓΓΥΗ",
+            "kind": "party_or_association",
+            "list_number": 27,
+            "votes": 25245,
+            "seats": 0,
+            "candidates": 29
+          },
+          {
+            "name": "ΑΡΜΑ ΣΥΝΕΡΓΑΣΙΑΣ Για  Την Ευρώπη των Εθνών ΓΙΑΝΝΗΣ ΔΗΜΑΡΑΣ ΕΛΛ. ΠΟΛΙΤΙΚΗ ΣΥΝΕΙΔΗΣΗ, ΠΑΝΕΛΛΗΝΙΟ ΑΡΜΑ ΠΟΛΙΤΩΝ, ΠΑΤΡ.ΚΟΙΝ.ΚΙΝ.",
+            "kind": "party_or_association",
+            "list_number": 28,
+            "votes": 9893,
+            "seats": 0,
+            "candidates": 30
+          },
+          {
+            "name": "ΑΝΤ.ΑΡ.ΣΥ.Α. - ΑΝΤΙΚΑΠΙΤΑΛΙΣΤΙΚΗ ΑΡΙΣΤΕΡΗ ΣΥΝΕΡΓΑΣΙΑ για την ΑΝΑΤΡΟΠΗ",
+            "kind": "party_or_association",
+            "list_number": 29,
+            "votes": 36361,
+            "seats": 0,
+            "candidates": 42
+          },
+          {
+            "name": "ΕΛΛΗΝΕΣ ΡΙΖΟΣΠΑΣΤΕΣ",
+            "kind": "party_or_association",
+            "list_number": 30,
+            "votes": 9242,
+            "seats": 0,
+            "candidates": 23
+          },
+          {
+            "name": "ΕΥΡΩΠΑΪΚΗ ΕΛΕΥΘΕΡΗ ΣΥΜΜΑΧΙΑ - ΟΥΡΑΝΙΟ ΤΟΞΟ",
+            "kind": "party_or_association",
+            "list_number": 31,
+            "votes": 6364,
+            "seats": 0,
+            "candidates": 14
+          },
+          {
+            "name": "Οικολόγοι Πράσινοι",
+            "kind": "party_or_association",
+            "list_number": 32,
+            "votes": 49418,
+            "seats": 0,
+            "candidates": 39
+          },
+          {
+            "name": "\"Λ.Ε.Υ.Κ.Ο\" \"ΑΓΡΟΤΙΚΟ ΚΟΜΜΑ ΕΛΛΑΔΑΣ\" \"ΕΝΩΣΕΙΣ ΠΟΛΙΤΙΣΜΟΥ ΚΑΙ ΑΝΑΠΤΥΞΗΣ\"",
+            "kind": "party_or_association",
+            "list_number": 33,
+            "votes": 2886,
+            "seats": 0,
+            "candidates": 16
+          },
+          {
+            "name": "ΛΑΪΚΟΣ ΟΡΘΟΔΟΞΟΣ ΣΥΝΑΓΕΡΜΟΣ (ΛΑ.Ο.Σ.)-ΠΑΤΡΙΩΤΙΚΗ ΡΙΖΟΣΠΑΣΤΙΚΗ ΕΝΩΣΗ (ΠΑΤ.ΡΙ.Ε.)",
+            "kind": "party_or_association",
+            "list_number": 34,
+            "votes": 69779,
+            "seats": 0,
+            "candidates": 42
+          },
+          {
+            "name": "ΛΑΪΚΗ ΕΝΟΤΗΤΑ - ΜΕΤΩΠΟ ΑΝΑΤΡΟΠΗΣ (ΛΑΪΚΗ ΕΝΟΤΗΤΑ \"ΛΑ.Ε.\" - ΚΟΜΜΑ ΠΕΙΡΑΤΩΝ ΕΛΛΑΔΑΣ - ΣΥΝΕΡΓΑΖΟΜΕΝΟΙ)",
+            "kind": "party_or_association",
+            "list_number": 35,
+            "votes": 31648,
+            "seats": 0,
+            "candidates": 42
+          },
+          {
+            "name": "ΔΗΜΟΚΡΑΤΙΚΗ ΕΥΘΥΝΗ",
+            "kind": "party_or_association",
+            "list_number": 36,
+            "votes": 18207,
+            "seats": 0,
+            "candidates": 42
+          },
+          {
+            "name": "ΚΟΛΛΑΤΟΣ-ΑΝΕΞΑΡΤΗΤΟ ΠΟΛΙΤΙΚΟ ΚΙΝΗΜΑ-ΟΙΚΟΛΟΓΙΚΟ ΕΛΛΗΝΙΚΟ",
+            "kind": "party_or_association",
+            "list_number": 37,
+            "votes": 3065,
+            "seats": 0,
+            "candidates": 5
+          },
+          {
+            "name": "Φιλελεύθερη Συμμαχία",
+            "kind": "party_or_association",
+            "list_number": 38,
+            "votes": 6032,
+            "seats": 0,
+            "candidates": 20
+          },
+          {
+            "name": "ΜέΡΑ25",
+            "kind": "party_or_association",
+            "list_number": 39,
+            "votes": 169635,
+            "seats": 0,
+            "candidates": 41
+          },
+          {
+            "name": "ΠΛΕΥΣΗ ΕΛΕΥΘΕΡΙΑΣ-ΖΩΗ ΚΩΝΣΤΑΝΤΟΠΟΥΛΟΥ",
+            "kind": "party_or_association",
+            "list_number": 40,
+            "votes": 90927,
+            "seats": 0,
+            "candidates": 26
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "invalid_ballots",
+          "source": "https://ekloges-prev.singularlogic.eu/2019/dyn1/e/epik_1.js",
+          "checked_on": "2026-12-30",
+          "comment": "The 264,236 excluded ballots comprise 173,781 invalid and 90,455 blank papers."
+        },
+        {
+          "field": "results",
+          "source": "https://ekloges-prev.singularlogic.eu/2019/dyn1/e/epik_1.js",
+          "checked_on": "2026-12-30",
+          "comment": "The archive has all 22,675 polling stations but marks the 3 June 2019 files official: 0. The European Parliament confirms turnout, the winning vote shares and all 21 seats. A final court tally was not independently verified."
+        },
+        {
+          "field": "results",
+          "source": "https://www.protothema.gr/euroekloges-2019/article/889947/poia-einai-ta-40-kommata-pou-tha-summetashoun-stis-euroekloges-kai-poia-kopikan-apo-ton-areio-pago/",
+          "checked_on": "2026-12-30",
+          "comment": "The list numbers follow the 40 entries reported for Supreme Court decision 65/2019, in the same order as the Ministry model. We retain Ministry labels. The original court document remains unverified."
+        },
+        {
+          "field": "results",
+          "source": "https://results.elections.europa.eu/en/national-results/greece/2019-2024/constitutive-session/",
+          "checked_on": "2026-12-30",
+          "comment": "List 39 received 169,635 votes, or 2.999141% of valid votes. It fell 49 votes short of 3%. The European Parliament displays 2.99%."
+        },
+        {
+          "field": "candidates",
+          "source": "https://ekloges-prev.singularlogic.eu/2019/stat/e/cd_0.js",
+          "checked_on": "2026-12-30",
+          "comment": "The 1,195 entries use the archived register and preference count. Candidate positions are consecutive within each list. A short name on list 5 also occurs on list 29. The full electoral labels and the original list positions distinguish the entries."
+        }
+      ]
+    },
     "gr:election:european-parliament:2024": {
       "election_date": "2024-06-09",
       "list_vote_target": "list",

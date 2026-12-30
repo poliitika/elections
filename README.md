@@ -62,7 +62,7 @@ We compared winning lists’ vote shares and seats with the European Parliament�
 
 ## European Parliament in 2019
 
-The [28-country inventory](docs/EP-2019.md) gives the polling dates, turnout and allocation of all 751 initial seats. We verified 456 initial winners in 21 countries. We also verified the distribution of 20 seats in Sweden.
+The [28-country inventory](docs/EP-2019.md) gives the polling dates, turnout and allocation of all 751 initial seats. We verified 582 initial winners in 26 countries.
 
 | Country | Poll | Voters | Valid ballots | Candidates | Seats | Checks |
 | --- | --- | ---: | ---: | ---: | ---: | --- |
@@ -70,16 +70,20 @@ The [28-country inventory](docs/EP-2019.md) gives the polling dates, turnout and
 | [Belgium](data/be.json) | 26 May | 7,186,677 | 6,732,157 | 158 | 21 | [College returns and federal XML](docs/BE-EP-2019.md) |
 | [Bulgaria](data/bg.json) | 26 May | 2,095,575 | 2,015,341 | 318 | 17 | [CIK decisions and preferences](docs/BG-EP-2019.md) |
 | [Croatia](data/hr.json) | 26 May | 1,103,941 | 1,073,954 | 396 | 11 | [DIP returns and decision](docs/HR-EP-2019.md) |
+| [Cyprus](data/cy.json) | 26 May | 288,483 | 280,935 | 72 | 6 | [Ministry data under CC BY 4.0](docs/CY-EP-2019.md) |
 | [Czechia](data/cz.json) | 24–25 May | 2,388,304 | 2,370,765 | 841 | 21 | [ČSÚ returns and Commission notice](docs/CZ-EP-2019.md) |
 | [Denmark](data/dk.json) | 26 May | 2,800,029 | 2,758,855 | 135 | 13 | [Ministry count and ballot](docs/DK-EP-2019.md) |
 | [Estonia](data/ee.json) | 26 May | 332,859 | 332,104 | 66 | 6 | [Initial mandates](docs/CONTRIBUTING.md#european-parliament) |
 | [Finland](data/fi.json) | 26 May | 1,836,059 | 1,830,045 | 269 | 13 | [Ministry of Justice returns](docs/FI-EP-2019.md) |
 | [France](data/fr.json) | 25–26 May | 23,730,740 | 22,655,174 | 2,686 | 74 | [Ministry returns and proclamation](docs/FR-EP-2019.md) |
+| [Greece](data/gr.json) | 26 May | 5,920,355 | 5,656,119 | 1,195 | 21 | [Ministry returns and preferences](docs/GR-EP-2019.md) |
 | [Hungary](data/hu.json) | 26 May | 3,489,645 | 3,470,566 | 291 | 21 | [NVI results and gazette](docs/HU-EP-2019.md) |
 | [Ireland](data/ie.json) | 24 May | 1,751,873 | 1,678,003 | 59 | 11 | [First preferences and declarations](docs/IE-EP-2019.md) |
+| [Italy](data/it.json) | 26 May | Unknown | 26,784,578 | 1,076 | 73 | [National return and gazette](docs/IT-EP-2019.md) |
 | [Latvia](data/lv.json) | 25 May | 474,390 | 470,460 | 246 | 8 | [CVK results under CC0](docs/LV-EP-2019.md) |
 | [Lithuania](data/lt.json) | 26 May | 1,332,020 | 1,259,954 | 301 | 11 | [VRK returns and preference votes](docs/LT-EP-2019.md) |
 | [Luxembourg](data/lu.json) | 26 May | 240,444 | 218,177 | 60 | 6 | [Government returns and proclamation](docs/LU-EP-2019.md) |
+| [Malta](data/mt.json) | 25 May | 270,022 | 260,212 | 41 | 6 | [First count and elected members](docs/MT-EP-2019.md) |
 | [Netherlands](data/nl.json) | 23 May | 5,519,776 | 5,497,813 | 308 | 26 | [Kiesraad register and allocation](docs/NL-EP-2019.md) |
 | [Poland](data/pl.json) | 26 May | 13,759,701 | 13,647,311 | 866 | 51 | [PKW returns and proclamations](docs/PL-EP-2019.md) |
 | [Portugal](data/pt.json) | 26 May | 3,307,644 | 3,078,901 | 357 | 21 | [Official map and closed lists](docs/PT-EP-2019.md) |
@@ -87,7 +91,11 @@ The [28-country inventory](docs/EP-2019.md) gives the polling dates, turnout and
 | [Slovakia](data/sk.json) | 25 May | 1,007,398 | 985,680 | 337 | 13 | [Statistical Office returns](docs/SK-EP-2019.md) |
 | [Slovenia](data/si.json) | 26 May | 492,618 | 482,075 | 103 | 8 | [DVK returns and seat file](docs/SI-EP-2019.md) |
 | [Spain](data/es.json) | 26 May | 22,619,984 | 22,426,066 | 1,728 | 54 | [Electoral board returns and corrections](docs/ES-EP-2019.md) |
-| [Sweden](data/se.json) | 26 May | 4,187,848 | 4,151,470 | 556 | 20 | [Allocation only](docs/SE-EP-2019.md) |
+| [Sweden](data/se.json) | 26 May | 4,187,848 | 4,151,470 | 556 | 20 | [National decision and ballot](docs/SE-EP-2019.md) |
+
+The Cyprus Ministry of the Interior published the [2019 returns](https://www.data.gov.cy/el/dataset/episima-apotelesmata-eyroeklogon-2019) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We combined invalid and blank papers and summed preference marks across six reporting areas. In Greece we checked every area return. The Ministry’s archive covers all polling stations but lacks final certification.
+
+Italy counts 1,076 list entries in five districts. A person could appear in several districts. We checked 73 distinct initial winners after district choices and waivers. The European Parliament reports 54.5% turnout. The number voting remains unverified. Malta’s votes are first preferences.
 
 Belgium counts principal candidates in three electoral colleges. Ireland counts first preferences in three constituencies. Poland counts valid ballot papers for turnout, including those with invalid votes. The Netherlands allocated seats nationally.
 
@@ -99,9 +107,9 @@ Latvia applied its 5% threshold to 473,260 valid envelopes. Lithuania used the n
 
 Bulgaria counted 61,029 valid votes for none of the above. The published valid total exceeds the sum of all options by 21. It also reports four more valid and invalid ballots combined than signatures. Hungary counted 1,304 fewer ballots than participants and Romania 8,235 fewer.
 
-Denmark reports registered nominations. In Slovakia 337 candidates remained after 12 withdrawals. Sweden counts 556 valid candidate numbers, including 18 without a printed position. Swedish candidate counts by list cover the eight lists that won seats. The archived returns omit the names of the winners.
+Denmark reports registered nominations. In Slovakia 337 candidates remained after 12 withdrawals. Sweden counts 556 valid candidate numbers, including 18 without a printed position. Swedish candidate counts by list cover the eight lists that won seats. The archived national decision and ballots confirm all 20 winners.
 
-The initial counts exclude all seats that took effect on 1 February 2020. Austria, Croatia, Denmark, Estonia, Finland, Poland, Romania, Slovakia and Sweden each gained one seat. The separate `additional_seat` identifies its recipient by `party_id` in Estonia and a unique `other_list_name` elsewhere. The source notes cover two further seats for Ireland, three for the Netherlands and five each for France and Spain.
+The initial counts exclude all seats that took effect on 1 February 2020. Austria, Croatia, Denmark, Estonia, Finland, Poland, Romania, Slovakia and Sweden each gained one seat. The separate `additional_seat` identifies its recipient by `party_id` in Estonia and a unique `other_list_name` elsewhere. The source notes cover two further seats for Ireland, three each for Italy and the Netherlands and five each for France and Spain.
 
 ## European Parliament in 2014
 
@@ -199,7 +207,7 @@ In the 2024 European election, 578 paper overrides and one invalid online ballot
 
 ## Comparing turnout
 
-When the authority publishes a rate and valid votes without verified participation counts, check `turnout_basis` and `flags` before using `voters` or `invalid_ballots`. Both counts can be absent, as in [Italy in 2024](docs/IT-EP-2024.md).
+When the authority publishes a rate and valid votes without verified participation counts, check `turnout_basis` and `flags` before using `voters` or `invalid_ballots`. Both counts can be absent, as in Italy in [2019](docs/IT-EP-2019.md) and [2024](docs/IT-EP-2024.md).
 
 `voters` counts participants, including invalid ballots. `turnout_denominator` is the published base for `turnout_percent`, **not necessarily the full electoral roll**. Check `turnout_basis` before comparing years:
 

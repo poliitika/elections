@@ -21,9 +21,123 @@
     "https://www.um.edu.mt/__data/assets/excel_doc/0020/402590/MEPdetailedcounts2019.xlsx",
     "https://www.um.edu.mt/r/projects/maltaelections/elections/mep",
     "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/mepelections2019",
-    "https://www.um.edu.mt/r/projects/maltaelections/rightspermissions"
+    "https://www.um.edu.mt/r/projects/maltaelections/rightspermissions",
+    "https://www.um.edu.mt/__data/assets/pdf_file/0010/180559/mep-act.pdf",
+    "https://legislation.mt/eli/act/1991/21/eng/pdf",
+    "https://legislation.mt/eli/act/2002/16/eng/pdf",
+    "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/elect2014",
+    "https://www.um.edu.mt/__data/assets/excel_doc/0017/216323/mep2014.xls",
+    "https://www.um.edu.mt/__data/assets/excel_doc/0006/216429/mep2014transfers.xls",
+    "https://www.um.edu.mt/__data/assets/excel_doc/0009/180558/mep-turnout.xls",
+    "https://results.elections.europa.eu/data-sheets/json/2014-2019/election-results/mt.json"
   ],
   "elections": {
+    "mt:election:european-parliament:2014": {
+      "election_date": "2014-05-24",
+      "list_vote_target": "candidate",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 344356,
+      "voters": 257588,
+      "turnout_percent": 74.8,
+      "valid_ballots": 251851,
+      "candidates": 32,
+      "invalid_ballots": 5737,
+      "electoral_districts": 1,
+      "candidate_basis": "stood",
+      "seats": 6,
+      "districts": {
+        "MT": {
+          "name": "Malta",
+          "elected_candidates": 6,
+          "turnout_denominator": 344356,
+          "voters": 257588,
+          "turnout_percent": 74.8,
+          "valid_ballots": 251851,
+          "candidates": 32
+        }
+      },
+      "results": {
+        "source": "https://www.um.edu.mt/__data/assets/excel_doc/0017/216323/mep2014.xls",
+        "candidates_source": "https://www.um.edu.mt/__data/assets/excel_doc/0017/216323/mep2014.xls",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Partit Laburista",
+            "kind": "party",
+            "votes": 134462,
+            "seats": 3,
+            "candidates": 12
+          },
+          {
+            "name": "Partit Nazzjonalista",
+            "kind": "party",
+            "votes": 100785,
+            "seats": 3,
+            "candidates": 11
+          },
+          {
+            "name": "Alternattiva Demokratika",
+            "kind": "party",
+            "votes": 7418,
+            "seats": 0,
+            "candidates": 2
+          },
+          {
+            "name": "Imperium Europa",
+            "kind": "party",
+            "votes": 6761,
+            "seats": 0,
+            "candidates": 3
+          },
+          {
+            "name": "Tal-Ajkla",
+            "kind": "party",
+            "votes": 1208,
+            "seats": 0,
+            "candidates": 1
+          },
+          {
+            "name": "Alleanza Bidla",
+            "kind": "party",
+            "votes": 1015,
+            "seats": 0,
+            "candidates": 2
+          },
+          {
+            "name": "Alleanza Liberali",
+            "kind": "party",
+            "votes": 202,
+            "seats": 0,
+            "candidates": 1
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "results",
+          "checked_on": "2026-12-30",
+          "source": "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/elect2014",
+          "comment": "Votes count first preferences only. The six seats follow the single transferable vote outcome through count 28."
+        },
+        {
+          "field": "districts",
+          "checked_on": "2026-12-30",
+          "source": "https://legislation.mt/eli/cap/467/eng/pdf",
+          "comment": "MT is a local key for Malta’s single national electoral division."
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-30",
+          "source": "https://www.um.edu.mt/__data/assets/excel_doc/0006/216429/mep2014transfers.xls",
+          "comment": "In count 4 the transfer shares imply 454 papers for a combined parcel of 447. The PN share implies seven more than the detailed count. We used the detailed count, which balances throughout."
+        }
+      ]
+    },
     "mt:election:european-parliament:2019": {
       "election_date": "2019-05-25",
       "list_vote_target": "candidate",

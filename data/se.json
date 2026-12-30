@@ -1,13 +1,26 @@
 {
   "country_code": "se",
   "sources": [
+    "https://arquivo.pt/noFrame/replay/20190522211624id_/https://data.val.se/val/ep2014/valsedlar/E/rike/valsedlar.html",
     "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf",
     "https://arquivo.pt/noFrame/replay/20190606223543id_/https://data.val.se/val/ep2019/valsedlar/E/rike/valsedlar.html",
     "https://arquivo.pt/noFrame/replay/20190606223923id_/https://data.val.se/val/ep2019/slutresultat/E/rike/personroster.html",
+    "https://arquivo.pt/noFrame/replay/20240610004005id_/https://historik.val.se/val/ep2014/valsedlar/E/rike/valsedlar.html",
     "https://arquivo.pt/noFrame/replay/20240617224514id_/https://historik.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf",
     "https://data.riksdagen.se/dokument/H609100.html",
     "https://data.val.se/filer/euval2024/parti/deltagande-partier.csv",
     "https://data.val.se/filer/euval2024/parti/kandidaturer.zip",
+    "https://historik.val.se/val/ep2014/alkon/alkandur_E.skv",
+    "https://historik.val.se/val/ep2014/handskrivna/handskrivna.skv",
+    "https://historik.val.se/val/ep2014/handskrivna/handskrivna.xls",
+    "https://historik.val.se/val/ep2014/slutresultat/E/rike/index.html",
+    "https://historik.val.se/val/ep2014/slutresultat/E/rike/personroster.html",
+    "https://historik.val.se/val/ep2014/slutresultat/E/rike/valda.html",
+    "https://historik.val.se/val/ep2014/slutresultat/slutresultat.zip",
+    "https://historik.val.se/val/ep2014/statistik/ep2014_valresultat_per_kommun.skv",
+    "https://historik.val.se/val/ep2014/statistik/index.html",
+    "https://historik.val.se/val/ep2014/statistik/partier_som_anmalt_kandidater.xls",
+    "https://historik.val.se/val/ep2014/valsedlar/E/rike/valsedlar.html",
     "https://historik.val.se/val/ep2019/handskrivna/handskrivna.xls",
     "https://historik.val.se/val/ep2019/slutresultat/E/rike/index.html",
     "https://historik.val.se/val/ep2019/slutresultat/E/rike/personroster.html",
@@ -17,9 +30,12 @@
     "https://historik.val.se/val/ep2019/valsedlar/partier/deltagande_partier.skv",
     "https://historik.val.se/val/ep2019/valsedlar/partier/deltagande_partier_per_valomrade.skv",
     "https://historik.val.se/val/ep2019/valsedlar/partier/kandidaturer.skv",
+    "https://lagen.nu/2005:837/konsolidering/2013:1159",
     "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv",
     "https://www.boe.es/buscar/doc.php?id=DOUE-L-2018-81108",
+    "https://www.europarl.europa.eu/legal-notice/en/",
     "https://www.expressen.se/nyheter/sverige/rosterna-fardigraknade-har-ar-dina-21-eu-parlamentariker/",
+    "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1960729-om-upphovsratt-till-litterara-och_sfs-1960-729/",
     "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/vallag-2005837_sfs-2005-837/",
     "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/europaparlamentsval-nominerade-och-valda/pong/tabell-och-diagram/nominerade-och-valda-kandidater-i-europaparlamentsval/",
     "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/europaparlamentsval-valresultat/pong/tabell-och-diagram/huvudresultat-2019/valet-till-europaparlamentet-2019-lansvis.-rostberattigade-rostande-och-giltiga-valsedlars-fordelning-efter-parti",
@@ -1434,6 +1450,223 @@
           "source": "https://data.val.se/filer/euval2024/parti/deltagande-partier.csv",
           "checked_on": "2026-12-30",
           "comment": "The participation file gives 122 distinct party codes. Annex 4 assigns all valid votes to 100 of them. The 22 other participating parties have zero votes by subtraction."
+        }
+      ]
+    },
+    "se:election:european-parliament:2014": {
+      "election_date": "2014-05-25",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 7359962,
+      "voters": 3758951,
+      "turnout_percent": 51.07,
+      "valid_ballots": 3716778,
+      "invalid_ballots": 42173,
+      "electoral_districts": 1,
+      "candidates": 376,
+      "candidate_basis": "list_entries",
+      "seats": 20,
+      "districts": {
+        "00": {
+          "name": "Riket",
+          "allocated_seats": 20,
+          "elected_candidates": 20,
+          "turnout_denominator": 7359962,
+          "voters": 3758951,
+          "turnout_percent": 51.07,
+          "valid_ballots": 3716778,
+          "candidates": 376
+        }
+      },
+      "results": {
+        "source": "https://historik.val.se/val/ep2014/slutresultat/slutresultat.zip",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Arbetarepartiet-Socialdemokraterna",
+            "kind": "party",
+            "votes": 899074,
+            "seats": 5,
+            "candidates": 30
+          },
+          {
+            "name": "Miljöpartiet de gröna",
+            "kind": "party",
+            "votes": 572591,
+            "seats": 4,
+            "candidates": 40
+          },
+          {
+            "name": "Moderaterna",
+            "kind": "party",
+            "votes": 507488,
+            "seats": 3,
+            "candidates": 30
+          },
+          {
+            "name": "Folkpartiet liberalerna",
+            "kind": "party",
+            "votes": 368514,
+            "seats": 2,
+            "candidates": 42
+          },
+          {
+            "name": "Sverigedemokraterna",
+            "kind": "party",
+            "votes": 359248,
+            "seats": 2,
+            "candidates": 20
+          },
+          {
+            "name": "Centerpartiet",
+            "kind": "party",
+            "votes": 241101,
+            "seats": 1,
+            "candidates": 43
+          },
+          {
+            "name": "Vänsterpartiet",
+            "kind": "party",
+            "votes": 234272,
+            "seats": 1,
+            "candidates": 39
+          },
+          {
+            "name": "Kristdemokraterna",
+            "kind": "party",
+            "votes": 220574,
+            "seats": 1,
+            "candidates": 43
+          },
+          {
+            "name": "Feministiskt initiativ",
+            "kind": "party",
+            "votes": 204005,
+            "seats": 1,
+            "candidates": 9
+          },
+          {
+            "name": "Piratpartiet",
+            "kind": "party",
+            "votes": 82763,
+            "seats": 0,
+            "candidates": 20
+          },
+          {
+            "name": "Junilistan",
+            "kind": "party",
+            "votes": 11629,
+            "seats": 0,
+            "candidates": 9
+          },
+          {
+            "name": "Djurens parti",
+            "kind": "party",
+            "votes": 8773,
+            "seats": 0,
+            "candidates": 19
+          },
+          {
+            "name": "Klassiskt liberala partiet",
+            "kind": "party",
+            "votes": 492,
+            "seats": 0,
+            "candidates": 10
+          },
+          {
+            "name": "Europeiska Arbetarpartiet-EAP",
+            "kind": "party",
+            "votes": 170,
+            "seats": 0,
+            "candidates": 10
+          },
+          {
+            "name": "Sverigesmultidemokrater",
+            "kind": "party",
+            "votes": 133,
+            "seats": 0,
+            "candidates": 2
+          },
+          {
+            "name": "Sverige ut ur EU/ Frihetliga Rättvisepartiet (FRP)",
+            "kind": "party",
+            "votes": 106,
+            "seats": 0,
+            "candidates": 1
+          },
+          {
+            "name": "Socialistiska Välfärdspartiet",
+            "kind": "party",
+            "votes": 86,
+            "seats": 0,
+            "candidates": 1
+          },
+          {
+            "name": "Äkta Demokrati",
+            "kind": "party",
+            "votes": 72,
+            "seats": 0,
+            "candidates": 1
+          },
+          {
+            "name": "Sveriges Nationella Demokratiska Parti",
+            "kind": "party",
+            "votes": 49,
+            "seats": 0,
+            "candidates": 5
+          },
+          {
+            "name": "666 för en EU:s Super-state med frihet, jämlikhet, rättvisa, fred, kärlek och lyckan",
+            "kind": "party",
+            "votes": 11,
+            "seats": 0,
+            "candidates": 1
+          },
+          {
+            "name": "Republicans right",
+            "kind": "party",
+            "votes": 9,
+            "seats": 0,
+            "candidates": 1
+          },
+          {
+            "name": "Handskrivna röster på partier som ej beställt valsedlar",
+            "kind": "party_or_association",
+            "votes": 5618,
+            "seats": 0,
+            "candidates": 0
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0
+        },
+        "candidates_source": "https://historik.val.se/val/ep2014/alkon/alkandur_E.skv"
+      },
+      "flags": [
+        {
+          "field": "candidates",
+          "source": "https://historik.val.se/val/ep2014/statistik/partier_som_anmalt_kandidater.xls",
+          "checked_on": "2026-12-30",
+          "comment": "The count covers all 376 printed positions on 21 lists. Thirteen parties, including all nine that won seats, filed formal nominations requiring signed consent. Printed positions alone do not establish consent for the other eight lists."
+        },
+        {
+          "field": "results",
+          "source": "https://historik.val.se/val/ep2014/slutresultat/slutresultat.zip",
+          "checked_on": "2026-12-30",
+          "comment": "HANDSKRIVNA groups 5,618 valid handwritten votes outside the 21 printed lists. The final row represents this aggregate, with zero printed positions. No individual party or candidacy is inferred from it."
+        },
+        {
+          "field": "results",
+          "source": "https://historik.val.se/val/ep2014/handskrivna/handskrivna.skv",
+          "checked_on": "2026-12-30",
+          "comment": "The separate handwritten returns total 5,608 votes in both formats. One municipality accounts for the ten-vote difference. The national and municipal XML totals agree and reconcile with all valid ballots."
+        },
+        {
+          "field": "seats",
+          "source": "https://historik.val.se/val/ep2014/slutresultat/E/rike/personroster.html",
+          "checked_on": "2026-12-30",
+          "comment": "Fourteen initial winners qualified by preference and six by list order. In the national XML, KANDIDAT gives the position on the printed ballot and ORDNING in PERSONVAL ranks preferences."
         }
       ]
     }

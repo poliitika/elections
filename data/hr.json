@@ -20,10 +20,269 @@
     "https://narodne-novine.nn.hr/clanci/sluzbeni/2019_03_30_613.html",
     "https://narodne-novine.nn.hr/clanci/sluzbeni/2019_03_30_615.html",
     "https://narodne-novine.nn.hr/clanci/sluzbeni/2019_03_30_616.html",
-    "https://www.europarl.europa.eu/news/en/press-room/20200130IPR71407/parliament-s-composition-after-brexit"
+    "https://www.europarl.europa.eu/news/en/press-room/20200130IPR71407/parliament-s-composition-after-brexit",
+    "https://www.izbori.hr/arhiva-izbora/data/euparlament/2014/kandidatura/k_14_000_0000.pdf",
+    "https://www.izbori.hr/arhiva-izbora/data/euparlament/2014/izabrani/i_14_000_0000.pdf",
+    "https://www.izbori.hr/arhiva-izbora/data/euparlament/2014/zip/rezultati.zip",
+    "https://narodne-novine.nn.hr/clanci/sluzbeni/2014_03_36_635.html",
+    "https://narodne-novine.nn.hr/clanci/sluzbeni/2014_03_36_642.html",
+    "https://narodne-novine.nn.hr/clanci/sluzbeni/2014_03_36_644.html"
   ],
   "retrieved_on": "2026-12-30",
   "elections": {
+    "hr:election:european-parliament:2014": {
+      "election_date": "2014-05-25",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 3767343,
+      "voters": 951300,
+      "turnout_percent": 25.25,
+      "valid_ballots": 921904,
+      "candidates": 275,
+      "invalid_ballots": 29076,
+      "electoral_districts": 1,
+      "voting_districts": 6337,
+      "candidate_basis": "stood",
+      "seats": 11,
+      "districts": {
+        "1": {
+          "name": "Republika Hrvatska",
+          "allocated_seats": 11,
+          "elected_candidates": 11,
+          "turnout_denominator": 3767343,
+          "voters": 951300,
+          "turnout_percent": 25.25,
+          "valid_ballots": 921904,
+          "candidates": 275
+        }
+      },
+      "results": {
+        "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2014/izabrani/i_14_000_0000.pdf",
+        "candidates_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2014/kandidatura/k_14_000_0000.pdf",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "ABECEDA DEMOKRACIJE - ABECEDA",
+            "kind": "party",
+            "list_number": 1,
+            "votes": 3684,
+            "seats": 0,
+            "candidates": 11
+          },
+          {
+            "name": "AKCIJA MLADIH - AM",
+            "kind": "party",
+            "list_number": 2,
+            "votes": 7807,
+            "seats": 0,
+            "candidates": 11
+          },
+          {
+            "name": "AUTOHTONA - HRVATSKA STRANKA PRAVA - A - HSP",
+            "kind": "party",
+            "list_number": 3,
+            "votes": 3455,
+            "seats": 0,
+            "candidates": 11
+          },
+          {
+            "name": "DEMOKRATSKA PRIGORSKO - ZAGREBAČKA STRANKA - DPS",
+            "kind": "party",
+            "list_number": 4,
+            "votes": 2745,
+            "seats": 0,
+            "candidates": 11
+          },
+          {
+            "name": "DEMOKRATSKA STRANKA ŽENA - DSŽ, HRVATSKA STRANKA NEZAPOSLENIH - HSN, AKCIJA SLAVONSKO BARANJSKIH UMIROVLJENIKA - ASBU",
+            "kind": "alliance",
+            "list_number": 5,
+            "votes": 4822,
+            "seats": 0,
+            "candidates": 11
+          },
+          {
+            "name": "HRVATSKA DEMOKRATSKA ZAJEDNICA - HDZ, HRVATSKA SELJAČKA STRANKA - HSS, HRVATSKA STRANKA PRAVA DR. ANTE STARČEVIĆ - HSP AS, BLOK UMIROVLJENICI ZAJEDNO - BUZ, ZAGORSKA DEMOKRATSKA STRANKA - ZDS, HRVATSKA DEMOKRŠĆANSKA STRANKA - HDS",
+            "kind": "alliance",
+            "list_number": 6,
+            "votes": 381844,
+            "seats": 6,
+            "candidates": 11
+          },
+          {
+            "name": "HRVATSKA RADNIČKA STRANKA - HRS",
+            "kind": "party",
+            "list_number": 7,
+            "votes": 3214,
+            "seats": 0,
+            "candidates": 11
+          },
+          {
+            "name": "HRVATSKA STRANKA REDA - HSR",
+            "kind": "party",
+            "list_number": 8,
+            "votes": 1435,
+            "seats": 0,
+            "candidates": 11
+          },
+          {
+            "name": "HRVATSKI DEMOKRATSKI SAVEZ SLAVONIJE I BARANJE - HDSSB, AKCIJA ZA BOLJU HRVATSKU - ABH, AUTOHTONA - HRVATSKA SELJAČKA STRANKA - A - HSS, HRAST - POKRET ZA USPJEŠNU HRVATSKU, HRVATSKA STRANKA PRAVA - HSP, HRVATSKA ZORA STRANKA NARODA - HZ, OBITELJSKA STRANKA - OS, ZAVJET ZA HRVATSKU - ZZH",
+            "kind": "alliance",
+            "list_number": 9,
+            "votes": 63437,
+            "seats": 0,
+            "candidates": 11
+          },
+          {
+            "name": "HRVATSKI LABURISTI - STRANKA RADA",
+            "kind": "party",
+            "list_number": 10,
+            "votes": 31363,
+            "seats": 0,
+            "candidates": 11
+          },
+          {
+            "name": "MEĐIMURSKI DEMOKRATSKI SAVEZ - MDS",
+            "kind": "party",
+            "list_number": 11,
+            "votes": 1783,
+            "seats": 0,
+            "candidates": 11
+          },
+          {
+            "name": "NACIONALNI FORUM - NF, HRVATSKA SOCIJALNO - LIBERALNA STRANKA - HSLS, PRIMORSKO GORANSKI SAVEZ - PGS, LISTA ZA RIJEKU - RI",
+            "kind": "alliance",
+            "list_number": 12,
+            "votes": 22098,
+            "seats": 0,
+            "candidates": 11
+          },
+          {
+            "name": "NAŠA STRANKA - NS, NOVA SRPSKA STRANKA - NSS",
+            "kind": "alliance",
+            "list_number": 13,
+            "votes": 1600,
+            "seats": 0,
+            "candidates": 11
+          },
+          {
+            "name": "NEZAVISNA LISTA ANTE ĐAPIĆA - NL ANTE ĐAPIĆA",
+            "kind": "party",
+            "list_number": 14,
+            "votes": 2633,
+            "seats": 0,
+            "candidates": 11
+          },
+          {
+            "name": "ODRŽIVI RAZVOJ HRVATSKE - ORAH",
+            "kind": "party",
+            "list_number": 15,
+            "votes": 86806,
+            "seats": 1,
+            "candidates": 11
+          },
+          {
+            "name": "PIRATSKA STRANKA - PS",
+            "kind": "party",
+            "list_number": 16,
+            "votes": 3623,
+            "seats": 0,
+            "candidates": 11
+          },
+          {
+            "name": "POKRET ZA MODERNU HRVATSKU",
+            "kind": "party",
+            "list_number": 17,
+            "votes": 2330,
+            "seats": 0,
+            "candidates": 11
+          },
+          {
+            "name": "SAVEZ ZA PROMJENE - SP",
+            "kind": "party",
+            "list_number": 18,
+            "votes": 4313,
+            "seats": 0,
+            "candidates": 11
+          },
+          {
+            "name": "SNAGA ROMA HRVATSKE - SRH",
+            "kind": "party",
+            "list_number": 19,
+            "votes": 2513,
+            "seats": 0,
+            "candidates": 11
+          },
+          {
+            "name": "SOCIJALDEMOKRATSKA PARTIJA HRVATSKE - SDP, HRVATSKA NARODNA STRANKA - LIBERALNI DEMOKRATI - HNS, ISTARSKI DEMOKRATSKI SABOR - IDS, HRVATSKA STRANKA UMIROVLJENIKA - HSU",
+            "kind": "alliance",
+            "list_number": 20,
+            "votes": 275904,
+            "seats": 4,
+            "candidates": 11
+          },
+          {
+            "name": "SOCIJALISTIČKA PARTIJA HRVATSKE - SPH",
+            "kind": "party",
+            "list_number": 21,
+            "votes": 1248,
+            "seats": 0,
+            "candidates": 11
+          },
+          {
+            "name": "SOCIJALISTIČKA RADNIČKA PARTIJA HRVATSKE - SRP",
+            "kind": "party",
+            "list_number": 22,
+            "votes": 1769,
+            "seats": 0,
+            "candidates": 11
+          },
+          {
+            "name": "STRANKA HRVATSKOG ZAJEDNIŠTVA - SHZ",
+            "kind": "party",
+            "list_number": 23,
+            "votes": 888,
+            "seats": 0,
+            "candidates": 11
+          },
+          {
+            "name": "STRANKA UMIROVLJENIKA - SU",
+            "kind": "party",
+            "list_number": 24,
+            "votes": 6950,
+            "seats": 0,
+            "candidates": 11
+          },
+          {
+            "name": "ZELENI HRVATSKE - ZELENI HR, AGENDA MLADIH DEMOKRATA - AMD, ZELENA STRANKA - ZS",
+            "kind": "alliance",
+            "list_number": 25,
+            "votes": 3640,
+            "seats": 0,
+            "candidates": 11
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "turnout_denominator",
+          "checked_on": "2026-12-30",
+          "comment": "The declaration’s 3,767,343 equals 3,760,783 domestic registrations plus 6,560 participants at the 79 overseas polling sites. The overseas register columns are zero.",
+          "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2014/zip/rezultati.zip"
+        },
+        {
+          "field": "voters",
+          "checked_on": "2026-12-30",
+          "comment": "The polling files record 951,300 participants (25.25%). At 219 sites participants exceeded the number of papers by a combined 320. The declaration calculates turnout from 950,980 papers (25.24%).",
+          "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2014/zip/rezultati.zip"
+        }
+      ]
+    },
     "hr:election:european-parliament:2019": {
       "election_date": "2019-05-26",
       "list_vote_target": "list",

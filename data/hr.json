@@ -10,10 +10,346 @@
     "https://www.zakon.hr/z/568/zakon-o-izboru-clanova-u-europski-parlament-iz-republike-hrvatske",
     "https://narodne-novine.nn.hr/clanci/sluzbeni/2024_04_39_707.html",
     "https://narodne-novine.nn.hr/clanci/sluzbeni/2024_04_39_708.html",
-    "https://narodne-novine.nn.hr/clanci/sluzbeni/2017_07_67_1577.html"
+    "https://narodne-novine.nn.hr/clanci/sluzbeni/2017_07_67_1577.html",
+    "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/rezultati/1/r_14_00_0000_000.json",
+    "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/izabrani/i_14_000_0000.pdf",
+    "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/kandidatura/k_14_000_0000.pdf",
+    "https://www.izbori.hr/arhiva-izbora/index.html#/app/eu-parlament-2019",
+    "https://www.izbori.hr/site/UserDocsImages/2019/Izbori_clanova_u_EU_parlament_iz_RH/Rezultati/Rezultati.zip",
+    "https://narodne-novine.nn.hr/clanci/sluzbeni/2019_03_30_606.html",
+    "https://narodne-novine.nn.hr/clanci/sluzbeni/2019_03_30_613.html",
+    "https://narodne-novine.nn.hr/clanci/sluzbeni/2019_03_30_615.html",
+    "https://narodne-novine.nn.hr/clanci/sluzbeni/2019_03_30_616.html",
+    "https://www.europarl.europa.eu/news/en/press-room/20200130IPR71407/parliament-s-composition-after-brexit"
   ],
   "retrieved_on": "2026-12-30",
   "elections": {
+    "hr:election:european-parliament:2019": {
+      "election_date": "2019-05-26",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 3696907,
+      "voters": 1103941,
+      "turnout_percent": 29.86,
+      "valid_ballots": 1073954,
+      "candidates": 396,
+      "invalid_ballots": 29597,
+      "electoral_districts": 1,
+      "voting_districts": 6545,
+      "candidate_basis": "stood",
+      "seats": 11,
+      "districts": {
+        "1": {
+          "name": "Republika Hrvatska",
+          "allocated_seats": 11,
+          "elected_candidates": 11,
+          "turnout_denominator": 3696907,
+          "voters": 1103941,
+          "turnout_percent": 29.86,
+          "valid_ballots": 1073954,
+          "candidates": 396
+        }
+      },
+      "results": {
+        "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/rezultati/1/r_14_00_0000_000.json",
+        "candidates_source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/kandidatura/k_14_000_0000.pdf",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "A - HSP",
+            "kind": "party",
+            "list_number": 1,
+            "votes": 4391,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "\"BANDIĆ MILAN 365 - STRANKA RADA I SOLIDARNOSTI\"",
+            "kind": "party",
+            "list_number": 2,
+            "votes": 21175,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "BLOKIRANI",
+            "kind": "party",
+            "list_number": 3,
+            "votes": 3981,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "BRUNA ESIH - ZLATKO HASANBEGOVIĆ: NEOVISNI ZA HRVATSKU, HRVATSKA STRANKA PRAVA",
+            "kind": "alliance",
+            "list_number": 4,
+            "votes": 46970,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "DSS",
+            "kind": "party",
+            "list_number": 5,
+            "votes": 2036,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "HRAST - POKRET ZA USPJEŠNU HRVATSKU, HKS, HSP AS, UHD",
+            "kind": "alliance",
+            "list_number": 6,
+            "votes": 91546,
+            "candidates": 12,
+            "seats": 1
+          },
+          {
+            "name": "HBPS",
+            "kind": "party",
+            "list_number": 7,
+            "votes": 1588,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "HRVATSKA DEMOKRATSKA STRANKA",
+            "kind": "party",
+            "list_number": 8,
+            "votes": 5610,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "HDZ",
+            "kind": "party",
+            "list_number": 9,
+            "votes": 244076,
+            "candidates": 12,
+            "seats": 4
+          },
+          {
+            "name": "HDS",
+            "kind": "party",
+            "list_number": 10,
+            "votes": 3651,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "HNS",
+            "kind": "party",
+            "list_number": 11,
+            "votes": 27958,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "HSS, GLAS, IDS, HSU, PGS, DEMOKRATI, LABURISTI",
+            "kind": "alliance",
+            "list_number": 12,
+            "votes": 55829,
+            "candidates": 12,
+            "seats": 1
+          },
+          {
+            "name": "HSLS",
+            "kind": "party",
+            "list_number": 13,
+            "votes": 5876,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "HSR",
+            "kind": "party",
+            "list_number": 14,
+            "votes": 733,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "Kandidacijska lista grupe birača -  KOLAKUŠIĆ MISLAV",
+            "kind": "joint_list",
+            "list_number": 15,
+            "votes": 84765,
+            "candidates": 12,
+            "seats": 1
+          },
+          {
+            "name": "MVH",
+            "kind": "party",
+            "list_number": 16,
+            "votes": 1168,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "MOST NEZAVISNIH LISTA",
+            "kind": "party",
+            "list_number": 17,
+            "votes": 50257,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "MOŽEMO! - POLITIČKA PLATFORMA, NOVA LJEVICA, ORaH",
+            "kind": "alliance",
+            "list_number": 18,
+            "votes": 19313,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "REFORMISTI",
+            "kind": "party",
+            "list_number": 19,
+            "votes": 9971,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "PAMETNO, UNIJA KVARNERA",
+            "kind": "alliance",
+            "list_number": 20,
+            "votes": 15074,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "Kandidacijska lista grupe birača -  PETIR MARIJANA",
+            "kind": "joint_list",
+            "list_number": 21,
+            "votes": 47358,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "POKRET ZA MODERNU HRVATSKU",
+            "kind": "party",
+            "list_number": 22,
+            "votes": 2581,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "RF, SRP",
+            "kind": "alliance",
+            "list_number": 23,
+            "votes": 2622,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "SDSS",
+            "kind": "party",
+            "list_number": 24,
+            "votes": 28597,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "SSH",
+            "kind": "party",
+            "list_number": 25,
+            "votes": 513,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "SH",
+            "kind": "party",
+            "list_number": 26,
+            "votes": 1021,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "SNAGA",
+            "kind": "party",
+            "list_number": 27,
+            "votes": 3683,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "SDP",
+            "kind": "party",
+            "list_number": 28,
+            "votes": 200976,
+            "candidates": 12,
+            "seats": 3
+          },
+          {
+            "name": "START",
+            "kind": "party",
+            "list_number": 29,
+            "votes": 21744,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "SHZ",
+            "kind": "party",
+            "list_number": 30,
+            "votes": 944,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "ZSZ",
+            "kind": "party",
+            "list_number": 31,
+            "votes": 1128,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "ZELENA LISTA",
+            "kind": "party",
+            "list_number": 32,
+            "votes": 5972,
+            "candidates": 12,
+            "seats": 0
+          },
+          {
+            "name": "ŽIVI ZID",
+            "kind": "party",
+            "list_number": 33,
+            "votes": 60847,
+            "candidates": 12,
+            "seats": 1
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "voters",
+          "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/izabrani/i_14_000_0000.pdf",
+          "checked_on": "2026-12-30",
+          "comment": "The declaration reports 1,103,551 voters by ballot count (29.85%). DIP’s national return and both polling files report 1,103,941 participants (29.86%). The paper count falls short by 390 across 232 polling sites."
+        },
+        {
+          "field": "seats",
+          "source": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/izabrani/i_14_000_0000.pdf",
+          "checked_on": "2026-12-30",
+          "comment": "The declaration awards 12 seats and identifies the twelfth member on list 28 in its final section. Under points 3 and 4 of decision 606 in NN 30/2019, only 11 took effect at the start of the term. The delayed seat took effect on 1 February 2020 and is excluded here."
+        }
+      ],
+      "additional_seat": {
+        "effective_on": "2020-02-01",
+        "other_list_name": "SDP",
+        "sources": [
+          "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/izabrani/i_14_000_0000.pdf",
+          "https://narodne-novine.nn.hr/clanci/sluzbeni/2019_03_30_606.html",
+          "https://www.europarl.europa.eu/news/en/press-room/20200130IPR71407/parliament-s-composition-after-brexit"
+        ]
+      }
+    },
     "hr:election:european-parliament:2024": {
       "election_date": "2024-06-09",
       "list_vote_target": "list",

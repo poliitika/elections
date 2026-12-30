@@ -42,10 +42,12 @@ class CountryTest(unittest.TestCase):
                         self.assertEqual(row['voters'] - row['valid_ballots'], 67751)
                         self.assertNotIn('invalid_ballots', row)
                     elif key in ('ee:election:assembly:1919', 'lt:election:parliament:2008',
-                                 'hr:election:european-parliament:2024', 'hu:election:european-parliament:2024',
+                                 'hr:election:european-parliament:2019', 'hr:election:european-parliament:2024',
+                                 'hu:election:european-parliament:2024',
                                  'si:election:european-parliament:2019', 'si:election:european-parliament:2024',
                                  'bg:election:european-parliament:2024'):
-                        gap = {'ee': 396, 'lt': 10, 'hr': 224, 'hu': 4829, 'bg': -568,
+                        gap = {'ee': 396, 'lt': 10, 'hr': 390 if key.endswith(':2019') else 224,
+                               'hu': 4829, 'bg': -568,
                                'si': 161 if key.endswith(':2019') else 263}[cc]
                         self.assertEqual(row['voters'] - row['valid_ballots'] - row['invalid_ballots'], gap)
                         self.assertIn('voters', {f['field'] for f in row['flags']})
@@ -133,8 +135,10 @@ class CountryTest(unittest.TestCase):
     def test_european_list_results_2014_and_2019(self):
         for cc, year, lists, seats, candidates, votes in [
                 ('fi', 2014, 14, 13, 251, 1728294), ('lv', 2014, 14, 8, 170, 440288),
-                ('cz', 2019, 39, 21, 841, 2370765),
-                ('fi', 2019, 17, 13, 269, 1830045), ('lt', 2019, 16, 11, 301, 1259954),
+                ('at', 2019, 7, 18, 260, 3779764), ('cz', 2019, 39, 21, 841, 2370765),
+                ('es', 2019, 32, 54, 1728, 22209330), ('fi', 2019, 17, 13, 269, 1830045),
+                ('fr', 2019, 34, 74, 2686, 22655174), ('hr', 2019, 33, 11, 396, 1073954),
+                ('lt', 2019, 16, 11, 301, 1259954),
                 ('lu', 2019, 10, 6, 60, 1256624), ('lv', 2019, 16, 8, 246, 470460),
                 ('pt', 2019, 17, 21, 357, 3078901), ('si', 2019, 14, 8, 103, 482075)]:
             data = json.loads((ROOT / f'data/{cc}.json').read_text(encoding='utf-8'))
@@ -152,14 +156,17 @@ class CountryTest(unittest.TestCase):
                     self.assertEqual(row['list_vote_target'], 'list_or_candidates')
                     self.assertLessEqual(total, 6 * row['valid_ballots'])
                     total = 218177
+                if key == 'votes' and cc == 'es':
+                    total += 216736  # Blank ballots count as valid.
                 field = 'valid_ballots' if key == 'votes' else key
                 self.assertEqual(row[field], total)
                 self.assertEqual(district['elected_candidates' if key == 'seats' else field], total)
-            if (cc, year) == ('fi', 2019):
+            if year == 2019 and cc in ('at', 'fi', 'hr'):
                 seat = row['additional_seat']
                 self.assertEqual(seat['effective_on'], '2020-02-01')
                 self.assertTrue(set(seat['sources']) <= set(data['sources']))
-                self.assertEqual([g['seats'] for g in groups if g['name'] == seat['other_list_name']], [2])
+                self.assertEqual([g['seats'] for g in groups if g['name'] == seat['other_list_name']],
+                                 [3 if cc == 'hr' else 2])
             else:
                 self.assertNotIn('additional_seat', row)
 

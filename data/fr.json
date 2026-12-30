@@ -20,10 +20,360 @@
     "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049583560",
     "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049698992",
     "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049707552",
-    "https://www.data.gouv.fr/datasets/jorf-les-donnees-de-l-edition-lois-et-decrets-du-journal-officiel"
+    "https://www.data.gouv.fr/datasets/jorf-les-donnees-de-l-edition-lois-et-decrets-du-journal-officiel",
+    "https://www.data.gouv.fr/datasets/resultats-des-elections-europeennes-2019",
+    "https://www.data.gouv.fr/datasets/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees",
+    "https://static.data.gouv.fr/resources/resultats-des-elections-europeennes-2019/20190531-144401/resultats-definitifs-par-departement.txt",
+    "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+    "https://static.data.gouv.fr/resources/resultats-des-elections-europeennes-2019/20190531-144336/resultats-definitifs-par-circonscription.txt",
+    "https://static.data.gouv.fr/resources/resultats-des-elections-europeennes-2019/20190531-144422/resultats-definitifs-par-region.txt",
+    "https://results.elections.europa.eu/data-sheets/csv/2019-2024/election-results/seats-breakdown-groups/fr.csv",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038438196",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038442631",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038456680",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038496347",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275",
+    "https://www.europarl.europa.eu/news/en/press-room/20200130IPR71407/redistribution-of-seats-in-the-european-parliament-after-brexit"
   ],
   "retrieved_on": "2026-12-30",
   "elections": {
+    "fr:election:european-parliament:2019": {
+      "election_date": "2019-05-25",
+      "election_end_date": "2019-05-26",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 47345328,
+      "voters": 23730740,
+      "turnout_percent": 50.12,
+      "valid_ballots": 22655174,
+      "candidates": 2686,
+      "invalid_ballots": 1075566,
+      "candidate_basis": "registered",
+      "electoral_districts": 1,
+      "seats": 74,
+      "districts": {
+        "FE": {
+          "name": "France entière",
+          "allocated_seats": 74,
+          "elected_candidates": 74,
+          "turnout_denominator": 47345328,
+          "voters": 23730740,
+          "turnout_percent": 50.12,
+          "valid_ballots": 22655174,
+          "candidates": 2686
+        }
+      },
+      "results": {
+        "source": "https://static.data.gouv.fr/resources/resultats-des-elections-europeennes-2019/20190531-144401/resultats-definitifs-par-departement.txt",
+        "candidates_source": "https://static.data.gouv.fr/resources/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees/20190510-170008/candidats-eur-2019.csv",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "LA FRANCE INSOUMISE",
+            "kind": "party_or_association",
+            "list_number": 1,
+            "votes": 1428548,
+            "seats": 6,
+            "candidates": 79
+          },
+          {
+            "name": "UNE FRANCE ROYALE AU COEUR DE L'EUROPE",
+            "kind": "party_or_association",
+            "list_number": 2,
+            "votes": 3150,
+            "seats": 0,
+            "candidates": 79
+          },
+          {
+            "name": "LA LIGNE CLAIRE",
+            "kind": "party_or_association",
+            "list_number": 3,
+            "votes": 1578,
+            "seats": 0,
+            "candidates": 79
+          },
+          {
+            "name": "PARTI PIRATE",
+            "kind": "party_or_association",
+            "list_number": 4,
+            "votes": 30105,
+            "seats": 0,
+            "candidates": 79
+          },
+          {
+            "name": "RENAISSANCE SOUTENUE PAR LA RÉPUBLIQUE EN MARCHE, LE MODEM ET SES PARTENAIRES",
+            "kind": "party_or_association",
+            "list_number": 5,
+            "votes": 5079015,
+            "seats": 21,
+            "candidates": 79
+          },
+          {
+            "name": "DÉMOCRATIE REPRÉSENTATIVE",
+            "kind": "party_or_association",
+            "list_number": 6,
+            "votes": 3084,
+            "seats": 0,
+            "candidates": 79
+          },
+          {
+            "name": "ENSEMBLE PATRIOTES ET GILETS JAUNES : POUR LA FRANCE, SORTONS DE L'UNION EUROPÉENNE !",
+            "kind": "party_or_association",
+            "list_number": 7,
+            "votes": 147140,
+            "seats": 0,
+            "candidates": 79
+          },
+          {
+            "name": "PACE - PARTI DES CITOYENS EUROPÉENS",
+            "kind": "party_or_association",
+            "list_number": 8,
+            "votes": 6663,
+            "seats": 0,
+            "candidates": 79
+          },
+          {
+            "name": "URGENCE ÉCOLOGIE",
+            "kind": "party_or_association",
+            "list_number": 9,
+            "votes": 412136,
+            "seats": 0,
+            "candidates": 79
+          },
+          {
+            "name": "LISTE DE LA RECONQUÊTE",
+            "kind": "party_or_association",
+            "list_number": 10,
+            "votes": 4569,
+            "seats": 0,
+            "candidates": 79
+          },
+          {
+            "name": "LES EUROPÉENS",
+            "kind": "party_or_association",
+            "list_number": 11,
+            "votes": 566057,
+            "seats": 0,
+            "candidates": 79
+          },
+          {
+            "name": "ENVIE D'EUROPE ÉCOLOGIQUE ET SOCIALE",
+            "kind": "party_or_association",
+            "list_number": 12,
+            "votes": 1403170,
+            "seats": 5,
+            "candidates": 79
+          },
+          {
+            "name": "PARTI FÉDÉRALISTE EUROPÉEN - POUR UNE EUROPE QUI PROTÈGE SES CITOYENS",
+            "kind": "party_or_association",
+            "list_number": 13,
+            "votes": 12146,
+            "seats": 0,
+            "candidates": 79
+          },
+          {
+            "name": "MOUVEMENT POUR L'INITIATIVE CITOYENNE",
+            "kind": "party_or_association",
+            "list_number": 14,
+            "votes": 5882,
+            "seats": 0,
+            "candidates": 79
+          },
+          {
+            "name": "LE COURAGE DE DÉFENDRE LES FRANÇAIS AVEC NICOLAS DUPONT-AIGNAN. DEBOUT LA FRANCE ! - CNIP",
+            "kind": "party_or_association",
+            "list_number": 15,
+            "votes": 795508,
+            "seats": 0,
+            "candidates": 79
+          },
+          {
+            "name": "ALLONS ENFANTS",
+            "kind": "party_or_association",
+            "list_number": 16,
+            "votes": 8062,
+            "seats": 0,
+            "candidates": 79
+          },
+          {
+            "name": "DÉCROISSANCE 2019",
+            "kind": "party_or_association",
+            "list_number": 17,
+            "votes": 10352,
+            "seats": 0,
+            "candidates": 79
+          },
+          {
+            "name": "LUTTE OUVRIÈRE - CONTRE LE GRAND CAPITAL, LE CAMP DES TRAVAILLEURS",
+            "kind": "party_or_association",
+            "list_number": 18,
+            "votes": 176339,
+            "seats": 0,
+            "candidates": 79
+          },
+          {
+            "name": "POUR L'EUROPE DES GENS CONTRE L'EUROPE DE L'ARGENT",
+            "kind": "party_or_association",
+            "list_number": 19,
+            "votes": 564949,
+            "seats": 0,
+            "candidates": 79
+          },
+          {
+            "name": "ENSEMBLE POUR LE FREXIT",
+            "kind": "party_or_association",
+            "list_number": 20,
+            "votes": 265469,
+            "seats": 0,
+            "candidates": 79
+          },
+          {
+            "name": "LISTE CITOYENNE DU PRINTEMPS EUROPÉEN AVEC BENOÎT HAMON SOUTENUE PAR GÉNÉRATION.S ET DÈME-DIEM 25",
+            "kind": "party_or_association",
+            "list_number": 21,
+            "votes": 741772,
+            "seats": 0,
+            "candidates": 79
+          },
+          {
+            "name": "À VOIX ÉGALES",
+            "kind": "party_or_association",
+            "list_number": 22,
+            "votes": 7825,
+            "seats": 0,
+            "candidates": 79
+          },
+          {
+            "name": "PRENEZ LE POUVOIR, LISTE SOUTENUE PAR MARINE LE PEN",
+            "kind": "party_or_association",
+            "list_number": 23,
+            "votes": 5286939,
+            "seats": 22,
+            "candidates": 79
+          },
+          {
+            "name": "NEUTRE ET ACTIF",
+            "kind": "party_or_association",
+            "list_number": 24,
+            "votes": 1321,
+            "seats": 0,
+            "candidates": 79
+          },
+          {
+            "name": "PARTI RÉVOLUTIONNAIRE COMMUNISTES",
+            "kind": "party_or_association",
+            "list_number": 25,
+            "votes": 1413,
+            "seats": 0,
+            "candidates": 79
+          },
+          {
+            "name": "ESPÉRANTO - LANGUE COMMUNE ÉQUITABLE POUR L'EUROPE",
+            "kind": "party_or_association",
+            "list_number": 26,
+            "votes": 18587,
+            "seats": 0,
+            "candidates": 79
+          },
+          {
+            "name": "ÉVOLUTION CITOYENNE",
+            "kind": "party_or_association",
+            "list_number": 27,
+            "votes": 2061,
+            "seats": 0,
+            "candidates": 79
+          },
+          {
+            "name": "ALLIANCE JAUNE, LA RÉVOLTE PAR LE VOTE",
+            "kind": "party_or_association",
+            "list_number": 28,
+            "votes": 121209,
+            "seats": 0,
+            "candidates": 79
+          },
+          {
+            "name": "UNION DE LA DROITE ET DU CENTRE",
+            "kind": "party_or_association",
+            "list_number": 29,
+            "votes": 1920407,
+            "seats": 8,
+            "candidates": 79
+          },
+          {
+            "name": "EUROPE ÉCOLOGIE",
+            "kind": "party_or_association",
+            "list_number": 30,
+            "votes": 3055023,
+            "seats": 12,
+            "candidates": 79
+          },
+          {
+            "name": "PARTI ANIMALISTE",
+            "kind": "party_or_association",
+            "list_number": 31,
+            "votes": 490074,
+            "seats": 0,
+            "candidates": 79
+          },
+          {
+            "name": "LES OUBLIÉS DE L'EUROPE - ARTISANS, COMMERÇANTS, PROFESSIONS LIBÉRALES ET INDÉPENDANTS - ACPLI -",
+            "kind": "party_or_association",
+            "list_number": 32,
+            "votes": 51240,
+            "seats": 0,
+            "candidates": 79
+          },
+          {
+            "name": "UDLEF (UNION DÉMOCRATIQUE POUR LA LIBERTÉ ÉGALITÉ FRATERNITÉ)",
+            "kind": "party_or_association",
+            "list_number": 33,
+            "votes": 4912,
+            "seats": 0,
+            "candidates": 79
+          },
+          {
+            "name": "UNE EUROPE AU SERVICE DES PEUPLES",
+            "kind": "party_or_association",
+            "list_number": 34,
+            "votes": 28469,
+            "seats": 0,
+            "candidates": 79
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "election_date",
+          "checked_on": "2026-12-30",
+          "comment": "The Ministry gives 25 and 26 May as regular polling days. The European Parliament calendar lists 26 May.",
+          "source": "https://www.data.gouv.fr/datasets/elections-europeennes-du-26-mai-2019-les-candidatures-enregistrees"
+        },
+        {
+          "field": "invalid_ballots",
+          "checked_on": "2026-12-30",
+          "comment": "This combines 555,033 blank and 520,533 null ballots.",
+          "source": "https://static.data.gouv.fr/resources/resultats-des-elections-europeennes-2019/20190531-144401/resultats-definitifs-par-departement.txt"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-30",
+          "comment": "The Ministry registration and return retain a trailing hyphen on list 32 that is absent from the proclamation. The general party_or_association category describes electoral lists without classifying their legal form.",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+        },
+        {
+          "field": "seats",
+          "checked_on": "2026-12-30",
+          "comment": "Part I of the proclamation identifies the 74 initial seats. Part II lists five further awards on lists 5, 12, 23 and 30 that took effect on 1 February 2020.",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038528275"
+        }
+      ]
+    },
     "fr:election:european-parliament:2024": {
       "election_date": "2024-06-08",
       "election_end_date": "2024-06-09",

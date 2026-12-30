@@ -7,10 +7,138 @@
     "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/gesamtaufstellung_erzielte_vorzugsstimmen_eu_wahl_2024_parteien.xlsx",
     "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000138&Artikel=23a&FassungVom=2024-06-09",
     "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=2024-04-26",
-    "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=2024-06-09"
+    "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=2024-06-09",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/endgueltiges_ergebnis/verlautbarung_bwb_endgueltiges_ergebnis_ew19.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/endgueltiges_ergebnis/endgueltiges_ergebnis_inkl_wk_mit_gemeindeergebnissen_ew19.xls",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/verlautbarung_der_bundeswahlbehoerde_v2_endfassung.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/endgueltiges_ergebnis/euw_2019_vorzugsstimmen_gesamthomepage.xlsx",
+    "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000138&Artikel=23a&FassungVom=2019-05-26",
+    "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=2019-04-12",
+    "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=2019-05-26",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/verlautbarung_der_bundeswahlbehoerde_20190618.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/verlautbarung_der_bundeswahlbehoerde_20190619.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/verlautbarung_der_bundeswahlbehoerde_03022020.pdf",
+    "https://results.elections.europa.eu/en/national-results/austria/2019-2024/constitutive-session/",
+    "https://results.elections.europa.eu/en/national-results/austria/2019-2024/outgoing-parliament/",
+    "https://www.europarl.europa.eu/news/en/press-room/20200130IPR71407/redistribution-of-seats-in-the-european-parliament-after-brexit",
+    "https://www.legislation.gov.uk/eudn/2018/937/adopted"
   ],
   "retrieved_on": "2026-12-30",
   "elections": {
+    "at:election:european-parliament:2019": {
+      "election_date": "2019-05-26",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 6416177,
+      "voters": 3834662,
+      "turnout_percent": 59.77,
+      "valid_ballots": 3779764,
+      "candidates": 260,
+      "invalid_ballots": 54898,
+      "candidate_basis": "stood",
+      "electoral_districts": 1,
+      "voting_districts": 116,
+      "seats": 18,
+      "additional_seat": {
+        "effective_on": "2020-02-01",
+        "other_list_name": "Die Grünen ‒ Grüne Alternative",
+        "sources": [
+          "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/verlautbarung_der_bundeswahlbehoerde_03022020.pdf",
+          "https://results.elections.europa.eu/en/national-results/austria/2019-2024/constitutive-session/",
+          "https://results.elections.europa.eu/en/national-results/austria/2019-2024/outgoing-parliament/",
+          "https://www.europarl.europa.eu/news/en/press-room/20200130IPR71407/redistribution-of-seats-in-the-european-parliament-after-brexit",
+          "https://www.legislation.gov.uk/eudn/2018/937/adopted"
+        ]
+      },
+      "districts": {
+        "G00000": {
+          "name": "Österreich",
+          "allocated_seats": 18,
+          "elected_candidates": 18,
+          "turnout_denominator": 6416177,
+          "voters": 3834662,
+          "turnout_percent": 59.77,
+          "valid_ballots": 3779764,
+          "candidates": 260
+        }
+      },
+      "results": {
+        "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/endgueltiges_ergebnis/verlautbarung_bwb_endgueltiges_ergebnis_ew19.pdf",
+        "candidates_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/verlautbarung_der_bundeswahlbehoerde_v2_endfassung.pdf",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Österreichische Volkspartei",
+            "kind": "party",
+            "list_number": 1,
+            "votes": 1305956,
+            "seats": 7,
+            "candidates": 42
+          },
+          {
+            "name": "Sozialdemokratische Partei Österreichs",
+            "kind": "party",
+            "list_number": 2,
+            "votes": 903151,
+            "seats": 5,
+            "candidates": 42
+          },
+          {
+            "name": "Freiheitliche Partei Österreichs (FPÖ) ‒ Die Freiheitlichen",
+            "kind": "party",
+            "list_number": 3,
+            "votes": 650114,
+            "seats": 3,
+            "candidates": 42
+          },
+          {
+            "name": "Die Grünen ‒ Grüne Alternative",
+            "kind": "party",
+            "list_number": 4,
+            "votes": 532193,
+            "seats": 2,
+            "candidates": 42
+          },
+          {
+            "name": "NEOS ‒ Das Neue Europa",
+            "kind": "party",
+            "list_number": 5,
+            "votes": 319024,
+            "seats": 1,
+            "candidates": 42
+          },
+          {
+            "name": "KPÖ Plus ‒ European Left, offene Liste",
+            "kind": "party",
+            "list_number": 6,
+            "votes": 30087,
+            "seats": 0,
+            "candidates": 42
+          },
+          {
+            "name": "EUROPA Jetzt ‒ Initiative Johannes Voggenhuber",
+            "kind": "party",
+            "list_number": 7,
+            "votes": 39239,
+            "seats": 0,
+            "candidates": 8
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "results",
+          "checked_on": "2026-12-30",
+          "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/endgueltiges_ergebnis/verlautbarung_bwb_endgueltiges_ergebnis_ew19.pdf",
+          "comment": "The initial award on p. 2 gives the last two seats on list 1 to positions 8 and 11. Applying § 77 to the full April list would give them to positions 6 and 7. We follow the official award. The reviewed notices do not explain the difference."
+        }
+      ]
+    },
     "at:election:european-parliament:2024": {
       "election_date": "2024-06-09",
       "list_vote_target": "list",

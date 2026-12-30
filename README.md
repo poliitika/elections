@@ -60,6 +60,19 @@ Bulgaria includes 11,057 votes for an independent in the credited total. Another
 
 We compared winning lists’ vote shares and seats with the European Parliament’s [published results](https://results.elections.europa.eu/en/tools/download-datasheets/). Use valid envelopes for Latvia and all credited votes for Luxembourg. Finland reports one decimal place. Croatia and Slovakia truncate to two decimals. In Lithuania the European Parliament reports 8.09% and 5.41% for two winning lists where rounding shares of valid votes gives 8.10% and 5.42%. The Lithuanian seat counts agree. The Belgian and Irish comparisons depend on how the returns group regional lists and independents. Use the rows matching the ballot lists. Summing both coalitions and their members counts some seats twice. We use the national returns for the initial winners.
 
+## European Parliament in 2019
+
+The [28-country inventory](docs/EP-2019.md) gives the polling dates, turnout and allocation of all 751 initial seats. We verified 38 initial winners in four national constituencies.
+
+| Country | Poll | Voters | Valid ballots | Candidates | Seats | Checks |
+| --- | --- | ---: | ---: | ---: | ---: | --- |
+| [Estonia](data/ee.json) | 26 May | 332,859 | 332,104 | 66 | 6 | [Initial mandates](docs/CONTRIBUTING.md#european-parliament) |
+| [Finland](data/fi.json) | 26 May | 1,836,059 | 1,830,045 | 269 | 13 | [Ministry of Justice returns](docs/FI-EP-2019.md) |
+| [Latvia](data/lv.json) | 25 May | 474,390 | 470,460 | 246 | 8 | [CVK results under CC0](docs/LV-EP-2019.md) |
+| [Lithuania](data/lt.json) | 26 May | 1,332,020 | 1,259,954 | 301 | 11 | [VRK returns and preference votes](docs/LT-EP-2019.md) |
+
+Latvia applied its 5% threshold to 473,260 valid envelopes. Lithuania used the number of participants. Estonia and Finland each gained one seat on 1 February 2020. In both countries the initial counts exclude this seat. The separate `additional_seat` identifies its recipient by `party_id` in Estonia and a unique `other_list_name` in Finland.
+
 ## Estonia
 
 The following coverage and counting rules apply to Estonia only.

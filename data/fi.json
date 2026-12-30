@@ -85,7 +85,29 @@
     "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip",
     "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_puo_maa.csv.zip",
     "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_puo_maa.xml.zip",
-    "https://tulospalvelu.vaalit.fi/EPV-2024/ohje/EPV2024_CSV_record_description_en.pdf"
+    "https://tulospalvelu.vaalit.fi/EPV-2024/ohje/EPV2024_CSV_record_description_en.pdf",
+    "https://results.elections.europa.eu/en/national-results/finland/2019-2024/constitutive-session/",
+    "https://results.elections.europa.eu/en/national-results/finland/2019-2024/outgoing-parliament/",
+    "https://tulospalvelu.vaalit.fi/EPV-2019/en/aanestys1.html",
+    "https://tulospalvelu.vaalit.fi/EPV-2019/en/ehd_listat_kokomaa.htm",
+    "https://tulospalvelu.vaalit.fi/EPV-2019/en/ehd_maa.csv",
+    "https://tulospalvelu.vaalit.fi/EPV-2019/en/ehdtulos_kokomaa.html",
+    "https://tulospalvelu.vaalit.fi/EPV-2019/en/kokomaaval.html",
+    "https://tulospalvelu.vaalit.fi/EPV-2019/en/ladattavat_tiedostot.html",
+    "https://tulospalvelu.vaalit.fi/EPV-2019/en/ladattavat_tiedostot_ehd.html",
+    "https://tulospalvelu.vaalit.fi/EPV-2019/en/lasktila.html",
+    "https://tulospalvelu.vaalit.fi/EPV-2019/en/puo_maa.csv",
+    "https://tulospalvelu.vaalit.fi/EPV-2019/en/tulos_kokomaa.html",
+    "https://tulospalvelu.vaalit.fi/EPV-2019/en/vptulos_05.html",
+    "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_alu_maa.csv.zip",
+    "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_alu_maa.xml.zip",
+    "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.csv.zip",
+    "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip",
+    "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_puo_maa.csv.zip",
+    "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_puo_maa.xml.zip",
+    "https://tulospalvelu.vaalit.fi/EPV-2019/ohje/EKV-EPV-2019_CSV_record_description_en.pdf",
+    "https://www.europarl.europa.eu/news/en/press-room/20200130IPR71407/redistribution-of-seats-in-the-european-parliament-after-brexit",
+    "https://www.legislation.gov.uk/eudn/2018/937/adopted"
   ],
   "retrieved_on": "2026-12-30",
   "elections": {
@@ -3838,6 +3860,204 @@
           "district_seats": {"01": 0, "02": 0, "03": 0, "04": 0, "05": 0, "06": 0, "07": 0, "08": 0, "09": 0, "10": 0, "11": 0, "12": 0, "13": 0}
         }
       }
+    },
+    "fi:election:european-parliament:2019": {
+      "election_date": "2019-05-26",
+      "list_vote_target": "candidate",
+      "turnout_denominator": 4504481,
+      "turnout_basis": "all_registered",
+      "voters": 1836059,
+      "turnout_percent": 40.8,
+      "valid_ballots": 1830045,
+      "invalid_ballots": 6014,
+      "electoral_districts": 1,
+      "candidates": 269,
+      "candidate_basis": "registered",
+      "seats": 13,
+      "voting_districts": 1943,
+      "advance_voting": {
+        "source": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_alu_maa.xml.zip",
+        "total": 919008
+      },
+      "additional_seat": {
+        "effective_on": "2020-02-01",
+        "other_list_name": "Vihreä liitto",
+        "sources": [
+          "https://results.elections.europa.eu/en/national-results/finland/2019-2024/constitutive-session/",
+          "https://results.elections.europa.eu/en/national-results/finland/2019-2024/outgoing-parliament/",
+          "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip",
+          "https://www.europarl.europa.eu/news/en/press-room/20200130IPR71407/redistribution-of-seats-in-the-european-parliament-after-brexit",
+          "https://www.legislation.gov.uk/eudn/2018/937/adopted"
+        ]
+      },
+      "districts": {
+        "FI": {
+          "name": "Koko maa",
+          "allocated_seats": 13,
+          "elected_candidates": 13,
+          "turnout_denominator": 4504481,
+          "voters": 1836059,
+          "turnout_percent": 40.8,
+          "valid_ballots": 1830045,
+          "candidates": 269
+        }
+      },
+      "results": {
+        "source": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_puo_maa.xml.zip",
+        "candidates_source": "https://tulospalvelu.vaalit.fi/EPV-2019/en/ehd_maa.csv",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Suomen Kansa Ensin",
+            "kind": "party",
+            "list_number": 1,
+            "votes": 2495,
+            "seats": 0,
+            "candidates": 18
+          },
+          {
+            "name": "Suomen Keskusta",
+            "kind": "party",
+            "list_number": 2,
+            "votes": 247477,
+            "seats": 2,
+            "candidates": 20
+          },
+          {
+            "name": "Feministinen puolue",
+            "kind": "party",
+            "list_number": 3,
+            "votes": 4442,
+            "seats": 0,
+            "candidates": 3
+          },
+          {
+            "name": "Kansallinen Kokoomus",
+            "kind": "party",
+            "list_number": 4,
+            "votes": 380460,
+            "seats": 3,
+            "candidates": 20
+          },
+          {
+            "name": "Suomen Kristillisdemokraatit (KD)",
+            "kind": "party",
+            "list_number": 5,
+            "votes": 89204,
+            "seats": 0,
+            "candidates": 20
+          },
+          {
+            "name": "Suomen Sosialidemokraattinen Puolue",
+            "kind": "party",
+            "list_number": 6,
+            "votes": 267603,
+            "seats": 2,
+            "candidates": 20
+          },
+          {
+            "name": "Liberaalipuolue - Vapaus valita",
+            "kind": "party",
+            "list_number": 7,
+            "votes": 3015,
+            "seats": 0,
+            "candidates": 7
+          },
+          {
+            "name": "Piraattipuolue",
+            "kind": "party",
+            "list_number": 8,
+            "votes": 12579,
+            "seats": 0,
+            "candidates": 13
+          },
+          {
+            "name": "Kansalaispuolue",
+            "kind": "party",
+            "list_number": 9,
+            "votes": 2043,
+            "seats": 0,
+            "candidates": 11
+          },
+          {
+            "name": "Sininen tulevaisuus",
+            "kind": "party",
+            "list_number": 10,
+            "votes": 6043,
+            "seats": 0,
+            "candidates": 9
+          },
+          {
+            "name": "Perussuomalaiset",
+            "kind": "party",
+            "list_number": 11,
+            "votes": 253176,
+            "seats": 2,
+            "candidates": 20
+          },
+          {
+            "name": "Vasemmistoliitto",
+            "kind": "party",
+            "list_number": 12,
+            "votes": 126063,
+            "seats": 1,
+            "candidates": 20
+          },
+          {
+            "name": "Suomen Kommunistinen Puolue",
+            "kind": "party",
+            "list_number": 13,
+            "votes": 3532,
+            "seats": 0,
+            "candidates": 20
+          },
+          {
+            "name": "Eläinoikeuspuolue",
+            "kind": "party",
+            "list_number": 14,
+            "votes": 2917,
+            "seats": 0,
+            "candidates": 7
+          },
+          {
+            "name": "Seitsemän tähden liike",
+            "kind": "party",
+            "list_number": 15,
+            "votes": 16065,
+            "seats": 0,
+            "candidates": 20
+          },
+          {
+            "name": "Vihreä liitto",
+            "kind": "party",
+            "list_number": 16,
+            "votes": 292892,
+            "seats": 2,
+            "candidates": 20
+          },
+          {
+            "name": "Suomen ruotsalainen kansanpuolue",
+            "kind": "party",
+            "list_number": 17,
+            "votes": 115962,
+            "seats": 1,
+            "candidates": 20
+          }
+        ],
+        "independents": {
+          "votes": 4077,
+          "seats": 0,
+          "candidates": 1
+        }
+      },
+      "flags": [
+        {
+          "field": "advance_voting",
+          "checked_on": "2026-12-30",
+          "source": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_alu_maa.xml.zip",
+          "comment": "The 919,008 advance voters include 6,057 in 127 polling districts with joined-area set to 1. They combined advance ballots with election-day votes for counting. The separately counted advance ballots include 910,015 valid and 2,936 invalid votes."
+        }
+      ]
     },
     "fi:election:european-parliament:2024": {
       "election_date": "2024-06-09",

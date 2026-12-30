@@ -128,6 +128,29 @@ class CountryTest(unittest.TestCase):
                 else:
                     self.assertEqual(sum(g['candidates'] for g in groups) + independent['candidates'], candidates)
 
+    def test_european_list_results_2019(self):
+        for cc, lists, seats, candidates, votes in [('fi', 17, 13, 269, 1830045), ('lt', 16, 11, 301, 1259954),
+                                                    ('lv', 16, 8, 246, 470460)]:
+            data = json.loads((ROOT / f'data/{cc}.json').read_text(encoding='utf-8'))
+            row = data['elections'][f'{cc}:election:european-parliament:2019']
+            groups = row['results']['other_lists']
+            self.assertEqual(len(groups), lists)
+            self.assertEqual(len({g['name'] for g in groups}), lists)
+            self.assertEqual(row['electoral_districts'], 1)
+            district, = row['districts'].values()
+            for key, total in [('seats', seats), ('candidates', candidates), ('votes', votes)]:
+                self.assertEqual(sum(g[key] for g in groups) + row['results']['independents'][key], total)
+                field = 'valid_ballots' if key == 'votes' else key
+                self.assertEqual(row[field], total)
+                self.assertEqual(district['elected_candidates' if key == 'seats' else field], total)
+            if cc == 'fi':
+                seat = row['additional_seat']
+                self.assertEqual(seat['effective_on'], '2020-02-01')
+                self.assertTrue(set(seat['sources']) <= set(data['sources']))
+                self.assertEqual([g['seats'] for g in groups if g['name'] == seat['other_list_name']], [2])
+            else:
+                self.assertNotIn('additional_seat', row)
+
     def test_turnout_without_participant_count_requires_evidence(self):
         validator = Draft202012Validator(json.loads((ROOT / 'elections.schema.json').read_text(encoding='utf-8')))
         data = json.loads((ROOT / 'data/it.json').read_text(encoding='utf-8'))

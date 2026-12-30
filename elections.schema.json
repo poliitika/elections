@@ -201,10 +201,12 @@
             "description": "One seat taking effect after the initial allocation, excluded from election and list seat counts.",
             "type": "object",
             "additionalProperties": false,
-            "required": ["effective_on", "party_id", "sources"],
+            "required": ["effective_on", "sources"],
+            "oneOf": [{"required": ["party_id"]}, {"required": ["other_list_name"]}],
             "properties": {
               "effective_on": {"type": "string", "format": "date"},
               "party_id": {"type": "string", "pattern": "^[a-z]{2}:reg:[a-zA-Z0-9][a-zA-Z0-9.-]*$"},
+              "other_list_name": {"type": "string", "pattern": "\\S"},
               "sources": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/source"}}
             }
           },

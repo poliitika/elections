@@ -1,22 +1,387 @@
 {
   "country_code": "ie",
   "sources": [
-    "https://opendata.housing.gov.ie/dataset/b3e6951c-9435-4290-86ec-1bc5d63277f8/resource/d71d1c52-4e03-49a1-b096-b8c63e8a6be3/download/2024-european-parliament-election-results.pdf",
-    "https://dublincountyreturningofficer.com/index.php/2024-european-and-local-elections/129-notice-of-poll-european-election-2024",
-    "https://galwayreturningofficer.com/european-and-local-elections-2024/notice-of-poll",
-    "https://corkreturningofficer.com/european-and-local-elections-2024/notice-of-poll-european-election-2024",
-    "https://dublincountyreturningofficer.com/index.php/2024-european-and-local-elections/137-european-election-result-2024",
-    "https://galwayreturningofficer.com/european-and-local-elections-2024/2024-european-election-result-midlands-north-west",
+    "https://corkreturningofficer.com/european-and-local-elections-2019/european-parliament-election-result-2019-city",
+    "https://corkreturningofficer.com/european-and-local-elections-2019/notice-of-poll-euro-2019",
     "https://corkreturningofficer.com/european-and-local-elections-2024/european-election-result-2024-city",
-    "https://revisedacts.lawreform.ie/eli/1997/act/2/revised/en/html",
+    "https://corkreturningofficer.com/european-and-local-elections-2024/notice-of-poll-european-election-2024",
+    "https://corkreturningofficer.com/images/2024-06/Result_Sheet_South.pdf",
+    "https://corkreturningofficer.com/images/euro2019/Euro_Result_Sheet_South_2019.pdf",
+    "https://data.gov.ie/dataset/2019-european-parliament-election-results",
+    "https://dublincountyreturningofficer.com/index.php/2024-european-and-local-elections/129-notice-of-poll-european-election-2024",
+    "https://dublincountyreturningofficer.com/index.php/2024-european-and-local-elections/137-european-election-result-2024",
+    "https://dublincountyreturningofficer.com/index.php/euro-local-elections-2019/74-european-parliament-election-result-2019",
     "https://elections.europa.eu/en/how-to-vote/ie/",
-    "https://results.elections.europa.eu/en/ireland/",
-    "https://opendata.housing.gov.ie/dataset/b3e6951c-9435-4290-86ec-1bc5d63277f8/resource/91f95c4c-4499-4010-882f-ad23641b9a8b/download/european-parliament-election-results-2024.xlsx",
+    "https://galwayreturningofficer.com/european-and-local-elections-2024/2024-european-election-result-midlands-north-west",
+    "https://galwayreturningofficer.com/european-and-local-elections-2024/notice-of-poll",
     "https://galwayreturningofficer.com/images/June2024/MNW_Declaration_and_Result.pdf",
-    "https://corkreturningofficer.com/images/2024-06/Result_Sheet_South.pdf"
+    "https://opendata.housing.gov.ie/dataset/22099b9d-8fb6-4b82-9a57-f09cc8c60f1b/resource/3f497854-9794-40ae-b2ce-07373e207145/download/european-parliament-election-results-2019.pdf",
+    "https://opendata.housing.gov.ie/dataset/22099b9d-8fb6-4b82-9a57-f09cc8c60f1b/resource/8320cf89-ddc9-416c-8853-f2bcbf88d28e/download/euros-2019-results.xlsx",
+    "https://opendata.housing.gov.ie/dataset/b3e6951c-9435-4290-86ec-1bc5d63277f8/resource/91f95c4c-4499-4010-882f-ad23641b9a8b/download/european-parliament-election-results-2024.xlsx",
+    "https://opendata.housing.gov.ie/dataset/b3e6951c-9435-4290-86ec-1bc5d63277f8/resource/d71d1c52-4e03-49a1-b096-b8c63e8a6be3/download/2024-european-parliament-election-results.pdf",
+    "https://results.elections.europa.eu/data-sheets/csv/2019-2024/election-results/parties.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/2019-2024/election-results/results-parties/results-parties-ie.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/2019-2024/election-results/seats-breakdown-parties/ie.csv",
+    "https://results.elections.europa.eu/en/ireland/",
+    "https://revisedacts.lawreform.ie/eli/1997/act/2/revised/en/html",
+    "https://www.europarl.europa.eu/news/en/press-room/20200130IPR71407/redistribution-of-seats-in-the-european-parliament-after-brexit",
+    "https://www.irishstatutebook.ie/eli/2019/act/7/enacted/en/print.html"
   ],
   "retrieved_on": "2026-12-30",
   "elections": {
+    "ie:election:european-parliament:2019": {
+      "election_date": "2019-05-24",
+      "list_vote_target": "candidate",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 3526023,
+      "voters": 1751873,
+      "turnout_percent": 49.68,
+      "valid_ballots": 1678003,
+      "invalid_ballots": 73870,
+      "electoral_districts": 3,
+      "candidates": 59,
+      "candidate_basis": "stood",
+      "seats": 11,
+      "districts": {
+        "1": {
+          "name": "Dublin",
+          "allocated_seats": 4,
+          "elected_candidates": 3,
+          "turnout_denominator": 884118,
+          "voters": 379292,
+          "turnout_percent": 42.9,
+          "valid_ballots": 363947,
+          "candidates": 19
+        },
+        "2": {
+          "name": "Midlands-North-West",
+          "allocated_seats": 4,
+          "elected_candidates": 4,
+          "turnout_denominator": 1224888,
+          "voters": 616555,
+          "turnout_percent": 50.34,
+          "valid_ballots": 594927,
+          "candidates": 17
+        },
+        "3": {
+          "name": "South",
+          "allocated_seats": 5,
+          "elected_candidates": 4,
+          "turnout_denominator": 1417017,
+          "voters": 756026,
+          "turnout_percent": 53.35,
+          "valid_ballots": 719129,
+          "candidates": 23
+        }
+      },
+      "results": {
+        "source": "https://opendata.housing.gov.ie/dataset/22099b9d-8fb6-4b82-9a57-f09cc8c60f1b/resource/3f497854-9794-40ae-b2ce-07373e207145/download/european-parliament-election-results-2019.pdf",
+        "candidates_source": "https://opendata.housing.gov.ie/dataset/22099b9d-8fb6-4b82-9a57-f09cc8c60f1b/resource/3f497854-9794-40ae-b2ce-07373e207145/download/european-parliament-election-results-2019.pdf",
+        "district_votes_source": "https://opendata.housing.gov.ie/dataset/22099b9d-8fb6-4b82-9a57-f09cc8c60f1b/resource/3f497854-9794-40ae-b2ce-07373e207145/download/european-parliament-election-results-2019.pdf",
+        "district_candidates_source": "https://opendata.housing.gov.ie/dataset/22099b9d-8fb6-4b82-9a57-f09cc8c60f1b/resource/3f497854-9794-40ae-b2ce-07373e207145/download/european-parliament-election-results-2019.pdf",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Fine Gael",
+            "kind": "party",
+            "votes": 496459,
+            "candidates": 7,
+            "seats": 4,
+            "district_votes": {
+              "1": 75540,
+              "2": 199130,
+              "3": 221789
+            },
+            "district_candidates": {
+              "1": 2,
+              "2": 2,
+              "3": 3
+            },
+            "district_seats": {
+              "1": 1,
+              "2": 2,
+              "3": 1
+            }
+          },
+          {
+            "name": "Fianna Fáil",
+            "kind": "party",
+            "votes": 277705,
+            "candidates": 5,
+            "seats": 1,
+            "district_votes": {
+              "1": 51420,
+              "2": 73034,
+              "3": 153251
+            },
+            "district_candidates": {
+              "1": 1,
+              "2": 2,
+              "3": 2
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 1
+            }
+          },
+          {
+            "name": "Sinn Féin",
+            "kind": "party",
+            "votes": 196001,
+            "candidates": 3,
+            "seats": 1,
+            "district_votes": {
+              "1": 39387,
+              "2": 77619,
+              "3": 78995
+            },
+            "district_candidates": {
+              "1": 1,
+              "2": 1,
+              "3": 1
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 1,
+              "3": 0
+            }
+          },
+          {
+            "name": "Green Party/Comhaontas Glas",
+            "kind": "party",
+            "votes": 190755,
+            "candidates": 3,
+            "seats": 2,
+            "district_votes": {
+              "1": 63849,
+              "2": 51019,
+              "3": 75887
+            },
+            "district_candidates": {
+              "1": 1,
+              "2": 1,
+              "3": 1
+            },
+            "district_seats": {
+              "1": 1,
+              "2": 0,
+              "3": 1
+            }
+          },
+          {
+            "name": "Independents 4 Change",
+            "kind": "party",
+            "votes": 124085,
+            "candidates": 2,
+            "seats": 2,
+            "district_votes": {
+              "1": 42305,
+              "2": 0,
+              "3": 81780
+            },
+            "district_candidates": {
+              "1": 1,
+              "2": 0,
+              "3": 1
+            },
+            "district_seats": {
+              "1": 1,
+              "2": 0,
+              "3": 1
+            }
+          },
+          {
+            "name": "Labour",
+            "kind": "party",
+            "votes": 52753,
+            "candidates": 3,
+            "seats": 0,
+            "district_votes": {
+              "1": 18293,
+              "2": 12378,
+              "3": 22082
+            },
+            "district_candidates": {
+              "1": 1,
+              "2": 1,
+              "3": 1
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0
+            }
+          },
+          {
+            "name": "Solidarity - People Before Profit",
+            "kind": "party",
+            "votes": 38771,
+            "candidates": 4,
+            "seats": 0,
+            "district_votes": {
+              "1": 15831,
+              "2": 8130,
+              "3": 14810
+            },
+            "district_candidates": {
+              "1": 2,
+              "2": 1,
+              "3": 1
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0
+            }
+          },
+          {
+            "name": "Social Democrats",
+            "kind": "party",
+            "votes": 20331,
+            "candidates": 1,
+            "seats": 0,
+            "district_votes": {
+              "1": 20331,
+              "2": 0,
+              "3": 0
+            },
+            "district_candidates": {
+              "1": 1,
+              "2": 0,
+              "3": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0
+            }
+          },
+          {
+            "name": "Renua Ireland",
+            "kind": "party",
+            "votes": 6897,
+            "candidates": 1,
+            "seats": 0,
+            "district_votes": {
+              "1": 0,
+              "2": 6897,
+              "3": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 1,
+              "3": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0
+            }
+          },
+          {
+            "name": "Worker’s Party of Ireland",
+            "kind": "party",
+            "votes": 3701,
+            "candidates": 1,
+            "seats": 0,
+            "district_votes": {
+              "1": 3701,
+              "2": 0,
+              "3": 0
+            },
+            "district_candidates": {
+              "1": 1,
+              "2": 0,
+              "3": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0
+            }
+          },
+          {
+            "name": "Identity Ireland",
+            "kind": "party",
+            "votes": 3685,
+            "candidates": 1,
+            "seats": 0,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 3685
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 1
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0
+            }
+          },
+          {
+            "name": "Direct Democracy Ireland",
+            "kind": "party",
+            "votes": 2773,
+            "candidates": 2,
+            "seats": 0,
+            "district_votes": {
+              "1": 0,
+              "2": 1352,
+              "3": 1421
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 1,
+              "3": 1
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0
+            }
+          }
+        ],
+        "independents": {
+          "votes": 264087,
+          "candidates": 26,
+          "seats": 1,
+          "district_votes": {
+            "1": 33290,
+            "2": 165368,
+            "3": 65429
+          },
+          "district_candidates": {
+            "1": 8,
+            "2": 7,
+            "3": 11
+          },
+          "district_seats": {
+            "1": 0,
+            "2": 1,
+            "3": 0
+          }
+        }
+      },
+      "flags": [
+        {
+          "field": "seats",
+          "checked_on": "2026-12-30",
+          "comment": "The quotas used four, four and five seats. Only three, four and four mandates took effect at the opening of the term. The last members elected in Dublin and South took their seats on 1 February 2020.",
+          "source": "https://opendata.housing.gov.ie/dataset/22099b9d-8fb6-4b82-9a57-f09cc8c60f1b/resource/3f497854-9794-40ae-b2ce-07373e207145/download/european-parliament-election-results-2019.pdf"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-30",
+          "comment": "In South the workbook misaligns positions 12, 13 and 17 in counts 15–20. The national PDF and the returning officer’s sheet agree. All first preferences match the workbook.",
+          "source": "https://opendata.housing.gov.ie/dataset/22099b9d-8fb6-4b82-9a57-f09cc8c60f1b/resource/8320cf89-ddc9-416c-8853-f2bcbf88d28e/download/euros-2019-results.xlsx"
+        }
+      ]
+    },
     "ie:election:european-parliament:2024": {
       "election_date": "2024-06-07",
       "list_vote_target": "candidate",

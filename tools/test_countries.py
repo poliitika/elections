@@ -59,20 +59,21 @@ class CountryTest(unittest.TestCase):
                         if terms is not None:
                             self.assertEqual(terms[row['term_id']]['election_date'], row['election_date'])
 
-    def test_european_list_results_2024(self):
-        for cc, lists, seats, candidates in [
-            ('at', 7, 20, 255), ('be', 21, 22, 177), ('bg', 30, 17, 418), ('cy', 12, 6, 63),
-            ('cz', 30, 21, 674), ('dk', 11, 15, 169),
-            ('es', 34, 61, 2074), ('fi', 14, 15, 232), ('fr', 38, 81, 3078), ('gr', 31, 21, 1168),
-            ('hr', 25, 12, 300), ('hu', 11, 21, 306), ('ie', 14, 14, 73), ('it', 15, 76, 867),
-            ('lt', 15, 11, 319), ('lu', 13, 6, 78),
-            ('lv', 16, 9, 271), ('mt', 6, 6, 39),
-            ('nl', 20, 31, 497), ('pl', 11, 53, 1019), ('pt', 17, 21, 357), ('ro', 12, 33, 494),
-            ('se', 122, 21, 1340), ('si', 11, 9, 99), ('sk', 24, 15, 292),
+    def test_european_list_results_2024_and_earlier_districts(self):
+        for cc, year, lists, seats, candidates in [
+            ('at', 2024, 7, 20, 255), ('be', 2024, 21, 22, 177), ('bg', 2024, 30, 17, 418),
+            ('cy', 2024, 12, 6, 63), ('cz', 2024, 30, 21, 674), ('dk', 2024, 11, 15, 169),
+            ('es', 2024, 34, 61, 2074), ('fi', 2024, 14, 15, 232), ('fr', 2024, 38, 81, 3078),
+            ('gr', 2024, 31, 21, 1168), ('hr', 2024, 25, 12, 300), ('hu', 2024, 11, 21, 306), ('ie', 2024, 14, 14, 73),
+            ('it', 2024, 15, 76, 867), ('lt', 2024, 15, 11, 319), ('lu', 2024, 13, 6, 78),
+            ('lv', 2024, 16, 9, 271), ('mt', 2024, 6, 6, 39),
+            ('nl', 2024, 20, 31, 497), ('pl', 2024, 11, 53, 1019), ('pt', 2024, 17, 21, 357),
+            ('ro', 2024, 12, 33, 494), ('se', 2024, 122, 21, 1340), ('si', 2024, 11, 9, 99), ('sk', 2024, 24, 15, 292),
+            ('be', 2019, 21, 21, 158), ('ie', 2019, 12, 11, 59), ('pl', 2019, 9, 51, 866),
         ]:
-            with self.subTest(country=cc):
+            with self.subTest(country=cc, year=year):
                 data = json.loads((ROOT / f'data/{cc}.json').read_text(encoding='utf-8'))
-                row = data['elections'][f'{cc}:election:european-parliament:2024']
+                row = data['elections'][f'{cc}:election:european-parliament:{year}']
                 target = 'candidate' if cc in ('fi', 'ie', 'mt', 'nl', 'pl') else 'list'
                 self.assertEqual(row['list_vote_target'], 'list_or_candidates' if cc == 'lu' else target)
                 self.assertEqual(row['electoral_districts'], {'be': 3, 'ie': 3, 'it': 5, 'pl': 13}.get(cc, 1))
@@ -87,7 +88,8 @@ class CountryTest(unittest.TestCase):
                 self.assertEqual(len(groups), lists)
                 self.assertEqual(len({g['name'] for g in groups}), lists)
                 independent = results['independents']
-                totals = {'bg': (11057, 1, 0), 'cy': (71774, 2, 1), 'ie': (255163, 23, 2), 'mt': (22352, 13, 0),
+                totals = {'bg': (11057, 1, 0), 'cy': (71774, 2, 1), 'mt': (22352, 13, 0),
+                          'ie': (264087, 26, 1) if year == 2019 else (255163, 23, 2),
                           'ro': (628757, 4, 1), 'se': (0, None, 0)}
                 self.assertEqual((independent['votes'], independent.get('candidates'), independent['seats']),
                                  totals.get(cc, (0, 0, 0)))
@@ -103,6 +105,18 @@ class CountryTest(unittest.TestCase):
                     # One label spans two colleges and four pairs of labels share list numbers.
                     self.assertEqual(sum(v > 0 for g in groups for v in g['district_candidates'].values()), 22)
                     self.assertEqual(len({g['list_number'] for g in groups}), 17)
+                if year == 2019:
+                    self.assertEqual(row['valid_ballots'], {'be': 6732157, 'ie': 1678003, 'pl': 13647311}[cc])
+                    if cc == 'ie':
+                        self.assertEqual([(d['allocated_seats'], d['elected_candidates'])
+                                          for _, d in sorted(row['districts'].items())], [(4, 3), (4, 4), (5, 4)])
+                    if cc == 'pl':
+                        self.assertEqual({g['list_number'] for g in groups}, set(range(1, 11)) - {8})
+                        seat = row['additional_seat']
+                        self.assertEqual(seat['effective_on'], '2020-02-01')
+                        self.assertTrue(set(seat['sources']) <= set(data['sources']))
+                        self.assertEqual([(g['list_number'], g['seats']) for g in groups
+                                          if g['name'] == seat['other_list_name']], [(4, 26)])
                 if cc == 'it':
                     self.assertEqual(row['candidate_basis'], 'list_entries')
                     self.assertEqual(sum(v > 0 for g in groups for v in g['district_candidates'].values()), 59)
@@ -142,6 +156,7 @@ class CountryTest(unittest.TestCase):
                 ('fr', 2019, 34, 74, 2686, 22655174), ('hr', 2019, 33, 11, 396, 1073954),
                 ('hu', 2019, 9, 21, 291, 3470566), ('lt', 2019, 16, 11, 301, 1259954),
                 ('lu', 2019, 10, 6, 60, 1256624), ('lv', 2019, 16, 8, 246, 470460),
+                ('nl', 2019, 16, 26, 308, 5497813),
                 ('pt', 2019, 17, 21, 357, 3078901), ('ro', 2019, 13, 32, 472, 9069822),
                 ('se', 2019, 87, 20, 556, 4151470), ('si', 2019, 14, 8, 103, 482075),
                 ('sk', 2019, 31, 13, 337, 985680)]:

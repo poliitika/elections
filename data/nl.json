@@ -2,13 +2,208 @@
   "country_code": "nl",
   "retrieved_on": "2026-12-30",
   "sources": [
-    "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024",
+    "https://data.overheid.nl/dataset/verkiezingsuitslag-europees-parlement-2019",
     "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
-    "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
+    "https://data.overheid.nl/sites/default/files/dataset/2648b2ac-c254-4e63-9fe3-a3868acd919c/resources/EMLbestandenEP2019.zip",
+    "https://www.europarl.europa.eu/news/en/press-room/20200130IPR71407/parliament-s-composition-after-brexit",
+    "https://www.kiesraad.nl/actueel/nieuws/2019/06/04/officiele-uitslag-europees-parlementsverkiezing-2019",
+    "https://www.kiesraad.nl/actueel/nieuws/2020/02/06/verdeling-drie-extra-zetels-europees-parlement",
     "https://www.kiesraad.nl/actueel/nieuws/2024/06/19/uitslag-europees-parlementsverkiezing-2024",
-    "https://www.kiesraad.nl/verkiezingen/europees-parlement/kandidaatstelling"
+    "https://www.kiesraad.nl/documenten/2019/4/26/staatscourant-publicatie-vastgestelde-kandidatenlijsten-europees-parlementsverkiezing-2019",
+    "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019",
+    "https://www.kiesraad.nl/documenten/2020/02/06/proces-verbaal-zitting-kiesraad-6-februari-2020",
+    "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
+    "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024",
+    "https://www.kiesraad.nl/verkiezingen/europees-parlement/kandidaatstelling",
+    "https://www.kiesraad.nl/verkiezingen/europees-parlement/uitslagen/zetelverdeling-over-kandidaten",
+    "https://www.kiesraad.nl/verkiezingen/europees-parlement/uitslagen/zetelverdeling-over-partijen"
   ],
   "elections": {
+    "nl:election:european-parliament:2019": {
+      "election_date": "2019-05-23",
+      "list_vote_target": "candidate",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 13164688,
+      "voters": 5519776,
+      "turnout_percent": 41.9,
+      "valid_ballots": 5497813,
+      "candidates": 308,
+      "invalid_ballots": 21963,
+      "candidate_basis": "stood",
+      "electoral_districts": 1,
+      "seats": 26,
+      "districts": {
+        "1": {
+          "name": "Nederland",
+          "elected_candidates": 26,
+          "turnout_denominator": 13164688,
+          "voters": 5519776,
+          "turnout_percent": 41.9,
+          "valid_ballots": 5497813,
+          "candidates": 308
+        }
+      },
+      "results": {
+        "source": "https://data.overheid.nl/sites/default/files/dataset/2648b2ac-c254-4e63-9fe3-a3868acd919c/resources/EMLbestandenEP2019.zip",
+        "candidates_source": "https://www.kiesraad.nl/documenten/2019/4/26/staatscourant-publicatie-vastgestelde-kandidatenlijsten-europees-parlementsverkiezing-2019",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Democraten 66 (D66)",
+            "kind": "party_or_association",
+            "list_number": 1,
+            "votes": 389692,
+            "seats": 2,
+            "candidates": 25
+          },
+          {
+            "name": "CDA - Europese Volkspartij",
+            "kind": "party_or_association",
+            "list_number": 2,
+            "votes": 669555,
+            "seats": 4,
+            "candidates": 17
+          },
+          {
+            "name": "PVV (Partij voor de Vrijheid)",
+            "kind": "party_or_association",
+            "list_number": 3,
+            "votes": 194178,
+            "seats": 0,
+            "candidates": 10
+          },
+          {
+            "name": "VVD",
+            "kind": "party_or_association",
+            "list_number": 4,
+            "votes": 805100,
+            "seats": 4,
+            "candidates": 23
+          },
+          {
+            "name": "SP (Socialistische Partij)",
+            "kind": "party_or_association",
+            "list_number": 5,
+            "votes": 185224,
+            "seats": 0,
+            "candidates": 29
+          },
+          {
+            "name": "P.v.d.A./Europese Sociaaldemocraten",
+            "kind": "party_or_association",
+            "list_number": 6,
+            "votes": 1045274,
+            "seats": 6,
+            "candidates": 23
+          },
+          {
+            "name": "ChristenUnie-SGP",
+            "kind": "party_or_association",
+            "list_number": 7,
+            "votes": 375660,
+            "seats": 2,
+            "candidates": 30
+          },
+          {
+            "name": "GROENLINKS",
+            "kind": "party_or_association",
+            "list_number": 8,
+            "votes": 599283,
+            "seats": 3,
+            "candidates": 20
+          },
+          {
+            "name": "Partij voor de Dieren",
+            "kind": "party_or_association",
+            "list_number": 9,
+            "votes": 220938,
+            "seats": 1,
+            "candidates": 20
+          },
+          {
+            "name": "50PLUS",
+            "kind": "party_or_association",
+            "list_number": 10,
+            "votes": 215199,
+            "seats": 1,
+            "candidates": 27
+          },
+          {
+            "name": "JEZUS LEEFT",
+            "kind": "party_or_association",
+            "list_number": 11,
+            "votes": 8292,
+            "seats": 0,
+            "candidates": 3
+          },
+          {
+            "name": "DENK",
+            "kind": "party_or_association",
+            "list_number": 12,
+            "votes": 60669,
+            "seats": 0,
+            "candidates": 14
+          },
+          {
+            "name": "De Groenen",
+            "kind": "party_or_association",
+            "list_number": 13,
+            "votes": 9546,
+            "seats": 0,
+            "candidates": 11
+          },
+          {
+            "name": "Forum voor Democratie",
+            "kind": "party_or_association",
+            "list_number": 14,
+            "votes": 602507,
+            "seats": 3,
+            "candidates": 12
+          },
+          {
+            "name": "vandeRegio & Piratenpartij",
+            "kind": "party_or_association",
+            "list_number": 15,
+            "votes": 10692,
+            "seats": 0,
+            "candidates": 20
+          },
+          {
+            "name": "Volt Nederland",
+            "kind": "party_or_association",
+            "list_number": 16,
+            "votes": 106004,
+            "seats": 0,
+            "candidates": 24
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "invalid_ballots",
+          "checked_on": "2026-12-30",
+          "source": "https://www.kiesraad.nl/actueel/nieuws/2019/06/04/officiele-uitslag-europees-parlementsverkiezing-2019",
+          "comment": "This combines 10,267 blank and 11,696 invalid papers. Neither enters the electoral quota."
+        },
+        {
+          "field": "turnout_denominator",
+          "checked_on": "2026-12-30",
+          "source": "https://data.overheid.nl/sites/default/files/dataset/2648b2ac-c254-4e63-9fe3-a3868acd919c/resources/EMLbestandenEP2019.zip",
+          "comment": "The archive notes differences between the municipal and regional register figures for Borne and Mill en Sint Hubert. We retain the national count of 13,164,688. All 20 regional entries in the national file reproduce this total."
+        },
+        {
+          "field": "seats",
+          "checked_on": "2026-12-30",
+          "source": "https://www.kiesraad.nl/documenten/2020/02/06/proces-verbaal-zitting-kiesraad-6-februari-2020",
+          "comment": "The election initially filled 26 seats. The three additional seats allocated in February 2020 after the UK left the EU are excluded. Lists 3, 4 and 14 gained one each."
+        }
+      ]
+    },
     "nl:election:european-parliament:2024": {
       "election_date": "2024-06-06",
       "list_vote_target": "candidate",

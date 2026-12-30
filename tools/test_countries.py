@@ -25,8 +25,9 @@ class CountryTest(unittest.TestCase):
                         self.assertNotIn('invalid_ballots', row)
                         self.assertLessEqual(row['valid_ballots'], row['valid_envelopes'])
                         self.assertLessEqual(row['valid_envelopes'], row['voters'])
-                    elif key in ('fi:election:parliament:1966', 'lv:election:parliament:1998'):
-                        gap = 128 if cc == 'fi' else 3803
+                    elif key in ('fi:election:parliament:1966', 'lv:election:parliament:1998',
+                                 'ro:election:european-parliament:2024'):
+                        gap = {'fi': 128, 'lv': 3803, 'ro': 13714}[cc]
                         self.assertEqual(row['voters'] - row['valid_ballots'] - row['invalid_ballots'], gap)
                         self.assertIn('invalid_ballots', {f['field'] for f in row['flags']})
                     elif key == 'lv:election:parliament:1993':
@@ -51,18 +52,18 @@ class CountryTest(unittest.TestCase):
 
     def test_european_list_results_2024(self):
         for cc, lists, seats, candidates in [
-            ('at', 7, 20, 255), ('bg', 30, 17, 418), ('cz', 30, 21, 674), ('dk', 11, 15, 169),
+            ('at', 7, 20, 255), ('be', 21, 22, 177), ('bg', 30, 17, 418), ('cz', 30, 21, 674), ('dk', 11, 15, 169),
             ('es', 34, 61, 2074), ('fi', 14, 15, 232), ('fr', 38, 81, 3078), ('gr', 31, 21, 1168),
-            ('hr', 25, 12, 300), ('hu', 11, 21, 306), ('lt', 15, 11, 319), ('lu', 13, 6, 78),
-            ('lv', 16, 9, 271), ('nl', 20, 31, 497), ('pl', 11, 53, 1019), ('pt', 17, 21, 357),
-            ('se', 122, 21, 1340), ('si', 11, 9, 99), ('sk', 24, 15, 292),
+            ('hr', 25, 12, 300), ('hu', 11, 21, 306), ('ie', 14, 14, 73), ('lt', 15, 11, 319), ('lu', 13, 6, 78),
+            ('lv', 16, 9, 271), ('mt', 6, 6, 39), ('nl', 20, 31, 497), ('pl', 11, 53, 1019), ('pt', 17, 21, 357),
+            ('ro', 12, 33, 494), ('se', 122, 21, 1340), ('si', 11, 9, 99), ('sk', 24, 15, 292),
         ]:
             with self.subTest(country=cc):
                 data = json.loads((ROOT / f'data/{cc}.json').read_text(encoding='utf-8'))
                 row = data['elections'][f'{cc}:election:european-parliament:2024']
-                target = 'candidate' if cc in ('fi', 'nl', 'pl') else 'list'
+                target = 'candidate' if cc in ('fi', 'ie', 'mt', 'nl', 'pl') else 'list'
                 self.assertEqual(row['list_vote_target'], 'list_or_candidates' if cc == 'lu' else target)
-                self.assertEqual(row['electoral_districts'], 13 if cc == 'pl' else 1)
+                self.assertEqual(row['electoral_districts'], {'be': 3, 'ie': 3, 'pl': 13}.get(cc, 1))
                 self.assertEqual(len(row['districts']), row['electoral_districts'])
                 self.assertEqual(sum(d['elected_candidates'] for d in row['districts'].values()), seats)
                 self.assertEqual(row['seats'], seats)
@@ -74,8 +75,10 @@ class CountryTest(unittest.TestCase):
                 self.assertEqual(len(groups), lists)
                 self.assertEqual(len({g['name'] for g in groups}), lists)
                 independent = results['independents']
-                self.assertEqual(independent['votes'], 11057 if cc == 'bg' else 0)
-                self.assertEqual(independent.get('candidates'), {'bg': 1, 'se': None}.get(cc, 0))
+                totals = {'bg': (11057, 1, 0), 'ie': (255163, 23, 2), 'mt': (22352, 13, 0),
+                          'ro': (628757, 4, 1), 'se': (0, None, 0)}
+                self.assertEqual((independent['votes'], independent.get('candidates'), independent['seats']),
+                                 totals.get(cc, (0, 0, 0)))
                 credited = sum(g['votes'] for g in groups) + independent['votes']
                 if cc == 'lu':
                     self.assertEqual((row['valid_ballots'], credited), (238602, 1384190))
@@ -84,14 +87,20 @@ class CountryTest(unittest.TestCase):
                     # Valid blank votes in Spain and a "none of the above" choice in Bulgaria.
                     other = {'es': 124655, 'bg': 63810}.get(cc, 0)
                     self.assertEqual(credited + other, row['valid_ballots'])
-                if cc == 'pl':
+                if cc == 'be':
+                    # One label spans two colleges and four pairs of labels share list numbers.
+                    self.assertEqual(sum(v > 0 for g in groups for v in g['district_candidates'].values()), 22)
+                    self.assertEqual(len({g['list_number'] for g in groups}), 17)
+                if cc in ('be', 'ie', 'pl'):
+                    local_groups = groups + [independent]
                     for field, local in [('votes', 'valid_ballots'), ('seats', 'elected_candidates'),
                                          ('candidates', 'candidates')]:
-                        for group in groups:
+                        for group in local_groups:
+                            self.assertEqual(set(group['district_' + field]), set(row['districts']))
                             self.assertEqual(sum(group['district_' + field].values()), group[field])
                         for code, district in row['districts'].items():
-                            self.assertEqual(sum(g['district_' + field][code] for g in groups), district[local])
-                self.assertEqual(sum(g['seats'] for g in groups), seats)
+                            self.assertEqual(sum(g['district_' + field][code] for g in local_groups), district[local])
+                self.assertEqual(sum(g['seats'] for g in groups) + independent['seats'], seats)
                 if cc in ('es', 'fr', 'hu', 'pt'):
                     self.assertEqual({g['list_number'] for g in groups}, set(range(1, lists + 1)))
                     # Check the final seat against every eligible list's next quotient.

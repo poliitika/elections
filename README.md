@@ -16,11 +16,12 @@ Each `data/<country_code>.json` contains an `elections` map. Use the full ID, wh
 
 ## European Parliament in 2024
 
-The [27-country inventory](docs/EP-2024.md) lists polling dates, turnout and all 720 seats. The [Estonian results](#estonia) and the nineteen files below cover 467 initial winners. Poland used 13 electoral districts. The other countries in the table allocated seats nationwide. These votes do not start a national parliamentary term. Use the list totals in `results.other_lists`. Each source note explains candidate counts, ballot rules and the initial allocation.
+The [27-country inventory](docs/EP-2024.md) lists polling dates, turnout and all 720 seats. The [Estonian results](#estonia) and the 23 files below cover 542 initial winners. Belgium allocated seats through three electoral colleges. Ireland used three constituencies and Poland used 13 districts. The other countries in the table allocated seats nationwide. These votes do not start a national parliamentary term. Read list totals in `results.other_lists` and independent results in `results.independents`. Each source note explains candidate counts, ballot rules and the initial allocation.
 
 | Country | Poll | Voters | Credited votes | Candidates | Seats | Checks |
 | --- | --- | ---: | ---: | ---: | ---: | --- |
 | [Austria](data/at.json) | 9 June | 3,584,456 | 3,523,935 | 255 | 20 | [Sources](docs/AT-EP-2024.md) |
+| [Belgium](data/be.json) | 9 June | 7,599,758 | 7,133,784 | 177 | 22 | [Sources](docs/BE-EP-2024.md) |
 | [Bulgaria](data/bg.json) | 9 June | 2,073,730 | 1,949,250 | 418 | 17 | [Sources](docs/BG-EP-2024.md) |
 | [Croatia](data/hr.json) | 9 June | 752,264 | 740,722 | 300 | 12 | [Sources](docs/HR-EP-2024.md) |
 | [Czechia](data/cz.json) | 7–8 June | 2,993,252 | 2,968,889 | 674 | 21 | [Sources](docs/CZ-EP-2024.md) |
@@ -29,12 +30,15 @@ The [27-country inventory](docs/EP-2024.md) lists polling dates, turnout and all
 | [France](data/fr.json) | 8–9 June | 25,470,472 | 24,753,773 | 3,078 | 81 | [Sources](docs/FR-EP-2024.md) |
 | [Greece](data/gr.json) | 9 June | 4,062,095 | 3,976,086 | 1,168 | 21 | [Sources](docs/GR-EP-2024.md) |
 | [Hungary](data/hu.json) | 9 June | 4,640,398 | 4,569,620 | 306 | 21 | [Sources](docs/HU-EP-2024.md) |
+| [Ireland](data/ie.json) | 7 June | 1,800,226 | 1,745,230 | 73 | 14 | [Sources](docs/IE-EP-2024.md) |
 | [Latvia](data/lv.json) | 8 June | 521,226 | 514,585 | 271 | 9 | [Sources](docs/LV-EP-2024.md) |
 | [Lithuania](data/lt.json) | 9 June | 691,572 | 678,319 | 319 | 11 | [Sources](docs/LT-EP-2024.md) |
 | [Luxembourg](data/lu.json) | 9 June | 262,676 | 1,384,190 | 78 | 6 | [Sources](docs/LU-EP-2024.md) |
+| [Malta](data/mt.json) | 8 June | 270,142 | 260,258 | 39 | 6 | [Sources](docs/MT-EP-2024.md) |
 | [Netherlands](data/nl.json) | 6 June | 6,253,467 | 6,232,198 | 497 | 31 | [Sources](docs/NL-EP-2024.md) |
 | [Poland](data/pl.json) | 9 June | 11,829,725 | 11,761,994 | 1,019 | 53 | [Sources](docs/PL-EP-2024.md) |
 | [Portugal](data/pt.json) | 9 June | 3,951,979 | 3,874,771 | 357 | 21 | [Sources](docs/PT-EP-2024.md) |
+| [Romania](data/ro.json) | 9 June | 9,444,894 | 8,942,629 | 494 | 33 | [Sources](docs/RO-EP-2024.md) |
 | [Slovakia](data/sk.json) | 8 June | 1,505,176 | 1,476,968 | 292 | 15 | [Sources](docs/SK-EP-2024.md) |
 | [Slovenia](data/si.json) | 9 June | 706,204 | 674,759 | 99 | 9 | [Sources](docs/SI-EP-2024.md) |
 | [Spain](data/es.json) | 9 June | 17,652,007 | 17,402,783 | 2,074 | 61 | [Sources](docs/ES-EP-2024.md) |
@@ -42,11 +46,13 @@ The [27-country inventory](docs/EP-2024.md) lists polling dates, turnout and all
 
 Denmark, Finland, France, Luxembourg, Portugal, Spain and Sweden report registered candidates. The other counts refer to candidates who stood. The Czech, Latvian and Slovak `valid_envelopes` counts refer to returned official envelopes. The participant counts exceed the ballot counts by 224 in Croatia, 4,829 in Hungary and 263 in Slovenia. In Sweden we count distinct candidate numbers nationally and give the number of eligible printed positions for each winning list. Individuals could stand on multiple lists. Portugal and Spain count regular places separately from substitutes.
 
+Ireland and Malta used the single transferable vote. The credited totals count first preferences, while seats follow the final transfers. Belgium’s 22 college lists use 21 distinct labels. The 177 principal candidates exclude 148 nominees for substitute positions. In Romania the voter count exceeds the sum of valid and invalid votes by 13,714. The declaration permits this difference.
+
 In Spain the 17,527,438 valid ballots include 124,655 blank votes. The table shows votes credited to lists. The July correction moved 157 votes between two lists and left the seats unchanged. France reports blank and null votes separately. We include both in `invalid_ballots` and preserve the split in a flag.
 
 Bulgaria includes 11,057 votes for an independent in the credited total. Another 63,810 ballots marked “none of the above” count as valid. The valid and invalid counts exceed the recorded signatures by 568. Luxembourg’s 238,602 valid ballots produced 1,384,190 votes. Here `list_vote_target` is `list_or_candidates`. Voters could support a whole list or distribute up to six votes across candidates.
 
-We compared winning lists’ vote shares and seats with the European Parliament’s [published results](https://results.elections.europa.eu/en/tools/download-datasheets/). Use valid envelopes for Latvia and all credited votes for Luxembourg. Finland reports one decimal place. Croatia and Slovakia truncate to two decimals. In Lithuania the European Parliament reports 8.09% and 5.41% for two winning lists where rounding shares of valid votes gives 8.10% and 5.42%. The seat counts agree. Use the rows matching the ballot lists. Summing both coalitions and their members counts some seats twice. We use the national returns for the initial winners.
+We compared winning lists’ vote shares and seats with the European Parliament’s [published results](https://results.elections.europa.eu/en/tools/download-datasheets/). Use valid envelopes for Latvia and all credited votes for Luxembourg. Finland reports one decimal place. Croatia and Slovakia truncate to two decimals. In Lithuania the European Parliament reports 8.09% and 5.41% for two winning lists where rounding shares of valid votes gives 8.10% and 5.42%. The Lithuanian seat counts agree. The Belgian and Irish comparisons depend on how the returns group regional lists and independents. Use the rows matching the ballot lists. Summing both coalitions and their members counts some seats twice. We use the national returns for the initial winners.
 
 ## Estonia
 
@@ -148,6 +154,10 @@ The published Riigikogu rates of 63.7% in 2019 and 63.5% in 2023 are not directl
 With `jsonschema` installed, run `python3 -B -m unittest discover -s tools` from this repository. Check out `parties` and `parliaments` alongside this repository to verify legal entity IDs, `term_id` links and election dates. Each link test is skipped if its corresponding repository is absent. The shared validator checks schema and flags. The shared timeline checks `assembly_id` links and polling dates against assembly openings. [Dataset checks](https://github.com/poliitika/.github#dataset-checks)
 
 ## License
+
+We selected and reformatted election facts from the Department of Housing, Local Government and Heritage’s [2024 European Parliament election results](https://data.gov.ie/dataset/2024-european-parliament-election-results). The department publishes the data under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The same licence applies to adaptations of that material.
+
+For Belgium we used the Service public fédéral Intérieur / Federale Overheidsdienst Binnenlandse Zaken college returns. For Romania we used the Central Electoral Bureau’s ballot and declaration. In Malta we checked the first counts reported by the Times of Malta, the TVM declaration report and the European Parliament’s [election confirmation](https://valletta.europarl.europa.eu/home/meps.html).
 
 [![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-blue)](LICENSE)
 

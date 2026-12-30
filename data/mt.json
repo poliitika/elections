@@ -1,0 +1,120 @@
+{
+  "country_code": "mt",
+  "retrieved_on": "2026-12-30",
+  "sources": [
+    "https://tvmnews.mt/news/indikazzjonijiet-eletti-s-sitt-ewroparlamentari/",
+    "https://results.elections.europa.eu/en/national-results/malta/2024-2029/",
+    "https://results.elections.europa.eu/data-sheets/json/2024-2029/election-results/mt.json",
+    "https://results.elections.europa.eu/data-sheets/json/turnout.json",
+    "https://legislation.mt/eli/cap/467/eng/pdf",
+    "https://legislation.mt/eli/cap/354/eng/pdf",
+    "https://elections.europa.eu/en/how-to-vote/mt/",
+    "https://timesofmalta.com/article/who-malta-39-mep-candidates.1091721",
+    "https://timesofmalta.com/article/malta-2024-mep-european-parliament-elections-live-blog-results.1093707",
+    "https://datawrapper.dwcdn.net/E5IUT/3/",
+    "https://datawrapper.dwcdn.net/E5IUT/3/dataset.csv",
+    "https://www.maltatoday.com.mt/news/national/129623/its_results_day_follow_the_european_elections_live_from_the_counting_hall1",
+    "https://valletta.europarl.europa.eu/home/meps.html"
+  ],
+  "elections": {
+    "mt:election:european-parliament:2024": {
+      "election_date": "2024-06-08",
+      "list_vote_target": "candidate",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 370184,
+      "voters": 270142,
+      "turnout_percent": 72.98,
+      "valid_ballots": 260258,
+      "candidates": 39,
+      "invalid_ballots": 9884,
+      "electoral_districts": 1,
+      "candidate_basis": "stood",
+      "seats": 6,
+      "districts": {
+        "MT": {
+          "name": "Malta",
+          "elected_candidates": 6,
+          "turnout_denominator": 370184,
+          "voters": 270142,
+          "turnout_percent": 72.98,
+          "valid_ballots": 260258,
+          "candidates": 39
+        }
+      },
+      "results": {
+        "source": "https://tvmnews.mt/news/indikazzjonijiet-eletti-s-sitt-ewroparlamentari/",
+        "candidates_source": "https://timesofmalta.com/article/who-malta-39-mep-candidates.1091721",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Partit Laburista",
+            "kind": "party",
+            "votes": 117805,
+            "seats": 3,
+            "candidates": 9
+          },
+          {
+            "name": "Partit Nazzjonalista",
+            "kind": "party",
+            "votes": 109351,
+            "seats": 3,
+            "candidates": 8
+          },
+          {
+            "name": "Imperium Europa",
+            "kind": "party",
+            "votes": 6816,
+            "seats": 0,
+            "candidates": 2
+          },
+          {
+            "name": "ADPD",
+            "kind": "party",
+            "votes": 3109,
+            "seats": 0,
+            "candidates": 4
+          },
+          {
+            "name": "ABBA",
+            "kind": "party",
+            "votes": 527,
+            "seats": 0,
+            "candidates": 2
+          },
+          {
+            "name": "Volt Malta",
+            "kind": "party",
+            "votes": 298,
+            "seats": 0,
+            "candidates": 1
+          }
+        ],
+        "independents": {
+          "votes": 22352,
+          "seats": 0,
+          "candidates": 13
+        }
+      },
+      "flags": [
+        {
+          "field": "results",
+          "comment": "Under the single transferable vote, votes count first preferences only. The six seats follow the declared outcome after transfers.",
+          "checked_on": "2026-12-30",
+          "source": "https://tvmnews.mt/news/indikazzjonijiet-eletti-s-sitt-ewroparlamentari/"
+        },
+        {
+          "field": "districts",
+          "comment": "MT is a local key for Malta’s single national electoral division.",
+          "checked_on": "2026-12-30",
+          "source": "https://legislation.mt/eli/cap/467/eng/pdf"
+        },
+        {
+          "field": "results",
+          "comment": "The Times of Malta first-count chart leaves one unsuccessful candidate without a number. The national figures use TVM’s full report, including 527 votes for ABBA.",
+          "checked_on": "2026-12-30",
+          "source": "https://datawrapper.dwcdn.net/E5IUT/3/dataset.csv"
+        }
+      ]
+    }
+  }
+}

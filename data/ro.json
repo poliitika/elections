@@ -1,0 +1,164 @@
+{
+  "country_code": "ro",
+  "sources": [
+    "https://www.ilegis.ro/oficiale/index/act/284123",
+    "https://www.ilegis.ro/oficiale/index/act/284122",
+    "https://www.cdep.ro/ords/pls/legis/legis_pck.lista_mof?idp=35285",
+    "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+    "https://www.euronews.ro/articole/cum-arata-buletinul-de-vot-pentru-alegerile-europarlamentare-ordinea-candidatilor",
+    "https://results.elections.europa.eu/assets/factsheets/factsheets_Romania_en.pdf",
+    "https://elections.europa.eu/en/how-to-vote/ro/",
+    "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv",
+    "https://www.ilegis.ro/ImaginiDinActe/284123/A316.jpg",
+    "https://www.ilegis.ro/ImaginiDinActe/284123/A318.jpg",
+    "https://www.ilegis.ro/ImaginiDinActe/284123/A323.jpg",
+    "https://www.ilegis.ro/ImaginiDinActe/284123/A324.jpg",
+    "https://www.ilegis.ro/ImaginiDinActe/284123/A328.jpg",
+    "https://www.ilegis.ro/ImaginiDinActe/284123/A329.jpg",
+    "https://www.ilegis.ro/ImaginiDinActe/284123/A330.jpg"
+  ],
+  "retrieved_on": "2026-12-30",
+  "elections": {
+    "ro:election:european-parliament:2024": {
+      "election_date": "2024-06-09",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 18025329,
+      "voters": 9444894,
+      "turnout_percent": 52.4,
+      "valid_ballots": 8942629,
+      "invalid_ballots": 488551,
+      "electoral_districts": 1,
+      "candidates": 494,
+      "candidate_basis": "stood",
+      "seats": 33,
+      "districts": {
+        "1": {
+          "name": "România",
+          "elected_candidates": 33,
+          "turnout_denominator": 18025329,
+          "voters": 9444894,
+          "turnout_percent": 52.4,
+          "valid_ballots": 8942629,
+          "candidates": 494
+        }
+      },
+      "results": {
+        "source": "https://www.ilegis.ro/oficiale/index/act/284123",
+        "candidates_source": "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+            "kind": "party_or_association",
+            "list_number": 1,
+            "votes": 579180,
+            "candidates": 43,
+            "seats": 2
+          },
+          {
+            "name": "ALIANȚA ELECTORALĂ PSD PNL",
+            "kind": "alliance",
+            "list_number": 2,
+            "votes": 4341686,
+            "candidates": 43,
+            "seats": 19
+          },
+          {
+            "name": "PARTIDUL REÎNNOIM PROIECTUL EUROPEAN AL ROMÂNIEI",
+            "kind": "party_or_association",
+            "list_number": 3,
+            "votes": 334703,
+            "candidates": 43,
+            "seats": 0
+          },
+          {
+            "name": "ALIANȚA AUR",
+            "kind": "alliance",
+            "list_number": 4,
+            "votes": 1334905,
+            "candidates": 43,
+            "seats": 6
+          },
+          {
+            "name": "PARTIDUL UMANIST SOCIAL LIBERAL",
+            "kind": "party_or_association",
+            "list_number": 5,
+            "votes": 132402,
+            "candidates": 43,
+            "seats": 0
+          },
+          {
+            "name": "ALIANȚA DREAPTA UNITĂ USR - PMP - FORȚA DREPTEI",
+            "kind": "alliance",
+            "list_number": 6,
+            "votes": 778901,
+            "candidates": 43,
+            "seats": 3
+          },
+          {
+            "name": "ROMÂNIA SOCIALISTĂ",
+            "kind": "party_or_association",
+            "list_number": 7,
+            "votes": 37119,
+            "candidates": 43,
+            "seats": 0
+          },
+          {
+            "name": "PARTIDUL ROMÂNIA MARE",
+            "kind": "party_or_association",
+            "list_number": 8,
+            "votes": 59272,
+            "candidates": 43,
+            "seats": 0
+          },
+          {
+            "name": "PARTIDUL PATRIOȚILOR",
+            "kind": "party_or_association",
+            "list_number": 9,
+            "votes": 65440,
+            "candidates": 30,
+            "seats": 0
+          },
+          {
+            "name": "PARTIDUL ALTERNATIVA DREAPTĂ",
+            "kind": "party_or_association",
+            "list_number": 10,
+            "votes": 40281,
+            "candidates": 42,
+            "seats": 0
+          },
+          {
+            "name": "PARTIDUL S.O.S. ROMÂNIA",
+            "kind": "party_or_association",
+            "list_number": 11,
+            "votes": 450040,
+            "candidates": 43,
+            "seats": 2
+          },
+          {
+            "name": "PARTIDUL DIASPORA UNITĂ",
+            "kind": "party_or_association",
+            "list_number": 12,
+            "votes": 159943,
+            "candidates": 31,
+            "seats": 0
+          }
+        ],
+        "independents": {
+          "votes": 628757,
+          "candidates": 4,
+          "seats": 1
+        }
+      },
+      "flags": [
+        {
+          "field": "invalid_ballots",
+          "checked_on": "2026-12-30",
+          "comment": "Sections b, e and f of the BEC return give 9,444,894 voters, 8,942,629 valid votes and 488,551 invalid votes. The last two figures total 13,714 fewer than the number of voters. The printed check allows e to be less than b minus f.",
+          "source": "https://www.ilegis.ro/ImaginiDinActe/284123/A316.jpg"
+        }
+      ]
+    }
+  }
+}

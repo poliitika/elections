@@ -1,0 +1,430 @@
+{
+  "country_code": "ie",
+  "sources": [
+    "https://opendata.housing.gov.ie/dataset/b3e6951c-9435-4290-86ec-1bc5d63277f8/resource/d71d1c52-4e03-49a1-b096-b8c63e8a6be3/download/2024-european-parliament-election-results.pdf",
+    "https://dublincountyreturningofficer.com/index.php/2024-european-and-local-elections/129-notice-of-poll-european-election-2024",
+    "https://galwayreturningofficer.com/european-and-local-elections-2024/notice-of-poll",
+    "https://corkreturningofficer.com/european-and-local-elections-2024/notice-of-poll-european-election-2024",
+    "https://dublincountyreturningofficer.com/index.php/2024-european-and-local-elections/137-european-election-result-2024",
+    "https://galwayreturningofficer.com/european-and-local-elections-2024/2024-european-election-result-midlands-north-west",
+    "https://corkreturningofficer.com/european-and-local-elections-2024/european-election-result-2024-city",
+    "https://revisedacts.lawreform.ie/eli/1997/act/2/revised/en/html",
+    "https://elections.europa.eu/en/how-to-vote/ie/",
+    "https://results.elections.europa.eu/en/ireland/",
+    "https://opendata.housing.gov.ie/dataset/b3e6951c-9435-4290-86ec-1bc5d63277f8/resource/91f95c4c-4499-4010-882f-ad23641b9a8b/download/european-parliament-election-results-2024.xlsx",
+    "https://galwayreturningofficer.com/images/June2024/MNW_Declaration_and_Result.pdf",
+    "https://corkreturningofficer.com/images/2024-06/Result_Sheet_South.pdf"
+  ],
+  "retrieved_on": "2026-12-30",
+  "elections": {
+    "ie:election:european-parliament:2024": {
+      "election_date": "2024-06-07",
+      "list_vote_target": "candidate",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 3554450,
+      "voters": 1800226,
+      "turnout_percent": 50.65,
+      "valid_ballots": 1745230,
+      "invalid_ballots": 54996,
+      "electoral_districts": 3,
+      "candidates": 73,
+      "candidate_basis": "stood",
+      "seats": 14,
+      "districts": {
+        "1": {
+          "name": "Dublin",
+          "allocated_seats": 4,
+          "elected_candidates": 4,
+          "turnout_denominator": 890468,
+          "voters": 386203,
+          "turnout_percent": 43.37,
+          "valid_ballots": 376720,
+          "candidates": 23
+        },
+        "2": {
+          "name": "Midlands-North-West",
+          "allocated_seats": 5,
+          "elected_candidates": 5,
+          "turnout_denominator": 1318190,
+          "voters": 700700,
+          "turnout_percent": 53.16,
+          "valid_ballots": 679946,
+          "candidates": 27
+        },
+        "3": {
+          "name": "South",
+          "allocated_seats": 5,
+          "elected_candidates": 5,
+          "turnout_denominator": 1345792,
+          "voters": 713323,
+          "turnout_percent": 53.0,
+          "valid_ballots": 688564,
+          "candidates": 23
+        }
+      },
+      "results": {
+        "source": "https://opendata.housing.gov.ie/dataset/b3e6951c-9435-4290-86ec-1bc5d63277f8/resource/d71d1c52-4e03-49a1-b096-b8c63e8a6be3/download/2024-european-parliament-election-results.pdf",
+        "candidates_source": "https://opendata.housing.gov.ie/dataset/b3e6951c-9435-4290-86ec-1bc5d63277f8/resource/d71d1c52-4e03-49a1-b096-b8c63e8a6be3/download/2024-european-parliament-election-results.pdf",
+        "district_votes_source": "https://opendata.housing.gov.ie/dataset/b3e6951c-9435-4290-86ec-1bc5d63277f8/resource/d71d1c52-4e03-49a1-b096-b8c63e8a6be3/download/2024-european-parliament-election-results.pdf",
+        "district_candidates_source": "https://opendata.housing.gov.ie/dataset/b3e6951c-9435-4290-86ec-1bc5d63277f8/resource/d71d1c52-4e03-49a1-b096-b8c63e8a6be3/download/2024-european-parliament-election-results.pdf",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Fine Gael",
+            "kind": "party",
+            "votes": 362766,
+            "candidates": 5,
+            "seats": 4,
+            "district_votes": {
+              "1": 61344,
+              "2": 145364,
+              "3": 156058
+            },
+            "district_candidates": {
+              "1": 1,
+              "2": 2,
+              "3": 2
+            },
+            "district_seats": {
+              "1": 1,
+              "2": 2,
+              "3": 1
+            }
+          },
+          {
+            "name": "Fianna Fáil",
+            "kind": "party",
+            "votes": 356794,
+            "candidates": 6,
+            "seats": 4,
+            "district_votes": {
+              "1": 62147,
+              "2": 148364,
+              "3": 146283
+            },
+            "district_candidates": {
+              "1": 1,
+              "2": 3,
+              "3": 2
+            },
+            "district_seats": {
+              "1": 1,
+              "2": 1,
+              "3": 2
+            }
+          },
+          {
+            "name": "Sinn Féin",
+            "kind": "party",
+            "votes": 194403,
+            "candidates": 6,
+            "seats": 2,
+            "district_votes": {
+              "1": 46197,
+              "2": 75234,
+              "3": 72972
+            },
+            "district_candidates": {
+              "1": 2,
+              "2": 2,
+              "3": 2
+            },
+            "district_seats": {
+              "1": 1,
+              "2": 0,
+              "3": 1
+            }
+          },
+          {
+            "name": "Green Party/Comhaontas Glas",
+            "kind": "party",
+            "votes": 93575,
+            "candidates": 3,
+            "seats": 0,
+            "district_votes": {
+              "1": 32204,
+              "2": 13710,
+              "3": 47661
+            },
+            "district_candidates": {
+              "1": 1,
+              "2": 1,
+              "3": 1
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0
+            }
+          },
+          {
+            "name": "Independents 4 Change",
+            "kind": "party",
+            "votes": 79658,
+            "candidates": 2,
+            "seats": 0,
+            "district_votes": {
+              "1": 26855,
+              "2": 0,
+              "3": 52803
+            },
+            "district_candidates": {
+              "1": 1,
+              "2": 0,
+              "3": 1
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0
+            }
+          },
+          {
+            "name": "The Labour Party",
+            "kind": "party",
+            "votes": 58975,
+            "candidates": 3,
+            "seats": 1,
+            "district_votes": {
+              "1": 30733,
+              "2": 6970,
+              "3": 21272
+            },
+            "district_candidates": {
+              "1": 1,
+              "2": 1,
+              "3": 1
+            },
+            "district_seats": {
+              "1": 1,
+              "2": 0,
+              "3": 0
+            }
+          },
+          {
+            "name": "People Before Profit - Solidarity",
+            "kind": "party",
+            "votes": 31802,
+            "candidates": 3,
+            "seats": 0,
+            "district_votes": {
+              "1": 21577,
+              "2": 3982,
+              "3": 6243
+            },
+            "district_candidates": {
+              "1": 1,
+              "2": 1,
+              "3": 1
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0
+            }
+          },
+          {
+            "name": "Social Democrats",
+            "kind": "party",
+            "votes": 51571,
+            "candidates": 3,
+            "seats": 0,
+            "district_votes": {
+              "1": 16319,
+              "2": 15023,
+              "3": 20229
+            },
+            "district_candidates": {
+              "1": 1,
+              "2": 1,
+              "3": 1
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0
+            }
+          },
+          {
+            "name": "Aontú",
+            "kind": "party",
+            "votes": 65559,
+            "candidates": 3,
+            "seats": 0,
+            "district_votes": {
+              "1": 10693,
+              "2": 40742,
+              "3": 14124
+            },
+            "district_candidates": {
+              "1": 1,
+              "2": 1,
+              "3": 1
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0
+            }
+          },
+          {
+            "name": "Independent Ireland",
+            "kind": "party",
+            "votes": 108685,
+            "candidates": 3,
+            "seats": 1,
+            "district_votes": {
+              "1": 30637,
+              "2": 57297,
+              "3": 20751
+            },
+            "district_candidates": {
+              "1": 1,
+              "2": 1,
+              "3": 1
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 1,
+              "3": 0
+            }
+          },
+          {
+            "name": "Irish Freedom Party",
+            "kind": "party",
+            "votes": 29709,
+            "candidates": 3,
+            "seats": 0,
+            "district_votes": {
+              "1": 3546,
+              "2": 13904,
+              "3": 12259
+            },
+            "district_candidates": {
+              "1": 1,
+              "2": 1,
+              "3": 1
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0
+            }
+          },
+          {
+            "name": "Ireland First",
+            "kind": "party",
+            "votes": 32667,
+            "candidates": 3,
+            "seats": 0,
+            "district_votes": {
+              "1": 4479,
+              "2": 3117,
+              "3": 25071
+            },
+            "district_candidates": {
+              "1": 1,
+              "2": 1,
+              "3": 1
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0
+            }
+          },
+          {
+            "name": "The Irish People",
+            "kind": "party",
+            "votes": 11024,
+            "candidates": 3,
+            "seats": 0,
+            "district_votes": {
+              "1": 2028,
+              "2": 4535,
+              "3": 4461
+            },
+            "district_candidates": {
+              "1": 1,
+              "2": 1,
+              "3": 1
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0
+            }
+          },
+          {
+            "name": "The National Party – An Páirtí Náisiúnta",
+            "kind": "party",
+            "votes": 12879,
+            "candidates": 4,
+            "seats": 0,
+            "district_votes": {
+              "1": 5592,
+              "2": 7287,
+              "3": 0
+            },
+            "district_candidates": {
+              "1": 2,
+              "2": 2,
+              "3": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0
+            }
+          }
+        ],
+        "independents": {
+          "votes": 255163,
+          "candidates": 23,
+          "seats": 2,
+          "district_votes": {
+            "1": 22369,
+            "2": 144417,
+            "3": 88377
+          },
+          "district_candidates": {
+            "1": 7,
+            "2": 9,
+            "3": 7
+          },
+          "district_seats": {
+            "1": 0,
+            "2": 1,
+            "3": 1
+          }
+        }
+      },
+      "flags": [
+        {
+          "field": "turnout_percent",
+          "checked_on": "2026-12-30",
+          "comment": "The election summary on p. 16 gives 50.65%, consistent with the total poll divided by the electorate. The invalid-ballot table below it prints 49.84%.",
+          "source": "https://opendata.housing.gov.ie/dataset/b3e6951c-9435-4290-86ec-1bc5d63277f8/resource/d71d1c52-4e03-49a1-b096-b8c63e8a6be3/download/2024-european-parliament-election-results.pdf"
+        },
+        {
+          "field": "districts",
+          "checked_on": "2026-12-30",
+          "comment": "The Galway sheet labels the 700,700 ballots cast as the electorate. The national summary on p. 16 gives 1,318,190 registered electors in Midlands-North-West.",
+          "source": "https://galwayreturningofficer.com/images/June2024/MNW_Declaration_and_Result.pdf"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-30",
+          "comment": "The Galway sheet gives 52,520 first preferences for Michelle Gildernew and omits Michelle Smith. The national first count on pp. 6–7 separates their 45,807 and 6,713 votes, matching the first preferences by party.",
+          "source": "https://galwayreturningofficer.com/images/June2024/MNW_Declaration_and_Result.pdf"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-30",
+          "comment": "South worksheet D15 and D49 give 25,128 for Derek Blighe and 55,029 for Cynthia Ní Mhurchú. The national PDF, South result sheet and party totals agree on 25,071 and 55,209.",
+          "source": "https://opendata.housing.gov.ie/dataset/b3e6951c-9435-4290-86ec-1bc5d63277f8/resource/91f95c4c-4499-4010-882f-ad23641b9a8b/download/european-parliament-election-results-2024.xlsx"
+        }
+      ]
+    }
+  }
+}

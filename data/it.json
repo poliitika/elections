@@ -1,0 +1,564 @@
+{
+  "country_code": "it",
+  "sources": [
+    "https://elections.europa.eu/en/how-to-vote/it/",
+    "https://results.elections.europa.eu/data-sheets/csv/2024-2029/election-results/parties.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/2024-2029/election-results/results-parties/results-parties-it.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/2024-2029/election-results/seats-breakdown-parties/it.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv",
+    "https://www.corriere.it/elezioni/2024/europee/italia/candidati-e-vincitori/",
+    "https://www.cortedicassazione.it/it/note_legali.page",
+    "https://www.cortedicassazione.it/page/it/elezione_dei_membri_del_parlamento_europeo_spettanti_allitalia__verbale_30_7_2024?contentId=ELE33484",
+    "https://www.cortedicassazione.it/page/it/elezioni_parlamento_europeo_2024_it_1?contentId=ELE32489",
+    "https://www.cortedicassazione.it/page/it/elezioni_parlamento_europeo_2024_it_2?contentId=ELE32739",
+    "https://www.cortedicassazione.it/page/it/verbale_delle_operazioni_delluffcio_elettorale_nazionale_presso_la_corte_suprema_di_cassazione__7_luglio_2024?contentId=ELE33488",
+    "https://www.cortedicassazione.it/resources/cms/documents/VERBALE_UEN_3_7_24.pdf",
+    "https://www.cortedicassazione.it/resources/cms/documents/Verbale_30_7_2024.pdf",
+    "https://www.cortedicassazione.it/resources/cms/documents/verbale_11_7_2024_UEN.pdf",
+    "https://www.cortedicassazione.it/resources/cms/documents/verbale_e_prospetti.pdf",
+    "https://www.gazzettaufficiale.it/eli/gu/2024/04/11/85/sg/pdf",
+    "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+    "https://www.gazzettaufficiale.it/eli/id/2024/04/11/24A01902/sg",
+    "https://www.gazzettaufficiale.it/eli/id/2024/04/11/24A01903/sg",
+    "https://www.gazzettaufficiale.it/eli/id/2024/07/06/24A03496/sg",
+    "https://www.idea.int/data-tools/data/country?country=110&database_theme=293",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941-04-22;633~art5!vig=2024-06-08",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18!vig=2024-06-08",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art12!vig=2024-06-08",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art14!vig=2024-06-08",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art2!vig=2024-06-08",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art20!vig=2024-06-08",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art21!vig=2024-06-08",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art22!vig=2024-06-08",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art23!vig=2024-06-08",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art24!vig=2024-06-08",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art41!vig=2024-06-08"
+  ],
+  "retrieved_on": "2026-12-30",
+  "elections": {
+    "it:election:european-parliament:2024": {
+      "election_date": "2024-06-08",
+      "election_end_date": "2024-06-09",
+      "list_vote_target": "list",
+      "turnout_basis": "unverified",
+      "turnout_percent": 48.31,
+      "valid_ballots": 23414083,
+      "electoral_districts": 5,
+      "candidates": 867,
+      "candidate_basis": "list_entries",
+      "seats": 76,
+      "districts": {
+        "I": {
+          "name": "Italia nord-occidentale",
+          "allocated_seats": 20,
+          "elected_candidates": 20,
+          "valid_ballots": 6764893,
+          "candidates": 221
+        },
+        "II": {
+          "name": "Italia nord-orientale",
+          "allocated_seats": 15,
+          "elected_candidates": 15,
+          "valid_ballots": 4957013,
+          "candidates": 166
+        },
+        "III": {
+          "name": "Italia centrale",
+          "allocated_seats": 15,
+          "elected_candidates": 15,
+          "valid_ballots": 4836942,
+          "candidates": 180
+        },
+        "IV": {
+          "name": "Italia meridionale",
+          "allocated_seats": 18,
+          "elected_candidates": 18,
+          "valid_ballots": 4860561,
+          "candidates": 214
+        },
+        "V": {
+          "name": "Italia insulare",
+          "allocated_seats": 8,
+          "elected_candidates": 8,
+          "valid_ballots": 1994674,
+          "candidates": 86
+        }
+      },
+      "results": {
+        "source": "https://www.cortedicassazione.it/resources/cms/documents/verbale_e_prospetti.pdf",
+        "candidates_source": "https://www.corriere.it/elezioni/2024/europee/italia/candidati-e-vincitori/",
+        "district_votes_source": "https://www.cortedicassazione.it/resources/cms/documents/verbale_e_prospetti.pdf",
+        "district_candidates_source": "https://www.corriere.it/elezioni/2024/europee/italia/candidati-e-vincitori/",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "FRATELLI D'ITALIA",
+            "kind": "party_or_association",
+            "votes": 6732303,
+            "district_votes": {
+              "I": 2085520,
+              "II": 1577187,
+              "III": 1498694,
+              "IV": 1146053,
+              "V": 424849
+            },
+            "seats": 24,
+            "district_seats": {
+              "I": 7,
+              "II": 5,
+              "III": 5,
+              "IV": 5,
+              "V": 2
+            },
+            "candidates": 76,
+            "district_candidates": {
+              "I": 20,
+              "II": 15,
+              "III": 15,
+              "IV": 18,
+              "V": 8
+            }
+          },
+          {
+            "name": "PARTITO DEMOCRATICO",
+            "kind": "party_or_association",
+            "votes": 5646296,
+            "district_votes": {
+              "I": 1561809,
+              "II": 1279080,
+              "III": 1287808,
+              "IV": 1182977,
+              "V": 334622
+            },
+            "seats": 21,
+            "district_seats": {
+              "I": 5,
+              "II": 5,
+              "III": 5,
+              "IV": 5,
+              "V": 1
+            },
+            "candidates": 76,
+            "district_candidates": {
+              "I": 20,
+              "II": 15,
+              "III": 15,
+              "IV": 18,
+              "V": 8
+            }
+          },
+          {
+            "name": "FORZA ITALIA - NOI MODERATI - PPE",
+            "kind": "party_or_association",
+            "votes": 2244170,
+            "district_votes": {
+              "I": 633577,
+              "II": 347244,
+              "III": 338401,
+              "IV": 521420,
+              "V": 403528
+            },
+            "seats": 8,
+            "district_seats": {
+              "I": 2,
+              "II": 1,
+              "III": 1,
+              "IV": 2,
+              "V": 2
+            },
+            "candidates": 76,
+            "district_candidates": {
+              "I": 20,
+              "II": 15,
+              "III": 15,
+              "IV": 18,
+              "V": 8
+            }
+          },
+          {
+            "name": "SÜDTIROLER VOLKSPARTEI (SVP)",
+            "kind": "party_or_association",
+            "votes": 120930,
+            "district_votes": {
+              "I": 0,
+              "II": 120930,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "seats": 1,
+            "district_seats": {
+              "I": 0,
+              "II": 1,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "candidates": 6,
+            "district_candidates": {
+              "I": 0,
+              "II": 6,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            }
+          },
+          {
+            "name": "MOVIMENTO 5 STELLE",
+            "kind": "party_or_association",
+            "votes": 2336452,
+            "district_votes": {
+              "I": 455268,
+              "II": 283223,
+              "III": 457521,
+              "IV": 817170,
+              "V": 323270
+            },
+            "seats": 8,
+            "district_seats": {
+              "I": 1,
+              "II": 0,
+              "III": 2,
+              "IV": 4,
+              "V": 1
+            },
+            "candidates": 76,
+            "district_candidates": {
+              "I": 20,
+              "II": 15,
+              "III": 15,
+              "IV": 18,
+              "V": 8
+            }
+          },
+          {
+            "name": "LEGA SALVINI PREMIER",
+            "kind": "party_or_association",
+            "votes": 2100292,
+            "district_votes": {
+              "I": 802386,
+              "II": 503036,
+              "III": 323201,
+              "IV": 332464,
+              "V": 139205
+            },
+            "seats": 8,
+            "district_seats": {
+              "I": 3,
+              "II": 2,
+              "III": 1,
+              "IV": 1,
+              "V": 1
+            },
+            "candidates": 76,
+            "district_candidates": {
+              "I": 20,
+              "II": 15,
+              "III": 15,
+              "IV": 18,
+              "V": 8
+            }
+          },
+          {
+            "name": "ALLEANZA VERDI E SINISTRA",
+            "kind": "party_or_association",
+            "votes": 1588760,
+            "district_votes": {
+              "I": 484389,
+              "II": 337564,
+              "III": 366150,
+              "IV": 277116,
+              "V": 123541
+            },
+            "seats": 6,
+            "district_seats": {
+              "I": 2,
+              "II": 1,
+              "III": 1,
+              "IV": 1,
+              "V": 1
+            },
+            "candidates": 76,
+            "district_candidates": {
+              "I": 20,
+              "II": 15,
+              "III": 15,
+              "IV": 18,
+              "V": 8
+            }
+          },
+          {
+            "name": "STATI UNITI D'EUROPA",
+            "kind": "party_or_association",
+            "votes": 883925,
+            "district_votes": {
+              "I": 256172,
+              "II": 152079,
+              "III": 193464,
+              "IV": 239166,
+              "V": 43044
+            },
+            "seats": 0,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "candidates": 76,
+            "district_candidates": {
+              "I": 20,
+              "II": 15,
+              "III": 15,
+              "IV": 18,
+              "V": 8
+            }
+          },
+          {
+            "name": "AZIONE - SIAMO EUROPEI",
+            "kind": "party_or_association",
+            "votes": 785580,
+            "district_votes": {
+              "I": 256115,
+              "II": 188426,
+              "III": 150374,
+              "IV": 161166,
+              "V": 29499
+            },
+            "seats": 0,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "candidates": 76,
+            "district_candidates": {
+              "I": 20,
+              "II": 15,
+              "III": 15,
+              "IV": 18,
+              "V": 8
+            }
+          },
+          {
+            "name": "PACE TERRA DIGNITA'",
+            "kind": "party_or_association",
+            "votes": 517833,
+            "district_votes": {
+              "I": 140729,
+              "II": 111512,
+              "III": 130111,
+              "IV": 90676,
+              "V": 44805
+            },
+            "seats": 0,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "candidates": 76,
+            "district_candidates": {
+              "I": 20,
+              "II": 15,
+              "III": 15,
+              "IV": 18,
+              "V": 8
+            }
+          },
+          {
+            "name": "LIBERTA'",
+            "kind": "party_or_association",
+            "votes": 285800,
+            "district_votes": {
+              "I": 50664,
+              "II": 40550,
+              "III": 31204,
+              "IV": 45174,
+              "V": 118208
+            },
+            "seats": 0,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "candidates": 76,
+            "district_candidates": {
+              "I": 20,
+              "II": 15,
+              "III": 15,
+              "IV": 18,
+              "V": 8
+            }
+          },
+          {
+            "name": "RASSEMBLEMENT VALDÔTAIN",
+            "kind": "party_or_association",
+            "votes": 14574,
+            "district_votes": {
+              "I": 14574,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "candidates": 3,
+            "district_candidates": {
+              "I": 3,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            }
+          },
+          {
+            "name": "ALTERNATIVA POPOLARE",
+            "kind": "party_or_association",
+            "votes": 91391,
+            "district_votes": {
+              "I": 23690,
+              "II": 16182,
+              "III": 23789,
+              "IV": 17627,
+              "V": 10103
+            },
+            "seats": 0,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "candidates": 65,
+            "district_candidates": {
+              "I": 18,
+              "II": 10,
+              "III": 15,
+              "IV": 16,
+              "V": 6
+            }
+          },
+          {
+            "name": "DEMOCRAZIA SOVRANA POPOLARE",
+            "kind": "party_or_association",
+            "votes": 36225,
+            "district_votes": {
+              "I": 0,
+              "II": 0,
+              "III": 36225,
+              "IV": 0,
+              "V": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "candidates": 15,
+            "district_candidates": {
+              "I": 0,
+              "II": 0,
+              "III": 15,
+              "IV": 0,
+              "V": 0
+            }
+          },
+          {
+            "name": "PARTITO ANIMALISTA - ITALEXIT PER L'ITALIA",
+            "kind": "party_or_association",
+            "votes": 29552,
+            "district_votes": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 29552,
+              "V": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "candidates": 18,
+            "district_candidates": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 18,
+              "V": 0
+            }
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0,
+          "district_votes": {
+            "I": 0,
+            "II": 0,
+            "III": 0,
+            "IV": 0,
+            "V": 0
+          },
+          "district_seats": {
+            "I": 0,
+            "II": 0,
+            "III": 0,
+            "IV": 0,
+            "V": 0
+          },
+          "district_candidates": {
+            "I": 0,
+            "II": 0,
+            "III": 0,
+            "IV": 0,
+            "V": 0
+          }
+        }
+      },
+      "flags": [
+        {
+          "field": "turnout_basis",
+          "checked_on": "2026-12-30",
+          "source": "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv",
+          "comment": "The European Parliament marked 48.31% provisional on 12 June. The number voting and invalid ballots remain unverified. International IDEA lists 51,214,348 registered voters but reports fewer votes cast than the certified valid total."
+        },
+        {
+          "field": "candidates",
+          "checked_on": "2026-12-30",
+          "source": "https://www.cortedicassazione.it/resources/cms/documents/verbale_e_prospetti.pdf",
+          "comment": "The 867 entries count placements on 59 district lists. The certification groups two pairs of linked lists in constituencies I and II."
+        },
+        {
+          "field": "seats",
+          "checked_on": "2026-12-30",
+          "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+          "comment": "The initial 76 proclamations on pp. 2–7 cover 61 people. Seven won in multiple constituencies. The 3 July list on pp. 12–17 and the gazette cover 76 people after options and replacements."
+        }
+      ]
+    }
+  }
+}

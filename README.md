@@ -16,7 +16,7 @@ Each `data/<country_code>.json` contains an `elections` map. Use the full ID, wh
 
 ## European Parliament in 2024
 
-The [27-country inventory](docs/EP-2024.md) lists polling dates, turnout and all 720 seats. The [Estonian results](#estonia) and the 23 files below cover 542 initial winners. Belgium allocated seats through three electoral colleges. Ireland used three constituencies and Poland used 13 districts. The other countries in the table allocated seats nationwide. These votes do not start a national parliamentary term. Read list totals in `results.other_lists` and independent results in `results.independents`. Each source note explains candidate counts, ballot rules and the initial allocation.
+The [27-country inventory](docs/EP-2024.md) lists polling dates, turnout and all 720 seats. The [Estonian results](#estonia) and the 25 files below cover 624 initial winners. Belgium allocated seats through three electoral colleges. Ireland used three constituencies, Italy five and Poland 13. The other countries in the table allocated seats nationwide. These votes do not start a national parliamentary term. Read list totals in `results.other_lists` and independent results in `results.independents`. Each source note explains candidate counts, ballot rules and the initial allocation.
 
 | Country | Poll | Voters | Credited votes | Candidates | Seats | Checks |
 | --- | --- | ---: | ---: | ---: | ---: | --- |
@@ -24,6 +24,7 @@ The [27-country inventory](docs/EP-2024.md) lists polling dates, turnout and all
 | [Belgium](data/be.json) | 9 June | 7,599,758 | 7,133,784 | 177 | 22 | [Sources](docs/BE-EP-2024.md) |
 | [Bulgaria](data/bg.json) | 9 June | 2,073,730 | 1,949,250 | 418 | 17 | [Sources](docs/BG-EP-2024.md) |
 | [Croatia](data/hr.json) | 9 June | 752,264 | 740,722 | 300 | 12 | [Sources](docs/HR-EP-2024.md) |
+| [Cyprus](data/cy.json) | 9 June | 402,276 | 368,455 | 63 | 6 | [Sources](docs/CY-EP-2024.md) |
 | [Czechia](data/cz.json) | 7–8 June | 2,993,252 | 2,968,889 | 674 | 21 | [Sources](docs/CZ-EP-2024.md) |
 | [Denmark](data/dk.json) | 9 June | 2,505,381 | 2,447,783 | 169 | 15 | [Sources](docs/DK-EP-2024.md) |
 | [Finland](data/fi.json) | 9 June | 1,835,762 | 1,829,249 | 232 | 15 | [Sources](docs/FI-EP-2024.md) |
@@ -31,6 +32,7 @@ The [27-country inventory](docs/EP-2024.md) lists polling dates, turnout and all
 | [Greece](data/gr.json) | 9 June | 4,062,095 | 3,976,086 | 1,168 | 21 | [Sources](docs/GR-EP-2024.md) |
 | [Hungary](data/hu.json) | 9 June | 4,640,398 | 4,569,620 | 306 | 21 | [Sources](docs/HU-EP-2024.md) |
 | [Ireland](data/ie.json) | 7 June | 1,800,226 | 1,745,230 | 73 | 14 | [Sources](docs/IE-EP-2024.md) |
+| [Italy](data/it.json) | 8–9 June | Unknown | 23,414,083 | 867 | 76 | [Sources](docs/IT-EP-2024.md) |
 | [Latvia](data/lv.json) | 8 June | 521,226 | 514,585 | 271 | 9 | [Sources](docs/LV-EP-2024.md) |
 | [Lithuania](data/lt.json) | 9 June | 691,572 | 678,319 | 319 | 11 | [Sources](docs/LT-EP-2024.md) |
 | [Luxembourg](data/lu.json) | 9 June | 262,676 | 1,384,190 | 78 | 6 | [Sources](docs/LU-EP-2024.md) |
@@ -44,7 +46,11 @@ The [27-country inventory](docs/EP-2024.md) lists polling dates, turnout and all
 | [Spain](data/es.json) | 9 June | 17,652,007 | 17,402,783 | 2,074 | 61 | [Sources](docs/ES-EP-2024.md) |
 | [Sweden](data/se.json) | 9 June | 4,240,459 | 4,198,011 | 1,340 | 21 | [Sources](docs/SE-EP-2024.md) |
 
-Denmark, Finland, France, Luxembourg, Portugal, Spain and Sweden report registered candidates. The other counts refer to candidates who stood. The Czech, Latvian and Slovak `valid_envelopes` counts refer to returned official envelopes. The participant counts exceed the ballot counts by 224 in Croatia, 4,829 in Hungary and 263 in Slovenia. In Sweden we count distinct candidate numbers nationally and give the number of eligible printed positions for each winning list. Individuals could stand on multiple lists. Portugal and Spain count regular places separately from substitutes.
+Denmark, Finland, France, Luxembourg, Portugal, Spain and Sweden report registered candidates. Italy counts district list entries, including repeat nominations. The other counts refer to candidates who stood. The Czech, Latvian and Slovak `valid_envelopes` counts refer to returned official envelopes. The participant counts exceed the ballot counts by 224 in Croatia, 4,829 in Hungary and 263 in Slovenia. In Sweden we count distinct candidate numbers nationally and give the number of eligible printed positions for each winning list. Individuals could stand on multiple lists. Portugal and Spain count regular places separately from substitutes.
+
+For Cyprus we aggregated the [Ministry of the Interior’s 2024 returns](https://www.data.gov.cy/el/dataset/episima-apotelesmata-eyroeklogon-2024) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). The 33,821 papers outside the valid count include 8,450 invalid and 25,371 blank papers. The [source note](docs/CY-EP-2024.md) explains how we checked the six winners without original ballot numbers.
+
+Italy’s [3 July declaration](docs/IT-EP-2024.md) identifies 76 distinct winners after multiple winners chose districts and the electoral office filled the resulting vacancies. We count the first complete allocation of one seat per person. The earlier awards cover only 61 people. The turnout rate is provisional. The valid vote total is certified, but `voters` and `invalid_ballots` are absent because no consistent counts were available.
 
 Ireland and Malta used the single transferable vote. The credited totals count first preferences, while seats follow the final transfers. Belgium’s 22 college lists use 21 distinct labels. The 177 principal candidates exclude 148 nominees for substitute positions. In Romania the voter count exceeds the sum of valid and invalid votes by 13,714. The declaration permits this difference.
 
@@ -139,6 +145,8 @@ From 2007 for the Riigikogu and 2009 for the European Parliament, each group's `
 In the 2024 European election, 578 paper overrides and one invalid online ballot accounted for 579 exclusions from 153,848 internet voters. Of the 153,269 ballots that entered the count, one was invalid, leaving 153,268 valid online votes. [Final audit, p. 5](https://www.valimised.ee/sites/default/files/2024-08/Aruanne%20EP2024%20e-valimiste%20audit_0.pdf#page=5)
 
 ## Comparing turnout
+
+When the authority publishes a rate and valid votes without verified participation counts, check `turnout_basis` and `flags` before using `voters` or `invalid_ballots`. Both counts can be absent, as in [Italy in 2024](docs/IT-EP-2024.md).
 
 `voters` counts participants, including invalid ballots. `turnout_denominator` is the published base for `turnout_percent`, **not necessarily the full electoral roll**. Check `turnout_basis` before comparing years:
 

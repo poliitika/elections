@@ -1,0 +1,176 @@
+{
+  "country_code": "cy",
+  "retrieved_on": "2026-12-30",
+  "sources": [
+    "https://results.elections.moi.gov.cy/greek/european_elections_2024_163/islandwide",
+    "https://www.data.gov.cy/el/dataset/episima-apotelesmata-eyroeklogon-2024",
+    "https://www.data.gov.cy/el/resource/episima-apotelesmata-eyroeklogon-2024-ana-kalpi-txt",
+    "https://www.data.gov.cy/el/resource/episima-apotelesmata-eyroeklogon-2024-ana-kalpi",
+    "https://www.data.gov.cy/sites/default/files/results%20EU.txt",
+    "https://www.data.gov.cy/sites/default/files/%CE%95%CE%A5%CE%A1%CE%A9%CE%95%CE%9A%CE%9B%CE%9F%CE%93%CE%95%CE%A3_2024_%CE%A4%CE%95%CE%9B%CE%99%CE%9A%CE%91_%CE%91%CE%A0%CE%9F%CE%A4%CE%95%CE%9B%CE%95%CE%A3%CE%9C%CE%91%CE%A4%CE%91_%CE%91%CE%9D%CE%91_%CE%9A%CE%91%CE%9B%CE%A0%CE%97_0.csv",
+    "https://elections.europa.eu/en/how-to-vote/cy/",
+    "https://results.elections.europa.eu/data-sheets/csv/2024-2029/election-results/results-parties/results-parties-cy.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/2024-2029/election-results/seats-breakdown-parties/cy.csv",
+    "https://nicosia.europarl.europa.eu/el",
+    "https://www.sigmalive.com/news/politics/1227983/dyo-stavrous-protimisis-gia-tis-ekloges-anadeiksis-melon-eurokoinovouliou",
+    "https://www.sigmalive.com/news/politics/1215382/ypovallontai-tin-tetarti-oi-ypopsifiotites-gia-tis-euroekloges",
+    "https://www.sigmalive.com/news/politics/1215510/premiera-diplon-eklogon-me-ypovoli-ypopsifiotiton-gia-euroekloges",
+    "https://news.rik.cy/el/article/2024/4/24/euroekloges-upoblethekan-oi-upopsephiotetes-binteo/",
+    "https://news.rik.cy/el/article/2024/4/25/kamia-enstase-enantion-upopsephion-eurobouleuton-1512103/",
+    "https://news.rik.cy/el/article/2024/4/26/etoimo-to-psephodeltio-gia-tis-euroekloges-tes-9es-iouniou-1155075/",
+    "https://news.rik.cy/el/article/2024/6/10/kuprioi-eurobouleutes-apotelesmata-eklogon-2024/",
+    "https://news.rik.cy/el/article/2024/6/11/binteo-anakerukhthekan-oi-6-neoi-kuprioi-eurobouleutes/",
+    "https://riknews-live-3b6a59f16159442b91f0247e09-b5029b8.divio-media.org/documents/D_5322140.mp4",
+    "https://reporter.com.cy/article/2024/6/10/780072/auta-einai-ta-telika-apotelesmata-ton-euroeklogon/",
+    "https://www.sigmalive.com/news/politics/1229374/afta-einai-ta-telika-apotelesmata-gia-tis-euroekloges"
+  ],
+  "elections": {
+    "cy:election:european-parliament:2024": {
+      "election_date": "2024-06-09",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 683432,
+      "voters": 402276,
+      "turnout_percent": 58.86,
+      "valid_ballots": 368455,
+      "candidates": 63,
+      "invalid_ballots": 33821,
+      "electoral_districts": 1,
+      "candidate_basis": "stood",
+      "seats": 6,
+      "districts": {
+        "0": {
+          "name": "ΠΑΓΚΥΠΡΙΑ",
+          "elected_candidates": 6,
+          "turnout_denominator": 683432,
+          "voters": 402276,
+          "turnout_percent": 58.86,
+          "valid_ballots": 368455,
+          "candidates": 63
+        }
+      },
+      "results": {
+        "source": "https://results.elections.moi.gov.cy/greek/european_elections_2024_163/islandwide",
+        "candidates_source": "https://news.rik.cy/el/article/2024/4/24/euroekloges-upoblethekan-oi-upopsephiotetes-binteo/",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "ΔΗΜΟΚΡΑΤΙΚΟΣ ΣΥΝΑΓΕΡΜΟΣ",
+            "kind": "party_or_association",
+            "votes": 91316,
+            "seats": 2,
+            "candidates": 6
+          },
+          {
+            "name": "ΑΚΕΛ (Α.Κ.Ε.Λ.) ΑΡΙΣΤΕΡΑ - ΚΟΙΝΩΝΙΚΗ ΣΥΜΜΑΧΙΑ",
+            "kind": "party_or_association",
+            "votes": 79163,
+            "seats": 1,
+            "candidates": 6
+          },
+          {
+            "name": "ΕΘΝΙΚΟ ΛΑΪΚΟ ΜΕΤΩΠΟ (Ε.ΛΑ.Μ.)",
+            "kind": "party_or_association",
+            "votes": 41215,
+            "seats": 1,
+            "candidates": 6
+          },
+          {
+            "name": "ΔΗΜΟΚΡΑΤΙΚΟ ΚΟΜΜΑ",
+            "kind": "party_or_association",
+            "votes": 35815,
+            "seats": 1,
+            "candidates": 6
+          },
+          {
+            "name": "ΕΔΕΚ ΣΟΣΙΑΛΙΣΤΙΚΟ ΚΟΜΜΑ",
+            "kind": "party_or_association",
+            "votes": 18681,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "ΒΟΛΤ ΚΥΠΡΟΣ",
+            "kind": "party_or_association",
+            "votes": 10777,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "ΔΗΜΟΚΡΑΤΙΚΗ ΠΑΡΑΤΑΞΗ - ΣΥΝ. ΔΗΜ. ΔΥΝΑΜΕΩΝ",
+            "kind": "party_or_association",
+            "votes": 7988,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "ΚΙΝΗΜΑ ΟΙΚΟΛΟΓΩΝ - ΣΥΝΕΡΓΑΣΙΑ ΠΟΛΙΤΩΝ",
+            "kind": "party_or_association",
+            "votes": 4742,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "ΕΝΕΡΓΟΙ ΠΟΛΙΤΕΣ - ΚΙΝΗΜΑ ΕΝ. ΚΥΠΡΙΩΝ ΚΥΝΗΓΩΝ",
+            "kind": "party_or_association",
+            "votes": 4603,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "ΚΟΜΜΑ ΓΙΑ ΤΑ ΖΩΑ ΚΥΠΡΟΥ",
+            "kind": "party_or_association",
+            "votes": 1013,
+            "seats": 0,
+            "candidates": 1
+          },
+          {
+            "name": "ΚΙΝΗΜΑ ΕΘΝΙΚΗ ΔΡΑΣΙΣ",
+            "kind": "party_or_association",
+            "votes": 979,
+            "seats": 0,
+            "candidates": 5
+          },
+          {
+            "name": "ΝΙΚΗ",
+            "kind": "party_or_association",
+            "votes": 389,
+            "seats": 0,
+            "candidates": 1
+          }
+        ],
+        "independents": {
+          "votes": 71774,
+          "seats": 1,
+          "candidates": 2
+        }
+      },
+      "flags": [
+        {
+          "field": "invalid_ballots",
+          "comment": "The Ministry separates 8,450 invalid and 25,371 blank ballots. Their sum accounts for 33,821 ballots outside the valid count.",
+          "checked_on": "2026-12-30",
+          "source": "https://results.elections.moi.gov.cy/greek/european_elections_2024_163/islandwide"
+        },
+        {
+          "field": "results",
+          "comment": "The public table labels all 14 entries as parties. The nomination report and the original returns identify the two individual entries. No original ballot numbers are inferred from the serial numbers in the CSV.",
+          "checked_on": "2026-12-30",
+          "source": "https://www.sigmalive.com/news/politics/1215382/ypovallontai-tin-tetarti-oi-ypopsifiotites-gia-tis-euroekloges"
+        },
+        {
+          "field": "candidates",
+          "comment": "The public broadcaster confirms 61 grouped candidates and two individuals. Reporter gives preference rows for 60 candidates in eleven groups. The twelfth group accounts for the remaining candidate by subtraction.",
+          "checked_on": "2026-12-30",
+          "source": "https://reporter.com.cy/article/2024/6/10/780072/auta-einai-ta-telika-apotelesmata-ton-euroeklogon/"
+        },
+        {
+          "field": "results",
+          "comment": "The Reporter preference table gives 65 fewer votes for the successful independent than the Ministry return. We use the Ministry total. The difference remains unexplained.",
+          "checked_on": "2026-12-30",
+          "source": "https://reporter.com.cy/article/2024/6/10/780072/auta-einai-ta-telika-apotelesmata-ton-euroeklogon/"
+        }
+      ]
+    }
+  }
+}

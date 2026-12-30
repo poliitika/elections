@@ -29,7 +29,7 @@
       "additionalProperties": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["election_date", "turnout_basis", "voters", "turnout_percent", "valid_ballots", "electoral_districts", "seats"],
+        "required": ["election_date", "turnout_basis", "turnout_percent", "valid_ballots", "electoral_districts", "seats"],
         "allOf": [{
           "if": {"required": ["candidate_basis"], "properties": {"candidate_basis": {"const": "unverified"}}},
           "then": {
@@ -51,9 +51,17 @@
         },
         "else": {"required": ["turnout_denominator"]},
         "oneOf": [
-          {"required": ["invalid_ballots"]},
-          {"required": ["valid_envelopes"]},
-          {"required": ["valid_ballot_basis"]}
+          {"required": ["voters", "invalid_ballots"]},
+          {"required": ["voters", "valid_envelopes"]},
+          {"required": ["voters", "valid_ballot_basis"]},
+          {
+            "description": "Published turnout percentage and certified votes without a verified participant count. Explain in the turnout_basis flag.",
+            "required": ["results", "districts"],
+            "properties": {
+              "turnout_basis": {"const": "unverified"},
+              "voters": false, "invalid_ballots": false, "valid_envelopes": false, "valid_ballot_basis": false
+            }
+          }
         ],
         "dependentSchemas": {
           "valid_ballot_basis": {

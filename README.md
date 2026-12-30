@@ -62,7 +62,7 @@ We compared winning lists’ vote shares and seats with the European Parliament�
 
 ## European Parliament in 2019
 
-The [28-country inventory](docs/EP-2019.md) gives the polling dates, turnout and allocation of all 751 initial seats. We verified 38 initial winners in four national constituencies.
+The [28-country inventory](docs/EP-2019.md) gives the polling dates, turnout and allocation of all 751 initial seats. We verified 44 initial winners in five national constituencies.
 
 | Country | Poll | Voters | Valid ballots | Candidates | Seats | Checks |
 | --- | --- | ---: | ---: | ---: | ---: | --- |
@@ -70,8 +70,21 @@ The [28-country inventory](docs/EP-2019.md) gives the polling dates, turnout and
 | [Finland](data/fi.json) | 26 May | 1,836,059 | 1,830,045 | 269 | 13 | [Ministry of Justice returns](docs/FI-EP-2019.md) |
 | [Latvia](data/lv.json) | 25 May | 474,390 | 470,460 | 246 | 8 | [CVK results under CC0](docs/LV-EP-2019.md) |
 | [Lithuania](data/lt.json) | 26 May | 1,332,020 | 1,259,954 | 301 | 11 | [VRK returns and preference votes](docs/LT-EP-2019.md) |
+| [Luxembourg](data/lu.json) | 26 May | 240,444 | 218,177 | 60 | 6 | [Government returns and proclamation](docs/LU-EP-2019.md) |
+
+Luxembourg’s 218,177 valid papers contributed 1,256,624 votes across lists and candidates. The published shares add to 100.17% because their denominator matches the provisional vote total. We used the final counts.
 
 Latvia applied its 5% threshold to 473,260 valid envelopes. Lithuania used the number of participants. Estonia and Finland each gained one seat on 1 February 2020. In both countries the initial counts exclude this seat. The separate `additional_seat` identifies its recipient by `party_id` in Estonia and a unique `other_list_name` in Finland.
+
+## European Parliament in 2014
+
+The [28-country inventory](docs/EP-2014.md) lists polling dates, turnout and all 751 initial seats. We verified 27 initial winners in three national constituencies. In Estonia and Finland a personal vote counted towards a candidate’s electoral group. Latvia allocated seats to lists using a threshold of 5% of the 443,802 valid envelopes.
+
+| Country | Poll | Voters | Valid ballots | Candidates | Seats | Checks |
+| --- | --- | ---: | ---: | ---: | ---: | --- |
+| [Estonia](data/ee.json) | 25 May | 329,766 | 328,493 | 88 | 6 | [Initial mandates](docs/CONTRIBUTING.md#european-parliament) |
+| [Finland](data/fi.json) | 25 May | 1,738,037 | 1,728,294 | 251 | 13 | [Ministry of Justice returns](docs/FI-EP-2014.md) |
+| [Latvia](data/lv.json) | 24 May | 445,225 | 440,288 | 170 | 8 | [CVK returns and Decision 50](docs/LV-EP-2014.md) |
 
 ## Estonia
 

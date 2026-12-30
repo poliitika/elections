@@ -128,11 +128,13 @@ class CountryTest(unittest.TestCase):
                 else:
                     self.assertEqual(sum(g['candidates'] for g in groups) + independent['candidates'], candidates)
 
-    def test_european_list_results_2019(self):
-        for cc, lists, seats, candidates, votes in [('fi', 17, 13, 269, 1830045), ('lt', 16, 11, 301, 1259954),
-                                                    ('lv', 16, 8, 246, 470460)]:
+    def test_european_list_results_2014_and_2019(self):
+        for cc, year, lists, seats, candidates, votes in [
+                ('fi', 2014, 14, 13, 251, 1728294), ('lv', 2014, 14, 8, 170, 440288),
+                ('fi', 2019, 17, 13, 269, 1830045), ('lt', 2019, 16, 11, 301, 1259954),
+                ('lu', 2019, 10, 6, 60, 1256624), ('lv', 2019, 16, 8, 246, 470460)]:
             data = json.loads((ROOT / f'data/{cc}.json').read_text(encoding='utf-8'))
-            row = data['elections'][f'{cc}:election:european-parliament:2019']
+            row = data['elections'][f'{cc}:election:european-parliament:{year}']
             groups = row['results']['other_lists']
             self.assertEqual(len(groups), lists)
             self.assertEqual(len({g['name'] for g in groups}), lists)
@@ -140,10 +142,14 @@ class CountryTest(unittest.TestCase):
             district, = row['districts'].values()
             for key, total in [('seats', seats), ('candidates', candidates), ('votes', votes)]:
                 self.assertEqual(sum(g[key] for g in groups) + row['results']['independents'][key], total)
+                if key == 'votes' and cc == 'lu':
+                    self.assertEqual(row['list_vote_target'], 'list_or_candidates')
+                    self.assertLessEqual(total, 6 * row['valid_ballots'])
+                    total = 218177
                 field = 'valid_ballots' if key == 'votes' else key
                 self.assertEqual(row[field], total)
                 self.assertEqual(district['elected_candidates' if key == 'seats' else field], total)
-            if cc == 'fi':
+            if (cc, year) == ('fi', 2019):
                 seat = row['additional_seat']
                 self.assertEqual(seat['effective_on'], '2020-02-01')
                 self.assertTrue(set(seat['sources']) <= set(data['sources']))

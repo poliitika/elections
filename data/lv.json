@@ -182,7 +182,13 @@
     "https://data.gov.lv/dati/dataset/eiropas-parlamenta-velesanas-2019",
     "https://likumi.lv/ta/id/84185-eiropas-parlamenta-velesanu-likums?version_date=25.05.2019",
     "https://www.vestnesis.lv/laidiens/2019/05/02/nr/87",
-    "https://www.vestnesis.lv/op/2019/110.2"
+    "https://www.vestnesis.lv/op/2019/110.2",
+    "https://arhivs.cvk.lv/lv/2014-gada-velesanas/",
+    "https://arhivs.cvk.lv/lv/ep-2014-aktivitate-un-rezultati/",
+    "https://arhivs.cvk.lv/lv/ep-2014-kandidatu-saraksti/",
+    "https://likumi.lv/ta/id/84185-eiropas-parlamenta-velesanu-likums?version_date=24.05.2014",
+    "https://www.vestnesis.lv/laidiens/2014/04/30/nr/84",
+    "https://www.vestnesis.lv/op/2014/107.14"
   ],
   "retrieved_on": "2026-12-30",
   "elections": {
@@ -848,6 +854,156 @@
           "source": "https://www.cvk.lv/jaunums/cvk-apstiprina-15-saeimas-velesanu-rezultatus"
         }
       ]
+    },
+    "lv:election:european-parliament:2014": {
+      "election_date": "2014-05-24",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 1472478,
+      "voters": 445225,
+      "turnout_percent": 30.24,
+      "valid_ballots": 440288,
+      "valid_envelopes": 443802,
+      "electoral_districts": 1,
+      "candidates": 170,
+      "candidate_basis": "stood",
+      "seats": 8,
+      "districts": {
+        "1": {
+          "name": "Latvija",
+          "elected_candidates": 8,
+          "turnout_denominator": 1472478,
+          "voters": 445225,
+          "turnout_percent": 30.24,
+          "valid_envelopes": 443802,
+          "valid_ballots": 440288,
+          "candidates": 170
+        }
+      },
+      "results": {
+        "source": "https://arhivs.cvk.lv/lv/ep-2014-aktivitate-un-rezultati/",
+        "candidates_source": "https://www.vestnesis.lv/laidiens/2014/04/30/nr/84",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "\"Saskaņa\" sociāldemokrātiskā partija",
+            "kind": "party_or_association",
+            "list_number": 1,
+            "votes": 57863,
+            "seats": 1,
+            "candidates": 16
+          },
+          {
+            "name": "Politiskā partija \"Alternative\"",
+            "kind": "party_or_association",
+            "list_number": 2,
+            "votes": 16566,
+            "seats": 0,
+            "candidates": 8
+          },
+          {
+            "name": "Latvijas Sociāldemokrātiskā strādnieku partija",
+            "kind": "party_or_association",
+            "list_number": 3,
+            "votes": 1462,
+            "seats": 0,
+            "candidates": 9
+          },
+          {
+            "name": "\"Par prezidentālu republiku\"",
+            "kind": "party_or_association",
+            "list_number": 4,
+            "votes": 672,
+            "seats": 0,
+            "candidates": 7
+          },
+          {
+            "name": "Latvijas Atdzimšanas partija",
+            "kind": "party_or_association",
+            "list_number": 5,
+            "votes": 1252,
+            "seats": 0,
+            "candidates": 9
+          },
+          {
+            "name": "Kristīgi demokrātiskā savienība",
+            "kind": "party_or_association",
+            "list_number": 6,
+            "votes": 1453,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "\"SUVERENITĀTE\"",
+            "kind": "party_or_association",
+            "list_number": 7,
+            "votes": 599,
+            "seats": 0,
+            "candidates": 15
+          },
+          {
+            "name": "Latvijas Reģionu Apvienība",
+            "kind": "party_or_association",
+            "list_number": 8,
+            "votes": 11035,
+            "seats": 0,
+            "candidates": 16
+          },
+          {
+            "name": "Zaļo un Zemnieku savienība",
+            "kind": "party_or_association",
+            "list_number": 9,
+            "votes": 36637,
+            "seats": 1,
+            "candidates": 16
+          },
+          {
+            "name": "Latvijas Sociālistiskā partija",
+            "kind": "party_or_association",
+            "list_number": 10,
+            "votes": 6817,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "Partija \"VIENOTĪBA\"",
+            "kind": "party_or_association",
+            "list_number": 11,
+            "votes": 204979,
+            "seats": 4,
+            "candidates": 16
+          },
+          {
+            "name": "\"Latvijas Krievu savienība\"",
+            "kind": "party_or_association",
+            "list_number": 12,
+            "votes": 28303,
+            "seats": 1,
+            "candidates": 14
+          },
+          {
+            "name": "\"Latvijas attīstībai\"",
+            "kind": "party_or_association",
+            "list_number": 13,
+            "votes": 9421,
+            "seats": 0,
+            "candidates": 16
+          },
+          {
+            "name": "Nacionālā apvienība \"Visu Latvijai!\"-\"Tēvzemei un Brīvībai/LNNK\"",
+            "kind": "party_or_association",
+            "list_number": 14,
+            "votes": 63229,
+            "seats": 1,
+            "candidates": 16
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      }
     },
     "lv:election:european-parliament:2019": {
       "election_date": "2019-05-25",

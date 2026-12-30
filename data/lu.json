@@ -7,9 +7,155 @@
     "https://data.legilux.public.lu/eli/etat/leg/recueil/elections/20230506/fr/pdf",
     "https://elections.public.lu/fr/systeme-electoral/europeennes-mode-emploi/principes.html",
     "https://elections.public.lu/fr/elections-europeennes/2024/resultats.html",
-    "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv"
+    "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv",
+    "https://data.legilux.public.lu/eli/etat/leg/recueil/elections/20180316/fr/pdf",
+    "https://data.public.lu/fr/datasets/elections-europeennes-2019/",
+    "https://download.data.public.lu/resources/elections-europeennes-2019-donnees-officieuses/20190526-200453/elections-2.1.xsd",
+    "https://download.data.public.lu/resources/elections-europeennes-2019-donnees-officieuses/20190526-230019/eur-2019-05-26-23-00-00-000.xml",
+    "https://download.data.public.lu/resources/elections-europeennes-2019/20190611-141534/eur-2019-06-06-09-41-51-498.xlsx",
+    "https://download.data.public.lu/resources/elections-europeennes-2019/20190611-141631/eur-2019-06-06-09-41-33-998.xml",
+    "https://elections.public.lu/dam-assets/fr/elections-europeennes/2019/Proces-verbal-de-recensement-general-26-mai-2019.pdf",
+    "https://elections.public.lu/fr/elections-europeennes/2019/resultats-officiels.html"
   ],
   "elections": {
+    "lu:election:european-parliament:2019": {
+      "election_date": "2019-05-26",
+      "list_vote_target": "list_or_candidates",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 285435,
+      "voters": 240444,
+      "turnout_percent": 84.24,
+      "valid_ballots": 218177,
+      "invalid_ballots": 22267,
+      "electoral_districts": 1,
+      "voting_districts": 687,
+      "candidates": 60,
+      "candidate_basis": "stood",
+      "seats": 6,
+      "districts": {
+        "1": {
+          "name": "Le Grand-Duché de Luxembourg",
+          "elected_candidates": 6,
+          "turnout_denominator": 285435,
+          "voters": 240444,
+          "turnout_percent": 84.24,
+          "valid_ballots": 218177,
+          "candidates": 60
+        }
+      },
+      "results": {
+        "source": "https://download.data.public.lu/resources/elections-europeennes-2019/20190611-141631/eur-2019-06-06-09-41-33-998.xml",
+        "candidates_source": "https://download.data.public.lu/resources/elections-europeennes-2019/20190611-141534/eur-2019-06-06-09-41-51-498.xlsx",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Demokratesch Partei",
+            "kind": "party_or_association",
+            "list_number": 1,
+            "votes": 269259,
+            "seats": 2,
+            "candidates": 6
+          },
+          {
+            "name": "Piraten",
+            "kind": "party_or_association",
+            "list_number": 2,
+            "votes": 96830,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "Déi Konservativ",
+            "kind": "party_or_association",
+            "list_number": 3,
+            "votes": 6661,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "d‘Kommunisten",
+            "kind": "party_or_association",
+            "list_number": 4,
+            "votes": 14334,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "déi Lénk – European LEFT",
+            "kind": "party_or_association",
+            "list_number": 5,
+            "votes": 60812,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "VOLT Luxembourg - Lëtzebuerg",
+            "kind": "party_or_association",
+            "list_number": 6,
+            "votes": 26528,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "déi gréng",
+            "kind": "party_or_association",
+            "list_number": 7,
+            "votes": 237615,
+            "seats": 1,
+            "candidates": 6
+          },
+          {
+            "name": "d'Sozialisten",
+            "kind": "party_or_association",
+            "list_number": 8,
+            "votes": 153396,
+            "seats": 1,
+            "candidates": 6
+          },
+          {
+            "name": "Alternativ Demokratesch Reformpartei –  Alliance of Conservatives and Reformists in Europe",
+            "kind": "party_or_association",
+            "list_number": 9,
+            "votes": 126084,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "Chrëschtlech-Sozial Vollekspartei",
+            "kind": "party_or_association",
+            "list_number": 10,
+            "votes": 265105,
+            "seats": 2,
+            "candidates": 6
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "invalid_ballots",
+          "source": "https://download.data.public.lu/resources/elections-europeennes-2019/20190611-141631/eur-2019-06-06-09-41-33-998.xml",
+          "checked_on": "2026-12-30",
+          "comment": "Includes 11,255 blank and 11,012 null ballots."
+        },
+        {
+          "field": "results",
+          "source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2019/Proces-verbal-de-recensement-general-26-mai-2019.pdf",
+          "checked_on": "2026-12-30",
+          "comment": "All ten lists had six candidates. The 1,256,624 votes include 782,970 list votes and 473,654 individual marks. The proclamation shows candidate totals including list votes. We use only the individual marks as preference votes."
+        },
+        {
+          "field": "results",
+          "source": "https://download.data.public.lu/resources/elections-europeennes-2019/20190611-141534/eur-2019-06-06-09-41-51-498.xlsx",
+          "checked_on": "2026-12-30",
+          "comment": "The ten published XML percentages add to 100.17%. The workbook divides the final list totals by 1,254,363 provisional votes. The list votes add to 1,256,624 in the final return. We used the final counts."
+        }
+      ]
+    },
     "lu:election:european-parliament:2024": {
       "election_date": "2024-06-09",
       "list_vote_target": "list_or_candidates",

@@ -198,18 +198,21 @@ class CountryTest(unittest.TestCase):
                                ('fi', 1979, 12), ('fi', 1983, 9), ('fi', 1987, 12), ('fi', 1991, 17),
                                ('fi', 1995, 18), ('fi', 1999, 18), ('fi', 2003, 23), ('fi', 2007, 23),
                                ('fi', 2011, 20), ('fi', 2015, 18), ('fi', 2019, 36), ('fi', 2023, 27),
-                               ('lv', 1995, 19), ('lv', 1998, 21), ('lv', 2002, 20), ('lv', 2006, 19),
+                               ('lv', 1993, 23), ('lv', 1995, 19), ('lv', 1998, 21), ('lv', 2002, 20), ('lv', 2006, 19),
                                ('lv', 2010, 13), ('lv', 2011, 13), ('lv', 2014, 13), ('lv', 2018, 16),
                                ('lv', 2022, 19), ('lv', 2026, 14)]:
             data = json.loads((ROOT / f'data/{cc}.json').read_text(encoding='utf-8'))
             row = data['elections'][f'{cc}:election:parliament:{year}']
             results = row['results']
             self.assertEqual(results['parties'], {})
-            fields = [('votes', 'valid_ballots'), ('seats', 'elected_candidates'), ('candidates', 'candidates')]
+            fields = [('votes', 'valid_ballots'), ('seats', 'elected_candidates')]
             district_only = cc == 'lv' and year in (1995, 1998)
-            sources = ['source', 'district_votes_source', 'district_candidates_source']
-            if not district_only:
-                sources.append('candidates_source')
+            sources = ['source', 'district_votes_source']
+            if (cc, year) != ('lv', 1993):
+                fields.append(('candidates', 'candidates'))
+                sources.append('district_candidates_source')
+                if not district_only:
+                    sources.append('candidates_source')
             for field in sources:
                 self.assertIn(results[field], data['sources'])
             lists = results['other_lists']
@@ -220,12 +223,15 @@ class CountryTest(unittest.TestCase):
             if vote_gap:
                 self.assertIn('results', {f['field'] for f in row['flags']})
             if cc == 'lv':
-                self.assertEqual([g['list_number'] for g in lists], list(range(1, size + 1)))
+                if year != 1993:
+                    self.assertEqual([g['list_number'] for g in lists], list(range(1, size + 1)))
                 if year == 2010:
                     self.assertIn('candidates', {f['field'] for f in row['flags']})
                     self.assertEqual(lists[12]['district_candidates']['4'], 12)
                     self.assertEqual((lists[12]['candidates'], lists[12]['seats']), (82, 0))
-                if district_only:
+                if year == 1993:
+                    self.assertTrue(all('candidates' not in g and 'district_candidates' not in g for g in groups))
+                elif district_only:
                     self.assertTrue(all('candidates' not in g for g in groups))
                     self.assertEqual(sum(d['candidates'] for d in row['districts'].values()),
                                      1765 if year == 1995 else 1958)
@@ -233,9 +239,13 @@ class CountryTest(unittest.TestCase):
                         self.assertEqual(lists[19]['votes'], 2088)
                 else:
                     self.assertEqual(results['independents']['candidates'], 0)
-                # For 1998 decision 119 identifies the winning lists. The envelope count is unknown.
-                eligible = ({4, 6, 7, 14, 15, 17} if year == 1998 else
-                            {g['list_number'] for g in lists if 20 * g['votes'] >= row['valid_envelopes']})
+                if year == 1993:
+                    eligible = [g for g in lists if 25 * g['votes'] >= row['valid_ballots']]
+                elif year == 1998:
+                    # Decision 119 identifies the winning lists. The envelope count is unknown.
+                    eligible = [g for g in lists if g['list_number'] in {4, 6, 7, 14, 15, 17}]
+                else:
+                    eligible = [g for g in lists if 20 * g['votes'] >= row['valid_envelopes']]
             for field, key in fields:
                 total = 'seats' if field == 'seats' else key
                 gap = vote_gap if field == 'votes' else 0
@@ -261,13 +271,13 @@ class CountryTest(unittest.TestCase):
                     self.assertEqual(sum(g['district_' + field][code] for g in groups), district[key] + gap)
                 if cc == 'lv':
                     seats = district['allocated_seats']
-                    ranked = sorted((Fraction(g['district_votes'][code], 2 * n + 1), g['list_number'])
-                                    for g in lists if g['list_number'] in eligible
+                    ranked = sorted((Fraction(g['district_votes'][code], 2 * n + 1), g['name'])
+                                    for g in eligible
                                     for n in range(g.get('district_candidates', {}).get(code, seats)))
                     self.assertGreater(ranked[-seats][0], ranked[-seats - 1][0])
-                    allocated = [number for _, number in ranked[-seats:]]
+                    allocated = [name for _, name in ranked[-seats:]]
                     for g in lists:
-                        self.assertEqual(allocated.count(g['list_number']), g['district_seats'][code])
+                        self.assertEqual(allocated.count(g['name']), g['district_seats'][code])
 
     def test_lithuanian_results_by_ballot(self):
         data = json.loads((ROOT / 'data/lt.json').read_text(encoding='utf-8'))
@@ -452,7 +462,9 @@ class CountryTest(unittest.TestCase):
         self.assertNotIn('turnout_denominator', row)
         self.assertEqual({k: d['allocated_seats'] for k, d in row['districts'].items()},
                          {'1': 24, '2': 26, '3': 20, '4': 14, '5': 16})
-        self.assertTrue(all('elected_candidates' not in d for d in row['districts'].values()))
+        self.assertEqual({k: d['valid_ballots'] for k, d in row['districts'].items()},
+                         {'1': 275242, '2': 298346, '3': 211541, '4': 158439, '5': 174748})
+        self.assertTrue(all('candidates' not in d for d in row['districts'].values()))
         results = row['results']
         self.assertIn(results['source'], data['sources'])
         lists = results['other_lists']

@@ -16,11 +16,28 @@ Section 51 set a **4% national threshold** based on total votes cast. The generi
 
 The [CVK national return](https://arhivs.cvk.lv/lv/5-saeimas-velesanas/) gives the vote share for each of the 23 lists. All shares agree to five decimal places with the list totals divided by 1,118,316. The eight lists above the 4% threshold received **36, 15, 13, 12, 7, 6, 6 and 5 seats** in archive order. The last of these lists received 53,303 votes (4.76636%). Applying the later 5% threshold would wrongly exclude it.
 
-We keep the Latvian list labels as printed, including quotation marks. The archive’s `Npk` column gives row order. We omit unverified ballot numbers. Use `allocated_seats` for the pre-election apportionment. The [opening transcript](https://www.saeima.lv/steno/st_93/060793.html) confirms 100 elected deputies. We still need the constituency returns and original elected entries to verify the seats by constituency and match the 100 winners individually.
+### Initial allocation for 5 and 6 June 1993
+
+The [19 June 1993 issue of *Latvijas Vēstnesis*, no. 40, pp. 1–2](https://www.vestnesis.lv/url/2461?laikraksts=1) prints the elected deputies and the [results for the 5th Saeima](https://digitalabiblioteka.lv/?id=A24038821). On 30 December 2026 we checked all 115 entries in the vote table on page 2. Each list's five figures add up to its published national total, and all 23 totals are distinct and agree with the CVK archive. We retain the archive's names, quotation marks and row order. The district `valid_ballots` figures sum credited list votes on the same basis as the nationwide figure.
+
+The numbered columns below follow the list references in the gazette. The seat table gives both a national rank and a separate list reference. For example, the top list has rank 1 and reference 22. The CVK archive's `Npk` column gives only row order. We leave `list_number` open until we can confirm the references against the original ballot numbers.
+
+| Constituency | List votes | 1 | 4 | 11 | 12 | 15 | 19 | 21 | 22 | Seats |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Rīga | 275,242 | 2 | 2 | 5 | 1 | 2 | 4 | 2 | 6 | 24 |
+| Vidzeme | 298,346 | 2 | 3 | 4 | 2 | 1 | 2 | 1 | 11 | 26 |
+| Latgale | 211,541 | 0 | 2 | 1 | 0 | 1 | 5 | 4 | 7 | 20 |
+| Kurzeme | 158,439 | 1 | 2 | 1 | 1 | 1 | 1 | 0 | 7 | 14 |
+| Zemgale | 174,748 | 1 | 3 | 4 | 1 | 1 | 1 | 0 | 5 | 16 |
+| Total | 1,118,316 | 6 | 12 | 15 | 5 | 6 | 13 | 7 | 36 | 100 |
+
+Page 2 records the seats awarded by district (`elected_candidates`) and by list in each district (`district_seats`). All five district totals match the pre-election apportionment (`allocated_seats`). Applying the 4% threshold and successive odd divisors reproduced every allocation without a tie at the cutoff. The check used as many quotients per eligible list as there were seats in the district. The actual district list lengths remain unknown.
+
+The eight groups of elected deputies on page 1 contain **36, 15, 13, 12, 7, 6, 6 and 5 entries**. Their sum agrees with the 100 elected deputies in the [opening transcript](https://www.saeima.lv/steno/st_93/060793.html). The third group continues in the second column. The entries give residence. They leave the constituency of each win and the treatment of multiple wins unverified.
 
 [Sections 68 and 69 of the election law](https://likumi.lv/ta/id/66524-par-5-saeimas-velesanam) required a separate publication of the complete results within six months, with votes for each candidate on each list in every polling station. It had to be freely available in state libraries. After publication all commissions had to send their protocols to the Latvian State Archives.
 
-The [Latvian union catalogue, record LNC04 000001471](https://kopkatalogs.lv/F/?func=direct&doc_number=000001471&local_base=lnc04) identifies the Central Election Commission's *Latvijas Republikas 5. Saeimas vēlēšanas* (*5. Saeimas vēlēšanu oficiālie rezultāti*), Rīga, 1993. The [National Library of Latvia, Grāmatu krātuve](https://kopkatalogs.lv/F/?func=item-global&doc_library=LNC04&doc_number=000001471&sub_library=NBAGK) lists both volumes under shelf mark **L94-4/83**. The record gives no digital copy of these volumes. Check the five constituency tables and the disposition of multiple wins in these returns before assigning the 100 national seats to individual election entries.
+The [Latvian union catalogue, record LNC04 000001471](https://kopkatalogs.lv/F/?func=direct&doc_number=000001471&local_base=lnc04) identifies the Central Election Commission's *Latvijas Republikas 5. Saeimas vēlēšanas* (*5. Saeimas vēlēšanu oficiālie rezultāti*), Rīga, 1993. The [National Library of Latvia, Grāmatu krātuve](https://kopkatalogs.lv/F/?func=item-global&doc_library=LNC04&doc_number=000001471&sub_library=NBAGK) lists both volumes under shelf mark **L94-4/83**. The record gives no digital copy of these volumes. Check the candidate returns and the disposition of multiple wins before assigning the 100 seats to individual election entries.
 
 ## 6th Saeima, 1995
 

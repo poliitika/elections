@@ -56,10 +56,319 @@
     "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10259",
     "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10476",
     "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-10477",
-    "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672&p=20090122&tn=1"
+    "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672&p=20090122&tn=1",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-6954",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672&p=20031129&tn=1",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+    "https://www.boe.es/boe/dias/2004/05/18/pdfs/A18938-18951.pdf",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12375",
+    "https://www.boe.es/boe/dias/2004/07/01/pdfs/A24470-24476.pdf",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376",
+    "https://www.boe.es/boe/dias/2004/07/01/pdfs/A24477-24477.pdf",
+    "https://results.elections.europa.eu/data-sheets/json/2004-2009/election-results/es.json"
   ],
   "retrieved_on": "2026-12-31",
   "elections": {
+    "es:election:european-parliament:2004": {
+      "election_date": "2004-06-13",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 34706044,
+      "voters": 15666507,
+      "turnout_percent": 45.14,
+      "valid_ballots": 15512282,
+      "invalid_ballots": 154209,
+      "electoral_districts": 1,
+      "candidates": 1674,
+      "candidate_basis": "stood",
+      "seats": 54,
+      "districts": {
+        "ES": {
+          "name": "España",
+          "allocated_seats": 54,
+          "elected_candidates": 54,
+          "turnout_denominator": 34706044,
+          "voters": 15666507,
+          "turnout_percent": 45.14,
+          "valid_ballots": 15512282,
+          "candidates": 1674
+        }
+      },
+      "results": {
+        "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12375",
+        "candidates_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-9282",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "GALEUSCA-PUEBLOS DE EUROPA",
+            "kind": "party_or_association",
+            "votes": 798816,
+            "seats": 2,
+            "list_number": 1,
+            "candidates": 54
+          },
+          {
+            "name": "CENTRO DEMOCRÁTICO Y SOCIAL",
+            "kind": "party_or_association",
+            "votes": 11820,
+            "seats": 0,
+            "list_number": 2,
+            "candidates": 54
+          },
+          {
+            "name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+            "kind": "party_or_association",
+            "votes": 6741112,
+            "seats": 25,
+            "list_number": 3,
+            "candidates": 54
+          },
+          {
+            "name": "NUEVA IZQUIERDA VERDE",
+            "kind": "party_or_association",
+            "votes": 6876,
+            "seats": 0,
+            "list_number": 4,
+            "candidates": 54
+          },
+          {
+            "name": "CANDIDATURA D’UNITAT POPULAR",
+            "kind": "party_or_association",
+            "votes": 8180,
+            "seats": 0,
+            "list_number": 5,
+            "candidates": 54
+          },
+          {
+            "name": "UNIÓN CENTRISTA LIBERAL",
+            "kind": "party_or_association",
+            "votes": 1544,
+            "seats": 0,
+            "list_number": 6,
+            "candidates": 54
+          },
+          {
+            "name": "LA FALANGE",
+            "kind": "party_or_association",
+            "votes": 5935,
+            "seats": 0,
+            "list_number": 7,
+            "candidates": 54
+          },
+          {
+            "name": "PARTIDO POPULAR",
+            "kind": "party_or_association",
+            "votes": 6393192,
+            "seats": 24,
+            "list_number": 8,
+            "candidates": 54
+          },
+          {
+            "name": "EUROPA DE LOS PUEBLOS",
+            "kind": "party_or_association",
+            "votes": 380709,
+            "seats": 1,
+            "list_number": 9,
+            "candidates": 54
+          },
+          {
+            "name": "TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO",
+            "kind": "party_or_association",
+            "votes": 5267,
+            "seats": 0,
+            "list_number": 10,
+            "candidates": 54
+          },
+          {
+            "name": "NÓS-UNIDADE POPULAR",
+            "kind": "party_or_association",
+            "votes": 2516,
+            "seats": 0,
+            "list_number": 11,
+            "candidates": 54
+          },
+          {
+            "name": "SALAMANCA, ZAMORA, LEÓN PREPAL",
+            "kind": "party_or_association",
+            "votes": 3308,
+            "seats": 0,
+            "list_number": 12,
+            "candidates": 54
+          },
+          {
+            "name": "COALICIÓN EUROPEA",
+            "kind": "party_or_association",
+            "votes": 197231,
+            "seats": 0,
+            "list_number": 13,
+            "candidates": 54
+          },
+          {
+            "name": "ARALAR",
+            "kind": "party_or_association",
+            "votes": 19993,
+            "seats": 0,
+            "list_number": 14,
+            "candidates": 54
+          },
+          {
+            "name": "ESTAT CATALÀ",
+            "kind": "party_or_association",
+            "votes": 2594,
+            "seats": 0,
+            "list_number": 15,
+            "candidates": 54
+          },
+          {
+            "name": "PARTIDO HUMANISTA",
+            "kind": "party_or_association",
+            "votes": 3923,
+            "seats": 0,
+            "list_number": 16,
+            "candidates": 54
+          },
+          {
+            "name": "POR UN MUNDO MÁS JUSTO",
+            "kind": "party_or_association",
+            "votes": 9202,
+            "seats": 0,
+            "list_number": 18,
+            "candidates": 54
+          },
+          {
+            "name": "IZQUIERDA UNIDA - INICIATIVA PER CATALUNYA VERDS - ESQUERRA UNIDA I ALTERNATIVA",
+            "kind": "party_or_association",
+            "votes": 643136,
+            "seats": 2,
+            "list_number": 19,
+            "candidates": 54
+          },
+          {
+            "name": "PARTIDO «FAMILIA Y VIDA»",
+            "kind": "party_or_association",
+            "votes": 7958,
+            "seats": 0,
+            "list_number": 20,
+            "candidates": 54
+          },
+          {
+            "name": "FALANGE AUTÉNTICA",
+            "kind": "party_or_association",
+            "votes": 2008,
+            "seats": 0,
+            "list_number": 21,
+            "candidates": 54
+          },
+          {
+            "name": "PARTIDO CARLISTA",
+            "kind": "party_or_association",
+            "votes": 1600,
+            "seats": 0,
+            "list_number": 22,
+            "candidates": 54
+          },
+          {
+            "name": "LOS PARADOS",
+            "kind": "party_or_association",
+            "votes": 5314,
+            "seats": 0,
+            "list_number": 23,
+            "candidates": 54
+          },
+          {
+            "name": "PARTIDO DE ACCIÓN SOCIALISTA",
+            "kind": "party_or_association",
+            "votes": 13810,
+            "seats": 0,
+            "list_number": 24,
+            "candidates": 54
+          },
+          {
+            "name": "LOS VERDES-GRUPO VERDE EUROPEO",
+            "kind": "party_or_association",
+            "votes": 68536,
+            "seats": 0,
+            "list_number": 25,
+            "candidates": 54
+          },
+          {
+            "name": "PARTIDO DEMÓCRATA ESPAÑOL",
+            "kind": "party_or_association",
+            "votes": 3454,
+            "seats": 0,
+            "list_number": 26,
+            "candidates": 54
+          },
+          {
+            "name": "POR UNHA EUROPA DE LOS TRABAJADORES Y LOS PUEBLOS. NO A LA CONSTITUCIÓN EUROPEA",
+            "kind": "party_or_association",
+            "votes": 4281,
+            "seats": 0,
+            "list_number": 27,
+            "candidates": 54
+          },
+          {
+            "name": "FALANGE ESPAÑOLA DE LAS J.O.N.S.",
+            "kind": "party_or_association",
+            "votes": 4484,
+            "seats": 0,
+            "list_number": 28,
+            "candidates": 54
+          },
+          {
+            "name": "PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA",
+            "kind": "party_or_association",
+            "votes": 7976,
+            "seats": 0,
+            "list_number": 29,
+            "candidates": 54
+          },
+          {
+            "name": "DEMOCRACIA NACIONAL",
+            "kind": "party_or_association",
+            "votes": 6314,
+            "seats": 0,
+            "list_number": 30,
+            "candidates": 54
+          },
+          {
+            "name": "COALICIÓN LIBERAL",
+            "kind": "party_or_association",
+            "votes": 1719,
+            "seats": 0,
+            "list_number": 31,
+            "candidates": 54
+          },
+          {
+            "name": "PARTIDO CANNABIS POR LA LEGALIZACIÓN Y NORMALIZACIÓN",
+            "kind": "party_or_association",
+            "votes": 54460,
+            "seats": 0,
+            "list_number": 32,
+            "candidates": 54
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "candidates",
+          "checked_on": "2026-12-31",
+          "comment": "List 17 appears in the May proclamation but is absent from the final results. The total covers the 31 lists in the June return, each with 54 regular positions. Substitutes and territorial versions are excluded.",
+          "source": "https://www.boe.es/boe/dias/2004/07/01/pdfs/A24470-24476.pdf"
+        },
+        {
+          "field": "voters",
+          "checked_on": "2026-12-31",
+          "comment": "Table I reports 15,666,507 voters. Its 15,512,282 valid and 154,209 invalid ballots add to 15,666,491, a difference of 16. The entire gap occurs in Murcia, with 463,353 voters and 463,337 ballots. The published figures are retained.",
+          "source": "https://www.boe.es/boe/dias/2004/07/01/pdfs/A24470-24476.pdf"
+        }
+      ]
+    },
     "es:election:european-parliament:2009": {
       "election_date": "2009-06-07",
       "list_vote_target": "list",

@@ -192,20 +192,25 @@ Czech turnout counts envelopes issued. Of the 740 registered candidates, 708 rem
 
 ## European Parliament in 2004
 
-The [25-country inventory](docs/EP-2004.md) covers the dates, turnout and all 732 seats. We verified 119 initial winners across [Estonia](#estonia) and the six countries below.
+The [25-country inventory](docs/EP-2004.md) covers the dates, turnout and all 732 seats. We verified 198 initial winners across [Estonia](#estonia) and the nine countries below.
 
 | Country | Poll | Voters | Valid ballots | Candidates | Seats | Checks |
 | --- | --- | ---: | ---: | ---: | ---: | --- |
+| [Austria](data/at.json) | 13 June | 2,566,639 | 2,500,610 | 168 | 18 | [Federal return](docs/AT-EP-2004.md) |
 | [Czechia](data/cz.json) | 11–12 June | 2,346,010 | 2,332,862 | 806 | 24 | [National returns](docs/CZ-EP-2004.md) |
 | [Denmark](data/dk.json) | 13 June | 1,921,541 | 1,894,346 | 142 | 14 | [Ministry count](docs/DK-EP-2004.md) |
 | [Finland](data/fi.json) | 13 June | 1,666,932 | 1,656,584 | 227 | 14 | [National returns](docs/FI-EP-2004.md) |
 | [Hungary](data/hu.json) | 13 June | 3,097,657 | 3,075,450 | — | 24 | [OVB declaration](docs/HU-EP-2004.md) |
 | [Ireland](data/ie.json) | 11 June | 1,841,335 | 1,780,768 | 44 | 13 | [Constituency returns](docs/IE-EP-2004.md) |
 | [Portugal](data/pt.json) | 13 June | 3,404,782 | 3,270,116 | 311 | 24 | [CNE map](docs/PT-EP-2004.md) |
+| [Slovenia](data/si.json) | 13 June | 461,879 | 435,869 | 91 | 7 | [DVK results](docs/SI-EP-2004.md) |
+| [Spain](data/es.json) | 13 June | 15,666,507 | 15,512,282 | 1,674 | 54 | [BOE returns](docs/ES-EP-2004.md) |
 
 Czech turnout counts envelopes issued. Three exclusions left 806 eligible candidates in 809 positions. The Finnish totals include voters abroad. The Irish valid ballots count first preferences, with the outcomes determined after transfers.
 
 Denmark reports all candidates who stood. Hungary’s declaration gives the 24 winning positions. The full candidate count remains unverified. Hungary recorded 1,478 fewer ballot papers than voters. Portugal’s published lists contain 311 regular entries and 89 substitutes. We counted only the regular entries.
+
+Slovenia counted 72 fewer papers than voters. Spain counted 95,014 blank ballots as valid. Its national total of voters exceeds the ballot count by 16. The difference comes from Murcia.
 
 ## Estonia
 
@@ -313,6 +318,8 @@ With `jsonschema` installed, run `python3 -B -m unittest discover -s tools` from
 For the 2004 European elections we recalculated seat allocations and checked the initial awards against [Český statistický úřad (ČSÚ)](docs/CZ-EP-2004.md#identity-and-reuse) and [Statistics Finland and the Finnish Ministry of Justice](docs/FI-EP-2004.md#reuse). The ČSÚ statistical publications and StatFin tables are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 For the same election we checked [Denmark’s Ministry of the Interior and Health](docs/DK-EP-2004.md#reuse), [Hungary’s National Election Committee in Magyar Közlöny](docs/HU-EP-2004.md#identity-and-reuse) and [Portugal’s National Election Commission and Ministry of Internal Administration](docs/PT-EP-2004.md#sources-and-reuse). We transcribed the electoral facts and checked the allocation of seats.
+
+We also verified the 2004 awards against [Austria’s Federal Electoral Authority](docs/AT-EP-2004.md#reuse), [Slovenia’s Državna volilna komisija](docs/SI-EP-2004.md#identity-and-reuse) and [Spain’s Junta Electoral Central](docs/ES-EP-2004.md#reuse). We checked the preferences in Austria and Slovenia and the order on the Spanish closed lists.
 
 We selected and reformatted election facts from the Department of Housing, Local Government and Heritage’s [2004](https://data.gov.ie/dataset/2004-european-parliament-election-results), [2009](https://data.gov.ie/dataset/2009-european-parliament-election-results) and [2024 European Parliament election results](https://data.gov.ie/dataset/2024-european-parliament-election-results). The department publishes the data under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The same licence applies to adaptations of that material.
 

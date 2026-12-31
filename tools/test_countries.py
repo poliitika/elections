@@ -51,19 +51,21 @@ class CountryTest(unittest.TestCase):
                         self.assertEqual(row['voters'] - row['valid_ballots'], 67751)
                         self.assertNotIn('invalid_ballots', row)
                     elif key in ('ee:election:assembly:1919', 'lt:election:parliament:2008',
+                                 'es:election:european-parliament:2004',
                                  'hr:election:european-parliament:2014',
                                  'hr:election:european-parliament:2019', 'hr:election:european-parliament:2024',
                                  'hu:election:european-parliament:2004',
                                  'hu:election:european-parliament:2009', 'hu:election:european-parliament:2014',
                                  'hu:election:european-parliament:2019', 'hu:election:european-parliament:2024',
+                                 'si:election:european-parliament:2004',
                                  'si:election:european-parliament:2009', 'si:election:european-parliament:2014',
                                  'si:election:european-parliament:2019', 'si:election:european-parliament:2024',
                                  'bg:election:european-parliament:2009', 'bg:election:european-parliament:2014',
                                  'bg:election:european-parliament:2019', 'bg:election:european-parliament:2024'):
-                        gap = {'ee': 396, 'lt': 10, 'hr': {'2014': 320, '2019': 390, '2024': 224}.get(key[-4:]),
+                        gap = {'ee': 396, 'es': 16, 'lt': 10, 'hr': {'2014': 320, '2019': 390, '2024': 224}.get(key[-4:]),
                                'hu': {'2004': 1478, '2009': 831, '2014': 765, '2019': 1304, '2024': 4829}.get(key[-4:]),
                                'bg': {'2009': -2, '2014': -23, '2019': -4, '2024': -568}.get(key[-4:]),
-                               'si': {'2009': 78, '2014': 314, '2019': 161, '2024': 263}.get(key[-4:])}[cc]
+                               'si': {'2004': 72, '2009': 78, '2014': 314, '2019': 161, '2024': 263}.get(key[-4:])}[cc]
                         self.assertEqual(row['voters'] - row['valid_ballots'] - row['invalid_ballots'], gap)
                         self.assertIn('voters', {f['field'] for f in row['flags']})
                     else:
@@ -92,7 +94,8 @@ class CountryTest(unittest.TestCase):
             ('at', 2009, 8, 17, 272), ('be', 2009, 29, 22, 246), ('cz', 2009, 33, 22, 708), ('lu', 2009, 8, 6, 48),
             ('es', 2009, 35, 50, 1750), ('fr', 2009, 73, 72, 3089), ('ie', 2009, 7, 12, 44), ('pl', 2009, 12, 50, 1293),
             ('pt', 2009, 13, 22, 286), ('si', 2009, 12, 7, 81),
-            ('cz', 2004, 31, 24, 806), ('ie', 2004, 7, 13, 44), ('pt', 2004, 13, 24, 311),
+            ('at', 2004, 6, 18, 168), ('cz', 2004, 31, 24, 806), ('es', 2004, 31, 54, 1674),
+            ('ie', 2004, 7, 13, 44), ('pt', 2004, 13, 24, 311), ('si', 2004, 13, 7, 91),
         ]:
             with self.subTest(country=cc, year=year):
                 data = json.loads((ROOT / f'data/{cc}.json').read_text(encoding='utf-8'))
@@ -128,7 +131,7 @@ class CountryTest(unittest.TestCase):
                     self.assertLessEqual(credited, 6 * row['valid_ballots'])
                 else:
                     # Valid blank votes in Spain and a "none of the above" choice in Bulgaria.
-                    other = {('es', 2009): 220471, ('es', 2014): 361567, ('es', 2024): 124655,
+                    other = {('es', 2004): 95014, ('es', 2009): 220471, ('es', 2014): 361567, ('es', 2024): 124655,
                              ('bg', 2024): 63810}.get((cc, year), 0)
                     self.assertEqual(credited + other, row['valid_ballots'])
                 if cc == 'be':
@@ -200,6 +203,8 @@ class CountryTest(unittest.TestCase):
                                 self.assertLess(Fraction(votes, won + 1), last)
                 elif cc in ('es', 'fr', 'hu', 'pt'):
                     numbers = set(range(1, lists + 1))
+                    if cc == 'es' and year == 2004:
+                        numbers = set(range(1, 33)) - {17}
                     if cc == 'es' and year == 2009:
                         numbers = set(range(1, 38)) - {16, 33}
                     self.assertEqual({g['list_number'] for g in groups}, numbers)

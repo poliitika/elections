@@ -200,7 +200,29 @@
     "https://www.vestnesis.lv/ta/id/192238",
     "https://www.vestnesis.lv/ta/id/192241",
     "https://www.vestnesis.lv/ta/id/192243",
-    "https://www.vestnesis.lv/ta/id/192249"
+    "https://www.vestnesis.lv/ta/id/192249",
+    "https://likumi.lv/ta/id/84185-eiropas-parlamenta-velesanu-likums?version_date=12.06.2004",
+    "https://arhivs.cvk.lv/lv/2004-gada-velesanas/",
+    "https://arhivs.cvk.lv/lv/ep-2004-rezultati/",
+    "https://arhivs.cvk.lv/lv/ep-2004-kandidatu-saraksti/",
+    "https://www.vestnesis.lv/laidiens/2004/05/20/nr/80",
+    "https://www.vestnesis.lv/ta/id/88776",
+    "https://www.vestnesis.lv/ta/id/88777",
+    "https://www.vestnesis.lv/ta/id/88778",
+    "https://www.vestnesis.lv/ta/id/88779",
+    "https://www.vestnesis.lv/ta/id/88780",
+    "https://www.vestnesis.lv/ta/id/88781",
+    "https://www.vestnesis.lv/ta/id/88782",
+    "https://www.vestnesis.lv/ta/id/88783",
+    "https://www.vestnesis.lv/ta/id/88784",
+    "https://www.vestnesis.lv/ta/id/88785",
+    "https://www.vestnesis.lv/ta/id/88786",
+    "https://www.vestnesis.lv/ta/id/88787",
+    "https://www.vestnesis.lv/ta/id/88788",
+    "https://www.vestnesis.lv/ta/id/88789",
+    "https://www.vestnesis.lv/ta/id/88790",
+    "https://www.vestnesis.lv/ta/id/88791",
+    "https://results.elections.europa.eu/data-sheets/json/2004-2009/election-results/lv.json"
   ],
   "retrieved_on": "2026-12-31",
   "elections": {
@@ -1522,6 +1544,191 @@
           "candidates": 0
         }
       }
+    },
+    "lv:election:european-parliament:2004": {
+      "election_date": "2004-06-12",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 1397736,
+      "voters": 577879,
+      "turnout_percent": 41.34,
+      "valid_ballots": 571364,
+      "valid_ballot_basis": "credited_list_votes",
+      "electoral_districts": 1,
+      "candidates": 245,
+      "candidate_basis": "registered",
+      "seats": 9,
+      "districts": {
+        "1": {
+          "name": "Latvija",
+          "elected_candidates": 9,
+          "turnout_denominator": 1397736,
+          "voters": 577879,
+          "turnout_percent": 41.34,
+          "valid_ballots": 571364,
+          "candidates": 245
+        }
+      },
+      "results": {
+        "source": "https://arhivs.cvk.lv/lv/ep-2004-rezultati/",
+        "candidates_source": "https://www.vestnesis.lv/laidiens/2004/05/20/nr/80",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Latvijas Sociālistiskā partija",
+            "kind": "party_or_association",
+            "list_number": 1,
+            "votes": 9480,
+            "seats": 0,
+            "candidates": 10
+          },
+          {
+            "name": "Tautas partija",
+            "kind": "party_or_association",
+            "list_number": 2,
+            "votes": 38324,
+            "seats": 1,
+            "candidates": 17
+          },
+          {
+            "name": "Konservatīvā partija",
+            "kind": "party_or_association",
+            "list_number": 3,
+            "votes": 9716,
+            "seats": 0,
+            "candidates": 7
+          },
+          {
+            "name": "Latgales Gaisma",
+            "kind": "party_or_association",
+            "list_number": 4,
+            "votes": 8439,
+            "seats": 0,
+            "candidates": 17
+          },
+          {
+            "name": "Apvienība \"Tēvzemei un Brīvībai\"/LNNK",
+            "kind": "party_or_association",
+            "list_number": 5,
+            "votes": 171859,
+            "seats": 4,
+            "candidates": 18
+          },
+          {
+            "name": "Politisko organizāciju apvienība \"Par cilvēka tiesībām vienotā Latvijā\"",
+            "kind": "party_or_association",
+            "list_number": 6,
+            "votes": 61401,
+            "seats": 1,
+            "candidates": 10
+          },
+          {
+            "name": "\"Apvienotā sociāldemokrātiskā labklājības partija\"",
+            "kind": "party_or_association",
+            "list_number": 7,
+            "votes": 12871,
+            "seats": 0,
+            "candidates": 18
+          },
+          {
+            "name": "Tautas saskaņas partija",
+            "kind": "party_or_association",
+            "list_number": 8,
+            "votes": 27506,
+            "seats": 0,
+            "candidates": 18
+          },
+          {
+            "name": "\"Zaļo un Zemnieku savienība\"",
+            "kind": "party_or_association",
+            "list_number": 9,
+            "votes": 24467,
+            "seats": 0,
+            "candidates": 18
+          },
+          {
+            "name": "\"Latvijas Pirmā Partija\"",
+            "kind": "party_or_association",
+            "list_number": 10,
+            "votes": 18685,
+            "seats": 0,
+            "candidates": 18
+          },
+          {
+            "name": "Latvijas Sociāldemokrātiskā strādnieku partija",
+            "kind": "party_or_association",
+            "list_number": 11,
+            "votes": 27468,
+            "seats": 0,
+            "candidates": 18
+          },
+          {
+            "name": "\"Jaunais laiks\"",
+            "kind": "party_or_association",
+            "list_number": 12,
+            "votes": 113593,
+            "seats": 2,
+            "candidates": 18
+          },
+          {
+            "name": "Savienība \"Latvijas ceļš\"",
+            "kind": "party_or_association",
+            "list_number": 13,
+            "votes": 37724,
+            "seats": 1,
+            "candidates": 9
+          },
+          {
+            "name": "Kristīgi demokrātiskā savienība (KDS)",
+            "kind": "party_or_association",
+            "list_number": 14,
+            "votes": 2362,
+            "seats": 0,
+            "candidates": 18
+          },
+          {
+            "name": "Politiskā organizācija (partija) \"Eiroskeptiķi\"",
+            "kind": "party_or_association",
+            "list_number": 15,
+            "votes": 5481,
+            "seats": 0,
+            "candidates": 18
+          },
+          {
+            "name": "\"Sociāldemokrātu savienība - SDS\"",
+            "kind": "party_or_association",
+            "list_number": 16,
+            "votes": 1988,
+            "seats": 0,
+            "candidates": 13
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "valid_ballot_basis",
+          "comment": "The 16 lists received 571,364 votes. The archive gives no separate count of valid envelopes or invalid papers. The same five lists qualify at both bounds of the 5% threshold.",
+          "source": "https://arhivs.cvk.lv/lv/ep-2004-rezultati/",
+          "checked_on": "2026-12-31"
+        },
+        {
+          "field": "turnout_denominator",
+          "comment": "The 34 reporting rows add to 1,397,736 registered electors, including 3,215 for postal voting. The national row leaves this cell blank.",
+          "source": "https://arhivs.cvk.lv/lv/ep-2004-rezultati/",
+          "checked_on": "2026-12-31"
+        },
+        {
+          "field": "results",
+          "comment": "List 16 has a question mark in the archive index where the Gazette prints a dash. We use the label in the national results. The return confirms seats by list. Individual awards remain unverified.",
+          "source": "https://arhivs.cvk.lv/lv/ep-2004-kandidatu-saraksti/",
+          "checked_on": "2026-12-31"
+        }
+      ]
     }
   }
 }

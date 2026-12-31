@@ -43,7 +43,7 @@ class CountryTest(unittest.TestCase):
                                'ro': {'2009': 640, '2014': 167, '2019': 8235, '2024': 13714}.get(key[-4:])}[cc]
                         self.assertEqual(row['voters'] - row['valid_ballots'] - row['invalid_ballots'], gap)
                         self.assertIn('invalid_ballots', {f['field'] for f in row['flags']})
-                    elif key == 'lv:election:parliament:1993':
+                    elif key in ('lv:election:parliament:1993', 'lv:election:european-parliament:2004'):
                         self.assertEqual(row['valid_ballot_basis'], 'credited_list_votes')
                         self.assertNotIn('invalid_ballots', row)
                     elif key == 'lt:election:parliament:1996':
@@ -330,7 +330,7 @@ class CountryTest(unittest.TestCase):
     def test_european_list_results_2004_to_2019(self):
         for cc, year, lists, seats, candidates, votes in [
                 ('dk', 2004, 9, 14, 142, 1894346), ('fi', 2004, 14, 14, 227, 1656584),
-                ('hu', 2004, 8, 24, None, 3075450),
+                ('hu', 2004, 8, 24, None, 3075450), ('lv', 2004, 16, 9, 245, 571364),
                 ('bg', 2009, 13, 17, 215, 2576442),
                 ('cy', 2009, 8, 6, 47, 306325), ('dk', 2009, 9, 13, 102, 2342128),
                 ('fi', 2009, 13, 13, 241, 1664831), ('gr', 2009, 27, 22, None, 5127896),
@@ -410,6 +410,34 @@ class CountryTest(unittest.TestCase):
                                  [initial_seats[cc]])
             else:
                 self.assertNotIn('additional_seat', row)
+
+    def test_latvian_2004_allocation_without_envelope_total(self):
+        data = json.loads((ROOT / 'data/lv.json').read_text(encoding='utf-8'))
+        key = 'lv:election:european-parliament:2004'
+        row = data['elections'][key]
+        self.assertEqual((row['turnout_denominator'], row['voters'], row['turnout_percent']), (1397736, 577879, 41.34))
+        self.assertFalse({'valid_envelopes', 'invalid_ballots'} & row.keys())
+        groups = row['results']['other_lists']
+        self.assertEqual({g['list_number'] for g in groups}, set(range(1, 17)))
+        seats = {2: 1, 5: 4, 6: 1, 12: 2, 13: 1}
+        self.assertEqual({g['list_number']: g['seats'] for g in groups if g['seats']}, seats)
+        for bound in (row['valid_ballots'], row['voters']):
+            eligible = [g for g in groups if 20 * g['votes'] >= bound]
+            self.assertEqual({g['list_number'] for g in eligible}, set(seats))
+            ranked = sorted(((Fraction(g['votes'], 2 * n + 1), g['list_number'])
+                             for g in eligible for n in range(g['candidates'])), reverse=True)
+            self.assertEqual(ranked[8:10], [(Fraction(171859, 7), 5), (Fraction(113593, 5), 12)])
+            winners = [number for _, number in ranked[:9]]
+            self.assertEqual({k: winners.count(k) for k in seats}, seats)
+
+        validator = Draft202012Validator(json.loads((ROOT / 'elections.schema.json').read_text(encoding='utf-8')))
+        data['elections'] = {key: row}
+        self.assertTrue(validator.is_valid(data))
+        flags = row['flags']
+        row['flags'] = [f for f in flags if f['field'] != 'valid_ballot_basis']
+        self.assertFalse(validator.is_valid(data))
+        data['elections'] = {'lv:election:assembly:2004': dict(row, flags=flags, assembly_id='lv:assembly:2004')}
+        self.assertFalse(validator.is_valid(data))
 
     def test_turnout_without_participant_count_requires_evidence(self):
         validator = Draft202012Validator(json.loads((ROOT / 'elections.schema.json').read_text(encoding='utf-8')))

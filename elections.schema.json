@@ -17,7 +17,7 @@
           ":election:parliament:": {"required": ["term_id"], "properties": {"assembly_id": false, "additional_seat": false, "municipal": false}},
           ":election:assembly:": {
             "required": ["assembly_id"],
-            "properties": {"term_id": false, "additional_seat": false, "mandates_by_type": false, "municipal": false, "mixed_member": false}
+            "properties": {"term_id": false, "additional_seat": false, "mandates_by_type": false, "municipal": false, "mixed_member": false, "valid_ballot_basis": false}
           },
           ":election:european-parliament:": {"properties": {"term_id": false, "assembly_id": false, "mandates_by_type": false, "municipal": false}},
           ":election:municipal:": {
@@ -68,7 +68,7 @@
             "properties": {"districts": {"additionalProperties": {"properties": {"list_vote_target": false}}}}
           },
           "valid_ballot_basis": {
-            "required": ["term_id", "list_vote_target", "flags"],
+            "required": ["list_vote_target", "flags"],
             "oneOf": [{"required": ["mixed_member"]}, {"required": ["results"]}],
             "properties": {
               "list_vote_target": {"const": "list"},

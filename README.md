@@ -192,7 +192,7 @@ Czech turnout counts envelopes issued. Of the 740 registered candidates, 708 rem
 
 ## European Parliament in 2004
 
-The [25-country inventory](docs/EP-2004.md) covers the dates, turnout and all 732 seats. We verified 198 initial winners across [Estonia](#estonia) and the nine countries below.
+The [25-country inventory](docs/EP-2004.md) covers the dates, turnout and all 732 seats. We verified 198 initial winners across [Estonia](#estonia) and nine other countries. Latvia adds nine seats verified by list only.
 
 | Country | Poll | Voters | Valid ballots | Candidates | Seats | Checks |
 | --- | --- | ---: | ---: | ---: | ---: | --- |
@@ -202,9 +202,12 @@ The [25-country inventory](docs/EP-2004.md) covers the dates, turnout and all 73
 | [Finland](data/fi.json) | 13 June | 1,666,932 | 1,656,584 | 227 | 14 | [National returns](docs/FI-EP-2004.md) |
 | [Hungary](data/hu.json) | 13 June | 3,097,657 | 3,075,450 | — | 24 | [OVB declaration](docs/HU-EP-2004.md) |
 | [Ireland](data/ie.json) | 11 June | 1,841,335 | 1,780,768 | 44 | 13 | [Constituency returns](docs/IE-EP-2004.md) |
+| [Latvia](data/lv.json) | 12 June | 577,879 | 571,364 | 245 | 9 | [Allocation by list](docs/LV-EP-2004.md) |
 | [Portugal](data/pt.json) | 13 June | 3,404,782 | 3,270,116 | 311 | 24 | [CNE map](docs/PT-EP-2004.md) |
 | [Slovenia](data/si.json) | 13 June | 461,879 | 435,869 | 91 | 7 | [DVK results](docs/SI-EP-2004.md) |
 | [Spain](data/es.json) | 13 June | 15,666,507 | 15,512,282 | 1,674 | 54 | [BOE returns](docs/ES-EP-2004.md) |
+
+Latvia’s figures count registered positions and votes credited to lists. The number of valid envelopes remains unverified.
 
 Czech turnout counts envelopes issued. Three exclusions left 806 eligible candidates in 809 positions. The Finnish totals include voters abroad. The Irish valid ballots count first preferences, with the outcomes determined after transfers.
 

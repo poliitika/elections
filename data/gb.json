@@ -58,6 +58,8 @@
     "https://live-bcpcouncil-bournemouth.cloud.contensis.com/Council-and-Democratic/Consultation-And-Research/Consultations-and-research-docs/EU-elections-regional-results-23-May-2019-002.pdf",
     "https://live-bcpcouncil-bournemouth.cloud.contensis.com/Council-and-Democratic/Elections-and-voting/Elections/European-Parliamentary-Election-Results-2019/Results-of-European-Parliamentary-Election-2019.aspx",
     "https://researchbriefings.files.parliament.uk/documents/CBP-8600/CBP-8600.pdf",
+    "https://results.elections.europa.eu/data-sheets/csv/2004-2009/election-results/parties.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/2004-2009/election-results/seats-breakdown-parties/uk.csv",
     "https://results.elections.europa.eu/data-sheets/csv/2009-2014/election-results/parties.csv",
     "https://results.elections.europa.eu/data-sheets/csv/2009-2014/election-results/seats-breakdown-parties/uk.csv",
     "https://results.elections.europa.eu/data-sheets/csv/2014-2019/election-results/parties.csv",
@@ -78,9 +80,12 @@
     "https://wayback.archive-it.org/11112/20190805100731/http://www.eoni.org.uk/getmedia/136366ab-cd1e-40f3-88b4-a0e6ed1c3c20/turnout-statistics",
     "https://wayback.archive-it.org/11112/20190805100731/http://www.eoni.org.uk/getmedia/ef69ded9-0146-4f4f-97e6-25dbd545f794/rejected-ballot-papers",
     "https://wayback.archive-it.org/11112/20190805100731/http://www.eoni.org.uk/getmedia/f89affa3-9c3b-4ae3-9613-a5108ad7d28c/european_election_2009_-_result",
+    "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
     "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
+    "https://www.ark.ac.uk/elections/fe04.htm",
     "https://www.ark.ac.uk/elections/fe14.htm",
     "https://www.ark.ac.uk/elections/fe19.htm",
+    "https://www.ark.ac.uk/elections/xls/euro/eu04-Northern-Ireland.xls",
     "https://www.bbc.co.uk/news/topics/crjeqkdevwvt/the-uks-european-elections-2019",
     "https://www.bromsgrove.gov.uk/media/wx1nduq1/european-parliamentary-election-declaration-of-results-4-june-2009.pdf",
     "https://www.cne.pt/sites/default/files/dl/legis_pe_ato1976_atualizado2013.pdf",
@@ -89,18 +94,24 @@
     "https://www.edinburgh.gov.uk/downloads/file/38354/european-parliament-election-2019-scotland-results",
     "https://www.electoralcommission.org.uk/sites/default/files/2019-10/EPE2019-%20Electoral%20Data-Website.xlsx",
     "https://www.eoni.org.uk/legals/crown-copyright/",
+    "https://www.legislation.gov.uk/ukpga/2002/24/schedule/1/2004-06-10",
     "https://www.legislation.gov.uk/ukpga/2002/24/schedule/1/2009-06-04",
+    "https://www.legislation.gov.uk/ukpga/2002/24/section/1/2004-06-10",
     "https://www.legislation.gov.uk/ukpga/2002/24/section/1/2009-06-04",
+    "https://www.legislation.gov.uk/ukpga/2002/24/section/2/2004-06-10",
     "https://www.legislation.gov.uk/ukpga/2002/24/section/2/2009-06-04",
     "https://www.legislation.gov.uk/ukpga/2002/24/section/2/2014-05-22",
     "https://www.legislation.gov.uk/ukpga/2002/24/section/2/2019-05-23",
+    "https://www.legislation.gov.uk/ukpga/2002/24/section/3/2004-06-10",
     "https://www.legislation.gov.uk/ukpga/2002/24/section/3/2009-06-04",
     "https://www.legislation.gov.uk/ukpga/2002/24/section/3/2014-05-22",
     "https://www.legislation.gov.uk/ukpga/2002/24/section/3/2019-05-23",
     "https://www.legislation.gov.uk/ukpga/2011/12/enacted",
+    "https://www.legislation.gov.uk/uksi/2004/1267/schedule/1/2004-06-10",
     "https://www.legislation.gov.uk/uksi/2004/1267/schedule/1/2009-06-04",
     "https://www.legislation.gov.uk/uksi/2004/1267/schedule/1/2014-05-22",
     "https://www.legislation.gov.uk/uksi/2004/1267/schedule/1/2019-05-23",
+    "https://www.legislation.gov.uk/uksi/2004/293/schedule/1/2004-06-10",
     "https://www.legislation.gov.uk/uksi/2004/293/schedule/1/2009-06-04",
     "https://www.legislation.gov.uk/uksi/2004/293/schedule/1/2014-05-22",
     "https://www.legislation.gov.uk/uksi/2004/293/schedule/1/2019-05-23",
@@ -4964,6 +4975,768 @@
           "source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
           "checked_on": "2026-12-31",
           "comment": "House of Commons Library Research Paper 09/53 repeats the London error on pages 7 and 14. The 33 local returns on page 46 give 479,037 Conservative votes and 1,751,026 valid votes in London. Pages 6 and 50 confirm 15,136,932 valid votes in Great Britain and Gibraltar."
+        }
+      ]
+    },
+    "gb:election:european-parliament:2004": {
+      "election_date": "2004-06-10",
+      "turnout_basis": "unverified",
+      "turnout_percent": 38.52,
+      "valid_ballots": 17007880,
+      "electoral_districts": 12,
+      "candidate_basis": "unverified",
+      "seats": 78,
+      "districts": {
+        "NE": {
+          "name": "North East",
+          "list_vote_target": "list",
+          "valid_ballots": 780491,
+          "elected_candidates": 3
+        },
+        "NW": {
+          "name": "North West",
+          "list_vote_target": "list",
+          "valid_ballots": 2115163,
+          "elected_candidates": 9
+        },
+        "YH": {
+          "name": "Yorkshire and the Humber",
+          "list_vote_target": "list",
+          "valid_ballots": 1573201,
+          "elected_candidates": 6
+        },
+        "EM": {
+          "name": "East Midlands",
+          "list_vote_target": "list",
+          "valid_ballots": 1406703,
+          "elected_candidates": 6
+        },
+        "WM": {
+          "name": "West Midlands",
+          "list_vote_target": "list",
+          "valid_ballots": 1437035,
+          "elected_candidates": 7
+        },
+        "E": {
+          "name": "East of England",
+          "list_vote_target": "list",
+          "valid_ballots": 1510224,
+          "elected_candidates": 7
+        },
+        "L": {
+          "name": "London",
+          "list_vote_target": "list",
+          "valid_ballots": 1885449,
+          "elected_candidates": 9
+        },
+        "SE": {
+          "name": "South East",
+          "list_vote_target": "list",
+          "valid_ballots": 2207417,
+          "elected_candidates": 10
+        },
+        "SW": {
+          "name": "South West",
+          "list_vote_target": "list",
+          "valid_ballots": 1448417,
+          "elected_candidates": 7
+        },
+        "W": {
+          "name": "Wales",
+          "list_vote_target": "list",
+          "valid_ballots": 917686,
+          "elected_candidates": 4
+        },
+        "S": {
+          "name": "Scotland",
+          "list_vote_target": "list",
+          "valid_ballots": 1176817,
+          "elected_candidates": 7
+        },
+        "NI": {
+          "name": "Northern Ireland",
+          "list_vote_target": "candidate",
+          "turnout_denominator": 1072669,
+          "voters": 554744,
+          "turnout_percent": 51.72,
+          "valid_ballots": 549277,
+          "candidates": 7,
+          "elected_candidates": 3
+        }
+      },
+      "results": {
+        "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+        "district_votes_source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Conservative Party",
+            "kind": "party",
+            "district_votes": {
+              "NE": 144969,
+              "NW": 509446,
+              "YH": 387369,
+              "EM": 371359,
+              "WM": 392937,
+              "E": 465526,
+              "L": 504941,
+              "SE": 776370,
+              "SW": 457371,
+              "W": 177771,
+              "S": 209028,
+              "NI": 0
+            },
+            "district_seats": {
+              "NE": 1,
+              "NW": 3,
+              "YH": 2,
+              "EM": 2,
+              "WM": 3,
+              "E": 3,
+              "L": 3,
+              "SE": 4,
+              "SW": 3,
+              "W": 1,
+              "S": 2,
+              "NI": 0
+            },
+            "votes": 4397087,
+            "seats": 27
+          },
+          {
+            "name": "Labour Party",
+            "kind": "party",
+            "district_votes": {
+              "NE": 266057,
+              "NW": 576388,
+              "YH": 413213,
+              "EM": 294918,
+              "WM": 336613,
+              "E": 244929,
+              "L": 466584,
+              "SE": 301398,
+              "SW": 209908,
+              "W": 297810,
+              "S": 310865,
+              "NI": 0
+            },
+            "district_seats": {
+              "NE": 1,
+              "NW": 3,
+              "YH": 2,
+              "EM": 1,
+              "WM": 2,
+              "E": 1,
+              "L": 3,
+              "SE": 1,
+              "SW": 1,
+              "W": 2,
+              "S": 2,
+              "NI": 0
+            },
+            "votes": 3718683,
+            "seats": 19
+          },
+          {
+            "name": "UK Independence Party",
+            "kind": "party",
+            "district_votes": {
+              "NE": 94887,
+              "NW": 257158,
+              "YH": 228666,
+              "EM": 366498,
+              "WM": 251366,
+              "E": 296160,
+              "L": 232633,
+              "SE": 431111,
+              "SW": 326784,
+              "W": 96677,
+              "S": 78828,
+              "NI": 0
+            },
+            "district_seats": {
+              "NE": 0,
+              "NW": 1,
+              "YH": 1,
+              "EM": 2,
+              "WM": 1,
+              "E": 2,
+              "L": 1,
+              "SE": 2,
+              "SW": 2,
+              "W": 0,
+              "S": 0,
+              "NI": 0
+            },
+            "votes": 2660768,
+            "seats": 12
+          },
+          {
+            "name": "Liberal Democrats",
+            "kind": "party",
+            "district_votes": {
+              "NE": 138791,
+              "NW": 335063,
+              "YH": 244607,
+              "EM": 181964,
+              "WM": 197479,
+              "E": 211378,
+              "L": 288790,
+              "SE": 338342,
+              "SW": 265619,
+              "W": 96116,
+              "S": 154178,
+              "NI": 0
+            },
+            "district_seats": {
+              "NE": 1,
+              "NW": 2,
+              "YH": 1,
+              "EM": 1,
+              "WM": 1,
+              "E": 1,
+              "L": 1,
+              "SE": 2,
+              "SW": 1,
+              "W": 0,
+              "S": 1,
+              "NI": 0
+            },
+            "votes": 2452327,
+            "seats": 12
+          },
+          {
+            "name": "Green Party",
+            "kind": "party",
+            "district_votes": {
+              "NE": 37247,
+              "NW": 117393,
+              "YH": 90337,
+              "EM": 76633,
+              "WM": 73991,
+              "E": 84068,
+              "L": 158986,
+              "SE": 173351,
+              "SW": 103821,
+              "W": 32761,
+              "S": 0,
+              "NI": 0
+            },
+            "district_seats": {
+              "NE": 0,
+              "NW": 0,
+              "YH": 0,
+              "EM": 0,
+              "WM": 0,
+              "E": 0,
+              "L": 1,
+              "SE": 1,
+              "SW": 0,
+              "W": 0,
+              "S": 0,
+              "NI": 0
+            },
+            "votes": 948588,
+            "seats": 2
+          },
+          {
+            "name": "British National Party",
+            "kind": "party",
+            "district_votes": {
+              "NE": 50249,
+              "NW": 134959,
+              "YH": 126538,
+              "EM": 91860,
+              "WM": 107794,
+              "E": 65557,
+              "L": 76152,
+              "SE": 64877,
+              "SW": 43653,
+              "W": 27135,
+              "S": 19427,
+              "NI": 0
+            },
+            "district_seats": {
+              "NE": 0,
+              "NW": 0,
+              "YH": 0,
+              "EM": 0,
+              "WM": 0,
+              "E": 0,
+              "L": 0,
+              "SE": 0,
+              "SW": 0,
+              "W": 0,
+              "S": 0,
+              "NI": 0
+            },
+            "votes": 808201,
+            "seats": 0
+          },
+          {
+            "name": "Respect",
+            "kind": "party",
+            "district_votes": {
+              "NE": 8633,
+              "NW": 24636,
+              "YH": 29865,
+              "EM": 20009,
+              "WM": 34704,
+              "E": 13904,
+              "L": 91175,
+              "SE": 13426,
+              "SW": 10437,
+              "W": 5427,
+              "S": 0,
+              "NI": 0
+            },
+            "district_seats": {
+              "NE": 0,
+              "NW": 0,
+              "YH": 0,
+              "EM": 0,
+              "WM": 0,
+              "E": 0,
+              "L": 0,
+              "SE": 0,
+              "SW": 0,
+              "W": 0,
+              "S": 0,
+              "NI": 0
+            },
+            "votes": 252216,
+            "seats": 0
+          },
+          {
+            "name": "Scottish National Party",
+            "kind": "party",
+            "district_votes": {
+              "NE": 0,
+              "NW": 0,
+              "YH": 0,
+              "EM": 0,
+              "WM": 0,
+              "E": 0,
+              "L": 0,
+              "SE": 0,
+              "SW": 0,
+              "W": 0,
+              "S": 231505,
+              "NI": 0
+            },
+            "district_seats": {
+              "NE": 0,
+              "NW": 0,
+              "YH": 0,
+              "EM": 0,
+              "WM": 0,
+              "E": 0,
+              "L": 0,
+              "SE": 0,
+              "SW": 0,
+              "W": 0,
+              "S": 2,
+              "NI": 0
+            },
+            "votes": 231505,
+            "seats": 2
+          },
+          {
+            "name": "Democratic Unionist Party",
+            "kind": "party",
+            "district_votes": {
+              "NE": 0,
+              "NW": 0,
+              "YH": 0,
+              "EM": 0,
+              "WM": 0,
+              "E": 0,
+              "L": 0,
+              "SE": 0,
+              "SW": 0,
+              "W": 0,
+              "S": 0,
+              "NI": 175761
+            },
+            "district_seats": {
+              "NE": 0,
+              "NW": 0,
+              "YH": 0,
+              "EM": 0,
+              "WM": 0,
+              "E": 0,
+              "L": 0,
+              "SE": 0,
+              "SW": 0,
+              "W": 0,
+              "S": 0,
+              "NI": 1
+            },
+            "votes": 175761,
+            "seats": 1
+          },
+          {
+            "name": "Plaid Cymru",
+            "kind": "party",
+            "district_votes": {
+              "NE": 0,
+              "NW": 0,
+              "YH": 0,
+              "EM": 0,
+              "WM": 0,
+              "E": 0,
+              "L": 0,
+              "SE": 0,
+              "SW": 0,
+              "W": 159888,
+              "S": 0,
+              "NI": 0
+            },
+            "district_seats": {
+              "NE": 0,
+              "NW": 0,
+              "YH": 0,
+              "EM": 0,
+              "WM": 0,
+              "E": 0,
+              "L": 0,
+              "SE": 0,
+              "SW": 0,
+              "W": 1,
+              "S": 0,
+              "NI": 0
+            },
+            "votes": 159888,
+            "seats": 1
+          },
+          {
+            "name": "Sinn Féin",
+            "kind": "party",
+            "district_votes": {
+              "NE": 0,
+              "NW": 0,
+              "YH": 0,
+              "EM": 0,
+              "WM": 0,
+              "E": 0,
+              "L": 0,
+              "SE": 0,
+              "SW": 0,
+              "W": 0,
+              "S": 0,
+              "NI": 144541
+            },
+            "district_seats": {
+              "NE": 0,
+              "NW": 0,
+              "YH": 0,
+              "EM": 0,
+              "WM": 0,
+              "E": 0,
+              "L": 0,
+              "SE": 0,
+              "SW": 0,
+              "W": 0,
+              "S": 0,
+              "NI": 1
+            },
+            "votes": 144541,
+            "seats": 1
+          },
+          {
+            "name": "Ulster Unionist Party",
+            "kind": "party",
+            "district_votes": {
+              "NE": 0,
+              "NW": 0,
+              "YH": 0,
+              "EM": 0,
+              "WM": 0,
+              "E": 0,
+              "L": 0,
+              "SE": 0,
+              "SW": 0,
+              "W": 0,
+              "S": 0,
+              "NI": 91164
+            },
+            "district_seats": {
+              "NE": 0,
+              "NW": 0,
+              "YH": 0,
+              "EM": 0,
+              "WM": 0,
+              "E": 0,
+              "L": 0,
+              "SE": 0,
+              "SW": 0,
+              "W": 0,
+              "S": 0,
+              "NI": 1
+            },
+            "votes": 91164,
+            "seats": 1
+          },
+          {
+            "name": "SDLP (Social Democratic & Labour Party)",
+            "kind": "party",
+            "district_votes": {
+              "NE": 0,
+              "NW": 0,
+              "YH": 0,
+              "EM": 0,
+              "WM": 0,
+              "E": 0,
+              "L": 0,
+              "SE": 0,
+              "SW": 0,
+              "W": 0,
+              "S": 0,
+              "NI": 87559
+            },
+            "district_seats": {
+              "NE": 0,
+              "NW": 0,
+              "YH": 0,
+              "EM": 0,
+              "WM": 0,
+              "E": 0,
+              "L": 0,
+              "SE": 0,
+              "SW": 0,
+              "W": 0,
+              "S": 0,
+              "NI": 0
+            },
+            "votes": 87559,
+            "seats": 0
+          },
+          {
+            "name": "Scottish Green Party",
+            "kind": "party",
+            "district_votes": {
+              "NE": 0,
+              "NW": 0,
+              "YH": 0,
+              "EM": 0,
+              "WM": 0,
+              "E": 0,
+              "L": 0,
+              "SE": 0,
+              "SW": 0,
+              "W": 0,
+              "S": 79695,
+              "NI": 0
+            },
+            "district_seats": {
+              "NE": 0,
+              "NW": 0,
+              "YH": 0,
+              "EM": 0,
+              "WM": 0,
+              "E": 0,
+              "L": 0,
+              "SE": 0,
+              "SW": 0,
+              "W": 0,
+              "S": 0,
+              "NI": 0
+            },
+            "votes": 79695,
+            "seats": 0
+          },
+          {
+            "name": "Scottish Socialist Party",
+            "kind": "party",
+            "district_votes": {
+              "NE": 0,
+              "NW": 0,
+              "YH": 0,
+              "EM": 0,
+              "WM": 0,
+              "E": 0,
+              "L": 0,
+              "SE": 0,
+              "SW": 0,
+              "W": 0,
+              "S": 61356,
+              "NI": 0
+            },
+            "district_seats": {
+              "NE": 0,
+              "NW": 0,
+              "YH": 0,
+              "EM": 0,
+              "WM": 0,
+              "E": 0,
+              "L": 0,
+              "SE": 0,
+              "SW": 0,
+              "W": 0,
+              "S": 0,
+              "NI": 0
+            },
+            "votes": 61356,
+            "seats": 0
+          },
+          {
+            "name": "Socialist Environmental Alliance",
+            "kind": "party",
+            "district_votes": {
+              "NE": 0,
+              "NW": 0,
+              "YH": 0,
+              "EM": 0,
+              "WM": 0,
+              "E": 0,
+              "L": 0,
+              "SE": 0,
+              "SW": 0,
+              "W": 0,
+              "S": 0,
+              "NI": 9172
+            },
+            "district_seats": {
+              "NE": 0,
+              "NW": 0,
+              "YH": 0,
+              "EM": 0,
+              "WM": 0,
+              "E": 0,
+              "L": 0,
+              "SE": 0,
+              "SW": 0,
+              "W": 0,
+              "S": 0,
+              "NI": 0
+            },
+            "votes": 9172,
+            "seats": 0
+          },
+          {
+            "name": "Green Party (Northern Ireland)",
+            "kind": "party",
+            "district_votes": {
+              "NE": 0,
+              "NW": 0,
+              "YH": 0,
+              "EM": 0,
+              "WM": 0,
+              "E": 0,
+              "L": 0,
+              "SE": 0,
+              "SW": 0,
+              "W": 0,
+              "S": 0,
+              "NI": 4810
+            },
+            "district_seats": {
+              "NE": 0,
+              "NW": 0,
+              "YH": 0,
+              "EM": 0,
+              "WM": 0,
+              "E": 0,
+              "L": 0,
+              "SE": 0,
+              "SW": 0,
+              "W": 0,
+              "S": 0,
+              "NI": 0
+            },
+            "votes": 4810,
+            "seats": 0
+          }
+        ],
+        "independents": {
+          "district_votes": {
+            "NE": 0,
+            "NW": 0,
+            "YH": 0,
+            "EM": 0,
+            "WM": 0,
+            "E": 0,
+            "L": 0,
+            "SE": 0,
+            "SW": 0,
+            "W": 0,
+            "S": 0,
+            "NI": 36270
+          },
+          "district_seats": {
+            "NE": 0,
+            "NW": 0,
+            "YH": 0,
+            "EM": 0,
+            "WM": 0,
+            "E": 0,
+            "L": 0,
+            "SE": 0,
+            "SW": 0,
+            "W": 0,
+            "S": 0,
+            "NI": 0
+          },
+          "votes": 36270,
+          "seats": 0
+        },
+        "unclassified_nominations": {
+          "district_votes": {
+            "NE": 39658,
+            "NW": 160120,
+            "YH": 52606,
+            "EM": 3462,
+            "WM": 42151,
+            "E": 128702,
+            "L": 66188,
+            "SE": 108542,
+            "SW": 30824,
+            "W": 24101,
+            "S": 31935,
+            "NI": 0
+          },
+          "district_seats": {
+            "NE": 0,
+            "NW": 0,
+            "YH": 0,
+            "EM": 0,
+            "WM": 0,
+            "E": 0,
+            "L": 0,
+            "SE": 0,
+            "SW": 0,
+            "W": 0,
+            "S": 0,
+            "NI": 0
+          },
+          "votes": 688289,
+          "seats": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "turnout_basis",
+          "source": "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv",
+          "checked_on": "2026-12-31",
+          "comment": "The European Parliament reports 38.52%. The Commons paper reports 38.4% using valid votes. Its two electorate figures both give 38.52% after adding Northern Ireland. National participation, rejections and the turnout denominator remain unverified."
+        },
+        {
+          "field": "candidate_basis",
+          "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+          "checked_on": "2026-12-31",
+          "comment": "We verified the seven candidates in Northern Ireland and all winning positions in the other eleven regions. Complete candidate totals in those regions remain unverified."
+        },
+        {
+          "field": "results",
+          "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+          "checked_on": "2026-12-31",
+          "comment": "The eleven closed-list regions report 688,289 votes as Others after separating the Scottish Socialist Party. The breakdown by list and independent is incomplete. Each regional remainder is below the final winning quotient. The independent total covers the separately identified Northern Ireland candidate only."
+        },
+        {
+          "field": "results",
+          "source": "https://web.archive.org/web/20040704150128id_/http://www.parliament.uk:80/commons/lib/research/rp2004/rp04-050.pdf",
+          "checked_on": "2026-12-31",
+          "comment": "Pages 15 and 54–55 reverse the fifth and sixth North West awards. The 43 local rows give 257,158 for UKIP and 509,446 for the Conservatives. UKIP precedes the second Conservative quotient of 254,723. The winners and their positions within each list agree. Page 55 repeats the SNP heading above the twelve UKIP members."
         }
       ]
     }

@@ -34,7 +34,25 @@
     "https://www.kiesraad.nl/actueel/nieuws/2009/06/11/restzetels-en-lijstencombinaties-verkiezing-europees-parlement",
     "https://www.kiesraad.nl/actueel/nieuws/2009/06/11/verkiezing-europees-parlement-aantallen-kandidaten-en-man-vrouwverdeling",
     "https://www.kiesraad.nl/copyright",
-    "https://results.elections.europa.eu/data-sheets/json/2009-2014/election-results/nl.json"
+    "https://results.elections.europa.eu/data-sheets/json/2009-2014/election-results/nl.json",
+    "https://www.verkiezingsuitslagen.nl/verkiezingen/detail/EP20040610",
+    "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP20040610/stemregio/663249",
+    "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP20040610/gemeenten",
+    "https://www.verkiezingsuitslagen.nl/verkiezingen/detail/EP20040610/664170",
+    "https://www.verkiezingsuitslagen.nl/Info/Copyright",
+    "https://www.kiesraad.nl/actueel/nieuws/2004/06/10/bekendmaking-uitslag-verkiezingen-europees-parlement",
+    "https://www.kiesraad.nl/actueel/nieuws/2004/04/28/deelnemende-partijen-verkiezing-europees-parlement",
+    "https://www.parlement.com/nieuws/200405/nummering-lijsten-voor-verkiezingen-europees-parlement-vastgesteld",
+    "https://www.parlement.com/kandidatenlijsten-verkiezingen-europees-parlement-2004",
+    "https://www.parlement.com/nieuws/200406/definitieve-uitslag-ep-verkiezingen-drie-kandidaten-naar-brussel-door-voorkeurstemmen",
+    "https://www.parlement.com/verkiezingen-en-zetelverdeling-europees-parlement-2004-nederland",
+    "https://results.elections.europa.eu/data-sheets/json/2004-2009/election-results/nl.json",
+    "https://results.elections.europa.eu/data-sheets/csv/2004-2009/election-results/parties.csv",
+    "https://www.kiesraad.nl/verkiezingen/europees-parlement/kandidaatstelling/stukken-kandidaatstelling",
+    "https://zoek.officielebekendmakingen.nl/stb-1989-423.pdf",
+    "https://www.kiesraad.nl/actueel/nieuws/2004/05/04/kiesraad-keurt-kandidatenlijsten-voor-verkiezing-europees-parlement-goed",
+    "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989",
+    "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0006.02/DOC_2"
   ],
   "elections": {
     "nl:election:european-parliament:2019": {
@@ -828,6 +846,189 @@
           "source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip"
         }
       ]
+    },
+    "nl:election:european-parliament:2004": {
+      "election_date": "2004-06-10",
+      "list_vote_target": "candidate",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 12168878,
+      "voters": 4777121,
+      "turnout_percent": 39.26,
+      "valid_ballots": 4765677,
+      "invalid_ballots": 11444,
+      "electoral_districts": 1,
+      "candidate_basis": "stood",
+      "seats": 27,
+      "districts": {
+        "1": {
+          "name": "Nederland",
+          "elected_candidates": 27,
+          "turnout_denominator": 12168878,
+          "voters": 4777121,
+          "turnout_percent": 39.26,
+          "valid_ballots": 4765677,
+          "candidates": 276
+        }
+      },
+      "results": {
+        "source": "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP20040610/stemregio/663249",
+        "candidates_source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "CDA - Europese Volkspartij",
+            "kind": "party_or_association",
+            "list_number": 1,
+            "votes": 1164431,
+            "seats": 7,
+            "candidates": 30
+          },
+          {
+            "name": "P.v.d.A./Europese Sociaaldemocraten",
+            "kind": "party_or_association",
+            "list_number": 2,
+            "votes": 1124549,
+            "seats": 7,
+            "candidates": 18
+          },
+          {
+            "name": "VVD – Europese Liberaal-Democraten",
+            "kind": "party_or_association",
+            "list_number": 3,
+            "votes": 629198,
+            "seats": 4,
+            "candidates": 30
+          },
+          {
+            "name": "GROENLINKS",
+            "kind": "party_or_association",
+            "list_number": 4,
+            "votes": 352201,
+            "seats": 2,
+            "candidates": 17
+          },
+          {
+            "name": "ChristenUnie/SGP",
+            "kind": "party_or_association",
+            "list_number": 5,
+            "votes": 279880,
+            "seats": 2,
+            "candidates": 20
+          },
+          {
+            "name": "Democraten 66 (D66)",
+            "kind": "party_or_association",
+            "list_number": 6,
+            "votes": 202502,
+            "seats": 1,
+            "candidates": 14
+          },
+          {
+            "name": "SP (Socialistische Partij)",
+            "kind": "party_or_association",
+            "list_number": 7,
+            "votes": 332326,
+            "seats": 2,
+            "candidates": 29
+          },
+          {
+            "name": "Democratisch Europa",
+            "kind": "party_or_association",
+            "list_number": 8,
+            "votes": 8780,
+            "seats": 0,
+            "candidates": 8
+          },
+          {
+            "name": "LEEFBAAR EUROPA",
+            "kind": "party_or_association",
+            "list_number": 9,
+            "votes": 9144,
+            "seats": 0,
+            "candidates": 7
+          },
+          {
+            "name": "Partij voor het Noorden",
+            "kind": "party_or_association",
+            "list_number": 10,
+            "votes": 18234,
+            "seats": 0,
+            "candidates": 30
+          },
+          {
+            "name": "Nieuw Rechts",
+            "kind": "party_or_association",
+            "list_number": 11,
+            "votes": 15732,
+            "seats": 0,
+            "candidates": 25
+          },
+          {
+            "name": "Europa Transparant",
+            "kind": "party_or_association",
+            "list_number": 12,
+            "votes": 349156,
+            "seats": 2,
+            "candidates": 20
+          },
+          {
+            "name": "Lijst Pim Fortuyn (LPF)",
+            "kind": "party_or_association",
+            "list_number": 13,
+            "votes": 121509,
+            "seats": 0,
+            "candidates": 7
+          },
+          {
+            "name": "Partij voor de Dieren",
+            "kind": "party_or_association",
+            "list_number": 14,
+            "votes": 153432,
+            "seats": 0,
+            "candidates": 19
+          },
+          {
+            "name": "Respect.Nu",
+            "kind": "party_or_association",
+            "list_number": 15,
+            "votes": 4603,
+            "seats": 0,
+            "candidates": 2
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "candidates",
+          "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989",
+          "checked_on": "2026-12-31",
+          "comment": "The 276 entries come from a published transcription. All 15 candidate vote sums match the national return. We could not check the original register or the declaration of 15 June."
+        },
+        {
+          "field": "results",
+          "source": "https://www.kiesraad.nl/actueel/nieuws/2004/05/04/kiesraad-keurt-kandidatenlijsten-voor-verkiezing-europees-parlement-goed",
+          "checked_on": "2026-12-31",
+          "comment": "The Kiesraad approved the lists on 3 May. Its notice gives all 15 numbers, labels and lead candidates. For the other 19 winners we used the display spellings in the vote tables. The printed ballot spellings remain unverified."
+        },
+        {
+          "field": "results",
+          "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0006.02/DOC_2",
+          "checked_on": "2026-12-31",
+          "comment": "We calculated the 27 initial awards from the candidate votes and list totals. The European Parliament’s December decision on credentials corroborates the names."
+        },
+        {
+          "field": "invalid_ballots",
+          "source": "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP20040610/stemregio/663249",
+          "checked_on": "2026-12-31",
+          "comment": "The national CSV puts all 11,444 papers outside the valid vote under blank ballots. The twelve provinces report 11,428 blanks and the separate non-provincial return reports 16 invalid ballots. We combined them."
+        }
+      ],
+      "candidates": 276
     }
   }
 }

@@ -306,6 +306,7 @@
             "additionalProperties": false,
             "required": ["source", "parties"],
             "oneOf": [{"required": ["independents"]}, {"required": ["combined_nominations"]}],
+            "dependentRequired": {"unclassified_nominations": ["independents"]},
             "dependentSchemas": {
               "combined_nominations": {
                 "properties": {"other_lists": {"items": {"properties": {"kind": {"not": {"const": "joint_list"}}}}}}
@@ -349,6 +350,15 @@
                 }
               },
               "independents": {"$ref": "#/$defs/nominationTotals"},
+              "unclassified_nominations": {
+                "$ref": "#/$defs/nominationTotals",
+                "description": "Remaining votes reported together for other lists and individual nominations. No seats awarded.",
+                "required": ["district_votes", "district_seats"],
+                "properties": {
+                  "seats": {"const": 0},
+                  "district_seats": {"additionalProperties": {"const": 0}}
+                }
+              },
               "combined_nominations": {
                 "$ref": "#/$defs/nominationTotals",
                 "description": "Joint lists and individual nominations counted together where the official results do not separate them."

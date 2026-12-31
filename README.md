@@ -192,7 +192,7 @@ Czech turnout counts envelopes issued. Of the 740 registered candidates, 708 rem
 
 ## European Parliament in 2004
 
-The [25-country inventory](docs/EP-2004.md) covers the dates, turnout and all 732 seats. We verified 417 initial winners across [Estonia](#estonia) and 18 other countries. Latvia adds nine seats verified by list only.
+The [25-country inventory](docs/EP-2004.md) covers the dates, turnout and all 732 seats. We verified 633 initial winners across [Estonia](#estonia) and 23 other countries.
 
 | Country | Poll | Voters | Valid ballots | Candidates | Seats | Checks |
 | --- | --- | ---: | ---: | ---: | ---: | --- |
@@ -203,20 +203,24 @@ The [25-country inventory](docs/EP-2004.md) covers the dates, turnout and all 73
 | [Denmark](data/dk.json) | 13 June | 1,921,541 | 1,894,346 | 142 | 14 | [Ministry count](docs/DK-EP-2004.md) |
 | [Finland](data/fi.json) | 13 June | 1,666,932 | 1,656,584 | 227 | 14 | [National returns](docs/FI-EP-2004.md) |
 | [France](data/fr.json) | 12–13 June | 17,752,603 | 17,167,358 | 3,458 | 78 | [Official declaration](docs/FR-EP-2004.md) |
+| [Greece](data/gr.json) | 13 June | 6,283,637 | 6,122,632 | — | 24 | [Ministry and election report](docs/GR-EP-2004.md) |
 | [Hungary](data/hu.json) | 13 June | 3,097,657 | 3,075,450 | — | 24 | [OVB declaration](docs/HU-EP-2004.md) |
 | [Ireland](data/ie.json) | 11 June | 1,841,335 | 1,780,768 | 44 | 13 | [Constituency returns](docs/IE-EP-2004.md) |
-| [Latvia](data/lv.json) | 12 June | 577,879 | 571,364 | 245 | 9 | [Allocation by list](docs/LV-EP-2004.md) |
+| [Italy](data/it.json) | 12–13 June | 35,717,655 | 32,516,246 | — | 78 | [Official declaration](docs/IT-EP-2004.md) |
+| [Latvia](data/lv.json) | 12 June | 577,879 | 571,364 | 245 | 9 | [CVK Decision 37](docs/LV-EP-2004.md) |
 | [Lithuania](data/lt.json) | 13 June | 1,284,050 | 1,207,070 | 241 | 13 | [VRK results](docs/LT-EP-2004.md) |
 | [Luxembourg](data/lu.json) | 13 June | 209,689 | 192,185 | 84 | 6 | [Final count](docs/LU-EP-2004.md) |
 | [Malta](data/mt.json) | 12 June | 250,691 | 245,722 | 27 | 5 | [Transfer counts](docs/MT-EP-2004.md) |
+| [Netherlands](data/nl.json) | 10 June | 4,777,121 | 4,765,677 | 276 | 27 | [Kiesraad and preference votes](docs/NL-EP-2004.md) |
 | [Poland](data/pl.json) | 13 June | 6,258,550 | 6,091,531 | 1,887 | 54 | [PKW protocol](docs/PL-EP-2004.md) |
 | [Portugal](data/pt.json) | 13 June | 3,404,782 | 3,270,116 | 311 | 24 | [CNE map](docs/PT-EP-2004.md) |
 | [Slovakia](data/sk.json) | 13 June | 714,508 | 701,595 | — | 14 | [Statistical Office](docs/SK-EP-2004.md) |
 | [Slovenia](data/si.json) | 13 June | 461,879 | 435,869 | 91 | 7 | [DVK results](docs/SI-EP-2004.md) |
 | [Spain](data/es.json) | 13 June | 15,666,507 | 15,512,282 | 1,674 | 54 | [BOE returns](docs/ES-EP-2004.md) |
 | [Sweden](data/se.json) | 13 June | 2,584,464 | 2,512,069 | 372 | 19 | [National decision](docs/SE-EP-2004.md) |
+| [United Kingdom](data/gb.json) | 10 June | Unknown | 17,007,880 | — | 78 | [Commons and ARK counts](docs/GB-EP-2004.md) |
 
-Latvia’s figures count registered positions and votes credited to lists. The number of valid envelopes remains unverified.
+Latvia’s figures count registered positions and votes credited to lists. CVK Decision 37 names all nine winners. The number of valid envelopes and individual preference scores remain unverified.
 
 Czech turnout counts envelopes issued. Three exclusions left 806 eligible candidates in 809 positions. The Finnish totals include voters abroad. The Irish valid ballots count first preferences, with the outcomes determined after transfers.
 
@@ -229,6 +233,12 @@ Lithuania counted two valid votes separately from its 60 reporting areas. In Lux
 Belgium’s count covers principal candidates only. Cyprus had 52 candidates on lists and seven independents. Malta counted 27 candidates over 18 rounds. Slovakia’s five winning lists had 67 candidates. The total for all 17 lists remains unverified.
 
 France’s amended register contains 169 constituency lists. We used the constituency returns that agree with the proclamation. Poland’s 203 district lists include two different nominations numbered 20 in separate districts. The voter count excludes 3,145 invalid ballot papers.
+
+In Greece the five winning lists returned 24 members in list order. In Italy the 15 July declaration identifies 78 winners after district choices and withdrawals. The valid total counts votes credited to lists. The national and district figures differ by one voter and by 152 blank and invalid papers.
+
+In the Netherlands the 7,260 municipal rows reproduce all 15 list totals. The 276 individual vote counts also reproduce these totals. We reconstructed 21 awards by preference and six in list order. The original declaration remains unchecked.
+
+The United Kingdom returned 75 members from closed lists and three by single transferable vote in Northern Ireland. The 688,289 votes left unclassified by the regional tables could not change any seat.
 
 ## Estonia
 
@@ -257,15 +267,16 @@ In 2013, the [215 council reports](docs/CONTRIBUTING.md#2013-municipal-group-cov
 
 ## Parliamentary and assembly results
 
-Where present, `results` gives the source and three groups. For [mixed-member elections](docs/LT.md#definitions-and-ballot-coverage), read each ballot separately.
+Where present, `results` gives the source and vote totals by nomination type. For [mixed-member elections](docs/LT.md#definitions-and-ballot-coverage), read each ballot separately.
 
 In Finland from 1966 and Latvia from 1993, `district_votes` and `district_seats` split each result by constituency. The `district_candidates` counts start in 1966 for Finland and 1995 for Latvia. Finland in 1966 has 1,038 nominations for 1,020 candidates (`candidate_basis: list_entries`). Latvia in 2010 has 1,234 registrations after one exclusion in Kurzeme. The published results retain all 1,235 original positions. Latvia recorded 1,765 entries for 1,007 candidates in 1995 and 1,958 entries for 1,081 candidates in 1998. Distinct counts by list remain unknown. For Latvia in 2002 and 2006, sum `district_candidates` for constituency entries and `candidates` across lists for distinct people. The Latvian `list_number` applies nationally. For 1993 the [official draw](docs/LV.md#initial-allocation-for-5-and-6-june-1993) confirms all 23 numbers. The rows retain the archive order. A Finnish joint list number applies within its constituency.
 
 - `parties` contains Estonian results keyed by [registration ID](https://github.com/poliitika/parties/blob/main/data/ee.json) from 1999 onward.
 - `other_lists` contains election-time lists without a verified registration ID. The `kind` can be `alliance`, `joint_list`, `party` or `party_or_association`. The last covers historical groups and the combined category in Estonia's 1992 source, as well as Latvian ballot lists and two Finnish categories, KESK/LKP in 1983 and Vihreät in 1987. In Finland in 2023, keep the 22 party labels and five joint lists separate. Parties can pool votes for seat allocation within a constituency.
 - `independents` gives the combined results of independent candidates. Where Finland groups other nominations together, `combined_nominations` replaces `independents`. It counts as one category when summing the results. It cannot identify a specific ballot list.
+- In the [United Kingdom in 2004](docs/GB-EP-2004.md), `unclassified_nominations` counts votes that the return groups together for smaller lists and individual nominations. Add these votes separately from the known independent result in Northern Ireland. This group received no seats.
 
-Sum `votes` and `seats` across all three groups to reproduce credited votes and initial seats. See the [2024 election notes](#european-parliament-in-2024) for valid votes outside the lists and ballots with several votes. Sum `candidates` when the group counts are available. `results.candidates_source` cites the candidate counts. These count candidacies, not party members or distinct people across elections. The absence of an ID does not imply zero votes.
+Sum `votes` and `seats` across all reported groups to reproduce credited votes and initial seats. See the [2024 election notes](#european-parliament-in-2024) for valid votes outside the lists and ballots with several votes. Sum `candidates` when the group counts are available. `results.candidates_source` cites the candidate counts. These count candidacies, not party members or distinct people across elections. The absence of an ID does not imply zero votes.
 
 Use the election's `name` for display, not the current register name. The same legal entity can run under different names. `seats` counts mandates won at the election, not later parliamentary membership. For a party's vote share, divide `votes` by `valid_ballots`.
 
@@ -344,6 +355,10 @@ For 2004 we checked the national decisions and vote tables of [Lithuania’s Cen
 We used the 2004 returns of [Belgium’s federal election authority](docs/BE-EP-2004.md#identities-and-reuse), [Poland’s National Electoral Commission](docs/PL-EP-2004.md#reuse) and the [Statistical Office of the Slovak Republic](docs/SK-EP-2004.md#reuse). For [France](docs/FR-EP-2004.md#identity-and-reuse) we checked the Ministère de l’intérieur’s constituency returns under Licence Ouverte 1.0 and DILA’s Journal officiel under Licence Ouverte 2.0.
 
 For [Cyprus in 2004](docs/CY-EP-2004.md#reuse) we combined polling centre returns from the Ministry of the Interior under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and used the Cyprus Mail’s report of the winners. We checked all 18 counts in the [University of Malta’s Malta Elections project](docs/MT-EP-2004.md#identity-and-reuse). The university requests credit for research and non-commercial use and permission for commercial use of project material.
+
+For [Greece in 2004](docs/GR-EP-2004.md#identity-check) we used the Ministry of the Interior’s results preserved by Arquivo.pt and the election report in Ta Nea. For the [United Kingdom](docs/GB-EP-2004.md#identity-and-reuse) we checked the House of Commons Library’s Research Paper 04/50 and ARK’s Northern Ireland count. [Italy’s declaration](docs/IT-EP-2004.md#identity-and-reuse) comes from the Gazzetta Ufficiale. We checked the Italian Wikipedia contributors’ national and district vote tables against ParlGov. See the [cited revisions](docs/IT-EP-2004.md#district-votes-and-turnout) and [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+For [Latvia in 2004](docs/LV-EP-2004.md#sources-and-reuse) we checked the Central Election Commission’s returns, the nominations and Decision 37 published in Latvijas Vēstnesis. For the [Netherlands](docs/NL-EP-2004.md#individual-awards) we compared the Kiesraad’s CC0 results with the candidate tables by English and Dutch Wikipedia contributors. Adaptations of those tables remain under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 We selected and reformatted election facts from the Department of Housing, Local Government and Heritage’s [2004](https://data.gov.ie/dataset/2004-european-parliament-election-results), [2009](https://data.gov.ie/dataset/2009-european-parliament-election-results) and [2024 European Parliament election results](https://data.gov.ie/dataset/2024-european-parliament-election-results). The department publishes the data under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The same licence applies to adaptations of that material.
 

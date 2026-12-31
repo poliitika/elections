@@ -222,7 +222,8 @@
     "https://www.vestnesis.lv/ta/id/88789",
     "https://www.vestnesis.lv/ta/id/88790",
     "https://www.vestnesis.lv/ta/id/88791",
-    "https://results.elections.europa.eu/data-sheets/json/2004-2009/election-results/lv.json"
+    "https://results.elections.europa.eu/data-sheets/json/2004-2009/election-results/lv.json",
+    "https://www.vestnesis.lv/ta/id/90580"
   ],
   "retrieved_on": "2026-12-31",
   "elections": {
@@ -1724,7 +1725,7 @@
         },
         {
           "field": "results",
-          "comment": "List 16 has a question mark in the archive index where the Gazette prints a dash. We use the label in the national results. The return confirms seats by list. Individual awards remain unverified.",
+          "comment": "List 16 has a question mark in the archive index where the Gazette prints a dash. We use the label in the national results.",
           "source": "https://arhivs.cvk.lv/lv/ep-2004-kandidatu-saraksti/",
           "checked_on": "2026-12-31"
         }

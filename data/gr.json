@@ -154,9 +154,222 @@
     "https://www.protothema.gr/naked-city/genikes-eidiseis/article/31780/h-n-tzabella-epikefalhs-sto-pshfodeltio-toy-laos/",
     "https://www.protothema.gr/naked-city/genikes-eidiseis/article/31779/to-eyropshfodeltio-ton-oikologon-prasinon/",
     "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/",
-    "https://www.protothema.gr/naked-city/genikes-eidiseis/article/34811/oi-eklegmenoi-ellhnes-eyroboyleytes/"
+    "https://www.protothema.gr/naked-city/genikes-eidiseis/article/34811/oi-eklegmenoi-ellhnes-eyroboyleytes/",
+    "https://arquivo.pt/textextracted?m=http%3A%2F%2Feklogesapps.ypes.gr%2Fekloges%2Fcontent%2Fgr%2Felec_data%2F2004UE_epi_res.asp%2F20190606182958",
+    "https://www.europarl.europa.eu/RegData/docs_autres_institutions/commission_europeenne/sec/2006/1646/COM_SEC(2006)1646_EN.pdf",
+    "https://results.elections.europa.eu/data-sheets/json/2004-2009/election-results/el.json",
+    "https://results.elections.europa.eu/data-sheets/csv/2004-2009/election-results/parties.csv",
+    "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/",
+    "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0006.02/DOC_1",
+    "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0005.02/DOC_2",
+    "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0006.02/DOC_2"
   ],
   "elections": {
+    "gr:election:european-parliament:2004": {
+      "election_date": "2004-06-13",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 9938863,
+      "voters": 6283637,
+      "turnout_percent": 63.22,
+      "valid_ballots": 6122632,
+      "invalid_ballots": 161005,
+      "electoral_districts": 1,
+      "candidate_basis": "unverified",
+      "voting_districts": 19646,
+      "seats": 24,
+      "districts": {
+        "1": {
+          "name": "Επικράτεια",
+          "elected_candidates": 24,
+          "turnout_denominator": 9938863,
+          "voters": 6283637,
+          "turnout_percent": 63.22,
+          "valid_ballots": 6122632
+        }
+      },
+      "results": {
+        "source": "https://arquivo.pt/textextracted?m=http%3A%2F%2Feklogesapps.ypes.gr%2Fekloges%2Fcontent%2Fgr%2Felec_data%2F2004UE_epi_res.asp%2F20190606182958",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "N.Δ.",
+            "kind": "party_or_association",
+            "votes": 2633574,
+            "seats": 11
+          },
+          {
+            "name": "ΠA.ΣO.K",
+            "kind": "party_or_association",
+            "votes": 2083327,
+            "seats": 8
+          },
+          {
+            "name": "K.K.E.",
+            "kind": "party_or_association",
+            "votes": 580396,
+            "seats": 3
+          },
+          {
+            "name": "ΣYN",
+            "kind": "party_or_association",
+            "votes": 254447,
+            "seats": 1
+          },
+          {
+            "name": "ΛΑ.Ο.Σ.",
+            "kind": "party_or_association",
+            "votes": 252429,
+            "seats": 1
+          },
+          {
+            "name": "Γυν.Ευρ.",
+            "kind": "party_or_association",
+            "votes": 46565,
+            "seats": 0
+          },
+          {
+            "name": "Δ.Π.Ε.",
+            "kind": "party_or_association",
+            "votes": 44541,
+            "seats": 0
+          },
+          {
+            "name": "Οικ.Πρασ.",
+            "kind": "party_or_association",
+            "votes": 40873,
+            "seats": 0
+          },
+          {
+            "name": "Εν.Κεντρ.",
+            "kind": "party_or_association",
+            "votes": 34511,
+            "seats": 0
+          },
+          {
+            "name": "Βεργής",
+            "kind": "party_or_association",
+            "votes": 32956,
+            "seats": 0
+          },
+          {
+            "name": "M-Λ KKE",
+            "kind": "party_or_association",
+            "votes": 21220,
+            "seats": 0
+          },
+          {
+            "name": "Ελλ.Μετ.",
+            "kind": "party_or_association",
+            "votes": 15243,
+            "seats": 0
+          },
+          {
+            "name": "ΔΗΣΟΚ",
+            "kind": "party_or_association",
+            "votes": 13627,
+            "seats": 0
+          },
+          {
+            "name": "ΜΕΡ.Α.",
+            "kind": "party_or_association",
+            "votes": 13387,
+            "seats": 0
+          },
+          {
+            "name": "Αντ.Συμμ.",
+            "kind": "party_or_association",
+            "votes": 11938,
+            "seats": 0
+          },
+          {
+            "name": "ΑΣΚΕ",
+            "kind": "party_or_association",
+            "votes": 11598,
+            "seats": 0
+          },
+          {
+            "name": "Πατ.Συμ.",
+            "kind": "party_or_association",
+            "votes": 10618,
+            "seats": 0
+          },
+          {
+            "name": "Ουρ.Τόξο",
+            "kind": "party_or_association",
+            "votes": 6176,
+            "seats": 0
+          },
+          {
+            "name": "Οραμα",
+            "kind": "party_or_association",
+            "votes": 5996,
+            "seats": 0
+          },
+          {
+            "name": "ΟΑΚΚΕ",
+            "kind": "party_or_association",
+            "votes": 5090,
+            "seats": 0
+          },
+          {
+            "name": "Ευρ.Συμπ",
+            "kind": "party_or_association",
+            "votes": 3791,
+            "seats": 0
+          },
+          {
+            "name": "Οικ.Εναλ.",
+            "kind": "party_or_association",
+            "votes": 284,
+            "seats": 0
+          },
+          {
+            "name": "Χριστ.",
+            "kind": "party_or_association",
+            "votes": 45,
+            "seats": 0
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "candidate_basis",
+          "checked_on": "2026-12-31",
+          "comment": "The Ministry gives votes and seats for all 23 lists. The list sizes and total number of candidates remain unverified.",
+          "source": "https://arquivo.pt/textextracted?m=http%3A%2F%2Feklogesapps.ypes.gr%2Fekloges%2Fcontent%2Fgr%2Felec_data%2F2004UE_epi_res.asp%2F20190606182958"
+        },
+        {
+          "field": "invalid_ballots",
+          "checked_on": "2026-12-31",
+          "comment": "The Ministry combines invalid and blank ballots in one count.",
+          "source": "https://arquivo.pt/textextracted?m=http%3A%2F%2Feklogesapps.ypes.gr%2Fekloges%2Fcontent%2Fgr%2Felec_data%2F2004UE_epi_res.asp%2F20190606182958"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "The order and abbreviations follow the archived Ministry return. Official list numbers remain unverified.",
+          "source": "https://arquivo.pt/textextracted?m=http%3A%2F%2Feklogesapps.ypes.gr%2Fekloges%2Fcontent%2Fgr%2Felec_data%2F2004UE_epi_res.asp%2F20190606182958"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "Ta Nea numbered the 24 initial winners by list. The original ballots and full proclamation remain unverified.",
+          "source": "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "On 14 December Parliament validated 24 Greek mandates notified by the national authorities. Annex I corroborates the 24 names but gives no original list positions.",
+          "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0005.02/DOC_2"
+        }
+      ]
+    },
     "gr:election:european-parliament:2009": {
       "election_date": "2009-06-07",
       "list_vote_target": "list",

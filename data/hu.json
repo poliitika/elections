@@ -94,7 +94,13 @@
     "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv",
     "https://results.elections.europa.eu/data-sheets/csv/2009-2014/election-results/parties.csv",
     "https://results.elections.europa.eu/data-sheets/csv/2009-2014/election-results/results-parties/results-parties-hu.csv",
-    "https://results.elections.europa.eu/data-sheets/csv/2009-2014/election-results/seats-breakdown-parties/hu.csv"
+    "https://results.elections.europa.eu/data-sheets/csv/2009-2014/election-results/seats-breakdown-parties/hu.csv",
+    "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes",
+    "https://magyarkozlony.hu/hivatalos-lapok/54c4a50de96786c27af353f11ceb7f061ddbf7cc/dokumentumok/ad2f2c3314bee26bae9592f97ffb834d12bccf9a/letoltes",
+    "https://magyarkozlony.hu/hivatalos-lapok/4faf97262e06f8cfd50729bb23a606949c1bf1ed/dokumentumok/dc940de7c5dbd0e1ef8d3d151f66089ccc064e55/letoltes",
+    "https://magyarkozlony.hu/hivatalos-lapok/bb6bb04faae02c8131e5512127f39751edd14065/dokumentumok/ff34d1e4a8033c133a1d7c5ad8266a3c7ff0ca4b/letoltes",
+    "https://results.elections.europa.eu/data-sheets/csv/2004-2009/election-results/parties.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/2004-2009/election-results/seats-breakdown-parties/hu.csv"
   ],
   "retrieved_on": "2026-12-31",
   "elections": {
@@ -599,6 +605,110 @@
           "checked_on": "2026-12-31",
           "comment": "The eight accepted lists contain 330 positions with no recorded withdrawals. Two non-winning positions on separate lists have identical spellings. All 22 winning names are unique in the register.",
           "source": "https://static.valasztas.hu/ep09vt/l1.html"
+        }
+      ]
+    },
+    "hu:election:european-parliament:2004": {
+      "election_date": "2004-06-13",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 8046247,
+      "voters": 3097657,
+      "turnout_percent": 38.5,
+      "valid_ballots": 3075450,
+      "invalid_ballots": 20729,
+      "electoral_districts": 1,
+      "voting_districts": 10872,
+      "candidate_basis": "unverified",
+      "seats": 24,
+      "districts": {
+        "1": {
+          "name": "Magyarország",
+          "allocated_seats": 24,
+          "elected_candidates": 24,
+          "turnout_denominator": 8046247,
+          "voters": 3097657,
+          "turnout_percent": 38.5,
+          "valid_ballots": 3075450
+        }
+      },
+      "results": {
+        "source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "MDF",
+            "kind": "party",
+            "votes": 164025,
+            "seats": 1
+          },
+          {
+            "name": "SZABAD DEMOKRATÁK SZÖVETSÉGE",
+            "kind": "party",
+            "votes": 237908,
+            "seats": 2
+          },
+          {
+            "name": "MAGYAR SZOCIALISTA PÁRT",
+            "kind": "party",
+            "votes": 1054921,
+            "seats": 9
+          },
+          {
+            "name": "FIDESZ",
+            "kind": "party",
+            "votes": 1457750,
+            "seats": 12
+          },
+          {
+            "name": "SZOCIÁLDEMOKRATA PÁRT",
+            "kind": "party",
+            "votes": 12196,
+            "seats": 0
+          },
+          {
+            "name": "MNSZ",
+            "kind": "party",
+            "votes": 20226,
+            "seats": 0
+          },
+          {
+            "name": "MIÉP",
+            "kind": "party",
+            "votes": 72203,
+            "seats": 0
+          },
+          {
+            "name": "MUNKÁSPÁRT",
+            "kind": "party",
+            "votes": 56221,
+            "seats": 0
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "candidate_basis",
+          "checked_on": "2026-12-31",
+          "comment": "Decision 89/2004 names all 24 initial winners and gives their original positions. The full candidate register and list sizes remain unverified.",
+          "source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes"
+        },
+        {
+          "field": "voters",
+          "checked_on": "2026-12-31",
+          "comment": "The final return records 3,097,657 participants and 3,096,179 ballot papers. The shortfall of 1,478 is separate from the 20,729 invalid papers.",
+          "source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "Tables 4 and 6 give list identifiers and results. The identifiers do not establish the order drawn for the ballot. List numbers are omitted.",
+          "source": "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes"
         }
       ]
     }

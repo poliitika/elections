@@ -53,6 +53,7 @@ class CountryTest(unittest.TestCase):
                     elif key in ('ee:election:assembly:1919', 'lt:election:parliament:2008',
                                  'hr:election:european-parliament:2014',
                                  'hr:election:european-parliament:2019', 'hr:election:european-parliament:2024',
+                                 'hu:election:european-parliament:2004',
                                  'hu:election:european-parliament:2009', 'hu:election:european-parliament:2014',
                                  'hu:election:european-parliament:2019', 'hu:election:european-parliament:2024',
                                  'si:election:european-parliament:2009', 'si:election:european-parliament:2014',
@@ -60,7 +61,7 @@ class CountryTest(unittest.TestCase):
                                  'bg:election:european-parliament:2009', 'bg:election:european-parliament:2014',
                                  'bg:election:european-parliament:2019', 'bg:election:european-parliament:2024'):
                         gap = {'ee': 396, 'lt': 10, 'hr': {'2014': 320, '2019': 390, '2024': 224}.get(key[-4:]),
-                               'hu': {'2009': 831, '2014': 765, '2019': 1304, '2024': 4829}.get(key[-4:]),
+                               'hu': {'2004': 1478, '2009': 831, '2014': 765, '2019': 1304, '2024': 4829}.get(key[-4:]),
                                'bg': {'2009': -2, '2014': -23, '2019': -4, '2024': -568}.get(key[-4:]),
                                'si': {'2009': 78, '2014': 314, '2019': 161, '2024': 263}.get(key[-4:])}[cc]
                         self.assertEqual(row['voters'] - row['valid_ballots'] - row['invalid_ballots'], gap)
@@ -91,7 +92,7 @@ class CountryTest(unittest.TestCase):
             ('at', 2009, 8, 17, 272), ('be', 2009, 29, 22, 246), ('cz', 2009, 33, 22, 708), ('lu', 2009, 8, 6, 48),
             ('es', 2009, 35, 50, 1750), ('fr', 2009, 73, 72, 3089), ('ie', 2009, 7, 12, 44), ('pl', 2009, 12, 50, 1293),
             ('pt', 2009, 13, 22, 286), ('si', 2009, 12, 7, 81),
-            ('cz', 2004, 31, 24, 806), ('ie', 2004, 7, 13, 44),
+            ('cz', 2004, 31, 24, 806), ('ie', 2004, 7, 13, 44), ('pt', 2004, 13, 24, 311),
         ]:
             with self.subTest(country=cc, year=year):
                 data = json.loads((ROOT / f'data/{cc}.json').read_text(encoding='utf-8'))
@@ -169,6 +170,10 @@ class CountryTest(unittest.TestCase):
                     self.assertEqual(sum(v > 0 for g in groups for v in g['district_candidates'].values()), 132)
                     self.assertEqual([(g['list_number'], g['seats']) for g in groups if g['seats']],
                                      [(2, 3), (6, 7), (9, 25), (10, 15)])
+                if year == 2004 and cc == 'pt':
+                    self.assertEqual(row['candidate_basis'], 'list_entries')
+                    self.assertEqual([(g['list_number'], g['candidates']) for g in groups if g['candidates'] != 24],
+                                     [(10, 23)])
                 if year == 2004 and cc == 'cz':
                     self.assertEqual(row['valid_envelopes'], 2344290)
                     self.assertEqual({g['list_number'] for g in groups}, set(range(1, 33)) - {27})
@@ -319,7 +324,8 @@ class CountryTest(unittest.TestCase):
 
     def test_european_list_results_2004_to_2019(self):
         for cc, year, lists, seats, candidates, votes in [
-                ('fi', 2004, 14, 14, 227, 1656584),
+                ('dk', 2004, 9, 14, 142, 1894346), ('fi', 2004, 14, 14, 227, 1656584),
+                ('hu', 2004, 8, 24, None, 3075450),
                 ('bg', 2009, 13, 17, 215, 2576442),
                 ('cy', 2009, 8, 6, 47, 306325), ('dk', 2009, 9, 13, 102, 2342128),
                 ('fi', 2009, 13, 13, 241, 1664831), ('gr', 2009, 27, 22, None, 5127896),

@@ -46,7 +46,13 @@
     "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf",
     "https://results.elections.europa.eu/data-sheets/csv/2009-2014/election-results/seats-breakdown-parties/dk.csv",
     "https://results.elections.europa.eu/data-sheets/csv/2009-2014/election-results/parties.csv",
-    "https://results.elections.europa.eu/data-sheets/csv/2009-2014/election-results/results-parties/results-parties-dk.csv"
+    "https://results.elections.europa.eu/data-sheets/csv/2009-2014/election-results/results-parties/results-parties-dk.csv",
+    "https://www.valg.im.dk/publikationer/europa-parlamentsvalget-den-13-juni-2004",
+    "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf",
+    "https://www.retsinformation.dk/eli/lta/2004/52",
+    "https://www.retsinformation.dk/eli/lta/2003/763",
+    "https://results.elections.europa.eu/data-sheets/csv/2004-2009/election-results/seats-breakdown-parties/dk.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/2004-2009/election-results/parties.csv"
   ],
   "retrieved_on": "2026-12-31",
   "elections": {
@@ -510,6 +516,115 @@
           "checked_on": "2026-12-31",
           "source": "https://results.elections.europa.eu/data-sheets/csv/2009-2014/election-results/results-parties/results-parties-dk.csv",
           "comment": "The European Parliament vote shares differ from the shares of valid votes in the national return. We use Statistics Denmark’s final vote counts in tables 2 and 18. The two sources agree on the seat totals."
+        }
+      ]
+    },
+    "dk:election:european-parliament:2004": {
+      "election_date": "2004-06-13",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 4012663,
+      "voters": 1921541,
+      "turnout_percent": 47.89,
+      "valid_ballots": 1894346,
+      "candidates": 142,
+      "invalid_ballots": 27195,
+      "electoral_districts": 1,
+      "candidate_basis": "stood",
+      "seats": 14,
+      "districts": {
+        "DK": {
+          "name": "Danmark",
+          "allocated_seats": 14,
+          "elected_candidates": 14,
+          "turnout_denominator": 4012663,
+          "voters": 1921541,
+          "turnout_percent": 47.89,
+          "valid_ballots": 1894346,
+          "candidates": 142
+        }
+      },
+      "results": {
+        "source": "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf",
+        "candidates_source": "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Socialdemokratiet",
+            "kind": "party",
+            "votes": 618412,
+            "seats": 5,
+            "candidates": 16
+          },
+          {
+            "name": "Det Radikale Venstre",
+            "kind": "party",
+            "votes": 120473,
+            "seats": 1,
+            "candidates": 16
+          },
+          {
+            "name": "Det Konservative Folkeparti",
+            "kind": "party",
+            "votes": 214972,
+            "seats": 1,
+            "candidates": 18
+          },
+          {
+            "name": "SF - Socialistisk Folkeparti",
+            "kind": "party",
+            "votes": 150766,
+            "seats": 1,
+            "candidates": 18
+          },
+          {
+            "name": "JuniBevægelsen - Mod Union",
+            "kind": "party",
+            "votes": 171927,
+            "seats": 1,
+            "candidates": 19
+          },
+          {
+            "name": "Kristendemokraterne",
+            "kind": "party",
+            "votes": 24286,
+            "seats": 0,
+            "candidates": 14
+          },
+          {
+            "name": "Folkebevægelsen mod EU",
+            "kind": "party",
+            "votes": 97986,
+            "seats": 1,
+            "candidates": 20
+          },
+          {
+            "name": "Dansk Folkeparti",
+            "kind": "party",
+            "votes": 128789,
+            "seats": 1,
+            "candidates": 12
+          },
+          {
+            "name": "Venstre, Danmarks Liberale Parti",
+            "kind": "party",
+            "votes": 366735,
+            "seats": 3,
+            "candidates": 9
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "source": "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf",
+          "comment": "Table 33 identifies elected candidates and substitutes by rank. The original candidate register and printed ballot order remain unverified. The winning candidacies therefore omit ballot numbers."
         }
       ]
     }

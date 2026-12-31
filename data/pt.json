@@ -37,7 +37,29 @@
     "https://www.eleicoes.mai.gov.pt/europeias2009/data/PartiesCandidates",
     "https://www.eleicoes.mai.gov.pt/europeias2009/data/Parties",
     "https://results.elections.europa.eu/data-sheets/json/turnout.json",
-    "https://results.elections.europa.eu/data-sheets/json/2009-2014/election-results/pt.json"
+    "https://results.elections.europa.eu/data-sheets/json/2009-2014/election-results/pt.json",
+    "https://www.cne.pt/content/eleicoes-para-o-parlamento-europeu-2004",
+    "https://www.cne.pt/sites/default/files/dl/resultados_pe_2004.pdf",
+    "https://www.cne.pt/sites/default/files/dl/ce_pe2004.pdf",
+    "https://www.cne.pt/sites/default/files/dl/sorteio_pe2004.pdf",
+    "https://www.cne.pt/sites/default/files/dl/2004_pe_resultados_distrito.pdf",
+    "https://www.cne.pt/sites/default/files/dl/legis_lepe_2004.pdf",
+    "https://www.cne.pt/sites/default/files/dl/legis_lear2002.pdf",
+    "https://results.elections.europa.eu/data-sheets/json/2004-2009/election-results/pt.json",
+    "https://www.eleicoes.mai.gov.pt/europeias2004/concorrentes.html",
+    "https://www.eleicoes.mai.gov.pt/europeias2004/pnd.html",
+    "https://www.eleicoes.mai.gov.pt/europeias2004/ppm.html",
+    "https://www.eleicoes.mai.gov.pt/europeias2004/pnr.html",
+    "https://www.eleicoes.mai.gov.pt/europeias2004/forpor.html",
+    "https://www.eleicoes.mai.gov.pt/europeias2004/be.html",
+    "https://www.eleicoes.mai.gov.pt/europeias2004/pda.html",
+    "https://www.eleicoes.mai.gov.pt/europeias2004/mpt.html",
+    "https://www.eleicoes.mai.gov.pt/europeias2004/cdu.html",
+    "https://www.eleicoes.mai.gov.pt/europeias2004/pctp.html",
+    "https://www.eleicoes.mai.gov.pt/europeias2004/ps.html",
+    "https://www.eleicoes.mai.gov.pt/europeias2004/ph.html",
+    "https://www.eleicoes.mai.gov.pt/europeias2004/md.html",
+    "https://www.eleicoes.mai.gov.pt/europeias2004/pous.html"
   ],
   "retrieved_on": "2026-12-31",
   "elections": {
@@ -768,6 +790,162 @@
           "checked_on": "2026-12-31",
           "comment": "Each of the 13 lists had 22 regular candidates. The count excludes 77 substitutes.",
           "source": "https://www.eleicoes.mai.gov.pt/europeias2009/data/PartiesCandidates"
+        }
+      ]
+    },
+    "pt:election:european-parliament:2004": {
+      "election_date": "2004-06-13",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 8821456,
+      "voters": 3404782,
+      "turnout_percent": 38.6,
+      "valid_ballots": 3270116,
+      "candidates": 311,
+      "invalid_ballots": 134666,
+      "candidate_basis": "list_entries",
+      "electoral_districts": 1,
+      "seats": 24,
+      "districts": {
+        "1": {
+          "name": "Portugal",
+          "allocated_seats": 24,
+          "elected_candidates": 24,
+          "turnout_denominator": 8821456,
+          "voters": 3404782,
+          "turnout_percent": 38.6,
+          "valid_ballots": 3270116,
+          "candidates": 311
+        }
+      },
+      "results": {
+        "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_2004.pdf",
+        "candidates_source": "https://www.eleicoes.mai.gov.pt/europeias2004/concorrentes.html",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Nova Democracia",
+            "kind": "party",
+            "list_number": 1,
+            "votes": 33833,
+            "seats": 0,
+            "candidates": 24
+          },
+          {
+            "name": "Partido Popular Monárquico",
+            "kind": "party",
+            "list_number": 2,
+            "votes": 15454,
+            "seats": 0,
+            "candidates": 24
+          },
+          {
+            "name": "Partido Nacional Renovador",
+            "kind": "party",
+            "list_number": 3,
+            "votes": 8405,
+            "seats": 0,
+            "candidates": 24
+          },
+          {
+            "name": "Força Portugal",
+            "kind": "alliance",
+            "list_number": 4,
+            "votes": 1132769,
+            "seats": 9,
+            "candidates": 24
+          },
+          {
+            "name": "Bloco de Esquerda",
+            "kind": "party",
+            "list_number": 5,
+            "votes": 167313,
+            "seats": 1,
+            "candidates": 24
+          },
+          {
+            "name": "Partido Democrático do Atlântico",
+            "kind": "party",
+            "list_number": 6,
+            "votes": 5588,
+            "seats": 0,
+            "candidates": 24
+          },
+          {
+            "name": "MPT — Partido da Terra",
+            "kind": "party",
+            "list_number": 7,
+            "votes": 13671,
+            "seats": 0,
+            "candidates": 24
+          },
+          {
+            "name": "CDU — Coligação Democrática Unitária",
+            "kind": "alliance",
+            "list_number": 8,
+            "votes": 309401,
+            "seats": 2,
+            "candidates": 24
+          },
+          {
+            "name": "Partido Comunista dos Trabalhadores Portugueses",
+            "kind": "party",
+            "list_number": 9,
+            "votes": 36294,
+            "seats": 0,
+            "candidates": 24
+          },
+          {
+            "name": "Partido Socialista",
+            "kind": "party",
+            "list_number": 10,
+            "votes": 1516001,
+            "seats": 12,
+            "candidates": 23
+          },
+          {
+            "name": "Partido Humanista",
+            "kind": "party",
+            "list_number": 11,
+            "votes": 13272,
+            "seats": 0,
+            "candidates": 24
+          },
+          {
+            "name": "Movimento Pelo Doente",
+            "kind": "party",
+            "list_number": 12,
+            "votes": 13840,
+            "seats": 0,
+            "candidates": 24
+          },
+          {
+            "name": "Partido Operário de Unidade Socialista",
+            "kind": "party",
+            "list_number": 13,
+            "votes": 4275,
+            "seats": 0,
+            "candidates": 24
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "invalid_ballots",
+          "checked_on": "2026-12-31",
+          "comment": "The total combines 87,442 blank ballots and 47,224 null ballots.",
+          "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_2004.pdf"
+        },
+        {
+          "field": "candidates",
+          "checked_on": "2026-12-31",
+          "comment": "The ministry publishes 311 regular list entries and 89 substitutes. Twelve lists show 24 regular positions each. List 10 ends at 23 despite the statutory requirement of 24 at filing. The reason is unverified. Only published regular positions are counted.",
+          "source": "https://www.eleicoes.mai.gov.pt/europeias2004/ps.html"
         }
       ]
     }

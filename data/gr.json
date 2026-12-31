@@ -162,9 +162,248 @@
     "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/",
     "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0006.02/DOC_1",
     "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0005.02/DOC_2",
-    "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0006.02/DOC_2"
+    "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0006.02/DOC_2",
+    "https://arquivo.pt/textextracted?m=http%3A%2F%2Feklogesapps.ypes.gr%2Fekloges%2Fcontent%2Fgr%2Felec_data%2F1999UE_epi_res.asp%2F20190606183151",
+    "https://results.elections.europa.eu/data-sheets/json/1999-2004/election-results/el.json",
+    "https://results.elections.europa.eu/data-sheets/csv/1999-2004/election-results/parties.csv",
+    "https://ikarianews.gr/archives/47561",
+    "https://publications.europa.eu/resource/cellar/164a4184-9685-435f-9413-b59309c55ba7.0005.01/DOC_1",
+    "https://publications.europa.eu/resource/cellar/164a4184-9685-435f-9413-b59309c55ba7.0006.01/DOC_1"
   ],
   "elections": {
+    "gr:election:european-parliament:1999": {
+      "election_date": "1999-06-13",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 9555326,
+      "voters": 6712684,
+      "turnout_percent": 70.25,
+      "valid_ballots": 6428696,
+      "invalid_ballots": 283988,
+      "electoral_districts": 1,
+      "candidate_basis": "unverified",
+      "voting_districts": 18625,
+      "seats": 25,
+      "districts": {
+        "1": {
+          "name": "Επικράτεια",
+          "elected_candidates": 25,
+          "turnout_denominator": 9555326,
+          "voters": 6712684,
+          "turnout_percent": 70.25,
+          "valid_ballots": 6428696
+        }
+      },
+      "results": {
+        "source": "https://arquivo.pt/textextracted?m=http%3A%2F%2Feklogesapps.ypes.gr%2Fekloges%2Fcontent%2Fgr%2Felec_data%2F1999UE_epi_res.asp%2F20190606183151",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "N.Δ.",
+            "kind": "party_or_association",
+            "votes": 2314371,
+            "seats": 9
+          },
+          {
+            "name": "ΠA.ΣO.K",
+            "kind": "party_or_association",
+            "votes": 2115844,
+            "seats": 9
+          },
+          {
+            "name": "K.K.E.",
+            "kind": "party_or_association",
+            "votes": 557365,
+            "seats": 3
+          },
+          {
+            "name": "ΔH.K.KI.",
+            "kind": "party_or_association",
+            "votes": 440191,
+            "seats": 2
+          },
+          {
+            "name": "ΣYN",
+            "kind": "party_or_association",
+            "votes": 331928,
+            "seats": 2
+          },
+          {
+            "name": "Άνοιξη",
+            "kind": "party_or_association",
+            "votes": 146512,
+            "seats": 0
+          },
+          {
+            "name": "Φιλελ.",
+            "kind": "party_or_association",
+            "votes": 103962,
+            "seats": 0
+          },
+          {
+            "name": "Kυνηγοί",
+            "kind": "party_or_association",
+            "votes": 64194,
+            "seats": 0
+          },
+          {
+            "name": "Eν.Kεντ.",
+            "kind": "party_or_association",
+            "votes": 52512,
+            "seats": 0
+          },
+          {
+            "name": "Πρώτη Γρ.",
+            "kind": "party_or_association",
+            "votes": 48532,
+            "seats": 0
+          },
+          {
+            "name": "Kολλάτος",
+            "kind": "party_or_association",
+            "votes": 42456,
+            "seats": 0
+          },
+          {
+            "name": "Eλλ.Oικ.",
+            "kind": "party_or_association",
+            "votes": 30684,
+            "seats": 0
+          },
+          {
+            "name": "PAK",
+            "kind": "party_or_association",
+            "votes": 21274,
+            "seats": 0
+          },
+          {
+            "name": "M-Λ KKE",
+            "kind": "party_or_association",
+            "votes": 16782,
+            "seats": 0
+          },
+          {
+            "name": "Kομ.Eλλ.",
+            "kind": "party_or_association",
+            "votes": 16608,
+            "seats": 0
+          },
+          {
+            "name": "Oικ.Eν.Xατζ.",
+            "kind": "party_or_association",
+            "votes": 14335,
+            "seats": 0
+          },
+          {
+            "name": "ΛEYKO",
+            "kind": "party_or_association",
+            "votes": 14266,
+            "seats": 0
+          },
+          {
+            "name": "M.P.A.",
+            "kind": "party_or_association",
+            "votes": 10884,
+            "seats": 0
+          },
+          {
+            "name": "AΣKE",
+            "kind": "party_or_association",
+            "votes": 9840,
+            "seats": 0
+          },
+          {
+            "name": "Eλλ.Mετ.",
+            "kind": "party_or_association",
+            "votes": 7693,
+            "seats": 0
+          },
+          {
+            "name": "Oυρ.Tόξο",
+            "kind": "party_or_association",
+            "votes": 4951,
+            "seats": 0
+          },
+          {
+            "name": "OAKKE",
+            "kind": "party_or_association",
+            "votes": 4600,
+            "seats": 0
+          },
+          {
+            "name": "Aνθ.Δικ.",
+            "kind": "party_or_association",
+            "votes": 1201,
+            "seats": 0
+          },
+          {
+            "name": "Oικ.Eν.Σχίζ.",
+            "kind": "party_or_association",
+            "votes": 832,
+            "seats": 0
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        },
+        "unclassified_nominations": {
+          "votes": 56879,
+          "seats": 0,
+          "district_votes": {
+            "1": 56879
+          },
+          "district_seats": {
+            "1": 0
+          }
+        }
+      },
+      "flags": [
+        {
+          "field": "candidate_basis",
+          "checked_on": "2026-12-31",
+          "comment": "The list sizes and total number of candidates remain unverified. The Ministry groups several results under Λοιπά.",
+          "source": "https://arquivo.pt/textextracted?m=http%3A%2F%2Feklogesapps.ypes.gr%2Fekloges%2Fcontent%2Fgr%2Felec_data%2F1999UE_epi_res.asp%2F20190606183151"
+        },
+        {
+          "field": "invalid_ballots",
+          "checked_on": "2026-12-31",
+          "comment": "The Ministry combines invalid and blank ballots in one count.",
+          "source": "https://arquivo.pt/textextracted?m=http%3A%2F%2Feklogesapps.ypes.gr%2Fekloges%2Fcontent%2Fgr%2Felec_data%2F1999UE_epi_res.asp%2F20190606183151"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "We retained the 24 named rows in Ministry order. Official list numbers remain unverified. The Ministry reports 57,219 votes under Λοιπά, making the displayed sum 340 higher than the 6,428,696 valid votes.",
+          "source": "https://arquivo.pt/textextracted?m=http%3A%2F%2Feklogesapps.ypes.gr%2Fekloges%2Fcontent%2Fgr%2Felec_data%2F1999UE_epi_res.asp%2F20190606183151"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "The 24 named results account for 6,371,817 votes. The other seven figures in the Ikaria News return sum to the remaining 56,879, recorded under unclassified_nominations.",
+          "source": "https://ikarianews.gr/archives/47561"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "The Ministry and Parliament agree on all five seat counts. We used those published allocations. The official calculation of the second quota remains unverified.",
+          "source": "https://results.elections.europa.eu/data-sheets/json/1999-2004/election-results/el.json"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "The elected candidates table in Ikaria News gives the 25 winners by list. The original ballots and full court proclamation remain unverified.",
+          "source": "https://ikarianews.gr/archives/47561"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "The annex to the European Parliament decision of 15 December 1999 confirms 25 Greek mandates as at 20 July. It does not give the original list positions.",
+          "source": "https://publications.europa.eu/resource/cellar/164a4184-9685-435f-9413-b59309c55ba7.0005.01/DOC_1"
+        }
+      ]
+    },
     "gr:election:european-parliament:2004": {
       "election_date": "2004-06-13",
       "list_vote_target": "list",

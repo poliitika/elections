@@ -242,7 +242,7 @@ The United Kingdom returned 75 members from closed lists and three by single tra
 
 ## European Parliament in 1999
 
-The [15-country inventory](docs/EP-1999.md) accounts for all 626 seats. Twelve national results cover 415 initial winners.
+The [15-country inventory](docs/EP-1999.md) accounts for all 626 seats. Fourteen national results cover 527 initial winners.
 
 | Country | Poll | Voters | Valid ballots | Candidates | Seats | Checks |
 | --- | --- | ---: | ---: | ---: | ---: | --- |
@@ -251,7 +251,9 @@ The [15-country inventory](docs/EP-1999.md) accounts for all 626 seats. Twelve n
 | [Denmark](data/dk.json) | 10 June | 2,023,306 | 1,970,276 | 205 | 16 | [Alliances and personal votes](docs/DK-EP-1999.md) |
 | [Finland](data/fi.json) | 13 June | 1,248,122 | 1,242,303 | 140 | 16 | [Candidate totals and alliances](docs/FI-EP-1999.md) |
 | [France](data/fr.json) | 13 June | 18,766,155 | 17,647,172 | 1,740 | 87 | [Register and national proclamation](docs/FR-EP-1999.md) |
+| [Greece](data/gr.json) | 13 June | 6,712,684 | 6,428,696 | Unknown | 25 | [National allocation and reported winners](docs/GR-EP-1999.md) |
 | [Ireland](data/ie.json) | 11 June | 1,438,287 | 1,391,740 | 42 | 15 | [Four constituencies and 23 counts](docs/IE-EP-1999.md) |
+| [Italy](data/it.json) | 13 June | 34,376,467 | 31,062,426 | Unknown | 87 | [Five districts and two declarations](docs/IT-EP-1999.md) |
 | [Luxembourg](data/lu.json) | 13 June | 199,597 | 180,839 | 84 | 6 | [Two allocations and provisional rankings](docs/LU-EP-1999.md) |
 | [Netherlands](data/nl.json) | 10 June | 3,560,764 | 3,544,408 | 252 | 31 | [Registered positions and two preference changes](docs/NL-EP-1999.md) |
 | [Portugal](data/pt.json) | 13 June | 3,467,085 | 3,353,951 | Unknown | 25 | [National declaration](docs/PT-EP-1999.md) |
@@ -264,6 +266,8 @@ In Austria we calculated the 21 initial awards from official returns. The separa
 Belgium’s three college returns include 36,900 valid votes from the German-speaking college missing from the federal valid total. We used the winners declared on 1 July. In France the national commission counted 7,227 fewer valid votes than the Ministry. Both counts give the same allocation.
 
 In Finland the national voter total agrees with the regional and municipal returns. The voter subgroups add to one more. In Portugal the court excluded list 2 after the draw. We retained the other eleven numbers.
+
+In Greece the Ministry’s rows exceed the valid total by 340 votes. The seven other counts in Ikaria News reconcile the difference. Its list of winners agrees with the European Parliament decision. In Italy we used ParlGov for turnout and summed credited list votes across all five districts. The sources differ by 17,128 voters and 997 valid votes. We used both July notices to account for a winner who chose one of five districts.
 
 In the Netherlands the local returns fall twelve votes short on list 8. We used the national figure. The European Parliament confirmed the 31 names we reconstructed. Individual votes remain unverified. For Great Britain we used secondary regional tables. The UK total includes 84,872 votes that we could not split between lists and individual nominations.
 
@@ -303,7 +307,7 @@ In Finland from 1966 and Latvia from 1993, `district_votes` and `district_seats`
 - `parties` contains Estonian results keyed by [registration ID](https://github.com/poliitika/parties/blob/main/data/ee.json) from 1999 onward.
 - `other_lists` contains election-time lists without a verified registration ID. The `kind` can be `alliance`, `joint_list`, `party` or `party_or_association`. The last covers historical groups and the combined category in Estonia's 1992 source, as well as Latvian ballot lists and two Finnish categories, KESK/LKP in 1983 and Vihreät in 1987. In Finland in 2023, keep the 22 party labels and five joint lists separate. Parties can pool votes for seat allocation within a constituency.
 - `independents` gives the combined results of independent candidates. Where Finland groups other nominations together, `combined_nominations` replaces `independents`. It counts as one category when summing the results. It cannot identify a specific ballot list.
-- In the [United Kingdom in 2004](docs/GB-EP-2004.md), `unclassified_nominations` counts votes that the return groups together for smaller lists and individual nominations. Add these votes separately from the known independent result in Northern Ireland. This group received no seats.
+- In [Greece in 1999](docs/GR-EP-1999.md#national-return), `unclassified_nominations` covers the 56,879 valid votes left after the Ministry’s 24 named rows. In the United Kingdom in [1999](docs/GB-EP-1999.md) and [2004](docs/GB-EP-2004.md) it covers votes grouped together for smaller lists and individual nominations. Count these separately from known independent votes. None of these groups received seats.
 
 Sum `votes` and `seats` across all reported groups to reproduce credited votes and initial seats. See the [2024 election notes](#european-parliament-in-2024) for valid votes outside the lists and ballots with several votes. Sum `candidates` when the group counts are available. `results.candidates_source` cites the candidate counts. These count candidacies, not party members or distinct people across elections. The absence of an ID does not imply zero votes.
 
@@ -372,6 +376,8 @@ The published Riigikogu rates of 63.7% in 2019 and 63.5% in 2023 are not directl
 With `jsonschema` installed, run `python3 -B -m unittest discover -s tools` from this repository. Check out `parties` and `parliaments` alongside this repository to verify legal entity IDs, `term_id` links and election dates. Each link test is skipped if its corresponding repository is absent. The shared validator checks schema and flags. The shared timeline checks `assembly_id` links and polling dates against assembly openings. [Dataset checks](https://github.com/poliitika/.github#dataset-checks)
 
 ## License
+
+For 1999 we checked the [Greek Ministry return and Ikaria News](docs/GR-EP-1999.md#national-return) and the [Italian declarations in the Gazzetta Ufficiale](docs/IT-EP-1999.md#allocation-and-declared-winners). We compared [ParlGov and the national and district tables by Italian Wikipedia contributors](docs/IT-EP-1999.md#district-votes-and-turnout). Adaptations of those tables remain under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 For 1999 we used the [Belgian Chamber and federal election returns](docs/BE-EP-1999.md#reuse), [France’s Ministry of the Interior and DILA](docs/FR-EP-1999.md#identity-and-reuse) (Licence Ouverte 1.0 and 2.0 respectively), the [Kiesraad](docs/NL-EP-1999.md#comparing-elections) (CC0) and [ARK](docs/GB-EP-1999.md#identity-and-reuse). We checked [Dutch preference changes](docs/NL-EP-1999.md#individual-awards) and recalculated [British regional results](docs/GB-EP-1999.md#regional-votes-and-seats) using the cited revisions by Wikipedia contributors. Adaptations of those tables remain under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 

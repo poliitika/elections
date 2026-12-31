@@ -113,7 +113,27 @@
     "https://it.wikipedia.org/wiki/Speciale:Permalink/152740929",
     "https://it.wikipedia.org/wiki/Speciale:Permalink/153323411",
     "https://results.elections.europa.eu/data-sheets/csv/2004-2009/election-results/seats-breakdown-parties/it.csv",
-    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941-04-22;633~art5!vig=2004-06-13"
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941-04-22;633~art5!vig=2004-06-13",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art1!vig=1999-06-13",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art2!vig=1999-06-13",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art12!vig=1999-06-13",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art14!vig=1999-06-13",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art20!vig=1999-06-13",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art21!vig=1999-06-13",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art22!vig=1999-06-13",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art23!vig=1999-06-13",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art24!vig=1999-06-13",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art41!vig=1999-06-13",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941-04-22;633~art5!vig=1999-06-13",
+    "https://www.gazzettaufficiale.it/eli/gu/1999/04/13/85/sg/pdf",
+    "https://www.gazzettaufficiale.it/eli/id/1999/07/16/099A6058/sg",
+    "https://www.gazzettaufficiale.it/eli/id/1999/07/16/099A6059/sg",
+    "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+    "https://it.wikipedia.org/wiki/Speciale:Permalink/148558180",
+    "https://it.wikipedia.org/wiki/Speciale:Permalink/150621863",
+    "https://it.wikipedia.org/wiki/Speciale:Permalink/153323405",
+    "https://results.elections.europa.eu/data-sheets/csv/1999-2004/election-results/seats-breakdown-parties/it.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/1999-2004/election-results/parties.csv"
   ],
   "retrieved_on": "2026-12-31",
   "elections": {
@@ -2725,6 +2745,634 @@
           "checked_on": "2026-12-31",
           "source": "https://it.wikipedia.org/wiki/Speciale:Permalink/153323411",
           "comment": "The declaration combines six district II winners under one heading. The fifth belongs to the linguistic minority list. We kept the relative order of the other five."
+        }
+      ]
+    },
+    "it:election:european-parliament:1999": {
+      "election_date": "1999-06-13",
+      "list_vote_target": "list",
+      "turnout_denominator": 49278309,
+      "turnout_basis": "all_registered",
+      "voters": 34376467,
+      "turnout_percent": 69.76,
+      "valid_ballots": 31062426,
+      "valid_ballot_basis": "credited_list_votes",
+      "electoral_districts": 5,
+      "candidate_basis": "unverified",
+      "seats": 87,
+      "districts": {
+        "I": {
+          "name": "Italia nord-occidentale",
+          "allocated_seats": 23,
+          "elected_candidates": 26,
+          "valid_ballots": 8712856
+        },
+        "II": {
+          "name": "Italia nord-orientale",
+          "allocated_seats": 16,
+          "elected_candidates": 16,
+          "valid_ballots": 6353809
+        },
+        "III": {
+          "name": "Italia centrale",
+          "allocated_seats": 17,
+          "elected_candidates": 18,
+          "valid_ballots": 6146112
+        },
+        "IV": {
+          "name": "Italia meridionale",
+          "allocated_seats": 21,
+          "elected_candidates": 21,
+          "valid_ballots": 6784245
+        },
+        "V": {
+          "name": "Italia insulare",
+          "allocated_seats": 10,
+          "elected_candidates": 6,
+          "valid_ballots": 3065404
+        }
+      },
+      "results": {
+        "source": "https://it.wikipedia.org/wiki/Speciale:Permalink/148558180",
+        "district_votes_source": "https://it.wikipedia.org/wiki/Speciale:Permalink/150621863",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Forza Italia",
+            "kind": "party_or_association",
+            "votes": 7813948,
+            "district_votes": {
+              "I": 2574092,
+              "II": 1465430,
+              "III": 1238996,
+              "IV": 1693127,
+              "V": 842303
+            },
+            "seats": 22,
+            "district_seats": {
+              "I": 7,
+              "II": 4,
+              "III": 4,
+              "IV": 5,
+              "V": 2
+            }
+          },
+          {
+            "name": "Democratici di Sinistra",
+            "kind": "party_or_association",
+            "votes": 5387729,
+            "district_votes": {
+              "I": 1221331,
+              "II": 1257305,
+              "III": 1508984,
+              "IV": 1005090,
+              "V": 395019
+            },
+            "seats": 15,
+            "district_seats": {
+              "I": 3,
+              "II": 4,
+              "III": 4,
+              "IV": 3,
+              "V": 1
+            }
+          },
+          {
+            "name": "Alleanza Nazionale - Patto Segni",
+            "kind": "party_or_association",
+            "votes": 3194661,
+            "district_votes": {
+              "I": 581352,
+              "II": 530364,
+              "III": 948972,
+              "IV": 761853,
+              "V": 372120
+            },
+            "seats": 9,
+            "district_seats": {
+              "I": 2,
+              "II": 1,
+              "III": 3,
+              "IV": 2,
+              "V": 1
+            }
+          },
+          {
+            "name": "Lista Emma Bonino",
+            "kind": "party_or_association",
+            "votes": 2625881,
+            "district_votes": {
+              "I": 1042515,
+              "II": 650813,
+              "III": 463050,
+              "IV": 316016,
+              "V": 153487
+            },
+            "seats": 7,
+            "district_seats": {
+              "I": 3,
+              "II": 2,
+              "III": 1,
+              "IV": 1,
+              "V": 0
+            }
+          },
+          {
+            "name": "I Democratici",
+            "kind": "party_or_association",
+            "votes": 2402435,
+            "district_votes": {
+              "I": 632014,
+              "II": 512974,
+              "III": 380157,
+              "IV": 626313,
+              "V": 250977
+            },
+            "seats": 6,
+            "district_seats": {
+              "I": 2,
+              "II": 1,
+              "III": 1,
+              "IV": 2,
+              "V": 0
+            }
+          },
+          {
+            "name": "Lega Nord",
+            "kind": "party_or_association",
+            "votes": 1391595,
+            "district_votes": {
+              "I": 916886,
+              "II": 436091,
+              "III": 22131,
+              "IV": 13226,
+              "V": 3261
+            },
+            "seats": 4,
+            "district_seats": {
+              "I": 3,
+              "II": 1,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            }
+          },
+          {
+            "name": "Partito della Rifondazione Comunista",
+            "kind": "party_or_association",
+            "votes": 1327327,
+            "district_votes": {
+              "I": 375881,
+              "II": 234818,
+              "III": 364970,
+              "IV": 262419,
+              "V": 89239
+            },
+            "seats": 4,
+            "district_seats": {
+              "I": 1,
+              "II": 1,
+              "III": 1,
+              "IV": 1,
+              "V": 0
+            }
+          },
+          {
+            "name": "Partito Popolare Italiano",
+            "kind": "party_or_association",
+            "votes": 1316830,
+            "district_votes": {
+              "I": 215637,
+              "II": 192400,
+              "III": 234347,
+              "IV": 460404,
+              "V": 214042
+            },
+            "seats": 4,
+            "district_seats": {
+              "I": 1,
+              "II": 0,
+              "III": 1,
+              "IV": 1,
+              "V": 1
+            }
+          },
+          {
+            "name": "Centro Cristiano Democratico",
+            "kind": "party_or_association",
+            "votes": 805320,
+            "district_votes": {
+              "I": 100378,
+              "II": 97387,
+              "III": 159004,
+              "IV": 289207,
+              "V": 159344
+            },
+            "seats": 2,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 1,
+              "V": 1
+            }
+          },
+          {
+            "name": "Socialisti Democratici Italiani",
+            "kind": "party_or_association",
+            "votes": 670957,
+            "district_votes": {
+              "I": 111600,
+              "II": 77940,
+              "III": 138013,
+              "IV": 284434,
+              "V": 58970
+            },
+            "seats": 2,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 1,
+              "IV": 1,
+              "V": 0
+            }
+          },
+          {
+            "name": "Cristiani Democratici Uniti",
+            "kind": "party_or_association",
+            "votes": 669919,
+            "district_votes": {
+              "I": 192294,
+              "II": 157321,
+              "III": 96280,
+              "IV": 174490,
+              "V": 49534
+            },
+            "seats": 2,
+            "district_seats": {
+              "I": 1,
+              "II": 0,
+              "III": 0,
+              "IV": 1,
+              "V": 0
+            }
+          },
+          {
+            "name": "Partito dei Comunisti Italiani",
+            "kind": "party_or_association",
+            "votes": 622261,
+            "district_votes": {
+              "I": 187858,
+              "II": 97885,
+              "III": 170339,
+              "IV": 122772,
+              "V": 43407
+            },
+            "seats": 2,
+            "district_seats": {
+              "I": 1,
+              "II": 0,
+              "III": 1,
+              "IV": 0,
+              "V": 0
+            }
+          },
+          {
+            "name": "Federazione dei Verdi",
+            "kind": "party_or_association",
+            "votes": 548987,
+            "district_votes": {
+              "I": 159568,
+              "II": 135771,
+              "III": 101387,
+              "IV": 119503,
+              "V": 32758
+            },
+            "seats": 2,
+            "district_seats": {
+              "I": 1,
+              "II": 1,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            }
+          },
+          {
+            "name": "Udeur",
+            "kind": "party_or_association",
+            "votes": 498742,
+            "district_votes": {
+              "I": 35189,
+              "II": 17277,
+              "III": 36001,
+              "IV": 232407,
+              "V": 177868
+            },
+            "seats": 1,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 1,
+              "V": 0
+            }
+          },
+          {
+            "name": "Fiamma Tricolore",
+            "kind": "party_or_association",
+            "votes": 496030,
+            "district_votes": {
+              "I": 106851,
+              "II": 76806,
+              "III": 125831,
+              "IV": 138331,
+              "V": 48211
+            },
+            "seats": 1,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 1,
+              "V": 0
+            }
+          },
+          {
+            "name": "Rinnovamento Italiano",
+            "kind": "party_or_association",
+            "votes": 353890,
+            "district_votes": {
+              "I": 59178,
+              "II": 29654,
+              "III": 52179,
+              "IV": 139566,
+              "V": 73313
+            },
+            "seats": 1,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 1,
+              "V": 0
+            }
+          },
+          {
+            "name": "Partito Pensionati",
+            "kind": "party_or_association",
+            "votes": 233874,
+            "district_votes": {
+              "I": 97073,
+              "II": 60043,
+              "III": 34254,
+              "IV": 29081,
+              "V": 13423
+            },
+            "seats": 1,
+            "district_seats": {
+              "I": 1,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            }
+          },
+          {
+            "name": "PRI - Liberali",
+            "kind": "party_or_association",
+            "votes": 168620,
+            "district_votes": {
+              "I": 31525,
+              "II": 30111,
+              "III": 47520,
+              "IV": 43212,
+              "V": 16252
+            },
+            "seats": 1,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 1,
+              "IV": 0,
+              "V": 0
+            }
+          },
+          {
+            "name": "Südtiroler Volkspartei",
+            "kind": "party_or_association",
+            "votes": 156005,
+            "district_votes": {
+              "I": 0,
+              "II": 156005,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "seats": 1,
+            "district_seats": {
+              "I": 0,
+              "II": 1,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            }
+          },
+          {
+            "name": "Liga Repubblica Veneta",
+            "kind": "party_or_association",
+            "votes": 117979,
+            "district_votes": {
+              "I": 0,
+              "II": 117979,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            }
+          },
+          {
+            "name": "Lega d'Azione Meridionale",
+            "kind": "party_or_association",
+            "votes": 94181,
+            "district_votes": {
+              "I": 9864,
+              "II": 6628,
+              "III": 6886,
+              "IV": 65110,
+              "V": 5693
+            },
+            "seats": 0,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            }
+          },
+          {
+            "name": "Federalisti - Consumatori",
+            "kind": "party_or_association",
+            "votes": 61185,
+            "district_votes": {
+              "I": 10731,
+              "II": 12807,
+              "III": 6280,
+              "IV": 7684,
+              "V": 23683
+            },
+            "seats": 0,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            }
+          },
+          {
+            "name": "Partito Socialista",
+            "kind": "party_or_association",
+            "votes": 42500,
+            "district_votes": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 42500
+            },
+            "seats": 0,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            }
+          },
+          {
+            "name": "Federalismo",
+            "kind": "party_or_association",
+            "votes": 40970,
+            "district_votes": {
+              "I": 40970,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            }
+          },
+          {
+            "name": "Partito Umanista",
+            "kind": "party_or_association",
+            "votes": 16168,
+            "district_votes": {
+              "I": 10069,
+              "II": 0,
+              "III": 6099,
+              "IV": 0,
+              "V": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            }
+          },
+          {
+            "name": "Cobas per l'Autorganizzazione",
+            "kind": "party_or_association",
+            "votes": 4432,
+            "district_votes": {
+              "I": 0,
+              "II": 0,
+              "III": 4432,
+              "IV": 0,
+              "V": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            }
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "district_votes": {
+            "I": 0,
+            "II": 0,
+            "III": 0,
+            "IV": 0,
+            "V": 0
+          },
+          "district_seats": {
+            "I": 0,
+            "II": 0,
+            "III": 0,
+            "IV": 0,
+            "V": 0
+          }
+        }
+      },
+      "flags": [
+        {
+          "field": "candidate_basis",
+          "checked_on": "2026-12-31",
+          "source": "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
+          "comment": "The two notices establish the initial 87 winners. The total candidate count, original ballot positions and individual preference totals remain unverified."
+        },
+        {
+          "field": "districts",
+          "checked_on": "2026-12-31",
+          "source": "https://www.gazzettaufficiale.it/eli/gu/1999/04/13/85/sg/pdf",
+          "comment": "By population, districts I to V were assigned 23, 16, 17, 21 and 10 seats. The distribution of seats by list vote produced 26, 16, 18, 21 and 6 winners."
+        },
+        {
+          "field": "voters",
+          "checked_on": "2026-12-31",
+          "source": "https://it.wikipedia.org/wiki/Speciale:Permalink/148558180",
+          "comment": "The national table gives 34,359,339 voters and 69.73% turnout. We used the 34,376,467 voters in ParlGov election 363 because they reproduce the European Parliament’s 69.76% turnout. Both sources give 49,278,309 registered voters. The difference of 17,128 voters remains open."
+        },
+        {
+          "field": "valid_ballot_basis",
+          "checked_on": "2026-12-31",
+          "source": "https://www.parlgov.org/data/parlgov-development.db",
+          "comment": "The national and district tables agree on 31,062,426 list votes. ParlGov gives 31,061,429 valid votes, 997 fewer. The national table’s 3,296,913 blank and invalid papers reconcile only with its lower voter count. We left the official invalid count open."
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "source": "https://it.wikipedia.org/wiki/Speciale:Permalink/150621863",
+          "comment": "The Interior Ministry archive was unavailable. We used the short list labels and votes from the district tables. The original ballot labels remain unverified."
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "source": "https://it.wikipedia.org/wiki/Speciale:Permalink/153323405",
+          "comment": "The declaration combines two winners under one heading in district II. The first won the linguistic minority list seat and the second won the other seat in the linked group."
         }
       ]
     }

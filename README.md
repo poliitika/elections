@@ -190,6 +190,18 @@ In Bulgaria the valid and invalid totals exceed participation by two. The option
 
 Czech turnout counts envelopes issued. Of the 740 registered candidates, 708 remained eligible. Luxembourg’s voters could cast up to six votes each. The final count gives 1,126,032 votes on 198,364 valid papers. Spain counts blank ballots as valid. Slovenia’s final count includes a supplementary poll on 5 July.
 
+## European Parliament in 2004
+
+The [25-country inventory](docs/EP-2004.md) covers the dates, turnout and all 732 seats. We verified 57 initial winners across [Estonia](#estonia) and the three countries below.
+
+| Country | Poll | Voters | Valid ballots | Candidates | Seats | Checks |
+| --- | --- | ---: | ---: | ---: | ---: | --- |
+| [Czechia](data/cz.json) | 11–12 June | 2,346,010 | 2,332,862 | 806 | 24 | [National returns](docs/CZ-EP-2004.md) |
+| [Finland](data/fi.json) | 13 June | 1,666,932 | 1,656,584 | 227 | 14 | [National returns](docs/FI-EP-2004.md) |
+| [Ireland](data/ie.json) | 11 June | 1,841,335 | 1,780,768 | 44 | 13 | [Constituency returns](docs/IE-EP-2004.md) |
+
+Czech turnout counts envelopes issued. Three exclusions left 806 eligible candidates in 809 positions. The Finnish totals include voters abroad. The Irish valid ballots count first preferences, with the outcomes determined after transfers.
+
 ## Estonia
 
 The following coverage and counting rules apply to Estonia only.
@@ -293,7 +305,9 @@ With `jsonschema` installed, run `python3 -B -m unittest discover -s tools` from
 
 ## License
 
-We selected and reformatted election facts from the Department of Housing, Local Government and Heritage’s [2009](https://data.gov.ie/dataset/2009-european-parliament-election-results) and [2024 European Parliament election results](https://data.gov.ie/dataset/2024-european-parliament-election-results). The department publishes the data under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The same licence applies to adaptations of that material.
+For the 2004 European elections we recalculated seat allocations and checked the initial awards against [Český statistický úřad (ČSÚ)](docs/CZ-EP-2004.md#identity-and-reuse) and [Statistics Finland and the Finnish Ministry of Justice](docs/FI-EP-2004.md#reuse). The ČSÚ statistical publications and StatFin tables are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+We selected and reformatted election facts from the Department of Housing, Local Government and Heritage’s [2004](https://data.gov.ie/dataset/2004-european-parliament-election-results), [2009](https://data.gov.ie/dataset/2009-european-parliament-election-results) and [2024 European Parliament election results](https://data.gov.ie/dataset/2024-european-parliament-election-results). The department publishes the data under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The same licence applies to adaptations of that material.
 
 For Cyprus in 2009 we summed polling centre returns from the [Ministry of the Interior](https://www.data.gov.cy/el/dataset/episima-apotelesmata-eyroeklogon-2009) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The Cyprus Mail reported the winners and three personal vote totals.
 

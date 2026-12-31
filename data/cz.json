@@ -54,7 +54,21 @@
     "https://csu.gov.cz/docs/107508/e79361bc-c7d2-b0e6-8c38-08f63eec4577/22003315p2.pdf?version=1.0",
     "https://www.sagit.cz/_texty/sb03062.htm",
     "https://www.psp.cz/sqw/sbirka.sqw?cz=62&r=2003",
-    "https://www.psp.cz/sqw/sbirka.sqw?cz=46&r=2009"
+    "https://www.psp.cz/sqw/sbirka.sqw?cz=46&r=2009",
+    "https://volby.gov.cz/opendata/ep2004/ep2004_opendata.htm",
+    "https://volby.gov.cz/opendata/ep2004/EP2004_reg_20230223_xml.zip",
+    "https://volby.gov.cz/opendata/ep2004/EP2004_data_20230223_csv.zip",
+    "https://volby.gov.cz/opendata/ep2004/EPregPopis.htm",
+    "https://volby.gov.cz/opendata/ep2004/EP_datovaveta.htm",
+    "https://csu.gov.cz/produkty/volby-do-evropskeho-parlamentu-2004-v-ceske-republice-n-iscslah497",
+    "https://csu.gov.cz/docs/107508/aa9a91b4-5136-3052-a12b-8ddf017aa75e/4212rr2.pdf?version=1.0",
+    "https://csu.gov.cz/docs/107508/77813781-53a4-0216-bbde-8926f7ab9eee/4212rr3.pdf?version=1.0",
+    "https://csu.gov.cz/docs/107508/8c00a184-ca65-0222-5d31-27fee07a3e7f/4212rr12.pdf?version=1.0",
+    "https://csu.gov.cz/docs/107508/213b4cc3-587a-58ba-0355-6d5162230b0d/4212rr13.pdf?version=1.0",
+    "https://csu.gov.cz/docs/107508/b6d6a7fa-d611-4676-6027-8c95dd75d694/4212rrp1.pdf?version=1.0",
+    "https://csu.gov.cz/docs/107508/8047c31e-f94a-4524-a0ee-e168402692fa/4212rrp2.pdf?version=1.0",
+    "https://csu.gov.cz/docs/107508/e3db5a51-743c-fe28-9aa0-3f713e07f06c/4212rrp4.pdf?version=1.0",
+    "https://www.psp.cz/sqw/sbirka.sqw?cz=55&r=2004"
   ],
   "retrieved_on": "2026-12-31",
   "elections": {
@@ -1383,6 +1397,315 @@
           "source": "https://www.volby.cz/opendata/ep2009/EP2009_data_20230223_csv.zip",
           "checked_on": "2026-12-31",
           "comment": "The precinct file includes 1,789 preference marks at 28 invalid positions. Excluding them gives 1,081,545 marks across the 708 valid positions, in agreement with the register and published table 13."
+        }
+      ]
+    },
+    "cz:election:european-parliament:2004": {
+      "election_date": "2004-06-11",
+      "election_end_date": "2004-06-12",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 8283485,
+      "voters": 2346010,
+      "turnout_percent": 28.32,
+      "valid_envelopes": 2344290,
+      "valid_ballots": 2332862,
+      "candidates": 806,
+      "electoral_districts": 1,
+      "voting_districts": 14763,
+      "candidate_basis": "stood",
+      "seats": 24,
+      "districts": {
+        "1": {
+          "name": "Česká republika",
+          "allocated_seats": 24,
+          "elected_candidates": 24,
+          "turnout_denominator": 8283485,
+          "voters": 2346010,
+          "turnout_percent": 28.32,
+          "valid_envelopes": 2344290,
+          "valid_ballots": 2332862,
+          "candidates": 806
+        }
+      },
+      "results": {
+        "source": "https://volby.gov.cz/opendata/ep2004/EP2004_data_20230223_csv.zip",
+        "candidates_source": "https://volby.gov.cz/opendata/ep2004/EP2004_reg_20230223_xml.zip",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "SNK sdruž.nez. a Evropští dem.",
+            "kind": "alliance",
+            "list_number": 1,
+            "votes": 257278,
+            "candidates": 32,
+            "seats": 3
+          },
+          {
+            "name": "Koruna Česká (monarch.strana)",
+            "kind": "party",
+            "list_number": 2,
+            "votes": 4532,
+            "candidates": 31,
+            "seats": 0
+          },
+          {
+            "name": "Helax-Ostrava se baví",
+            "kind": "party",
+            "list_number": 3,
+            "votes": 3366,
+            "candidates": 22,
+            "seats": 0
+          },
+          {
+            "name": "Česká str.sociálně demokrat.",
+            "kind": "party",
+            "list_number": 4,
+            "votes": 204903,
+            "candidates": 32,
+            "seats": 2
+          },
+          {
+            "name": "Národní koalice",
+            "kind": "alliance",
+            "list_number": 5,
+            "votes": 2944,
+            "candidates": 31,
+            "seats": 0
+          },
+          {
+            "name": "Občanská demokratická strana",
+            "kind": "party",
+            "list_number": 6,
+            "votes": 700942,
+            "candidates": 32,
+            "seats": 9
+          },
+          {
+            "name": "Str.pro otevřenou společnost",
+            "kind": "party",
+            "list_number": 7,
+            "votes": 5413,
+            "candidates": 32,
+            "seats": 0
+          },
+          {
+            "name": "Strana demokrat.socialismu",
+            "kind": "party",
+            "list_number": 8,
+            "votes": 1709,
+            "candidates": 29,
+            "seats": 0
+          },
+          {
+            "name": "Strana zelených",
+            "kind": "party",
+            "list_number": 9,
+            "votes": 73932,
+            "candidates": 32,
+            "seats": 0
+          },
+          {
+            "name": "Humanistická aliance",
+            "kind": "party",
+            "list_number": 10,
+            "votes": 3977,
+            "candidates": 30,
+            "seats": 0
+          },
+          {
+            "name": "Konzervativní strana",
+            "kind": "party",
+            "list_number": 11,
+            "votes": 4986,
+            "candidates": 5,
+            "seats": 0
+          },
+          {
+            "name": "\"Sdružení nestraníků\"",
+            "kind": "party",
+            "list_number": 12,
+            "votes": 11689,
+            "candidates": 32,
+            "seats": 0
+          },
+          {
+            "name": "Strana občanů republiky České",
+            "kind": "party",
+            "list_number": 13,
+            "votes": 2585,
+            "candidates": 21,
+            "seats": 0
+          },
+          {
+            "name": "Masarykova demokratická strana",
+            "kind": "party",
+            "list_number": 14,
+            "votes": 4366,
+            "candidates": 32,
+            "seats": 0
+          },
+          {
+            "name": "Všeobecná občanská strana",
+            "kind": "party",
+            "list_number": 15,
+            "votes": 873,
+            "candidates": 20,
+            "seats": 0
+          },
+          {
+            "name": "Dělnická strana",
+            "kind": "party",
+            "list_number": 16,
+            "votes": 4289,
+            "candidates": 20,
+            "seats": 0
+          },
+          {
+            "name": "Strana práce",
+            "kind": "party",
+            "list_number": 17,
+            "votes": 1717,
+            "candidates": 17,
+            "seats": 0
+          },
+          {
+            "name": "Balbínova poetická strana",
+            "kind": "party",
+            "list_number": 18,
+            "votes": 13779,
+            "candidates": 3,
+            "seats": 0
+          },
+          {
+            "name": "Za zájmy Moravy ve sjedn.Evr.",
+            "kind": "alliance",
+            "list_number": 19,
+            "votes": 9293,
+            "candidates": 29,
+            "seats": 0
+          },
+          {
+            "name": "Křesť.demokr.unie-Čs.str.lid.",
+            "kind": "party",
+            "list_number": 20,
+            "votes": 223383,
+            "candidates": 32,
+            "seats": 2
+          },
+          {
+            "name": "Pravý Blok",
+            "kind": "party",
+            "list_number": 21,
+            "votes": 27504,
+            "candidates": 29,
+            "seats": 0
+          },
+          {
+            "name": "Strana zdravého rozumu",
+            "kind": "party",
+            "list_number": 22,
+            "votes": 6316,
+            "candidates": 32,
+            "seats": 0
+          },
+          {
+            "name": "Unie liberálních demokratů",
+            "kind": "alliance",
+            "list_number": 23,
+            "votes": 39655,
+            "candidates": 32,
+            "seats": 0
+          },
+          {
+            "name": "Komunistická str.Čech a Moravy",
+            "kind": "party",
+            "list_number": 24,
+            "votes": 472862,
+            "candidates": 32,
+            "seats": 6
+          },
+          {
+            "name": "Str.venkova-spoj.občan.síly",
+            "kind": "party",
+            "list_number": 25,
+            "votes": 11734,
+            "candidates": 32,
+            "seats": 0
+          },
+          {
+            "name": "Strana za životní jistoty",
+            "kind": "party",
+            "list_number": 26,
+            "votes": 11951,
+            "candidates": 25,
+            "seats": 0
+          },
+          {
+            "name": "Nezávislá iniciativa (NEI)",
+            "kind": "party",
+            "list_number": 28,
+            "votes": 16762,
+            "candidates": 26,
+            "seats": 0
+          },
+          {
+            "name": "SVOBODNÍ",
+            "kind": "party",
+            "list_number": 29,
+            "votes": 1300,
+            "candidates": 9,
+            "seats": 0
+          },
+          {
+            "name": "\"V.Kožený-Občan.feder.demokr.\"",
+            "kind": "party",
+            "list_number": 30,
+            "votes": 2030,
+            "candidates": 13,
+            "seats": 0
+          },
+          {
+            "name": "Republikáni Miroslava Sládka",
+            "kind": "party",
+            "list_number": 31,
+            "votes": 15767,
+            "candidates": 32,
+            "seats": 0
+          },
+          {
+            "name": "NEZÁVISLÍ",
+            "kind": "party",
+            "list_number": 32,
+            "votes": 191025,
+            "candidates": 30,
+            "seats": 2
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "valid_envelopes",
+          "source": "https://volby.gov.cz/opendata/ep2004/EP2004_data_20230223_csv.zip",
+          "checked_on": "2026-12-31",
+          "comment": "Turnout counts issued envelopes. There were 1,720 fewer returned envelopes than issued and 11,428 more returns than valid list votes. Neither difference counts individual invalid ballot papers."
+        },
+        {
+          "field": "candidates",
+          "source": "https://volby.gov.cz/opendata/ep2004/EP2004_reg_20230223_xml.zip",
+          "checked_on": "2026-12-31",
+          "comment": "Of 809 entries, 806 remained valid. List 10 excluded positions 20 and 30 and list 21 excluded position 21. The original positions remain on the ballot."
+        },
+        {
+          "field": "results",
+          "source": "https://volby.gov.cz/opendata/ep2004/EP2004_data_20230223_csv.zip",
+          "checked_on": "2026-12-31",
+          "comment": "The precinct file includes 30 preference marks at three invalid positions. Excluding them gives 1,484,058 marks across the 806 valid positions, in agreement with the register and published table 13."
         }
       ]
     }

@@ -232,7 +232,10 @@ class CountryTest(unittest.TestCase):
             self.assertEqual(row['candidate_basis'], 'unverified')
             self.assertNotIn('candidates', row)
             self.assertEqual(len(groups), 33)
-            self.assertEqual(row['districts']['SE']['voters'] - row['districts']['SE']['valid_ballots'], 17724)
+            self.assertEqual(row['districts']['E']['candidates'], 92)
+            for code, rejected in [('SE', 17724), ('WM', 9216), ('E', 13164)]:
+                district = row['districts'][code]
+                self.assertEqual(district['voters'] - district['valid_ballots'], rejected)
             self.assertEqual((singles['candidates'], singles['votes'], singles['seats']), (9, 94452, 0))
             self.assertEqual((len(row['districts']), row['seats']), (12, 72))
             self.assertEqual(sum(g['votes'] for g in groups) + singles['votes'], row['valid_ballots'])

@@ -78,9 +78,11 @@
     "https://wayback.archive-it.org/11112/20190805100731/http://www.eoni.org.uk/getmedia/136366ab-cd1e-40f3-88b4-a0e6ed1c3c20/turnout-statistics",
     "https://wayback.archive-it.org/11112/20190805100731/http://www.eoni.org.uk/getmedia/ef69ded9-0146-4f4f-97e6-25dbd545f794/rejected-ballot-papers",
     "https://wayback.archive-it.org/11112/20190805100731/http://www.eoni.org.uk/getmedia/f89affa3-9c3b-4ae3-9613-a5108ad7d28c/european_election_2009_-_result",
+    "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
     "https://www.ark.ac.uk/elections/fe14.htm",
     "https://www.ark.ac.uk/elections/fe19.htm",
     "https://www.bbc.co.uk/news/topics/crjeqkdevwvt/the-uks-european-elections-2019",
+    "https://www.bromsgrove.gov.uk/media/wx1nduq1/european-parliamentary-election-declaration-of-results-4-june-2009.pdf",
     "https://www.cne.pt/sites/default/files/dl/legis_pe_ato1976_atualizado2013.pdf",
     "https://www.dover.gov.uk/Council--Democracy/Elections/Election-Results/European-Parliamentary-Election-South-East-Region-4-June-2009.pdf",
     "https://www.edinburgh.gov.uk/downloads/file/23173/scotland-region-results-2009",
@@ -103,6 +105,7 @@
     "https://www.legislation.gov.uk/uksi/2004/293/schedule/1/2014-05-22",
     "https://www.legislation.gov.uk/uksi/2004/293/schedule/1/2019-05-23",
     "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3",
+    "https://www.southend.gov.uk/downloads/file/872/the-european-election-results-2009",
     "https://www.southkesteven.gov.uk/sites/default/files/2023-08/Regional_Result_Declaration_2019_East_Midlands.pdf"
   ],
   "retrieved_on": "2026-12-31",
@@ -3690,13 +3693,16 @@
           "name": "West Midlands",
           "list_vote_target": "list",
           "valid_ballots": 1413036,
-          "elected_candidates": 6
+          "elected_candidates": 6,
+          "voters": 1422252
         },
         "E": {
           "name": "East of England",
           "list_vote_target": "list",
           "valid_ballots": 1603340,
-          "elected_candidates": 7
+          "elected_candidates": 7,
+          "voters": 1616504,
+          "candidates": 92
         },
         "L": {
           "name": "London",
@@ -4927,7 +4933,7 @@
           "field": "candidate_basis",
           "source": "https://en.wikipedia.org/w/index.php?oldid=1385747130",
           "checked_on": "2026-12-31",
-          "comment": "The regional tables show more UKIP names than seats in East of England, London, South East and Scotland. Final nominations and printed ballots remain unchecked. The candidate count is verified for Northern Ireland only."
+          "comment": "The regional tables show more UKIP names than seats in East of England, London, South East and Scotland. The East of England declaration confirms seven UKIP candidates. We verified complete candidate counts for East of England and Northern Ireland only."
         },
         {
           "field": "results",
@@ -4954,10 +4960,10 @@
           "comment": "The UK table gives 15,621,503. Table 25 of the Greater London Authority report gives 15,136,932 for Great Britain and Gibraltar. Adding 484,572 valid Northern Ireland first preferences gives 15,621,504."
         },
         {
-          "field": "districts",
-          "source": "https://en.wikipedia.org/w/index.php?oldid=1385747130",
+          "field": "results",
+          "source": "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
           "checked_on": "2026-12-31",
-          "comment": "We used regional tables by Wikipedia contributors to calculate the closed-list seats. Official results corroborate the winners for London, South East, Scotland and Northern Ireland. The other eight regions still need official evidence for individual winners."
+          "comment": "House of Commons Library Research Paper 09/53 repeats the London error on pages 7 and 14. The 33 local returns on page 46 give 479,037 Conservative votes and 1,751,026 valid votes in London. Pages 6 and 50 confirm 15,136,932 valid votes in Great Britain and Gibraltar."
         }
       ]
     }

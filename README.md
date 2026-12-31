@@ -154,7 +154,7 @@ Czech turnout counts voters issued official envelopes. In Luxembourg, 203,772 va
 
 ## European Parliament in 2009
 
-The [27-country inventory](docs/EP-2009.md) covers all 736 initial seats. We verified 592 winners across [Estonia](#estonia) and the 25 countries below. The later allocation under the Lisbon Treaty is separate.
+The [27-country inventory](docs/EP-2009.md) covers all 736 initial seats. We verified 637 winners across [Estonia](#estonia) and the 25 countries below. The later allocation under the Lisbon Treaty is separate.
 
 | Country | Poll | Voters | Valid ballots | Candidates | Seats | Checks |
 | --- | --- | ---: | ---: | ---: | ---: | --- |
@@ -184,7 +184,7 @@ The [27-country inventory](docs/EP-2009.md) covers all 736 initial seats. We ver
 | [Sweden](data/se.json) | 7 June | 3,227,561 | 3,168,546 | 500 | 18 | [National returns](docs/SE-EP-2009.md) |
 | [United Kingdom](data/gb.json) | 4 June | Unverified | 15,621,504 | Unverified | 72 | [Regional checks](docs/GB-EP-2009.md) |
 
-Sweden’s 500 printed list positions represent 488 distinct candidates. Italy’s 72 winners reflect district choices. The Italian vote tables differ from ParlGov by 465 votes for one list. The United Kingdom totals include all twelve regions. We verified 27 individual winners in London, South East, Scotland and Northern Ireland. The European Parliament reports turnout of 66.47% in Italy and 34.7% in the United Kingdom. Both national voter counts remain unverified.
+Sweden’s 500 printed list positions represent 488 distinct candidates. Italy’s 72 winners reflect district choices. The Italian vote tables differ from ParlGov by 465 votes for one list. We checked all 72 UK winners in twelve regions against the House of Commons Library’s results and regional returns. The European Parliament reports turnout of 66.47% in Italy and 34.7% in the United Kingdom. Both national voter counts remain unverified.
 
 In Bulgaria the valid and invalid totals exceed participation by two. The options received eight more votes than the official valid count. In Romania participation exceeded the ballot totals by 640. The French candidate count uses the mandatory size of each of the 160 lists.
 
@@ -297,7 +297,7 @@ We selected and reformatted election facts from the Department of Housing, Local
 
 For Cyprus in 2009 we summed polling centre returns from the [Ministry of the Interior](https://www.data.gov.cy/el/dataset/episima-apotelesmata-eyroeklogon-2009) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The Cyprus Mail reported the winners and three personal vote totals.
 
-For [Sweden in 2009](docs/SE-EP-2009.md) we used Valmyndigheten’s decision, results and archived ballots and checked the counts against Statistics Sweden. The [Italian declaration](docs/IT-EP-2009.md) comes from the Gazzetta Ufficiale. The [UK results](docs/GB-EP-2009.md) credit the Electoral Office for Northern Ireland, the South East and Scottish returning officers, Dover District Council and the City of Edinburgh Council. Contains Greater London Authority information © Greater London Authority 2009 under the [Open Government Licence v2.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/).
+For [Sweden in 2009](docs/SE-EP-2009.md) we used Valmyndigheten’s decision, results and archived ballots and checked the counts against Statistics Sweden. The [Italian declaration](docs/IT-EP-2009.md) comes from the Gazzetta Ufficiale. The [UK results](docs/GB-EP-2009.md) credit the House of Commons Library, the Electoral Office for Northern Ireland and the returning officers for East of England, West Midlands, South East and Scotland. The declarations come from the council archives of Southend-on-Sea, Bromsgrove, Dover and Edinburgh. Contains Greater London Authority information © Greater London Authority 2009 under the [Open Government Licence v2.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/).
 
 The Italian and UK notes link the specific results tables by Wikipedia contributors. We checked and reformatted vote totals, corrected two UK figures and recalculated seats. Adaptations of the tables remain under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 

@@ -192,20 +192,26 @@ Czech turnout counts envelopes issued. Of the 740 registered candidates, 708 rem
 
 ## European Parliament in 2004
 
-The [25-country inventory](docs/EP-2004.md) covers the dates, turnout and all 732 seats. We verified 236 initial winners across [Estonia](#estonia) and 12 other countries. Latvia adds nine seats verified by list only.
+The [25-country inventory](docs/EP-2004.md) covers the dates, turnout and all 732 seats. We verified 417 initial winners across [Estonia](#estonia) and 18 other countries. Latvia adds nine seats verified by list only.
 
 | Country | Poll | Voters | Valid ballots | Candidates | Seats | Checks |
 | --- | --- | ---: | ---: | ---: | ---: | --- |
 | [Austria](data/at.json) | 13 June | 2,566,639 | 2,500,610 | 168 | 18 | [Federal return](docs/AT-EP-2004.md) |
+| [Belgium](data/be.json) | 13 June | 6,857,986 | 6,489,991 | 193 | 24 | [Federal return](docs/BE-EP-2004.md) |
+| [Cyprus](data/cy.json) | 13 June | 350,387 | 334,268 | 59 | 6 | [Ministry and press](docs/CY-EP-2004.md) |
 | [Czechia](data/cz.json) | 11–12 June | 2,346,010 | 2,332,862 | 806 | 24 | [National returns](docs/CZ-EP-2004.md) |
 | [Denmark](data/dk.json) | 13 June | 1,921,541 | 1,894,346 | 142 | 14 | [Ministry count](docs/DK-EP-2004.md) |
 | [Finland](data/fi.json) | 13 June | 1,666,932 | 1,656,584 | 227 | 14 | [National returns](docs/FI-EP-2004.md) |
+| [France](data/fr.json) | 12–13 June | 17,752,603 | 17,167,358 | 3,458 | 78 | [Official declaration](docs/FR-EP-2004.md) |
 | [Hungary](data/hu.json) | 13 June | 3,097,657 | 3,075,450 | — | 24 | [OVB declaration](docs/HU-EP-2004.md) |
 | [Ireland](data/ie.json) | 11 June | 1,841,335 | 1,780,768 | 44 | 13 | [Constituency returns](docs/IE-EP-2004.md) |
 | [Latvia](data/lv.json) | 12 June | 577,879 | 571,364 | 245 | 9 | [Allocation by list](docs/LV-EP-2004.md) |
 | [Lithuania](data/lt.json) | 13 June | 1,284,050 | 1,207,070 | 241 | 13 | [VRK results](docs/LT-EP-2004.md) |
 | [Luxembourg](data/lu.json) | 13 June | 209,689 | 192,185 | 84 | 6 | [Final count](docs/LU-EP-2004.md) |
+| [Malta](data/mt.json) | 12 June | 250,691 | 245,722 | 27 | 5 | [Transfer counts](docs/MT-EP-2004.md) |
+| [Poland](data/pl.json) | 13 June | 6,258,550 | 6,091,531 | 1,887 | 54 | [PKW protocol](docs/PL-EP-2004.md) |
 | [Portugal](data/pt.json) | 13 June | 3,404,782 | 3,270,116 | 311 | 24 | [CNE map](docs/PT-EP-2004.md) |
+| [Slovakia](data/sk.json) | 13 June | 714,508 | 701,595 | — | 14 | [Statistical Office](docs/SK-EP-2004.md) |
 | [Slovenia](data/si.json) | 13 June | 461,879 | 435,869 | 91 | 7 | [DVK results](docs/SI-EP-2004.md) |
 | [Spain](data/es.json) | 13 June | 15,666,507 | 15,512,282 | 1,674 | 54 | [BOE returns](docs/ES-EP-2004.md) |
 | [Sweden](data/se.json) | 13 June | 2,584,464 | 2,512,069 | 372 | 19 | [National decision](docs/SE-EP-2004.md) |
@@ -219,6 +225,10 @@ Denmark reports all candidates who stood. Hungary’s declaration gives the 24 w
 Slovenia counted 72 fewer papers than voters. Spain counted 95,014 blank ballots as valid. Its national total of voters exceeds the ballot count by 16. The difference comes from Murcia.
 
 Lithuania counted two valid votes separately from its 60 reporting areas. In Luxembourg the 192,185 valid papers carried 1,089,936 votes. We used the final count of 26 June. Sweden reports 372 nominees nationally and separate counts for the eight winning lists, covering 232 nominees.
+
+Belgium’s count covers principal candidates only. Cyprus had 52 candidates on lists and seven independents. Malta counted 27 candidates over 18 rounds. Slovakia’s five winning lists had 67 candidates. The total for all 17 lists remains unverified.
+
+France’s amended register contains 169 constituency lists. We used the constituency returns that agree with the proclamation. Poland’s 203 district lists include two different nominations numbered 20 in separate districts. The voter count excludes 3,145 invalid ballot papers.
 
 ## Estonia
 
@@ -330,6 +340,10 @@ For the same election we checked [Denmark’s Ministry of the Interior and Healt
 We also verified the 2004 awards against [Austria’s Federal Electoral Authority](docs/AT-EP-2004.md#reuse), [Slovenia’s Državna volilna komisija](docs/SI-EP-2004.md#identity-and-reuse) and [Spain’s Junta Electoral Central](docs/ES-EP-2004.md#reuse). We checked the preferences in Austria and Slovenia and the order on the Spanish closed lists.
 
 For 2004 we checked the national decisions and vote tables of [Lithuania’s Central Electoral Commission](docs/LT-EP-2004.md#identities-and-reuse), [Luxembourg’s electoral bureau](docs/LU-EP-2004.md#identity-and-reuse) and [Sweden’s Valmyndigheten](docs/SE-EP-2004.md#repeat-winners-and-reuse). We recalculated the seats and checked the original list positions of the winners.
+
+We used the 2004 returns of [Belgium’s federal election authority](docs/BE-EP-2004.md#identities-and-reuse), [Poland’s National Electoral Commission](docs/PL-EP-2004.md#reuse) and the [Statistical Office of the Slovak Republic](docs/SK-EP-2004.md#reuse). For [France](docs/FR-EP-2004.md#identity-and-reuse) we checked the Ministère de l’intérieur’s constituency returns under Licence Ouverte 1.0 and DILA’s Journal officiel under Licence Ouverte 2.0.
+
+For [Cyprus in 2004](docs/CY-EP-2004.md#reuse) we combined polling centre returns from the Ministry of the Interior under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and used the Cyprus Mail’s report of the winners. We checked all 18 counts in the [University of Malta’s Malta Elections project](docs/MT-EP-2004.md#identity-and-reuse). The university requests credit for research and non-commercial use and permission for commercial use of project material.
 
 We selected and reformatted election facts from the Department of Housing, Local Government and Heritage’s [2004](https://data.gov.ie/dataset/2004-european-parliament-election-results), [2009](https://data.gov.ie/dataset/2009-european-parliament-election-results) and [2024 European Parliament election results](https://data.gov.ie/dataset/2024-european-parliament-election-results). The department publishes the data under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The same licence applies to adaptations of that material.
 

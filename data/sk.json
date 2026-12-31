@@ -56,7 +56,25 @@
     "https://web.archive.org/web/20150317021034id_/http://volby.statistics.sk:80/ep/ep2009/sr/tab408c7.html?lang=sk",
     "https://web.archive.org/web/20150317021040id_/http://volby.statistics.sk:80/ep/ep2009/sr/tab5c719.html",
     "https://web.archive.org/web/20150317021044id_/http://volby.statistics.sk:80/ep/ep2009/sr/tab608c7.html?lang=sk",
-    "https://web.archive.org/web/20150317021049id_/http://volby.statistics.sk:80/ep/ep2009/sr/tab708c7.html?lang=sk"
+    "https://web.archive.org/web/20150317021049id_/http://volby.statistics.sk:80/ep/ep2009/sr/tab708c7.html?lang=sk",
+    "https://static.slov-lex.sk/static/SK/ZZ/2003/331/20040101.html",
+    "https://static.slov-lex.sk/static/SK/ZZ/2003/331/20040601.html",
+    "https://www.europarl.europa.eu/RegData/docs_autres_institutions/commission_europeenne/sec/2006/1646/COM_SEC(2006)1646_EN.pdf",
+    "https://arquivo.pt/textextracted?m=https%3A%2F%2Fvolby.statistics.sk%2Fep%2Fep2004%2Fep2004a%2Findexa698.html%3Fcont%3Dv%2F20240315003305",
+    "https://arquivo.pt/textextracted?m=https%3A%2F%2Fvolby.statistics.sk%2Fep%2Fep2004%2Fep2004s%2Fobvod%2Fresults%2Ftab1.html%2F20240608201526",
+    "https://arquivo.pt/textextracted?m=https%3A%2F%2Fvolby.statistics.sk%2Fep%2Fep2004%2Fep2004s%2Fobvod%2Fresults%2Ftab2.html%2F20240608201146",
+    "https://arquivo.pt/textextracted?m=https%3A%2F%2Fvolby.statistics.sk%2Fep%2Fep2004%2Fep2004a%2Fokres%2Fresults%2Ftab2.html%2F20240617174418",
+    "https://arquivo.pt/textextracted?m=https%3A%2F%2Fvolby.statistics.sk%2Fep%2Fep2004%2Fep2004s%2Fobvod%2Fresults%2Ftab3.html%2F20240617145832",
+    "https://arquivo.pt/textextracted?m=https%3A%2F%2Fvolby.statistics.sk%2Fep%2Fep2004%2Fep2004a%2Fobvod%2Fresults%2Ftab9.html%2F20240617174414",
+    "https://arquivo.pt/textextracted?m=https%3A%2F%2Fvolby.statistics.sk%2Fep%2Fep2004%2Fep2004a%2Fokres%2Fresults%2Ftab9.html%2F20240608210322",
+    "https://arquivo.pt/textextracted?m=https%3A%2F%2Fvolby.statistics.sk%2Fep%2Fep2004%2Fep2004s%2Fobvod%2Fresults%2Ftab4.html%2F20240617145821",
+    "https://arquivo.pt/textextracted?m=https%3A%2F%2Fvolby.statistics.sk%2Fep%2Fep2004%2Fep2004a%2Fobvod%2Fresults%2Ftab4.html%2F20240608210253",
+    "https://arquivo.pt/textextracted?m=https%3A%2F%2Fvolby.statistics.sk%2Fep%2Fep2004%2Fep2004a%2Fobvod%2Fresults%2Ftab5.html%2F20240608210257",
+    "https://arquivo.pt/textextracted?m=https%3A%2F%2Fvolby.statistics.sk%2Fep%2Fep2004%2Fep2004s%2Fobvod%2Fresults%2Ftab6.html%2F20240608201534",
+    "https://arquivo.pt/textextracted?m=https%3A%2F%2Fvolby.statistics.sk%2Fep%2Fep2004%2Fep2004s%2Fobvod%2Fresults%2Ftab60ee1.html%3Fsort%3Dnko%2F20240617145839",
+    "https://arquivo.pt/textextracted?m=https%3A%2F%2Fvolby.statistics.sk%2Fep%2Fep2004%2Fep2004a%2Fobvod%2Fresults%2Ftab7.html%2F20240608210305",
+    "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/2004-2009/election-results/seats-breakdown-parties/sk.csv"
   ],
   "retrieved_on": "2026-12-31",
   "elections": {
@@ -1110,6 +1128,188 @@
           "checked_on": "2026-12-31",
           "source": "https://web.archive.org/web/20221202031857id_/https://volby.statistics.sk/ep/ep2009/info/koalicie08c7.html?lang=sk",
           "comment": "The official list index and results both skip number 12. The reason remains unverified. We kept the original numbers of the 16 participating lists."
+        }
+      ]
+    },
+    "sk:election:european-parliament:2004": {
+      "election_date": "2004-06-13",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 4210463,
+      "voters": 714508,
+      "turnout_percent": 16.96,
+      "valid_envelopes": 713308,
+      "valid_ballots": 701595,
+      "candidate_basis": "unverified",
+      "electoral_districts": 1,
+      "voting_districts": 5855,
+      "seats": 14,
+      "districts": {
+        "1": {
+          "name": "Slovenská republika",
+          "allocated_seats": 14,
+          "elected_candidates": 14,
+          "turnout_denominator": 4210463,
+          "voters": 714508,
+          "turnout_percent": 16.96,
+          "valid_envelopes": 713308,
+          "valid_ballots": 701595
+        }
+      },
+      "results": {
+        "source": "https://arquivo.pt/textextracted?m=https%3A%2F%2Fvolby.statistics.sk%2Fep%2Fep2004%2Fep2004s%2Fobvod%2Fresults%2Ftab3.html%2F20240617145832",
+        "candidates_source": "https://arquivo.pt/textextracted?m=https%3A%2F%2Fvolby.statistics.sk%2Fep%2Fep2004%2Fep2004s%2Fobvod%2Fresults%2Ftab4.html%2F20240617145821",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Strana maďarskej koalície - Magyar Koalíció Pártja",
+            "kind": "party",
+            "list_number": 1,
+            "votes": 92927,
+            "seats": 2,
+            "candidates": 11
+          },
+          {
+            "name": "Aliancia nového občana",
+            "kind": "party",
+            "list_number": 2,
+            "votes": 32653,
+            "seats": 0
+          },
+          {
+            "name": "Slovenská demokratická a kresťanská únia",
+            "kind": "party",
+            "list_number": 3,
+            "votes": 119954,
+            "seats": 3,
+            "candidates": 14
+          },
+          {
+            "name": "Maďarská federalistická strana",
+            "kind": "party",
+            "list_number": 4,
+            "votes": 1598,
+            "seats": 0
+          },
+          {
+            "name": "Živnostenská strana Slovenskej republiky",
+            "kind": "party",
+            "list_number": 5,
+            "votes": 2464,
+            "seats": 0
+          },
+          {
+            "name": "Demokratická únia Slovenska",
+            "kind": "party",
+            "list_number": 6,
+            "votes": 1354,
+            "seats": 0
+          },
+          {
+            "name": "Komunistická strana Slovenska",
+            "kind": "party",
+            "list_number": 7,
+            "votes": 31908,
+            "seats": 0
+          },
+          {
+            "name": "Slobodné fórum",
+            "kind": "party",
+            "list_number": 8,
+            "votes": 22804,
+            "seats": 0
+          },
+          {
+            "name": "Koalícia Slovenská národná strana, Pravá Slovenská národná strana",
+            "kind": "alliance",
+            "list_number": 9,
+            "votes": 14150,
+            "seats": 0
+          },
+          {
+            "name": "Slovenská ľudová strana",
+            "kind": "party",
+            "list_number": 10,
+            "votes": 1241,
+            "seats": 0
+          },
+          {
+            "name": "AKTÍVNE ŽENY - OS Slovenska",
+            "kind": "party",
+            "list_number": 11,
+            "votes": 4940,
+            "seats": 0
+          },
+          {
+            "name": "SMER (tretia cesta)",
+            "kind": "party",
+            "list_number": 12,
+            "votes": 118535,
+            "seats": 3,
+            "candidates": 14
+          },
+          {
+            "name": "Ľudová strana - Hnutie za demokratické Slovensko",
+            "kind": "party",
+            "list_number": 13,
+            "votes": 119582,
+            "seats": 3,
+            "candidates": 14
+          },
+          {
+            "name": "Kresťanskodemokratické hnutie",
+            "kind": "party",
+            "list_number": 14,
+            "votes": 113655,
+            "seats": 3,
+            "candidates": 14
+          },
+          {
+            "name": "Koalícia Hnutie za demokraciu, Ľudová únia",
+            "kind": "alliance",
+            "list_number": 15,
+            "votes": 11914,
+            "seats": 0
+          },
+          {
+            "name": "Občianska konzervatívna strana",
+            "kind": "party",
+            "list_number": 16,
+            "votes": 7060,
+            "seats": 0
+          },
+          {
+            "name": "Rómske kresťanské demokratické hnutie v Slovenskej republike",
+            "kind": "party",
+            "list_number": 17,
+            "votes": 4856,
+            "seats": 0
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "turnout_percent",
+          "checked_on": "2026-12-31",
+          "source": "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv",
+          "comment": "The national return truncates turnout to 16.96%. The European Parliament gives 16.97%, consistent with rounding the same counts."
+        },
+        {
+          "field": "valid_envelopes",
+          "checked_on": "2026-12-31",
+          "source": "https://arquivo.pt/textextracted?m=https%3A%2F%2Fvolby.statistics.sk%2Fep%2Fep2004%2Fep2004s%2Fobvod%2Fresults%2Ftab1.html%2F20240608201526",
+          "comment": "Of 714,508 participants, 713,308 returned an envelope. The difference of 11,713 between submitted envelopes and valid votes does not establish the number of invalid ballot papers."
+        },
+        {
+          "field": "candidate_basis",
+          "checked_on": "2026-12-31",
+          "source": "https://arquivo.pt/textextracted?m=https%3A%2F%2Fvolby.statistics.sk%2Fep%2Fep2004%2Fep2004s%2Fobvod%2Fresults%2Ftab4.html%2F20240617145821",
+          "comment": "The allocation and preference tables confirm all 67 positions on the five lists that won seats. The other 12 list sizes and the national candidate count remain unverified."
         }
       ]
     }

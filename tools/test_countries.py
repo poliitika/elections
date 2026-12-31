@@ -94,8 +94,9 @@ class CountryTest(unittest.TestCase):
             ('at', 2009, 8, 17, 272), ('be', 2009, 29, 22, 246), ('cz', 2009, 33, 22, 708), ('lu', 2009, 8, 6, 48),
             ('es', 2009, 35, 50, 1750), ('fr', 2009, 73, 72, 3089), ('ie', 2009, 7, 12, 44), ('pl', 2009, 12, 50, 1293),
             ('pt', 2009, 13, 22, 286), ('si', 2009, 12, 7, 81),
-            ('at', 2004, 6, 18, 168), ('cz', 2004, 31, 24, 806), ('es', 2004, 31, 54, 1674),
-            ('ie', 2004, 7, 13, 44), ('lu', 2004, 7, 6, 84), ('pt', 2004, 13, 24, 311),
+            ('at', 2004, 6, 18, 168), ('be', 2004, 21, 24, 193), ('cz', 2004, 31, 24, 806), ('es', 2004, 31, 54, 1674),
+            ('fr', 2004, 66, 78, 3458), ('ie', 2004, 7, 13, 44), ('lu', 2004, 7, 6, 84),
+            ('pl', 2004, 21, 54, 1887), ('pt', 2004, 13, 24, 311),
             ('se', 2004, 28, 19, 372), ('si', 2004, 13, 7, 91),
         ]:
             with self.subTest(country=cc, year=year):
@@ -106,7 +107,7 @@ class CountryTest(unittest.TestCase):
                     self.assertNotIn('list_vote_target', row)
                 else:
                     self.assertEqual(row['list_vote_target'], 'list_or_candidates' if cc == 'lu' else target)
-                self.assertEqual(row['electoral_districts'], {'be': 3, 'fr': 8 if year in (2009, 2014) else 1, 'gb': 12, 'ie': 4 if year in (2004, 2009) else 3, 'it': 5, 'pl': 13}.get(cc, 1))
+                self.assertEqual(row['electoral_districts'], {'be': 3, 'fr': 8 if year in (2004, 2009, 2014) else 1, 'gb': 12, 'ie': 4 if year in (2004, 2009) else 3, 'it': 5, 'pl': 13}.get(cc, 1))
                 self.assertEqual(len(row['districts']), row['electoral_districts'])
                 self.assertEqual(sum(d['elected_candidates'] for d in row['districts'].values()), seats)
                 self.assertEqual(row['seats'], seats)
@@ -141,11 +142,11 @@ class CountryTest(unittest.TestCase):
                     self.assertTrue(all(('candidates' in g) == bool(g['seats']) for g in groups))
                 if cc == 'be':
                     # One label spans two colleges. Some lists share numbers across colleges.
-                    entries, numbers = {2009: (30, 26), 2014: (25, 21), 2019: (22, 17), 2024: (22, 17)}[year]
+                    entries, numbers = {2004: (22, 18), 2009: (30, 26), 2014: (25, 21), 2019: (22, 17), 2024: (22, 17)}[year]
                     self.assertEqual(sum(v > 0 for g in groups for v in g['district_candidates'].values()), entries)
                     self.assertEqual(len({g['list_number'] for g in groups}), numbers)
-                    if year in (2009, 2014):
-                        self.assertEqual(row['valid_ballots'], 6571802 if year == 2009 else 6690711)
+                    if year in (2004, 2009, 2014):
+                        self.assertEqual(row['valid_ballots'], {2004: 6489991, 2009: 6571802, 2014: 6690711}[year])
                 if year == 2019:
                     self.assertEqual(row['valid_ballots'], {'be': 6732157, 'gb': 17199701, 'ie': 1678003,
                                                             'it': 26784578, 'pl': 13647311}[cc])
@@ -173,6 +174,12 @@ class CountryTest(unittest.TestCase):
                         for code, district in row['districts'].items():
                             self.assertEqual(sum(g['district_' + field][code] for g in local_groups), district[local])
                 self.assertEqual(sum(g['seats'] for g in groups) + independent['seats'], seats)
+                if year == 2004 and cc == 'pl':
+                    self.assertEqual(row['valid_ballots'], 6091531)
+                    self.assertEqual(sum(v > 0 for g in groups for v in g['district_candidates'].values()), 203)
+                    self.assertEqual(len({g['list_number'] for g in groups}), 20)
+                    self.assertEqual({g['list_number']: g['seats'] for g in groups if g['seats']},
+                                     {1: 15, 3: 6, 4: 5, 8: 3, 9: 7, 10: 10, 12: 4, 13: 4})
                 if year == 2009 and cc == 'pl':
                     self.assertEqual(row['valid_ballots'], 7364763)
                     self.assertEqual(sum(v > 0 for g in groups for v in g['district_candidates'].values()), 132)
@@ -191,11 +198,15 @@ class CountryTest(unittest.TestCase):
                     self.assertEqual(row['valid_envelopes'], 2369137)
                     self.assertEqual([(g['list_number'], g['votes'], g['seats']) for g in groups
                                       if not g['candidates']], [(17, 1501, 0)])
-                if cc == 'fr' and year in (2009, 2014):
-                    self.assertEqual(row['valid_ballots'], 17218614 if year == 2009 else 18955761)
-                    self.assertEqual(sum(v > 0 for g in groups for v in g['district_candidates'].values()),
-                                     160 if year == 2009 else 193)
-                    for code, seats_here in enumerate((10, 9, 9, 10, 13, 5, 13 if year == 2009 else 15, 3), 1):
+                if cc == 'fr' and year in (2004, 2009, 2014):
+                    valid, entries, split = {
+                        2004: (17167358, 169, (12, 10, 10, 10, 13, 6, 14, 3)),
+                        2009: (17218614, 160, (10, 9, 9, 10, 13, 5, 13, 3)),
+                        2014: (18955761, 193, (10, 9, 9, 10, 13, 5, 15, 3)),
+                    }[year]
+                    self.assertEqual(row['valid_ballots'], valid)
+                    self.assertEqual(sum(v > 0 for g in groups for v in g['district_candidates'].values()), entries)
+                    for code, seats_here in enumerate(split, 1):
                         district = row['districts'][str(code)]
                         self.assertEqual(district['elected_candidates'], seats_here)
                         last = min(Fraction(g['district_votes'][str(code)], g['district_seats'][str(code)])
@@ -334,9 +345,10 @@ class CountryTest(unittest.TestCase):
 
     def test_european_list_results_2004_to_2019(self):
         for cc, year, lists, seats, candidates, votes in [
+                ('cy', 2004, 9, 6, 59, 334268), ('mt', 2004, 7, 5, 27, 245722),
                 ('dk', 2004, 9, 14, 142, 1894346), ('fi', 2004, 14, 14, 227, 1656584),
                 ('hu', 2004, 8, 24, None, 3075450), ('lt', 2004, 12, 13, 241, 1207070),
-                ('lv', 2004, 16, 9, 245, 571364),
+                ('lv', 2004, 16, 9, 245, 571364), ('sk', 2004, 17, 14, None, 701595),
                 ('bg', 2009, 13, 17, 215, 2576442),
                 ('cy', 2009, 8, 6, 47, 306325), ('dk', 2009, 9, 13, 102, 2342128),
                 ('fi', 2009, 13, 13, 241, 1664831), ('gr', 2009, 27, 22, None, 5127896),
@@ -381,13 +393,31 @@ class CountryTest(unittest.TestCase):
                                  {k: n + (k in extra) for k, n in whole.items()})
             if cc == 'cz':
                 self.assertEqual({g['list_number'] for g in groups}, set(range(1, 41)) - {20})
+            if cc == 'sk' and year == 2004:
+                self.assertEqual(row['valid_envelopes'], 713308)
+                self.assertEqual(sum(g['candidates'] for g in groups if g['seats']), 67)
+                eligible = [g for g in groups if 20 * g['votes'] >= votes]
+                quota = round(Fraction(sum(g['votes'] for g in eligible), seats + 1))
+                self.assertEqual(quota, 37644)
+                self.assertEqual([g['votes'] // quota for g in eligible], [g['seats'] for g in eligible])
             if cc == 'sk' and year == 2009:
                 self.assertEqual({g['list_number'] for g in groups}, set(range(1, 18)) - {12})
                 self.assertEqual(row['valid_envelopes'], 852517)
+            if cc == 'cy' and year == 2004:
+                quota = votes // seats
+                eligible = [g for g in groups if 1000 * g['votes'] >= 18 * votes]
+                order = sorted(eligible, key=lambda g: g['votes'] % quota, reverse=True)
+                self.assertEqual((quota, len(order)), (55711, 6))
+                self.assertEqual(order[2]['votes'] % quota - order[3]['votes'] % quota, 37)
+                self.assertEqual([g['seats'] for g in groups],
+                                 [g['votes'] // quota + (g in order[:3]) for g in groups])
             if cc in ('bg', 'cy', 'mt', 'ro'):
-                people, votes_cast = {'bg': {2009: (1, 8565), 2014: (3, 21213), 2019: (6, 73317)}[year],
-                                      'cy': {2009: (5, 3366), 2014: (8, 4193), 2019: (3, 1815)}[year],
-                                      'mt': (5, 2674) if year == 2019 else (0, 0), 'ro': (3, 348831)}[cc]
+                people, votes_cast = {
+                    'bg': {2009: (1, 8565), 2014: (3, 21213), 2019: (6, 73317)},
+                    'cy': {2004: (7, 1678), 2009: (5, 3366), 2014: (8, 4193), 2019: (3, 1815)},
+                    'mt': {2004: (5, 3624), 2009: (0, 0), 2014: (0, 0), 2019: (5, 2674)},
+                    'ro': {2019: (3, 348831)},
+                }[cc][year]
                 self.assertEqual(row['results']['independents'], dict(candidates=people, votes=votes_cast, seats=0))
             district, = row['districts'].values()
             for key, total in [('seats', seats), ('candidates', candidates), ('votes', votes)]:

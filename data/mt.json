@@ -33,7 +33,12 @@
     "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/elect2009",
     "https://www.um.edu.mt/__data/assets/excel_doc/0004/180553/mep2009.xls",
     "https://www.um.edu.mt/r/projects/maltaelections/acknowledgements",
-    "https://results.elections.europa.eu/data-sheets/json/2009-2014/election-results/mt.json"
+    "https://results.elections.europa.eu/data-sheets/json/2009-2014/election-results/mt.json",
+    "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/elect2004",
+    "https://www.um.edu.mt/__data/assets/excel_doc/0003/180552/mep2004.xls",
+    "https://legislation.mt/eli/act/2003/16/eng/pdf",
+    "https://results.elections.europa.eu/data-sheets/json/2004-2009/election-results/mt.json",
+    "https://results.elections.europa.eu/data-sheets/csv/2004-2009/election-results/seats-breakdown-parties/mt.csv"
   ],
   "elections": {
     "mt:election:european-parliament:2014": {
@@ -484,6 +489,112 @@
           "checked_on": "2026-12-31",
           "comment": "The workbook key gives two expansions each for ALD and Alpha. We used the second for ALD and the first for Alpha.",
           "source": "https://www.um.edu.mt/__data/assets/excel_doc/0004/180553/mep2009.xls"
+        }
+      ]
+    },
+    "mt:election:european-parliament:2004": {
+      "election_date": "2004-06-12",
+      "list_vote_target": "candidate",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 304283,
+      "voters": 250691,
+      "turnout_percent": 82.39,
+      "valid_ballots": 245722,
+      "candidates": 27,
+      "invalid_ballots": 4969,
+      "electoral_districts": 1,
+      "candidate_basis": "stood",
+      "seats": 5,
+      "districts": {
+        "MT": {
+          "name": "Malta",
+          "elected_candidates": 5,
+          "turnout_denominator": 304283,
+          "voters": 250691,
+          "turnout_percent": 82.39,
+          "valid_ballots": 245722,
+          "candidates": 27
+        }
+      },
+      "results": {
+        "source": "https://www.um.edu.mt/__data/assets/excel_doc/0003/180552/mep2004.xls",
+        "candidates_source": "https://www.um.edu.mt/__data/assets/excel_doc/0003/180552/mep2004.xls",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Malta Labour Party",
+            "kind": "party",
+            "votes": 118983,
+            "seats": 3,
+            "candidates": 8
+          },
+          {
+            "name": "Partit Nazzjonalista",
+            "kind": "party",
+            "votes": 97688,
+            "seats": 2,
+            "candidates": 8
+          },
+          {
+            "name": "Alternattiva Demokratika",
+            "kind": "party",
+            "votes": 22938,
+            "seats": 0,
+            "candidates": 1
+          },
+          {
+            "name": "Imperium Europa",
+            "kind": "party",
+            "votes": 1603,
+            "seats": 0,
+            "candidates": 1
+          },
+          {
+            "name": "Alpha Party",
+            "kind": "party",
+            "votes": 756,
+            "seats": 0,
+            "candidates": 2
+          },
+          {
+            "name": "Kul Ewropa",
+            "kind": "party",
+            "votes": 66,
+            "seats": 0,
+            "candidates": 1
+          },
+          {
+            "name": "Christian Democratic Republican Party",
+            "kind": "party",
+            "votes": 64,
+            "seats": 0,
+            "candidates": 1
+          }
+        ],
+        "independents": {
+          "votes": 3624,
+          "seats": 0,
+          "candidates": 5
+        }
+      },
+      "flags": [
+        {
+          "field": "districts",
+          "checked_on": "2026-12-31",
+          "source": "https://legislation.mt/eli/act/2003/16/eng/pdf",
+          "comment": "Article 8 establishes one national division. MT is a local key for that division."
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "source": "https://www.um.edu.mt/__data/assets/excel_doc/0003/180552/mep2004.xls",
+          "comment": "Positions use the order within each group in the national count workbook. We could not check the printed ballot or the original Gazette declaration."
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "source": "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/elect2004",
+          "comment": "The outcome groups 6,113 votes together. The count workbook separates four small lists with 2,489 first preferences and five independents with 3,624."
         }
       ]
     }

@@ -55,7 +55,15 @@
     "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000641099",
     "https://static.data.gouv.fr/resources/elections-europeennes-2009-resultats-571327/ce29d93c-6f6d-4f76-8104-2d0908df4590/20140507-035937/88c770f067e9bc4cfd3dea656aa69b15add243c1c4c367a85d7314e74fde63.xls",
     "https://static.data.gouv.fr/resources/elections-europeennes-2009-resultats-571329/092df130-31dc-4415-9745-e9c539dcbc55/20140507-035937/6f086ac5c360ef6670820691b9ec33d03db5c26855491a360646c245b50bca.xls",
-    "https://static.data.gouv.fr/resources/elections-europeennes-2009-resultats-571331/1cc020e1-4617-4a37-a9f0-c3386473b42a/20140507-035937/fbe07d1dd89cccadfe672ebb2a9ae32f4e88367aa0b539641b8818992bef88.xls"
+    "https://static.data.gouv.fr/resources/elections-europeennes-2009-resultats-571331/1cc020e1-4617-4a37-a9f0-c3386473b42a/20140507-035937/fbe07d1dd89cccadfe672ebb2a9ae32f4e88367aa0b539641b8818992bef88.xls",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000801771",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000784467",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000417256",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000436663",
+    "https://static.data.gouv.fr/resources/elections-europeennes-2004-571359/68e5ccc6-02e9-4993-ac5b-db270437af1e/20140507-035935/c210dfa60ff8d121f022ac64da8490648f3c774e9e46907f05cedbd43d1f0e.xls",
+    "https://static.data.gouv.fr/resources/elections-europeennes-2004-571366/153e42e0-5795-4a32-a27f-77dbba7cbdf6/20140507-035936/b8b9cde91b95802dc0092d4a76c10dbf5b0b0fae8e4ccafc6ffb33397e8053.xls",
+    "https://static.data.gouv.fr/resources/elections-europeennes-2004-resultats-par-bureaux-de-vote/20150925-111042/ER04_BVot.txt"
   ],
   "retrieved_on": "2026-12-31",
   "elections": {
@@ -7504,6 +7512,2609 @@
           "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
           "checked_on": "2026-12-31",
           "comment": "The proclamation identifies winners by section in the overseas constituency. Two are not the heads of their lists. Their original list positions remain unverified."
+        }
+      ]
+    },
+    "fr:election:european-parliament:2004": {
+      "election_date": "2004-06-12",
+      "election_end_date": "2004-06-13",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 41518595,
+      "voters": 17752603,
+      "turnout_percent": 42.76,
+      "valid_ballots": 17167358,
+      "candidates": 3458,
+      "invalid_ballots": 585245,
+      "candidate_basis": "registered",
+      "electoral_districts": 8,
+      "seats": 78,
+      "districts": {
+        "1": {
+          "name": "Nord-Ouest",
+          "allocated_seats": 12,
+          "elected_candidates": 12,
+          "turnout_denominator": 6340216,
+          "voters": 2670366,
+          "turnout_percent": 42.12,
+          "valid_ballots": 2576343,
+          "candidates": 456
+        },
+        "2": {
+          "name": "Ouest",
+          "allocated_seats": 10,
+          "elected_candidates": 10,
+          "turnout_denominator": 5844464,
+          "voters": 2636749,
+          "turnout_percent": 45.12,
+          "valid_ballots": 2551863,
+          "candidates": 420
+        },
+        "3": {
+          "name": "Est",
+          "allocated_seats": 10,
+          "elected_candidates": 10,
+          "turnout_denominator": 5639683,
+          "voters": 2305208,
+          "turnout_percent": 40.87,
+          "valid_ballots": 2224876,
+          "candidates": 400
+        },
+        "4": {
+          "name": "Sud-Ouest",
+          "allocated_seats": 10,
+          "elected_candidates": 10,
+          "turnout_denominator": 5775540,
+          "voters": 2633463,
+          "turnout_percent": 45.6,
+          "valid_ballots": 2521132,
+          "candidates": 520
+        },
+        "5": {
+          "name": "Sud-Est",
+          "allocated_seats": 13,
+          "elected_candidates": 13,
+          "turnout_denominator": 7040134,
+          "voters": 2842379,
+          "turnout_percent": 40.37,
+          "valid_ballots": 2766407,
+          "candidates": 572
+        },
+        "6": {
+          "name": "Massif-Central Centre",
+          "allocated_seats": 6,
+          "elected_candidates": 6,
+          "turnout_denominator": 3235943,
+          "voters": 1468321,
+          "turnout_percent": 45.38,
+          "valid_ballots": 1409821,
+          "candidates": 216
+        },
+        "7": {
+          "name": "Ile-de-France",
+          "allocated_seats": 14,
+          "elected_candidates": 14,
+          "turnout_denominator": 6206637,
+          "voters": 2797399,
+          "turnout_percent": 45.07,
+          "valid_ballots": 2737509,
+          "candidates": 784
+        },
+        "8": {
+          "name": "Outre-Mer",
+          "allocated_seats": 3,
+          "elected_candidates": 3,
+          "turnout_denominator": 1435978,
+          "voters": 398718,
+          "turnout_percent": 27.77,
+          "valid_ballots": 379407,
+          "candidates": 90
+        }
+      },
+      "results": {
+        "source": "https://static.data.gouv.fr/resources/elections-europeennes-2004-571359/68e5ccc6-02e9-4993-ac5b-db270437af1e/20140507-035935/c210dfa60ff8d121f022ac64da8490648f3c774e9e46907f05cedbd43d1f0e.xls",
+        "candidates_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+        "district_votes_source": "https://static.data.gouv.fr/resources/elections-europeennes-2004-571359/68e5ccc6-02e9-4993-ac5b-db270437af1e/20140507-035935/c210dfa60ff8d121f022ac64da8490648f3c774e9e46907f05cedbd43d1f0e.xls",
+        "district_candidates_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Parti des travailleurs",
+            "kind": "party_or_association",
+            "votes": 131434,
+            "seats": 0,
+            "candidates": 150,
+            "district_votes": {
+              "1": 30344,
+              "2": 18361,
+              "3": 18436,
+              "4": 20761,
+              "5": 16635,
+              "6": 12809,
+              "7": 14088,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 24,
+              "2": 20,
+              "3": 20,
+              "4": 20,
+              "5": 26,
+              "6": 12,
+              "7": 28,
+              "8": 0
+            }
+          },
+          {
+            "name": "Liste LO-LCR, soutenue par Arlette Laguiller et Olivier Besancenot",
+            "kind": "party_or_association",
+            "votes": 187830,
+            "seats": 0,
+            "candidates": 64,
+            "district_votes": {
+              "1": 74606,
+              "2": 58800,
+              "3": 54424,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 24,
+              "2": 20,
+              "3": 20,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "Avec les communistes, une autre voie pour une autre Europe",
+            "kind": "party_or_association",
+            "votes": 175095,
+            "seats": 1,
+            "candidates": 24,
+            "district_votes": {
+              "1": 175095,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 1,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 24,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "Et maintenant, l'Europe sociale",
+            "kind": "party_or_association",
+            "votes": 4960756,
+            "seats": 31,
+            "candidates": 156,
+            "district_votes": {
+              "1": 772317,
+              "2": 789168,
+              "3": 631989,
+              "4": 777678,
+              "5": 791871,
+              "6": 440249,
+              "7": 685193,
+              "8": 72291
+            },
+            "district_seats": {
+              "1": 5,
+              "2": 5,
+              "3": 4,
+              "4": 4,
+              "5": 4,
+              "6": 3,
+              "7": 5,
+              "8": 1
+            },
+            "district_candidates": {
+              "1": 24,
+              "2": 20,
+              "3": 20,
+              "4": 20,
+              "5": 26,
+              "6": 12,
+              "7": 28,
+              "8": 6
+            }
+          },
+          {
+            "name": "L'écologie, Les Verts - Parti Vert européen",
+            "kind": "party_or_association",
+            "votes": 1271394,
+            "seats": 6,
+            "candidates": 156,
+            "district_votes": {
+              "1": 176002,
+              "2": 195546,
+              "3": 142196,
+              "4": 209621,
+              "5": 221332,
+              "6": 88457,
+              "7": 205480,
+              "8": 32760
+            },
+            "district_seats": {
+              "1": 1,
+              "2": 1,
+              "3": 1,
+              "4": 1,
+              "5": 1,
+              "6": 0,
+              "7": 1,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 24,
+              "2": 20,
+              "3": 20,
+              "4": 20,
+              "5": 26,
+              "6": 12,
+              "7": 28,
+              "8": 6
+            }
+          },
+          {
+            "name": "Oui à l'Europe fraternelle",
+            "kind": "party_or_association",
+            "votes": 23443,
+            "seats": 0,
+            "candidates": 24,
+            "district_votes": {
+              "1": 23443,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 24,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "CPNT Pour la France qu'on aime, l'Europe des différences",
+            "kind": "party_or_association",
+            "votes": 297273,
+            "seats": 0,
+            "candidates": 102,
+            "district_votes": {
+              "1": 75994,
+              "2": 50825,
+              "3": 0,
+              "4": 86588,
+              "5": 49871,
+              "6": 33995,
+              "7": 0,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 24,
+              "2": 20,
+              "3": 0,
+              "4": 20,
+              "5": 26,
+              "6": 12,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "Europe Démocratie Espéranto",
+            "kind": "party_or_association",
+            "votes": 25067,
+            "seats": 0,
+            "candidates": 150,
+            "district_votes": {
+              "1": 753,
+              "2": 4910,
+              "3": 5341,
+              "4": 3611,
+              "5": 2528,
+              "6": 2159,
+              "7": 5765,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 24,
+              "2": 20,
+              "3": 20,
+              "4": 20,
+              "5": 26,
+              "6": 12,
+              "7": 28,
+              "8": 0
+            }
+          },
+          {
+            "name": "La France d'en-bas",
+            "kind": "party_or_association",
+            "votes": 44253,
+            "seats": 0,
+            "candidates": 24,
+            "district_votes": {
+              "1": 44253,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 24,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "Moins d'impôts, gérer utilement, l'emploi pour tous M.I.G.U.E.T",
+            "kind": "party_or_association",
+            "votes": 147943,
+            "seats": 0,
+            "candidates": 156,
+            "district_votes": {
+              "1": 26826,
+              "2": 19074,
+              "3": 21546,
+              "4": 20550,
+              "5": 24049,
+              "6": 15000,
+              "7": 16885,
+              "8": 4013
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 24,
+              "2": 20,
+              "3": 20,
+              "4": 20,
+              "5": 26,
+              "6": 12,
+              "7": 28,
+              "8": 6
+            }
+          },
+          {
+            "name": "Vivre mieux avec l'Europe",
+            "kind": "party_or_association",
+            "votes": 26950,
+            "seats": 0,
+            "candidates": 156,
+            "district_votes": {
+              "1": 5875,
+              "2": 3112,
+              "3": 3480,
+              "4": 3666,
+              "5": 3896,
+              "6": 2785,
+              "7": 2957,
+              "8": 1179
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 24,
+              "2": 20,
+              "3": 20,
+              "4": 20,
+              "5": 26,
+              "6": 12,
+              "7": 28,
+              "8": 6
+            }
+          },
+          {
+            "name": "www.jevoteautrement.com",
+            "kind": "party_or_association",
+            "votes": 1890,
+            "seats": 0,
+            "candidates": 156,
+            "district_votes": {
+              "1": 201,
+              "2": 305,
+              "3": 417,
+              "4": 83,
+              "5": 212,
+              "6": 102,
+              "7": 528,
+              "8": 42
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 24,
+              "2": 20,
+              "3": 20,
+              "4": 20,
+              "5": 26,
+              "6": 12,
+              "7": 28,
+              "8": 6
+            }
+          },
+          {
+            "name": "Alliance royale",
+            "kind": "party_or_association",
+            "votes": 5248,
+            "seats": 0,
+            "candidates": 150,
+            "district_votes": {
+              "1": 787,
+              "2": 1874,
+              "3": 499,
+              "4": 82,
+              "5": 432,
+              "6": 284,
+              "7": 1290,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 24,
+              "2": 20,
+              "3": 20,
+              "4": 20,
+              "5": 26,
+              "6": 12,
+              "7": 28,
+              "8": 0
+            }
+          },
+          {
+            "name": "Pour une France indépendante, écologique et solidaire dans une Europe des nations",
+            "kind": "party_or_association",
+            "votes": 0,
+            "seats": 0,
+            "candidates": 24,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 24,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "Avec l'Europe, voyons la France en grand !",
+            "kind": "party_or_association",
+            "votes": 2856368,
+            "seats": 17,
+            "candidates": 156,
+            "district_votes": {
+              "1": 343354,
+              "2": 377984,
+              "3": 391929,
+              "4": 382719,
+              "5": 490049,
+              "6": 287085,
+              "7": 487186,
+              "8": 96062
+            },
+            "district_seats": {
+              "1": 2,
+              "2": 2,
+              "3": 2,
+              "4": 2,
+              "5": 3,
+              "6": 2,
+              "7": 3,
+              "8": 1
+            },
+            "district_candidates": {
+              "1": 24,
+              "2": 20,
+              "3": 20,
+              "4": 20,
+              "5": 26,
+              "6": 12,
+              "7": 28,
+              "8": 6
+            }
+          },
+          {
+            "name": "UDF-Europe",
+            "kind": "party_or_association",
+            "votes": 2053446,
+            "seats": 11,
+            "candidates": 156,
+            "district_votes": {
+              "1": 292220,
+              "2": 298871,
+              "3": 275932,
+              "4": 333828,
+              "5": 326796,
+              "6": 140477,
+              "7": 345700,
+              "8": 39622
+            },
+            "district_seats": {
+              "1": 1,
+              "2": 1,
+              "3": 2,
+              "4": 2,
+              "5": 2,
+              "6": 1,
+              "7": 2,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 24,
+              "2": 20,
+              "3": 20,
+              "4": 20,
+              "5": 26,
+              "6": 12,
+              "7": 28,
+              "8": 6
+            }
+          },
+          {
+            "name": "Philippe de Villiers",
+            "kind": "party_or_association",
+            "votes": 1145839,
+            "seats": 3,
+            "candidates": 150,
+            "district_votes": {
+              "1": 153316,
+              "2": 315481,
+              "3": 130921,
+              "4": 116173,
+              "5": 170074,
+              "6": 93301,
+              "7": 166573,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 1,
+              "3": 0,
+              "4": 0,
+              "5": 1,
+              "6": 0,
+              "7": 1,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 24,
+              "2": 20,
+              "3": 20,
+              "4": 20,
+              "5": 26,
+              "6": 12,
+              "7": 28,
+              "8": 0
+            }
+          },
+          {
+            "name": "Pasqua, la France en tête",
+            "kind": "party_or_association",
+            "votes": 291234,
+            "seats": 0,
+            "candidates": 124,
+            "district_votes": {
+              "1": 49615,
+              "2": 0,
+              "3": 44260,
+              "4": 51834,
+              "5": 60124,
+              "6": 0,
+              "7": 82282,
+              "8": 3119
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 24,
+              "2": 0,
+              "3": 20,
+              "4": 20,
+              "5": 26,
+              "6": 0,
+              "7": 28,
+              "8": 6
+            }
+          },
+          {
+            "name": "Liste Front national soutenue par Jean-Marie Le Pen : - pour faire respecter les droits, les intérêts et la souveraineté de la France en Europe ; - pour y défendre nos emplois, notre niveau de vie, notre sécurité, nos libertés, nos traditions françaises ; - contre l'entrée de la Turquie dans l'Union européenne",
+            "kind": "party_or_association",
+            "votes": 331342,
+            "seats": 2,
+            "candidates": 24,
+            "district_votes": {
+              "1": 331342,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 2,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 24,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "La gauche utile et combative, pour une Europe de progrès social",
+            "kind": "party_or_association",
+            "votes": 104632,
+            "seats": 0,
+            "candidates": 20,
+            "district_votes": {
+              "1": 0,
+              "2": 104632,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 20,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "Oui, à l'Europe solidaire",
+            "kind": "party_or_association",
+            "votes": 55890,
+            "seats": 0,
+            "candidates": 20,
+            "district_votes": {
+              "1": 0,
+              "2": 55890,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 20,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "La France d'en bas",
+            "kind": "party_or_association",
+            "votes": 182254,
+            "seats": 0,
+            "candidates": 112,
+            "district_votes": {
+              "1": 0,
+              "2": 33787,
+              "3": 0,
+              "4": 42011,
+              "5": 45314,
+              "6": 25965,
+              "7": 35177,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 20,
+              "3": 0,
+              "4": 20,
+              "5": 26,
+              "6": 12,
+              "7": 28,
+              "8": 6
+            }
+          },
+          {
+            "name": "France unie des travailleurs salariés et indépendants",
+            "kind": "party_or_association",
+            "votes": 119,
+            "seats": 0,
+            "candidates": 66,
+            "district_votes": {
+              "1": 0,
+              "2": 76,
+              "3": 0,
+              "4": 8,
+              "5": 35,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 20,
+              "3": 0,
+              "4": 20,
+              "5": 26,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "Parti des socioprofessionnels",
+            "kind": "party_or_association",
+            "votes": 300,
+            "seats": 0,
+            "candidates": 94,
+            "district_votes": {
+              "1": 0,
+              "2": 78,
+              "3": 96,
+              "4": 69,
+              "5": 0,
+              "6": 0,
+              "7": 48,
+              "8": 9
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 20,
+              "3": 20,
+              "4": 20,
+              "5": 0,
+              "6": 0,
+              "7": 28,
+              "8": 6
+            }
+          },
+          {
+            "name": "L'Ouest au coeur",
+            "kind": "party_or_association",
+            "votes": 79529,
+            "seats": 0,
+            "candidates": 20,
+            "district_votes": {
+              "1": 0,
+              "2": 79529,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 20,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "Liste F.R.A.N.C.E. (Forces libérales de rassemblement anti-fédéraliste pour la nation et pour une confédération européenne des patries). Non à la dictature de l'Europe de Bruxelles ! Oui à la France, moteur d'une Europe des libertés ! Oui à un retour immédiat au franc ! Non à toute constitution fédérale ! Oui à la défense de la France et de toutes nos libertés ! France libérale - France libérée - France souveraine - Europe libre ! Liste présentée par le \"Pôle des libertés (PDL - Le Mouvement libéral français) www.poledeslibertes.com",
+            "kind": "party_or_association",
+            "votes": 131,
+            "seats": 0,
+            "candidates": 38,
+            "district_votes": {
+              "1": 0,
+              "2": 66,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 57,
+              "7": 0,
+              "8": 8
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 20,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 12,
+              "7": 0,
+              "8": 6
+            }
+          },
+          {
+            "name": "Liste Front national, soutenue par Jean-Marie Le Pen conduite par Samuel Maréchal : - pour faire respecter en Europe les droits, les intérêts et la souveraineté de la France ; - pour y défendre nos emplois, notre sécurité, nos libertés, notre niveau de vie et nos traditions ; - contre l'entrée de la Turquie dans l'Union européenne",
+            "kind": "party_or_association",
+            "votes": 143494,
+            "seats": 0,
+            "candidates": 20,
+            "district_votes": {
+              "1": 0,
+              "2": 143494,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 20,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "L'Europe oui ! Mais pas celle-là ! De la rue aux urnes, l'Europe pour et avec les peuples avec le soutien de Marie-George Buffet",
+            "kind": "party_or_association",
+            "votes": 227658,
+            "seats": 0,
+            "candidates": 40,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 64804,
+              "4": 162854,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 20,
+              "4": 20,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "Les écologistes",
+            "kind": "party_or_association",
+            "votes": 61457,
+            "seats": 0,
+            "candidates": 20,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 61457,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 20,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "Liste des candidats du parti de La France d'en bas",
+            "kind": "party_or_association",
+            "votes": 40031,
+            "seats": 0,
+            "candidates": 20,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 40031,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 20,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "Automobiliste vache à lait ras le bol. Liste apolitique conduite par Dominique Marcinek, carburant taxe à plus de 80 %, radars (pompes à fric), TVA, PV, répression... permis à point, ça suffit !!!",
+            "kind": "party_or_association",
+            "votes": 52376,
+            "seats": 0,
+            "candidates": 20,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 52376,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 20,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "Front national soutenue par Jean-Marie Le Pen. Pour faire respecter les droits, les intérêts et la souveraineté de la France en Europe. Pour y défendre nos emplois, notre sécurité, nos libertés, notre niveau de vie et nos traditions françaises. Contre l'entrée de la Turquie dans l'Union européenne",
+            "kind": "party_or_association",
+            "votes": 270852,
+            "seats": 1,
+            "candidates": 20,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 270852,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 1,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 20,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "Europe oui, Turquie non ! pour une Europe indépendante et puissante - la vraie droite - liste conduite par Bruno Mégret - liste soutenue par le Mouvement national républicain (MNR)",
+            "kind": "party_or_association",
+            "votes": 13890,
+            "seats": 0,
+            "candidates": 20,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 13890,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 20,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "Liste LCR-LO, soutenue par Olivier Besancenot et Arlette Laguiller",
+            "kind": "party_or_association",
+            "votes": 168773,
+            "seats": 0,
+            "candidates": 58,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 65073,
+              "5": 65630,
+              "6": 38070,
+              "7": 0,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 20,
+              "5": 26,
+              "6": 12,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "Les régionalistes : Occitanie - Catalogne - Euskadi",
+            "kind": "party_or_association",
+            "votes": 9249,
+            "seats": 0,
+            "candidates": 20,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 9249,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 20,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "herritarren zerrenda",
+            "kind": "party_or_association",
+            "votes": 5157,
+            "seats": 0,
+            "candidates": 20,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 5157,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 20,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "Parti humaniste",
+            "kind": "party_or_association",
+            "votes": 158,
+            "seats": 0,
+            "candidates": 48,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 58,
+              "5": 0,
+              "6": 0,
+              "7": 100,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 20,
+              "5": 0,
+              "6": 0,
+              "7": 28,
+              "8": 0
+            }
+          },
+          {
+            "name": "Diversité pour l'Europe Sud-Ouest",
+            "kind": "party_or_association",
+            "votes": 395,
+            "seats": 0,
+            "candidates": 20,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 395,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 20,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "Jus cogens",
+            "kind": "party_or_association",
+            "votes": 160,
+            "seats": 0,
+            "candidates": 20,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 160,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 20,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "Liste F.R.A.N.C.E. (Forces libérales de rassemblement anti-fédéraliste pour la nation et pour une Confédération européenne des patries). Non à la dictature de l'Europe de Bruxelles ! Oui à la France, moteur d'une Europe des libertés ! Oui à un retour immédiat au franc ! Non à toute constitution fédérale ! Oui à la défense de la France et de toutes nos libertés ! France libérale - France libérée - France souveraine - Europe libre ! Liste présentée par le \"Pôle des libertés (PDL - Le Mouvement libéral français) www.poledeslibertes.com",
+            "kind": "party_or_association",
+            "votes": 44,
+            "seats": 0,
+            "candidates": 46,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 9,
+              "5": 35,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 20,
+              "5": 26,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "Liste Front national soutenue par Jean-Marie Le Pen conduite par Jean-Claude Martinez. Pour faire respecter les droits de la France et des Français, nos emplois, notre protection sociale, nos services publics, notre ruralité, notre sécurité et nos traditions dans une Europe sans la Turquie",
+            "kind": "party_or_association",
+            "votes": 220764,
+            "seats": 1,
+            "candidates": 20,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 220764,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 1,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 20,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "Europe oui, Turquie non ! Pour une Europe indépendante et puissante - la vraie droite - liste conduite par Séverine Souville - liste soutenue par Bruno Mégret et le Mouvement national républicain (MNR)",
+            "kind": "party_or_association",
+            "votes": 8131,
+            "seats": 0,
+            "candidates": 20,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 8131,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 20,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "L'Europe oui, mais pas celle-là ! De la rue aux urnes, l'Europe pour et avec les peuples avec le soutien de Marie-George Buffet, liste de rassemblement à l'initiative du Parti communiste français",
+            "kind": "party_or_association",
+            "votes": 140097,
+            "seats": 0,
+            "candidates": 26,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 140097,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 26,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "A.L.P.E. (Alliance pour la liberté des peuples d'Europe)",
+            "kind": "party_or_association",
+            "votes": 1155,
+            "seats": 0,
+            "candidates": 26,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 1155,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 26,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "Diversité pour l'Europe",
+            "kind": "party_or_association",
+            "votes": 2412,
+            "seats": 0,
+            "candidates": 54,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 936,
+              "6": 0,
+              "7": 1476,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 26,
+              "6": 0,
+              "7": 28,
+              "8": 0
+            }
+          },
+          {
+            "name": "Liste conduite par Jean-Marie Le Pen : - pour faire respecter en Europe les droits, les intérêts et la souveraineté de la France ; - pour y défendre nos emplois, notre sécurité, nos libertés, notre niveau de vie et nos traditions françaises ; - contre l'entrée de la Turquie dans l'Union européenne",
+            "kind": "party_or_association",
+            "votes": 336899,
+            "seats": 2,
+            "candidates": 26,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 336899,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 2,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 26,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "Europe oui, Turquie non ! Pour une Europe indépendante et puissante - la vraie droite - liste conduite par Alain Vauzelle - liste soutenue par Bruno Mégret et le Mouvement national républicain (MNR)",
+            "kind": "party_or_association",
+            "votes": 18437,
+            "seats": 0,
+            "candidates": 26,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 18437,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 26,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "L'Europe oui ! Mais pas celle-là ! De la rue aux urnes, l'Europe pour et avec les peuples, liste de rassemblement à l'initiative du Parti communiste français avec le soutien de Marie-George Buffet",
+            "kind": "party_or_association",
+            "votes": 87654,
+            "seats": 0,
+            "candidates": 12,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 87654,
+              "7": 0,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 12,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "Liste Front national soutenue par Jean-Marie Le Pen conduite par Jean Verdon : - pour faire respecter en Europe les droits, les intérêts et la souveraineté de la France ; - pour y défendre vos emplois, votre sécurité, vos libertés, votre niveau de vie et vos traditions ; - contre l'entrée de la Turquie dans l'Union européenne",
+            "kind": "party_or_association",
+            "votes": 135929,
+            "seats": 0,
+            "candidates": 12,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 135929,
+              "7": 0,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 12,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "Europe oui, Turquie non ! Pour une Europe indépendante et puissante - la vraie droite - liste conduite par Claude Jaffrès - liste soutenue par Bruno Mégret et le Mouvement national républicain (MNR)",
+            "kind": "party_or_association",
+            "votes": 5443,
+            "seats": 0,
+            "candidates": 12,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 5443,
+              "7": 0,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 12,
+              "7": 0,
+              "8": 0
+            }
+          },
+          {
+            "name": "Liste Ligue communiste révolutionnaire-Lutte ouvrière",
+            "kind": "party_or_association",
+            "votes": 76110,
+            "seats": 0,
+            "candidates": 28,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 76110,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 28,
+              "8": 0
+            }
+          },
+          {
+            "name": "L'Europe oui. Mais pas celle-là ! La gauche populaire et citoyenne. Liste présentée par le Parti communiste français, Alternative citoyenne, manifeste pour une alternative républicaine et sociale et des militantes et militants syndicaux, associatifs, féministes, altermondialistes, antiracistes, avec Marie-George Buffet et Claire Villiers. Tête de liste : Francis Wurtz",
+            "kind": "party_or_association",
+            "votes": 165311,
+            "seats": 1,
+            "candidates": 28,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 165311,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 1,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 28,
+              "8": 0
+            }
+          },
+          {
+            "name": "Europe fraternelle",
+            "kind": "party_or_association",
+            "votes": 42240,
+            "seats": 0,
+            "candidates": 28,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 42240,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 28,
+              "8": 0
+            }
+          },
+          {
+            "name": "La Terre, sinon rien..",
+            "kind": "party_or_association",
+            "votes": 6222,
+            "seats": 0,
+            "candidates": 28,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 6222,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 28,
+              "8": 0
+            }
+          },
+          {
+            "name": "Europe citoyenne et écologique présentée par Corinne Lepage",
+            "kind": "party_or_association",
+            "votes": 98700,
+            "seats": 0,
+            "candidates": 28,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 98700,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 28,
+              "8": 0
+            }
+          },
+          {
+            "name": "Nouvelle Solidarité",
+            "kind": "party_or_association",
+            "votes": 3129,
+            "seats": 0,
+            "candidates": 28,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 3129,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 28,
+              "8": 0
+            }
+          },
+          {
+            "name": "Euro-Palestine",
+            "kind": "party_or_association",
+            "votes": 50037,
+            "seats": 0,
+            "candidates": 28,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 50037,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 28,
+              "8": 0
+            }
+          },
+          {
+            "name": "Union française pour la cohésion nationale : pour une Union européenne forte et indépendante, élargie à la Turquie, luttant contre toutes les formes de discrimination, condamnant le racisme dont l'islamophobie, protégeant les acquis sociaux, défendant les peuples spoliés de leur souveraineté (Palestine, Tibet, Tchétchénie, Irak) et garantissant le droit au retour des réfugiés",
+            "kind": "party_or_association",
+            "votes": 865,
+            "seats": 0,
+            "candidates": 28,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 865,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 28,
+              "8": 0
+            }
+          },
+          {
+            "name": "Action pour tous",
+            "kind": "party_or_association",
+            "votes": 359,
+            "seats": 0,
+            "candidates": 28,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 359,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 28,
+              "8": 0
+            }
+          },
+          {
+            "name": "Nous sommes tous Européens",
+            "kind": "party_or_association",
+            "votes": 1210,
+            "seats": 0,
+            "candidates": 28,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 1210,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 28,
+              "8": 0
+            }
+          },
+          {
+            "name": "Liste Front national conduite par Marine Le Pen pour faire respecter en Europe les droits, les intérêts et la souveraineté de la France, pour y défendre vos emplois, votre sécurité, vos libertés, votre niveau de vie et vos traditions, contre l'entrée de la Turquie dans l'Union européenne",
+            "kind": "party_or_association",
+            "votes": 234893,
+            "seats": 1,
+            "candidates": 28,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 234893,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 1,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 28,
+              "8": 0
+            }
+          },
+          {
+            "name": "Europe oui, Turquie non ! Pour une Europe indépendante et puissante - la vraie droite - liste conduite par Nicolas Bay - liste soutenue par Bruno Mégret et le Mouvement national républicain (MNR)",
+            "kind": "party_or_association",
+            "votes": 7705,
+            "seats": 0,
+            "candidates": 28,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 7705,
+              "8": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 28,
+              "8": 0
+            }
+          },
+          {
+            "name": "Liste Lutte ouvrière soutenue par Arlette Laguiller",
+            "kind": "party_or_association",
+            "votes": 7421,
+            "seats": 0,
+            "candidates": 6,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 7421
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 6
+            }
+          },
+          {
+            "name": "Pour défendre l'outre-mer dans une Europe élargie Liste de l'Alliance conduite par Paul Vergès",
+            "kind": "party_or_association",
+            "votes": 109529,
+            "seats": 1,
+            "candidates": 6,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 109529
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 1
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 6
+            }
+          },
+          {
+            "name": "Non au racisme en Europe en France et outre-mer : - vive l'abolition de l'esclavage ; - vive le 20 décembre 1848 ; - vive la liberté",
+            "kind": "party_or_association",
+            "votes": 2578,
+            "seats": 0,
+            "candidates": 6,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 2578
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 6
+            }
+          },
+          {
+            "name": "Liste Front National soutenue par Jean-Marie Le Pen conduite par Huguette Fatna pour faire respecter l'outre-mer dans l'Europe",
+            "kind": "party_or_association",
+            "votes": 10774,
+            "seats": 0,
+            "candidates": 6,
+            "district_votes": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 10774
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0
+            },
+            "district_candidates": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 6
+            }
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0,
+          "district_votes": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0,
+            "7": 0,
+            "8": 0
+          },
+          "district_seats": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0,
+            "7": 0,
+            "8": 0
+          },
+          "district_candidates": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0,
+            "7": 0,
+            "8": 0
+          }
+        }
+      },
+      "flags": [
+        {
+          "field": "candidates",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000417256",
+          "checked_on": "2026-12-31",
+          "comment": "The 2 June order corrected six positions and added a list of 26 candidates in Sud-Est. The count covers the amended register."
+        },
+        {
+          "field": "results",
+          "source": "https://static.data.gouv.fr/resources/elections-europeennes-2004-571359/68e5ccc6-02e9-4993-ac5b-db270437af1e/20140507-035935/c210dfa60ff8d121f022ac64da8490648f3c774e9e46907f05cedbd43d1f0e.xls",
+          "checked_on": "2026-12-31",
+          "comment": "The European constituency sheet agrees with the proclamation and the commune, canton and legislative constituency returns. The departmental sheet gives 6,042 more voters and 1,587 more valid votes. Using that sheet would not change the allocation."
+        },
+        {
+          "field": "results",
+          "source": "https://static.data.gouv.fr/resources/elections-europeennes-2004-resultats-par-bureaux-de-vote/20150925-111042/ER04_BVot.txt",
+          "checked_on": "2026-12-31",
+          "comment": "The polling station file omits four overseas territories. It also differs from the final figures by four voters in Vosges and 23 valid votes in Hautes-Pyrénées."
         }
       ]
     }

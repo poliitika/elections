@@ -65,7 +65,23 @@
     "https://archive.cyprus-mail.com/2009/06/10/beach-was-not-the-only-factor-in-low-poll-turnout/",
     "https://archive.cyprus-mail.com/2009/06/10/crossroads-for-diko/",
     "https://results.elections.europa.eu/data-sheets/json/2009-2014/election-results/cy.json",
-    "https://results.elections.europa.eu/data-sheets/csv/2009-2014/election-results/parties.csv"
+    "https://results.elections.europa.eu/data-sheets/csv/2009-2014/election-results/parties.csv",
+    "https://www.data.gov.cy/el/dataset/episima-apotelesmata-eyroeklogon-2004",
+    "https://www.data.gov.cy/sites/default/files/%CE%95%CF%85%CF%81%CF%89%CE%B5%CE%BA%CE%BB%CE%BF%CE%B3%CE%AD%CF%82%202004%20-%20results.txt",
+    "https://results.elections.moi.gov.cy/greek/european_elections_2004_41/islandwide",
+    "https://results.elections.moi.gov.cy/english/european_elections_2004_41/islandwide",
+    "https://archive.cyprus-mail.com/2004/05/21/fifty-nine-candidates-step-forward-for-european-elections/",
+    "https://archive.cyprus-mail.com/2004/06/12/cyprus-gears-up-for-its-first-ever-euro-vote/",
+    "https://archive.cyprus-mail.com/2004/06/05/how-to-vote-in-the-euro-elections/",
+    "https://archive.cyprus-mail.com/2004/05/28/euro-election-law-amended/",
+    "https://archive.cyprus-mail.com/2004/06/15/the-six-who-go-to-brussels/",
+    "https://archive.cyprus-mail.com/2004/06/15/how-much-can-we-read-into-euro-shock/",
+    "https://arquivo.pt/textextracted?m=http%3A%2F%2Fwww.cylaw.org%2Fnomoi%2Fenop%2Fnon-ind%2F2004_1_10%2Ffull.html%2F20240617182046",
+    "https://arquivo.pt/textextracted?m=http%3A%2F%2Fwww.cylaw.org%2Fnomoi%2Fenop%2Fnon-ind%2F1979_1_72%2Ffull.html%2F20241026132249",
+    "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv",
+    "https://results.elections.europa.eu/data-sheets/json/2004-2009/election-results/cy.json",
+    "https://results.elections.europa.eu/data-sheets/csv/2004-2009/election-results/parties.csv",
+    "https://www.europarl.europa.eu/RegData/docs_autres_institutions/commission_europeenne/sec/2006/1646/COM_SEC(2006)1646_EN.pdf"
   ],
   "elections": {
     "cy:election:european-parliament:2014": {
@@ -612,6 +628,133 @@
           "checked_on": "2026-12-31",
           "comment": "The national return gives the votes for each list and independent. The report of the final announcement identifies all six initial winners. Three preference counts remain unverified.",
           "source": "https://archive.cyprus-mail.com/2009/06/10/beach-was-not-the-only-factor-in-low-poll-turnout/"
+        }
+      ]
+    },
+    "cy:election:european-parliament:2004": {
+      "election_date": "2004-06-13",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 483311,
+      "voters": 350387,
+      "turnout_percent": 72.5,
+      "valid_ballots": 334268,
+      "candidates": 59,
+      "invalid_ballots": 16119,
+      "electoral_districts": 1,
+      "voting_districts": 1075,
+      "candidate_basis": "stood",
+      "seats": 6,
+      "districts": {
+        "0": {
+          "name": "ΠΑΓΚΥΠΡΙΑ",
+          "elected_candidates": 6,
+          "turnout_denominator": 483311,
+          "voters": 350387,
+          "turnout_percent": 72.5,
+          "valid_ballots": 334268,
+          "candidates": 59
+        }
+      },
+      "results": {
+        "source": "https://results.elections.moi.gov.cy/greek/european_elections_2004_41/islandwide",
+        "candidates_source": "https://archive.cyprus-mail.com/2004/05/21/fifty-nine-candidates-step-forward-for-european-elections/",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "ΔΗΜΟΚΡΑΤΙΚΟΣ ΣΥΝΑΓΕΡΜΟΣ (ΔΗ.ΣΥ)",
+            "kind": "party_or_association",
+            "votes": 94355,
+            "seats": 2,
+            "candidates": 6
+          },
+          {
+            "name": "ΑΚΕΛ-ΑΡΙΣΤΕΡΑ-ΝΕΕΣ ΔΥΝΑΜΕΙΣ",
+            "kind": "party_or_association",
+            "votes": 93212,
+            "seats": 2,
+            "candidates": 6
+          },
+          {
+            "name": "ΔΗΜΟΚΡΑΤΙΚΟ ΚΟΜΜΑ (ΔΗ.ΚΟ)",
+            "kind": "party_or_association",
+            "votes": 57121,
+            "seats": 1,
+            "candidates": 6
+          },
+          {
+            "name": "ΓΙΑ ΤΗΝ ΕΥΡΩΠΗ",
+            "kind": "party_or_association",
+            "votes": 36112,
+            "seats": 1,
+            "candidates": 6
+          },
+          {
+            "name": "ΕΔΕΚ ΚΙΝΗΜΑ ΣΟΣΙΑΛΔΗΜΟΚΡΑΤΩΝ",
+            "kind": "party_or_association",
+            "votes": 36075,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "Ε.ΔΗ - Κ.Π.Ε. - ΕΥΡΩΠΑΙΚΗ ΚΥΠΡΟΣ",
+            "kind": "party_or_association",
+            "votes": 6534,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "ΝΕΟΙ ΟΡΙΖΟΝΤΕΣ",
+            "kind": "party_or_association",
+            "votes": 5501,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "ΚΙΝΗΜΑ ΟΙΚΟΛΟΓΩΝ ΠΕΡΙΒΑΛΛΟΝΤΙΣΤΩΝ",
+            "kind": "party_or_association",
+            "votes": 2872,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "ΛΑΪΚΟ ΣΟΣΙΑΛΙΣΤΙΚΟ ΚΙΝΗΜΑ",
+            "kind": "party_or_association",
+            "votes": 808,
+            "seats": 0,
+            "candidates": 4
+          }
+        ],
+        "independents": {
+          "votes": 1678,
+          "seats": 0,
+          "candidates": 7
+        }
+      },
+      "flags": [
+        {
+          "field": "invalid_ballots",
+          "checked_on": "2026-12-31",
+          "comment": "The total combines 8,747 invalid and 7,372 blank ballots. The 77 challenged ballots accepted as valid already count toward the valid vote.",
+          "source": "https://www.data.gov.cy/sites/default/files/%CE%95%CF%85%CF%81%CF%89%CE%B5%CE%BA%CE%BB%CE%BF%CE%B3%CE%AD%CF%82%202004%20-%20results.txt"
+        },
+        {
+          "field": "voters",
+          "checked_on": "2026-12-31",
+          "comment": "The Ministry gives 344,092 plus 6,295 voters. Polling centre absence figures subtract only the first component from the electorate. The national and five area returns subtract both.",
+          "source": "https://www.data.gov.cy/sites/default/files/%CE%95%CF%85%CF%81%CF%89%CE%B5%CE%BA%CE%BB%CE%BF%CE%B3%CE%AD%CF%82%202004%20-%20results.txt"
+        },
+        {
+          "field": "candidates",
+          "checked_on": "2026-12-31",
+          "comment": "Registration and the final preview give 52 candidates on nine lists and seven independents. The printed ballot and individual positions remain unverified.",
+          "source": "https://archive.cyprus-mail.com/2004/05/21/fifty-nine-candidates-step-forward-for-european-elections/"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "The report of 15 June identifies all six initial winners and their preference counts. We did not recover the official proclamation or a full preference return.",
+          "source": "https://archive.cyprus-mail.com/2004/06/15/the-six-who-go-to-brussels/"
         }
       ]
     }

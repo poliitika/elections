@@ -77,7 +77,16 @@
     "https://www.val.se/valresultat-och-statistik/eu-val/tidigare-valresultat",
     "https://www.val.se/valresultat-och-statistik/eu-val/valresultat-2024",
     "https://www.val.se/valresultat-och-statistik/statistik-och-data/om-var-oppna-data",
-    "https://www.val.se/valresultat-och-statistik/statistik-och-data/radata-fran-eu-val"
+    "https://www.val.se/valresultat-och-statistik/statistik-och-data/radata-fran-eu-val",
+    "https://lagen.nu/1997:157",
+    "https://lagen.nu/prop/1996/97:70",
+    "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1999.pdf",
+    "https://share.scb.se/ov9993/data/historisk%20statistik/Statistiska%20meddelanden%20%28SM%29%201963-2001/Me_1999/Me15SM9901.pdf",
+    "https://statistikdatabasen.scb.se/api/v2/tables/TAB1100/data?lang=sv&outputFormat=json-stat2&valueCodes%5BRegion%5D=00&valueCodes%5BPartimm%5D=%2A&valueCodes%5BContentsCode%5D=%2A&valueCodes%5BTid%5D=1999",
+    "https://statistikdatabasen.scb.se/api/v2/tables/TAB2784/data?lang=sv&outputFormat=json-stat2&valueCodes%5BParti%5D=%2A&valueCodes%5BContentsCode%5D=%2A&valueCodes%5BTid%5D=1999",
+    "https://statistikdatabasen.scb.se/api/v2/tables/TAB2792/data?lang=sv&outputFormat=json-stat2&valueCodes%5BRegion%5D=00&valueCodes%5BParti%5D=%2A&valueCodes%5BKon%5D=%2A&valueCodes%5BContentsCode%5D=%2A&valueCodes%5BTid%5D=1999",
+    "https://results.elections.europa.eu/data-sheets/json/1999-2004/election-results/se.json",
+    "https://results.elections.europa.eu/data-sheets/csv/1999-2004/election-results/parties.csv"
   ],
   "retrieved_on": "2026-12-31",
   "elections": {
@@ -2183,6 +2192,113 @@
           "source": "https://web.archive.org/web/20050520120312id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_6.pdf",
           "checked_on": "2026-12-31",
           "comment": "Fourteen initial winners qualified by preference and five by list order. Annex 6 reports the order of election. Annex 4 gives the original printed positions and personal votes."
+        }
+      ]
+    },
+    "se:election:european-parliament:1999": {
+      "election_date": "1999-06-13",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 6664205,
+      "voters": 2588514,
+      "turnout_percent": 38.84,
+      "valid_ballots": 2529437,
+      "invalid_ballots": 59077,
+      "electoral_districts": 1,
+      "candidates": 374,
+      "candidate_basis": "registered",
+      "seats": 22,
+      "districts": {
+        "00": {
+          "name": "Sverige",
+          "allocated_seats": 22,
+          "elected_candidates": 22,
+          "turnout_denominator": 6664205,
+          "voters": 2588514,
+          "turnout_percent": 38.84,
+          "valid_ballots": 2529437,
+          "candidates": 374
+        }
+      },
+      "results": {
+        "source": "https://share.scb.se/ov9993/data/historisk%20statistik/Statistiska%20meddelanden%20%28SM%29%201963-2001/Me_1999/Me15SM9901.pdf",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Socialdemokraterna",
+            "kind": "party",
+            "votes": 657497,
+            "seats": 6,
+            "candidates": 35
+          },
+          {
+            "name": "Moderaterna",
+            "kind": "party",
+            "votes": 524755,
+            "seats": 5,
+            "candidates": 22
+          },
+          {
+            "name": "Vänsterpartiet",
+            "kind": "party",
+            "votes": 400073,
+            "seats": 3,
+            "candidates": 32
+          },
+          {
+            "name": "Folkpartiet",
+            "kind": "party",
+            "votes": 350339,
+            "seats": 3,
+            "candidates": 81
+          },
+          {
+            "name": "Miljöpartiet",
+            "kind": "party",
+            "votes": 239946,
+            "seats": 2,
+            "candidates": 25
+          },
+          {
+            "name": "Kristdemokraterna",
+            "kind": "party",
+            "votes": 193354,
+            "seats": 2,
+            "candidates": 27
+          },
+          {
+            "name": "Centerpartiet",
+            "kind": "party",
+            "votes": 151442,
+            "seats": 1,
+            "candidates": 27
+          },
+          {
+            "name": "Övriga partier",
+            "kind": "party_or_association",
+            "votes": 12031,
+            "seats": 0,
+            "candidates": 125
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0
+        },
+        "candidates_source": "https://www.scb.se/contentassets/8dcd0bc8c63b47de80edd5b97967d5b5/nominerade-och-valda-kandidater-i-europaparlamentsval.xlsx"
+      },
+      "flags": [
+        {
+          "field": "candidates",
+          "checked_on": "2026-12-31",
+          "source": "https://www.scb.se/contentassets/8dcd0bc8c63b47de80edd5b97967d5b5/nominerade-och-valda-kandidater-i-europaparlamentsval.xlsx",
+          "comment": "Statistics Sweden reports 374 nominees, including 249 across the seven parties that won seats. The remaining 125 are grouped under Övriga partier. The number of printed positions across ballot versions is unverified."
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "source": "https://statistikdatabasen.scb.se/api/v2/tables/TAB1100/data?lang=sv&outputFormat=json-stat2&valueCodes%5BRegion%5D=00&valueCodes%5BPartimm%5D=%2A&valueCodes%5BContentsCode%5D=%2A&valueCodes%5BTid%5D=1999",
+          "comment": "Statistics Sweden groups 12,031 votes for the remaining parties. The contemporary tables use Folkpartiet for the group coded FP, now labelled Liberalerna in the database."
         }
       ]
     }

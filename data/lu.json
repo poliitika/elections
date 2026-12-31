@@ -41,7 +41,26 @@
     "https://legilux.public.lu/eli/etat/leg/loi/2003/02/18/n2/jo",
     "https://guichet.public.lu/fr/citoyens/citoyennete/elections/elections-europeennes/candidat-election-europeennes.html",
     "https://results.elections.europa.eu/data-sheets/csv/2004-2009/election-results/seats-breakdown-parties/lu.csv",
-    "https://results.elections.europa.eu/data-sheets/csv/2004-2009/election-results/parties.csv"
+    "https://results.elections.europa.eu/data-sheets/csv/2004-2009/election-results/parties.csv",
+    "https://elections.public.lu/fr/elections-europeennes/1999.html",
+    "https://elections.public.lu/fr/elections-europeennes/1999/candidats.html",
+    "https://elections.public.lu/fr/elections-europeennes/1999/resultats/circonscriptions/unique.html",
+    "https://elections.public.lu/fr/elections-europeennes/1999/resultats/communes.html",
+    "https://elections.public.lu/fr/elections-europeennes/1999/electeurs-inscrits.html",
+    "https://elections.public.lu/fr/elections-europeennes/1999/bureaux-vote.html",
+    "https://lustat.statec.lu/rest/data/LU1,DF_C7200,/.?format=csvfilewithlabels&startPeriod=1999&endPeriod=1999",
+    "https://lustat.statec.lu/rest/data/LU1,DF_C7201,/.?format=csvfilewithlabels&startPeriod=1999&endPeriod=1999",
+    "https://lustat.statec.lu/rest/data/LU1,DF_C7202,/.?format=csvfilewithlabels&startPeriod=1999&endPeriod=1999",
+    "https://results.elections.europa.eu/data-sheets/csv/1999-2004/election-results/seats-breakdown-parties/lu.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/1999-2004/election-results/parties.csv",
+    "https://data.legilux.public.lu/file/eli-etat-leg-memorial-1999-58-fr-pdf.pdf",
+    "https://data.legilux.public.lu/file/eli-etat-leg-memorial-1924-42-fr-pdf.pdf",
+    "https://data.legilux.public.lu/file/eli-etat-leg-memorial-1979-15-fr-pdf.pdf",
+    "https://data.legilux.public.lu/file/eli-etat-leg-memorial-1994-3-fr-pdf.pdf",
+    "https://data.legilux.public.lu/file/eli-etat-leg-memorial-1999-29-fr-pdf.pdf",
+    "https://data.legilux.public.lu/file/eli-etat-leg-memorial-2003-30-fr-pdf.pdf",
+    "https://data.legilux.public.lu/file/eli-etat-leg-memorial-2004-13-fr-pdf.pdf",
+    "https://data.legilux.public.lu/file/eli-etat-leg-memorial-2004-82-fr-pdf.pdf"
   ],
   "elections": {
     "lu:election:european-parliament:2014": {
@@ -714,6 +733,126 @@
           "checked_on": "2026-12-31",
           "source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2004/resultats-officiels/resultats_officiels_eu_2004.pdf",
           "comment": "The electoral bureau’s final results report 209,689 voters and 1,089,936 votes. The provisional online results give 209,402 voters and 1,086,361 votes. We use the final counts and the candidate register for list labels and positions."
+        }
+      ]
+    },
+    "lu:election:european-parliament:1999": {
+      "election_date": "1999-06-13",
+      "list_vote_target": "list_or_candidates",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 228712,
+      "voters": 199597,
+      "turnout_percent": 87.27,
+      "valid_ballots": 180839,
+      "invalid_ballots": 18758,
+      "electoral_districts": 1,
+      "voting_districts": 762,
+      "candidates": 84,
+      "candidate_basis": "stood",
+      "seats": 6,
+      "districts": {
+        "1": {
+          "name": "Le Grand-Duché de Luxembourg",
+          "elected_candidates": 6,
+          "turnout_denominator": 228712,
+          "voters": 199597,
+          "turnout_percent": 87.27,
+          "valid_ballots": 180839,
+          "candidates": 84
+        }
+      },
+      "results": {
+        "source": "https://lustat.statec.lu/rest/data/LU1,DF_C7201,/.?format=csvfilewithlabels&startPeriod=1999&endPeriod=1999",
+        "candidates_source": "https://elections.public.lu/fr/elections-europeennes/1999/candidats.html",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "déi Lénk - la Gauche",
+            "kind": "party_or_association",
+            "list_number": 1,
+            "votes": 28226,
+            "seats": 0,
+            "candidates": 12
+          },
+          {
+            "name": "LSAP - d'Sozialisten",
+            "kind": "party_or_association",
+            "list_number": 2,
+            "votes": 239502,
+            "seats": 2,
+            "candidates": 12
+          },
+          {
+            "name": "DP - Demokratesch Partei",
+            "kind": "party_or_association",
+            "list_number": 3,
+            "votes": 207665,
+            "seats": 1,
+            "candidates": 12
+          },
+          {
+            "name": "ADR - Aktiounskomitee fir Demokratie a Rentegerechtegkeet",
+            "kind": "party_or_association",
+            "list_number": 4,
+            "votes": 91253,
+            "seats": 0,
+            "candidates": 12
+          },
+          {
+            "name": "GaL - Gréng a Liberal Allianz",
+            "kind": "party_or_association",
+            "list_number": 5,
+            "votes": 18631,
+            "seats": 0,
+            "candidates": 12
+          },
+          {
+            "name": "CSV - Chrëschtlech Sozial Vollekspartei",
+            "kind": "party_or_association",
+            "list_number": 6,
+            "votes": 321471,
+            "seats": 2,
+            "candidates": 12
+          },
+          {
+            "name": "Déi Gréng",
+            "kind": "party_or_association",
+            "list_number": 7,
+            "votes": 108693,
+            "seats": 1,
+            "candidates": 12
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "voters",
+          "checked_on": "2026-12-31",
+          "source": "https://lustat.statec.lu/rest/data/LU1,DF_C7200,/.?format=csvfilewithlabels&startPeriod=1999&endPeriod=1999",
+          "comment": "STATEC reports 199,597 voters among 228,712 electors, giving the European Parliament turnout of 87.27%. The provisional portal reports 202,384 among 233,602. We use STATEC for ballot counts."
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "source": "https://lustat.statec.lu/rest/data/LU1,DF_C7201,/.?format=csvfilewithlabels&startPeriod=1999&endPeriod=1999",
+          "comment": "We used the seven STATEC total vote figures (S03). The two components in the same table do not add to the published totals for lists 2 and 7. The election portal gives 1,013,783 provisional votes against 1,015,441 in S03. Both give the same allocation."
+        },
+        {
+          "field": "seats",
+          "checked_on": "2026-12-31",
+          "source": "https://lustat.statec.lu/rest/data/LU1,DF_C7202,/.?format=csvfilewithlabels&startPeriod=1999&endPeriod=1999",
+          "comment": "STATEC’s seat table gives three seats to list 6 and one to list 2. Applying articles 136 and 137 to both sets of vote totals gives two each, matching the electoral portal and the European Parliament."
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "source": "https://elections.public.lu/fr/elections-europeennes/1999/resultats/circonscriptions/unique.html",
+          "comment": "The public return marks six winners. All 84 personal vote totals reconcile with the local returns. The signed final count remains unchecked. We omitted provisional personal vote counts from individual records."
         }
       ]
     }

@@ -52,7 +52,13 @@
     "https://www.retsinformation.dk/eli/lta/2004/52",
     "https://www.retsinformation.dk/eli/lta/2003/763",
     "https://results.elections.europa.eu/data-sheets/csv/2004-2009/election-results/seats-breakdown-parties/dk.csv",
-    "https://results.elections.europa.eu/data-sheets/csv/2004-2009/election-results/parties.csv"
+    "https://results.elections.europa.eu/data-sheets/csv/2004-2009/election-results/parties.csv",
+    "https://www.valg.im.dk/publikationer/europa-parlamentsvalget-den-10-juni-1999",
+    "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf",
+    "https://www.retsinformation.dk/eli/lta/1998/730",
+    "https://www.retsinformation.dk/eli/lta/1998/709",
+    "https://results.elections.europa.eu/data-sheets/json/1999-2004/election-results/dk.json",
+    "https://results.elections.europa.eu/data-sheets/csv/1999-2004/election-results/parties.csv"
   ],
   "retrieved_on": "2026-12-31",
   "elections": {
@@ -625,6 +631,129 @@
           "checked_on": "2026-12-31",
           "source": "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf",
           "comment": "Table 33 identifies elected candidates and substitutes by rank. The original candidate register and printed ballot order remain unverified. The winning candidacies therefore omit ballot numbers."
+        }
+      ]
+    },
+    "dk:election:european-parliament:1999": {
+      "election_date": "1999-06-10",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 4009594,
+      "voters": 2023306,
+      "turnout_percent": 50.46,
+      "valid_ballots": 1970276,
+      "candidates": 205,
+      "invalid_ballots": 53030,
+      "electoral_districts": 1,
+      "candidate_basis": "stood",
+      "seats": 16,
+      "districts": {
+        "DK": {
+          "name": "Danmark",
+          "allocated_seats": 16,
+          "elected_candidates": 16,
+          "turnout_denominator": 4009594,
+          "voters": 2023306,
+          "turnout_percent": 50.46,
+          "valid_ballots": 1970276,
+          "candidates": 205
+        }
+      },
+      "results": {
+        "source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf",
+        "candidates_source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Socialdemokratiet",
+            "kind": "party",
+            "votes": 324256,
+            "seats": 3,
+            "candidates": 15
+          },
+          {
+            "name": "Det Radikale Venstre",
+            "kind": "party",
+            "votes": 180089,
+            "seats": 1,
+            "candidates": 20
+          },
+          {
+            "name": "Det Konservative Folkeparti",
+            "kind": "party",
+            "votes": 166884,
+            "seats": 1,
+            "candidates": 20
+          },
+          {
+            "name": "Centrum-Demokraterne",
+            "kind": "party",
+            "votes": 68717,
+            "seats": 0,
+            "candidates": 20
+          },
+          {
+            "name": "Socialistisk Folkeparti",
+            "kind": "party",
+            "votes": 140053,
+            "seats": 1,
+            "candidates": 20
+          },
+          {
+            "name": "JuniBevægelsen - Mod Union",
+            "kind": "party",
+            "votes": 317508,
+            "seats": 3,
+            "candidates": 20
+          },
+          {
+            "name": "Folkebevægelsen mod EU",
+            "kind": "party",
+            "votes": 143709,
+            "seats": 1,
+            "candidates": 20
+          },
+          {
+            "name": "Dansk Folkeparti",
+            "kind": "party",
+            "votes": 114865,
+            "seats": 1,
+            "candidates": 20
+          },
+          {
+            "name": "Kristeligt Folkeparti",
+            "kind": "party",
+            "votes": 39128,
+            "seats": 0,
+            "candidates": 18
+          },
+          {
+            "name": "Venstre, Danmarks Liberale Parti",
+            "kind": "party",
+            "votes": 460834,
+            "seats": 5,
+            "candidates": 12
+          },
+          {
+            "name": "Fremskridtspartiet",
+            "kind": "party",
+            "votes": 14233,
+            "seats": 0,
+            "candidates": 20
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf",
+          "comment": "Table 28 reports elected and substitute ranks. The original candidate register and printed ballot order remain unverified. The winning candidacies therefore omit ballot numbers."
         }
       ]
     }

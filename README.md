@@ -242,14 +242,20 @@ The United Kingdom returned 75 members from closed lists and three by single tra
 
 ## European Parliament in 1999
 
-The [15-country inventory](docs/EP-1999.md) accounts for all 626 seats. These four national results cover 120 initial winners.
+The [15-country inventory](docs/EP-1999.md) accounts for all 626 seats. Eight national results cover 185 initial winners.
 
 | Country | Poll | Voters | Valid ballots | Candidates | Seats | Checks |
 | --- | --- | ---: | ---: | ---: | ---: | --- |
+| [Austria](data/at.json) | 13 June | 2,888,733 | 2,801,353 | 238 | 21 | [Allocation from preferences and list order](docs/AT-EP-1999.md) |
+| [Denmark](data/dk.json) | 10 June | 2,023,306 | 1,970,276 | 205 | 16 | [Alliances and personal votes](docs/DK-EP-1999.md) |
 | [Finland](data/fi.json) | 13 June | 1,248,122 | 1,242,303 | 140 | 16 | [Candidate totals and alliances](docs/FI-EP-1999.md) |
 | [Ireland](data/ie.json) | 11 June | 1,438,287 | 1,391,740 | 42 | 15 | [Four constituencies and 23 counts](docs/IE-EP-1999.md) |
+| [Luxembourg](data/lu.json) | 13 June | 199,597 | 180,839 | 84 | 6 | [Two allocations and provisional rankings](docs/LU-EP-1999.md) |
 | [Portugal](data/pt.json) | 13 June | 3,467,085 | 3,353,951 | Unknown | 25 | [National declaration](docs/PT-EP-1999.md) |
 | [Spain](data/es.json) | 13 June | 21,334,125 | 21,164,836 | 2,304 entries | 64 | [Nominations and national return](docs/ES-EP-1999.md) |
+| [Sweden](data/se.json) | 13 June | 2,588,514 | 2,529,437 | 374 nominees | 22 | [Official results and printed positions](docs/SE-EP-1999.md) |
+
+In Austria we calculated the 21 initial awards from official returns. The separate declaration remains unchecked. In Luxembourg both sets of list votes give the same allocation. The provisional return and European Parliament agree. STATEC’s seat table assigns one seat differently. We used STATEC’s turnout and list vote totals and flagged the six provisional winners.
 
 In Finland the national voter total agrees with the regional and municipal returns. The voter subgroups add to one more. In Portugal the court excluded list 2 after the draw. We retained the other eleven numbers.
 
@@ -358,6 +364,8 @@ The published Riigikogu rates of 63.7% in 2019 and 63.5% in 2023 are not directl
 With `jsonschema` installed, run `python3 -B -m unittest discover -s tools` from this repository. Check out `parties` and `parliaments` alongside this repository to verify legal entity IDs, `term_id` links and election dates. Each link test is skipped if its corresponding repository is absent. The shared validator checks schema and flags. The shared timeline checks `assembly_id` links and polling dates against assembly openings. [Dataset checks](https://github.com/poliitika/.github#dataset-checks)
 
 ## License
+
+For 1999 we also checked the returns of [Austria’s Federal Electoral Authority](docs/AT-EP-1999.md#reuse), [Denmark’s Ministry of the Interior](docs/DK-EP-1999.md#reuse), [Luxembourg’s election portal and STATEC](docs/LU-EP-1999.md#reuse) and [Statistics Sweden](docs/SE-EP-1999.md#reuse). We selected election facts, compared sources and recalculated the allocations.
 
 For the 1999 European elections we checked and reformatted the results of [Statistics Finland](docs/FI-EP-1999.md#reuse) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [Portugal’s Comissão Nacional de Eleições](docs/PT-EP-1999.md#sources-and-reuse) and [Spain’s Junta Electoral Central](docs/ES-EP-1999.md#reuse). Basado en datos de la Agencia Estatal Boletín Oficial del Estado. Checked on 31 December 2026. Seat totals and directory checks © European Union – Source: European Parliament.
 

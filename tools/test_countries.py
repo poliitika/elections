@@ -101,7 +101,8 @@ class CountryTest(unittest.TestCase):
             ('fr', 2004, 66, 78, 3458), ('ie', 2004, 7, 13, 44), ('lu', 2004, 7, 6, 84),
             ('pl', 2004, 21, 54, 1887), ('pt', 2004, 13, 24, 311),
             ('se', 2004, 28, 19, 372), ('si', 2004, 13, 7, 91),
-            ('es', 1999, 36, 64, 2304), ('ie', 1999, 8, 15, 42),
+            ('at', 1999, 7, 21, 238), ('es', 1999, 36, 64, 2304), ('ie', 1999, 8, 15, 42),
+            ('lu', 1999, 7, 6, 84), ('se', 1999, 8, 22, 374),
         ]:
             with self.subTest(country=cc, year=year):
                 data = json.loads((ROOT / f'data/{cc}.json').read_text(encoding='utf-8'))
@@ -132,10 +133,14 @@ class CountryTest(unittest.TestCase):
                                  totals.get(cc, (0, 0, 0)))
                 credited = sum(g['votes'] for g in groups) + independent['votes']
                 if cc == 'lu':
-                    expected = {2004: (192185, 1089936), 2009: (198364, 1126032),
+                    expected = {1999: (180839, 1015441), 2004: (192185, 1089936), 2009: (198364, 1126032),
                                 2014: (203772, 1172614), 2024: (238602, 1384190)}
                     self.assertEqual((row['valid_ballots'], credited), expected[year])
                     self.assertLessEqual(credited, 6 * row['valid_ballots'])
+                    if year == 1999:
+                        # The STATEC seat table disagrees with both sets of list votes.
+                        self.assertEqual([g['seats'] for g in groups], [0, 2, 1, 0, 0, 2, 1])
+                        self.assertIn('seats', {f['field'] for f in row['flags']})
                 else:
                     # Valid blank votes in Spain and a "none of the above" choice in Bulgaria.
                     other = {('es', 1999): 357567, ('es', 2004): 95014, ('es', 2009): 220471, ('es', 2014): 361567, ('es', 2024): 124655,
@@ -149,6 +154,9 @@ class CountryTest(unittest.TestCase):
                         self.assertIn('valid_ballots', {f['field'] for f in row['flags']})
                     else:
                         self.assertEqual(credited + other, row['valid_ballots'])
+                if year == 1999 and cc == 'at':
+                    self.assertEqual([g['seats'] for g in groups], [7, 7, 5, 2, 0, 0, 0])
+                    self.assertEqual(row['valid_ballots'], 2801353)
                 if year == 2004 and cc == 'se':
                     self.assertEqual((row['voting_districts'], credited, row['invalid_ballots']), (6271, 2512069, 72395))
                     self.assertTrue(all(('candidates' in g) == bool(g['seats']) for g in groups))
@@ -246,8 +254,12 @@ class CountryTest(unittest.TestCase):
                         elif g['seats'] < g['candidates']:
                             self.assertLess(Fraction(g['votes'], g['seats'] + 1), last)
                 if cc == 'se':
-                    # Several parties can nominate one candidate. Only winning lists have counts.
-                    self.assertEqual(sum(g['candidates'] for g in groups if g['seats']), 232 if year == 2004 else 350)
+                    # Nominee totals are available separately for winning lists.
+                    self.assertEqual(sum(g['candidates'] for g in groups if g['seats']),
+                                     {1999: 249, 2004: 232, 2024: 350}[year])
+                    if year == 1999:
+                        self.assertEqual(sum(g['candidates'] for g in groups), candidates)
+                        self.assertEqual(row['valid_ballots'], 2529437)
                 else:
                     self.assertEqual(sum(g['candidates'] for g in groups) + independent['candidates'], candidates)
 
@@ -379,7 +391,7 @@ class CountryTest(unittest.TestCase):
 
     def test_european_list_results_1999_to_2019(self):
         for cc, year, lists, seats, candidates, votes in [
-                ('fi', 1999, 11, 16, 140, 1242303), ('pt', 1999, 11, 25, None, 3353951),
+                ('dk', 1999, 11, 16, 205, 1970276), ('fi', 1999, 11, 16, 140, 1242303), ('pt', 1999, 11, 25, None, 3353951),
                 ('cy', 2004, 9, 6, 59, 334268), ('mt', 2004, 7, 5, 27, 245722),
                 ('dk', 2004, 9, 14, 142, 1894346), ('fi', 2004, 14, 14, 227, 1656584),
                 ('gr', 2004, 23, 24, None, 6122632), ('nl', 2004, 15, 27, 276, 4765677),
@@ -416,6 +428,9 @@ class CountryTest(unittest.TestCase):
             self.assertEqual(len(groups), lists)
             self.assertEqual(len({g['name'] for g in groups}), lists)
             self.assertEqual(row['electoral_districts'], 1)
+            if cc == 'dk' and year == 1999:
+                self.assertEqual(row['election_date'], '1999-06-10')
+                self.assertEqual([g['seats'] for g in groups], [3, 1, 1, 0, 1, 3, 1, 1, 0, 5, 0])
             if cc == 'fi' and year == 1999:
                 self.assertEqual([g['seats'] for g in groups], [3, 4, 4, 1, 2, 1, 1, 0, 0, 0, 0])
                 self.assertIn('voters', {f['field'] for f in row['flags']})

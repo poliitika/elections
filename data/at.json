@@ -72,7 +72,18 @@
     "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=2004-05-07",
     "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=2004-06-13",
     "https://results.elections.europa.eu/data-sheets/csv/2004-2009/election-results/seats-breakdown-parties/at.csv",
-    "https://results.elections.europa.eu/data-sheets/csv/2004-2009/election-results/parties.csv"
+    "https://results.elections.europa.eu/data-sheets/csv/2004-2009/election-results/parties.csv",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_1999/start.html",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_1999/files/eu99wahlvorschlaege.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_1999/files/euw_1999_endergebnis.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_1999/files/euw_1999_endergebnis.xls",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_1999/files/euwahl99vorzug.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_1999/files/euwahl99vorzug.xls",
+    "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000138&Artikel=23a&FassungVom=1999-06-13",
+    "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=1999-05-07",
+    "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=1999-06-13",
+    "https://results.elections.europa.eu/data-sheets/csv/1999-2004/election-results/parties.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/1999-2004/election-results/seats-breakdown-parties/at.csv"
   ],
   "retrieved_on": "2026-12-31",
   "elections": {
@@ -585,6 +596,109 @@
           "candidates": 0
         }
       }
+    },
+    "at:election:european-parliament:1999": {
+      "election_date": "1999-06-13",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 5847660,
+      "voters": 2888733,
+      "turnout_percent": 49.4,
+      "valid_ballots": 2801353,
+      "candidates": 238,
+      "invalid_ballots": 87380,
+      "candidate_basis": "stood",
+      "electoral_districts": 1,
+      "voting_districts": 121,
+      "seats": 21,
+      "districts": {
+        "G00000": {
+          "name": "Österreich",
+          "allocated_seats": 21,
+          "elected_candidates": 21,
+          "turnout_denominator": 5847660,
+          "voters": 2888733,
+          "turnout_percent": 49.4,
+          "valid_ballots": 2801353,
+          "candidates": 238
+        }
+      },
+      "results": {
+        "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1999/files/euw_1999_endergebnis.pdf",
+        "candidates_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1999/files/eu99wahlvorschlaege.pdf",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Österreichische Volkspartei - Ursula Stenzel",
+            "kind": "party",
+            "list_number": 1,
+            "votes": 859175,
+            "seats": 7,
+            "candidates": 42
+          },
+          {
+            "name": "Sozialdemokratische Partei Österreichs",
+            "kind": "party",
+            "list_number": 2,
+            "votes": 888338,
+            "seats": 7,
+            "candidates": 42
+          },
+          {
+            "name": "Freiheitliche Partei Österreichs",
+            "kind": "party",
+            "list_number": 3,
+            "votes": 655519,
+            "seats": 5,
+            "candidates": 42
+          },
+          {
+            "name": "Die Grünen - Die Grüne Alternative",
+            "kind": "party",
+            "list_number": 4,
+            "votes": 260273,
+            "seats": 2,
+            "candidates": 42
+          },
+          {
+            "name": "Liberales Forum",
+            "kind": "party",
+            "list_number": 5,
+            "votes": 74467,
+            "seats": 0,
+            "candidates": 40
+          },
+          {
+            "name": "Christlich Soziale Allianz (Liste Karl Habsburg)",
+            "kind": "party",
+            "list_number": 6,
+            "votes": 43084,
+            "seats": 0,
+            "candidates": 8
+          },
+          {
+            "name": "Kommunistische Partei Österreichs",
+            "kind": "party",
+            "list_number": 7,
+            "votes": 20497,
+            "seats": 0,
+            "candidates": 22
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=1999-06-13",
+          "comment": "We applied § 77 to the official list totals, nominations and preference votes. The European Parliament confirms the four list allocations. The Ministry archive lacks the separate § 78 declaration naming the initial winners."
+        }
+      ]
     }
   }
 }

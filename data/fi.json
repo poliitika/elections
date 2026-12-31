@@ -157,7 +157,19 @@
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/410_euvaa_2004_2009-06-01_tau_123_fi.px",
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/420_euvaa_2004_2009-04-28_tau_124_fi.px",
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/430_euvaa_2004_2009-02-27_tau_125_fi.px",
-    "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/440_euvaa_2004_2009-02-27_tau_126_fi.px"
+    "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/440_euvaa_2004_2009-02-27_tau_126_fi.px",
+    "https://www.finlex.fi/fi/hallituksen-esitykset/1998/1",
+    "https://stat.fi/tk/he/vaalit/vaalit99euro/index.html",
+    "https://stat.fi/tk/he/vaalit/vaalit99euro/asettaminen.html",
+    "https://stat.fi/tk/he/vaalit/vaalit99euro/puoluejaryhma.html",
+    "https://stat.fi/tk/he/vaalit/vaalit99euro/ehdonimet_eu99.html",
+    "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/euvaa/14gu.px",
+    "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/euvaa/14gv.px",
+    "https://stat.fi/tk/he/vaalit/vaalit99euro/ehdoaanet.xls",
+    "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls",
+    "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_valitutjaaanet.xls",
+    "https://stat.fi/tk/he/vaalit/vaalit99euro/ehdoaanetkunnittainindex.html",
+    "https://results.elections.europa.eu/data-sheets/json/1999-2004/election-results/fi.json"
   ],
   "retrieved_on": "2026-12-31",
   "elections": {
@@ -4741,6 +4753,135 @@
           "checked_on": "2026-12-31",
           "source": "https://tulospalvelu.vaalit.fi/EP2004/e/ehd_listat/kokomaa.html",
           "comment": "Candidates 145–159 and 160–164 stood in an electoral alliance. The two lists received 79,745 votes together and won no seat. The nomination report gives candidate number ranges without separate list numbers."
+        }
+      ]
+    },
+    "fi:election:european-parliament:1999": {
+      "election_date": "1999-06-13",
+      "list_vote_target": "candidate",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 4141098,
+      "voters": 1248122,
+      "turnout_percent": 30.1,
+      "valid_ballots": 1242303,
+      "invalid_ballots": 5819,
+      "electoral_districts": 1,
+      "candidates": 140,
+      "candidate_basis": "registered",
+      "seats": 16,
+      "districts": {
+        "FI": {
+          "name": "Koko maa",
+          "allocated_seats": 16,
+          "elected_candidates": 16,
+          "turnout_denominator": 4141098,
+          "voters": 1248122,
+          "turnout_percent": 30.1,
+          "valid_ballots": 1242303,
+          "candidates": 140
+        }
+      },
+      "results": {
+        "source": "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls",
+        "candidates_source": "https://stat.fi/tk/he/vaalit/vaalit99euro/asettaminen.html",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Suomen Sosialidemokraattinen puolue",
+            "kind": "party",
+            "votes": 221836,
+            "seats": 3,
+            "candidates": 20
+          },
+          {
+            "name": "Suomen Keskusta",
+            "kind": "party",
+            "votes": 264640,
+            "seats": 4,
+            "candidates": 15
+          },
+          {
+            "name": "Kansallinen Kokoomus",
+            "kind": "party",
+            "votes": 313960,
+            "seats": 4,
+            "candidates": 20
+          },
+          {
+            "name": "Vasemmistoliitto",
+            "kind": "party",
+            "votes": 112757,
+            "seats": 1,
+            "candidates": 20
+          },
+          {
+            "name": "Vihreä Liitto",
+            "kind": "party",
+            "votes": 166786,
+            "seats": 2,
+            "candidates": 20
+          },
+          {
+            "name": "Ruotsalainen Kansanpuolue",
+            "kind": "party",
+            "votes": 84153,
+            "seats": 1,
+            "candidates": 3
+          },
+          {
+            "name": "Suomen Kristillinen Liitto",
+            "kind": "party",
+            "votes": 29637,
+            "seats": 1,
+            "candidates": 2
+          },
+          {
+            "name": "Perussuomalaiset",
+            "kind": "party",
+            "votes": 9854,
+            "seats": 0,
+            "candidates": 11
+          },
+          {
+            "name": "Eläkeläiset Kansan Asialla",
+            "kind": "party",
+            "votes": 1909,
+            "seats": 0,
+            "candidates": 5
+          },
+          {
+            "name": "Kirjava \"Puolue\"- Elonkehän Puolesta - KIPU",
+            "kind": "party",
+            "votes": 29215,
+            "seats": 0,
+            "candidates": 4
+          },
+          {
+            "name": "Suomen Kommunistinen Puolue",
+            "kind": "party",
+            "votes": 7556,
+            "seats": 0,
+            "candidates": 20
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "source": "https://stat.fi/tk/he/vaalit/vaalit99euro/asettaminen.html",
+          "comment": "KESK, RKP and SKL formed an electoral alliance with 378,430 votes and six seats. PS, KIPU and EKA formed another with 40,978 votes and no seat. The individual lists retain their votes and awards."
+        },
+        {
+          "field": "voters",
+          "checked_on": "2026-12-31",
+          "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/euvaa/14gu.px",
+          "comment": "StatFin 14gu reports 1,248,122 voters. The three citizenship and residence subtotals add to 1,248,123. The 15 regional totals, 452 municipal totals and the valid and invalid ballots all support the published total."
         }
       ]
     }

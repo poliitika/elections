@@ -65,10 +65,365 @@
     "https://www.boe.es/boe/dias/2004/07/01/pdfs/A24470-24476.pdf",
     "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-12376",
     "https://www.boe.es/boe/dias/2004/07/01/pdfs/A24477-24477.pdf",
-    "https://results.elections.europa.eu/data-sheets/json/2004-2009/election-results/es.json"
+    "https://results.elections.europa.eu/data-sheets/json/2004-2009/election-results/es.json",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-8716",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672&p=19990422&tn=1",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+    "https://www.boe.es/boe/dias/1999/05/18/pdfs/A18673-18690.pdf",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14599",
+    "https://www.boe.es/boe/dias/1999/07/01/pdfs/A25068-25073.pdf",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598",
+    "https://www.boe.es/boe/dias/1999/07/01/pdfs/A25068-25068.pdf",
+    "https://results.elections.europa.eu/data-sheets/json/1999-2004/election-results/es.json"
   ],
   "retrieved_on": "2026-12-31",
   "elections": {
+    "es:election:european-parliament:1999": {
+      "election_date": "1999-06-13",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 33841211,
+      "voters": 21334125,
+      "turnout_percent": 63.04,
+      "valid_ballots": 21164836,
+      "invalid_ballots": 168682,
+      "electoral_districts": 1,
+      "candidates": 2304,
+      "candidate_basis": "list_entries",
+      "seats": 64,
+      "districts": {
+        "ES": {
+          "name": "España",
+          "allocated_seats": 64,
+          "elected_candidates": 64,
+          "turnout_denominator": 33841211,
+          "voters": 21334125,
+          "turnout_percent": 63.04,
+          "valid_ballots": 21164836,
+          "candidates": 2304
+        }
+      },
+      "results": {
+        "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14599",
+        "candidates_source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "FALANGE ESPAÑOLA INDEPENDIENTE",
+            "kind": "party_or_association",
+            "votes": 13936,
+            "seats": 0,
+            "list_number": 1,
+            "candidates": 64
+          },
+          {
+            "name": "IZQUIERDA UNIDA-ESQUERRA UNIDA I ALTERNATIVA",
+            "kind": "party_or_association",
+            "votes": 1221440,
+            "seats": 4,
+            "list_number": 2,
+            "candidates": 64
+          },
+          {
+            "name": "COALICIÓN NACIONALISTA + EUROPA DE LOS PUEBLOS",
+            "kind": "party_or_association",
+            "votes": 613978,
+            "seats": 2,
+            "list_number": 3,
+            "candidates": 64
+          },
+          {
+            "name": "PARTIT PER LA INDEPENDENCIA",
+            "kind": "party_or_association",
+            "votes": 17540,
+            "seats": 0,
+            "list_number": 4,
+            "candidates": 64
+          },
+          {
+            "name": "CONFEDERACIÓN DE ORGANIZACIONES FEMINISTAS",
+            "kind": "party_or_association",
+            "votes": 28900,
+            "seats": 0,
+            "list_number": 5,
+            "candidates": 64
+          },
+          {
+            "name": "BLOQUE NACIONALISTA GALEGO",
+            "kind": "party_or_association",
+            "votes": 349079,
+            "seats": 1,
+            "list_number": 6,
+            "candidates": 64
+          },
+          {
+            "name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL- PROGRESISTAS",
+            "kind": "party_or_association",
+            "votes": 7476549,
+            "seats": 24,
+            "list_number": 7,
+            "candidates": 64
+          },
+          {
+            "name": "COALICIÓN «UNIÓN DE REGIONES»",
+            "kind": "party_or_association",
+            "votes": 7254,
+            "seats": 0,
+            "list_number": 8,
+            "candidates": 64
+          },
+          {
+            "name": "EXTREMADURA UNIDA",
+            "kind": "party_or_association",
+            "votes": 15716,
+            "seats": 0,
+            "list_number": 9,
+            "candidates": 64
+          },
+          {
+            "name": "UNIDAD REGIONALISTA DE CASTILLA Y LEÓN",
+            "kind": "party_or_association",
+            "votes": 9948,
+            "seats": 0,
+            "list_number": 10,
+            "candidates": 64
+          },
+          {
+            "name": "PARTIU ASTURIANISTA",
+            "kind": "party_or_association",
+            "votes": 15298,
+            "seats": 0,
+            "list_number": 11,
+            "candidates": 64
+          },
+          {
+            "name": "SOCIALISTAS INDEPENDIENTES DE EXTREMADURA",
+            "kind": "party_or_association",
+            "votes": 10038,
+            "seats": 0,
+            "list_number": 12,
+            "candidates": 64
+          },
+          {
+            "name": "COALICIÓN EUROPEA",
+            "kind": "party_or_association",
+            "votes": 677048,
+            "seats": 2,
+            "list_number": 13,
+            "candidates": 64
+          },
+          {
+            "name": "UNIÓN RENOVADORA ASTURIANA",
+            "kind": "party_or_association",
+            "votes": 22400,
+            "seats": 0,
+            "list_number": 14,
+            "candidates": 64
+          },
+          {
+            "name": "UNIÓN CENTRISTA-CENTRO DEMOCRÁTICO Y SOCIAL",
+            "kind": "party_or_association",
+            "votes": 38904,
+            "seats": 0,
+            "list_number": 15,
+            "candidates": 64
+          },
+          {
+            "name": "PARTIDO POPULAR",
+            "kind": "party_or_association",
+            "votes": 8410790,
+            "seats": 27,
+            "list_number": 16,
+            "candidates": 64
+          },
+          {
+            "name": "ANDECHA ASTUR",
+            "kind": "party_or_association",
+            "votes": 7319,
+            "seats": 0,
+            "list_number": 17,
+            "candidates": 64
+          },
+          {
+            "name": "EUSKAL HERRITARROK",
+            "kind": "party_or_association",
+            "votes": 306920,
+            "seats": 1,
+            "list_number": 18,
+            "candidates": 64
+          },
+          {
+            "name": "COALICIÓN ELECTORAL «LOS VERDES»-LAS IZQUIERDAS DE LOS PUEBLOS",
+            "kind": "party_or_association",
+            "votes": 300855,
+            "seats": 0,
+            "list_number": 19,
+            "candidates": 64
+          },
+          {
+            "name": "UNIÓN DEL PUEBLO LEONÉS",
+            "kind": "party_or_association",
+            "votes": 33602,
+            "seats": 0,
+            "list_number": 20,
+            "candidates": 64
+          },
+          {
+            "name": "ASAMBLEA DE ANDALUCÍA",
+            "kind": "party_or_association",
+            "votes": 8692,
+            "seats": 0,
+            "list_number": 21,
+            "candidates": 64
+          },
+          {
+            "name": "PARTIDO DE LA LEY NATURAL",
+            "kind": "party_or_association",
+            "votes": 8668,
+            "seats": 0,
+            "list_number": 22,
+            "candidates": 64
+          },
+          {
+            "name": "CONVERGÈNCIA I UNIÒ",
+            "kind": "party_or_association",
+            "votes": 937835,
+            "seats": 3,
+            "list_number": 23,
+            "candidates": 64
+          },
+          {
+            "name": "LA FALANGE",
+            "kind": "party_or_association",
+            "votes": 10791,
+            "seats": 0,
+            "list_number": 24,
+            "candidates": 64
+          },
+          {
+            "name": "TIERRA COMUNERA-PARTIDO NACIONALISTA CASTELLANO",
+            "kind": "party_or_association",
+            "votes": 13265,
+            "seats": 0,
+            "list_number": 25,
+            "candidates": 64
+          },
+          {
+            "name": "ALIANZA POR LA UNIDAD NACIONAL",
+            "kind": "party_or_association",
+            "votes": 12482,
+            "seats": 0,
+            "list_number": 26,
+            "candidates": 64
+          },
+          {
+            "name": "COALICIÓN EXTREMEÑA PREX-CREX",
+            "kind": "party_or_association",
+            "votes": 7230,
+            "seats": 0,
+            "list_number": 27,
+            "candidates": 64
+          },
+          {
+            "name": "LOS VERDES-GRUPO VERDE",
+            "kind": "party_or_association",
+            "votes": 138821,
+            "seats": 0,
+            "list_number": 28,
+            "candidates": 64
+          },
+          {
+            "name": "PARTIDO HUMANISTA",
+            "kind": "party_or_association",
+            "votes": 12409,
+            "seats": 0,
+            "list_number": 29,
+            "candidates": 64
+          },
+          {
+            "name": "ALTERNATIVA COMUNIDAD VALENCIANA",
+            "kind": "party_or_association",
+            "votes": 8073,
+            "seats": 0,
+            "list_number": 30,
+            "candidates": 64
+          },
+          {
+            "name": "COALICIÓN «POR LA DEROGACIÓN DEL TRATADO DE MAASTRICHT»",
+            "kind": "party_or_association",
+            "votes": 5664,
+            "seats": 0,
+            "list_number": 31,
+            "candidates": 64
+          },
+          {
+            "name": "DEMOCRACIA NACIONAL",
+            "kind": "party_or_association",
+            "votes": 8049,
+            "seats": 0,
+            "list_number": 32,
+            "candidates": 64
+          },
+          {
+            "name": "PARTIDO DE LOS AUTÓNOMOS DE ESPAÑA Y DE LAS AGRUPACIONES INDEPENDIENTES ESPAÑOLAS",
+            "kind": "party_or_association",
+            "votes": 8393,
+            "seats": 0,
+            "list_number": 33,
+            "candidates": 64
+          },
+          {
+            "name": "SALAMANCA, ZAMORA, LEÓN PREPAL",
+            "kind": "party_or_association",
+            "votes": 6976,
+            "seats": 0,
+            "list_number": 34,
+            "candidates": 64
+          },
+          {
+            "name": "PARTIDO DEMÓCRATA ESPAÑOL",
+            "kind": "party_or_association",
+            "votes": 15997,
+            "seats": 0,
+            "list_number": 35,
+            "candidates": 64
+          },
+          {
+            "name": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA",
+            "kind": "party_or_association",
+            "votes": 26174,
+            "seats": 0,
+            "list_number": 36,
+            "candidates": 64
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "voters",
+          "checked_on": "2026-12-31",
+          "comment": "Table I reports 21,334,125 voters, 607 more than the 21,164,836 valid and 168,682 invalid ballots combined. The differences occur in Badajoz (5), Huelva (8) and Valencia (594).",
+          "source": "https://www.boe.es/boe/dias/1999/07/01/pdfs/A25068-25073.pdf"
+        },
+        {
+          "field": "valid_ballots",
+          "checked_on": "2026-12-31",
+          "comment": "Table I includes 357,567 blanks and 20,807,269 votes for lists. The published totals for the 36 lists sum to 20,807,033, a difference of 236. Both sets of figures are retained.",
+          "source": "https://www.boe.es/boe/dias/1999/07/01/pdfs/A25068-25073.pdf"
+        },
+        {
+          "field": "candidates",
+          "checked_on": "2026-12-31",
+          "comment": "The 36 national lists have 64 regular positions each. Three full names each appear twice among the non-winning nominations. The count excludes substitutes and territorial versions.",
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11171"
+        }
+      ]
+    },
     "es:election:european-parliament:2004": {
       "election_date": "2004-06-13",
       "list_vote_target": "list",

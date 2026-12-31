@@ -59,7 +59,22 @@
     "https://www.eleicoes.mai.gov.pt/europeias2004/ps.html",
     "https://www.eleicoes.mai.gov.pt/europeias2004/ph.html",
     "https://www.eleicoes.mai.gov.pt/europeias2004/md.html",
-    "https://www.eleicoes.mai.gov.pt/europeias2004/pous.html"
+    "https://www.eleicoes.mai.gov.pt/europeias2004/pous.html",
+    "https://www.cne.pt/content/eleicoes-para-o-parlamento-europeu-1999",
+    "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf",
+    "https://www.cne.pt/sites/default/files/dl/1999_pe_resultados_distrito.pdf",
+    "https://www.cne.pt/sites/default/files/dl/sorteio_pe1999.pdf",
+    "https://www.cne.pt/sites/default/files/dl/ce_pe1999.pdf",
+    "https://www.cne.pt/sites/default/files/dl/cal_pe1999.pdf",
+    "https://www.cne.pt/sites/default/files/dl/legis_acto76_actual2002.pdf",
+    "https://arquivo.pt/textextracted?m=https%3A%2F%2Fcne.pt%2Flegel%2Flepe.htm%2F19990117095625",
+    "https://arquivo.pt/textextracted?m=https%3A%2F%2Fcne.pt%2Flegel%2Flear.htm%2F19980713122807",
+    "https://www.tribunalconstitucional.pt/tc/acordaos/19990230.html",
+    "https://www.tribunalconstitucional.pt/tc/acordaos/19990248.html",
+    "https://www.tribunalconstitucional.pt/tc/acordaos/19990253.html",
+    "https://www.tribunalconstitucional.pt/tc/acordaos/19990255.html",
+    "https://results.elections.europa.eu/data-sheets/json/1999-2004/election-results/pt.json",
+    "https://results.elections.europa.eu/data-sheets/csv/1999-2004/election-results/parties.csv"
   ],
   "retrieved_on": "2026-12-31",
   "elections": {
@@ -946,6 +961,150 @@
           "checked_on": "2026-12-31",
           "comment": "The ministry publishes 311 regular list entries and 89 substitutes. Twelve lists show 24 regular positions each. List 10 ends at 23 despite the statutory requirement of 24 at filing. The reason is unverified. Only published regular positions are counted.",
           "source": "https://www.eleicoes.mai.gov.pt/europeias2004/ps.html"
+        }
+      ]
+    },
+    "pt:election:european-parliament:1999": {
+      "election_date": "1999-06-13",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 8681854,
+      "voters": 3467085,
+      "turnout_percent": 39.93,
+      "valid_ballots": 3353951,
+      "invalid_ballots": 113134,
+      "candidate_basis": "unverified",
+      "electoral_districts": 1,
+      "seats": 25,
+      "districts": {
+        "1": {
+          "name": "Portugal",
+          "allocated_seats": 25,
+          "elected_candidates": 25,
+          "turnout_denominator": 8681854,
+          "voters": 3467085,
+          "turnout_percent": 39.93,
+          "valid_ballots": 3353951
+        }
+      },
+      "results": {
+        "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Partido Popular Monárquico",
+            "kind": "party",
+            "list_number": 1,
+            "votes": 16182,
+            "seats": 0
+          },
+          {
+            "name": "Partido Operário de Unidade Socialista",
+            "kind": "party",
+            "list_number": 3,
+            "votes": 5565,
+            "seats": 0
+          },
+          {
+            "name": "Partido Comunista dos Trabalhadores Portugueses",
+            "kind": "party",
+            "list_number": 4,
+            "votes": 30446,
+            "seats": 0
+          },
+          {
+            "name": "Movimento O Partido da Terra",
+            "kind": "party",
+            "list_number": 5,
+            "votes": 13924,
+            "seats": 0
+          },
+          {
+            "name": "Partido Socialista",
+            "kind": "party",
+            "list_number": 6,
+            "votes": 1493146,
+            "seats": 12
+          },
+          {
+            "name": "CDU — Coligação Democrática Unitária",
+            "kind": "alliance",
+            "list_number": 7,
+            "votes": 357671,
+            "seats": 2
+          },
+          {
+            "name": "Partido de Solidariedade Nacional",
+            "kind": "party",
+            "list_number": 8,
+            "votes": 8413,
+            "seats": 0
+          },
+          {
+            "name": "Partido Social-Democrata",
+            "kind": "party",
+            "list_number": 9,
+            "votes": 1078528,
+            "seats": 9
+          },
+          {
+            "name": "Partido Popular",
+            "kind": "party",
+            "list_number": 10,
+            "votes": 283067,
+            "seats": 2
+          },
+          {
+            "name": "Bloco de Esquerda",
+            "kind": "party",
+            "list_number": 11,
+            "votes": 61920,
+            "seats": 0
+          },
+          {
+            "name": "Partido Democrático do Atlântico",
+            "kind": "party",
+            "list_number": 12,
+            "votes": 5089,
+            "seats": 0
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "invalid_ballots",
+          "checked_on": "2026-12-31",
+          "comment": "The total combines 63,281 blank ballots and 49,853 null ballots.",
+          "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+        },
+        {
+          "field": "candidate_basis",
+          "checked_on": "2026-12-31",
+          "comment": "The Constitutional Court ordered publication of 11 admitted lists. The full lists and final number of regular candidates remain unverified.",
+          "source": "https://www.tribunalconstitucional.pt/tc/acordaos/19990255.html"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "List numbers follow the original draw of 12 lists. The official return omits number 2.",
+          "source": "https://www.cne.pt/sites/default/files/dl/sorteio_pe1999.pdf"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "The Constitutional Court confirmed the rejection of the list drawn second. Its place in the draw remains unused.",
+          "source": "https://www.tribunalconstitucional.pt/tc/acordaos/19990255.html"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "The 25 winning entries follow the order within each list in Official Map 1/99. Original candidate positions remain unverified.",
+          "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
         }
       ]
     }

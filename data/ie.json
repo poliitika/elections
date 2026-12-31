@@ -46,7 +46,14 @@
     "https://opendata.housing.gov.ie/dataset/f07aa87c-5c2d-40fa-8d49-a42e94fda7b1/resource/274dcaa6-5ad5-43ad-9206-10f27d558bc5/download/euros-2004-results.xlsx",
     "https://www.irishstatutebook.ie/eli/2004/act/2/enacted/en/print.html",
     "https://www.irishstatutebook.ie/eli/2004/si/203/made/en/print",
-    "https://results.elections.europa.eu/data-sheets/json/2004-2009/election-results/ie.json"
+    "https://results.elections.europa.eu/data-sheets/json/2004-2009/election-results/ie.json",
+    "https://www.irishstatutebook.ie/eli/1998/si/415/made/en/print",
+    "https://www.irishstatutebook.ie/eli/1999/si/153/made/en/print",
+    "https://data.gov.ie/dataset/1999-european-parliament-election-results",
+    "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/0e86c42f-7e78-4e2b-81be-eefc0b891c19/download/european-parliament-election-results-1999.pdf",
+    "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/091d1d9e-5fc0-4aaf-bf4a-ece369b15570/download/euros-1999-results.xlsx",
+    "https://results.elections.europa.eu/data-sheets/json/1999-2004/election-results/ie.json",
+    "https://results.elections.europa.eu/data-sheets/csv/1999-2004/election-results/parties.csv"
   ],
   "retrieved_on": "2026-12-31",
   "elections": {
@@ -1666,6 +1673,302 @@
           "checked_on": "2026-12-30",
           "comment": "South worksheet D15 and D49 give 25,128 for Derek Blighe and 55,029 for Cynthia Ní Mhurchú. The national PDF, South result sheet and party totals agree on 25,071 and 55,209.",
           "source": "https://opendata.housing.gov.ie/dataset/b3e6951c-9435-4290-86ec-1bc5d63277f8/resource/91f95c4c-4499-4010-882f-ad23641b9a8b/download/european-parliament-election-results-2024.xlsx"
+        }
+      ]
+    },
+    "ie:election:european-parliament:1999": {
+      "election_date": "1999-06-11",
+      "list_vote_target": "candidate",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 2864361,
+      "voters": 1438287,
+      "turnout_percent": 50.21,
+      "valid_ballots": 1391740,
+      "invalid_ballots": 46547,
+      "electoral_districts": 4,
+      "candidates": 42,
+      "candidate_basis": "stood",
+      "seats": 15,
+      "districts": {
+        "1": {
+          "name": "Dublin",
+          "allocated_seats": 4,
+          "elected_candidates": 4,
+          "turnout_denominator": 793200,
+          "voters": 286684,
+          "turnout_percent": 36.14,
+          "valid_ballots": 280671,
+          "candidates": 13
+        },
+        "2": {
+          "name": "Leinster",
+          "allocated_seats": 4,
+          "elected_candidates": 4,
+          "turnout_denominator": 706601,
+          "voters": 357064,
+          "turnout_percent": 50.53,
+          "valid_ballots": 342339,
+          "candidates": 8
+        },
+        "3": {
+          "name": "Munster",
+          "allocated_seats": 4,
+          "elected_candidates": 4,
+          "turnout_denominator": 823008,
+          "voters": 462303,
+          "turnout_percent": 56.17,
+          "valid_ballots": 448579,
+          "candidates": 10
+        },
+        "4": {
+          "name": "Connacht-Ulster",
+          "allocated_seats": 3,
+          "elected_candidates": 3,
+          "turnout_denominator": 541552,
+          "voters": 332236,
+          "turnout_percent": 61.35,
+          "valid_ballots": 320151,
+          "candidates": 11
+        }
+      },
+      "results": {
+        "source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/0e86c42f-7e78-4e2b-81be-eefc0b891c19/download/european-parliament-election-results-1999.pdf",
+        "candidates_source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/0e86c42f-7e78-4e2b-81be-eefc0b891c19/download/european-parliament-election-results-1999.pdf",
+        "district_votes_source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/0e86c42f-7e78-4e2b-81be-eefc0b891c19/download/european-parliament-election-results-1999.pdf",
+        "district_candidates_source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/0e86c42f-7e78-4e2b-81be-eefc0b891c19/download/european-parliament-election-results-1999.pdf",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Fianna Fáil",
+            "kind": "party",
+            "votes": 537757,
+            "candidates": 8,
+            "seats": 6,
+            "district_votes": {
+              "1": 69241,
+              "2": 117227,
+              "3": 237301,
+              "4": 113988
+            },
+            "district_candidates": {
+              "1": 2,
+              "2": 2,
+              "3": 2,
+              "4": 2
+            },
+            "district_seats": {
+              "1": 1,
+              "2": 2,
+              "3": 2,
+              "4": 1
+            }
+          },
+          {
+            "name": "Fine Gael",
+            "kind": "party",
+            "votes": 342171,
+            "candidates": 7,
+            "seats": 4,
+            "district_votes": {
+              "1": 84466,
+              "2": 116610,
+              "3": 77463,
+              "4": 63632
+            },
+            "district_candidates": {
+              "1": 2,
+              "2": 2,
+              "3": 2,
+              "4": 1
+            },
+            "district_seats": {
+              "1": 1,
+              "2": 1,
+              "3": 1,
+              "4": 1
+            }
+          },
+          {
+            "name": "Labour",
+            "kind": "party",
+            "votes": 121542,
+            "candidates": 5,
+            "seats": 1,
+            "district_votes": {
+              "1": 44638,
+              "2": 38112,
+              "3": 28270,
+              "4": 10522
+            },
+            "district_candidates": {
+              "1": 2,
+              "2": 1,
+              "3": 1,
+              "4": 1
+            },
+            "district_seats": {
+              "1": 1,
+              "2": 0,
+              "3": 0,
+              "4": 0
+            }
+          },
+          {
+            "name": "Green Party",
+            "kind": "party",
+            "votes": 93100,
+            "candidates": 3,
+            "seats": 2,
+            "district_votes": {
+              "1": 35659,
+              "2": 47184,
+              "3": 10257,
+              "4": 0
+            },
+            "district_candidates": {
+              "1": 1,
+              "2": 1,
+              "3": 1,
+              "4": 0
+            },
+            "district_seats": {
+              "1": 1,
+              "2": 1,
+              "3": 0,
+              "4": 0
+            }
+          },
+          {
+            "name": "Sinn Féin",
+            "kind": "party",
+            "votes": 88165,
+            "candidates": 4,
+            "seats": 0,
+            "district_votes": {
+              "1": 18633,
+              "2": 20015,
+              "3": 29060,
+              "4": 20457
+            },
+            "district_candidates": {
+              "1": 1,
+              "2": 1,
+              "3": 1,
+              "4": 1
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0
+            }
+          },
+          {
+            "name": "Socialist Party",
+            "kind": "party",
+            "votes": 10619,
+            "candidates": 1,
+            "seats": 0,
+            "district_votes": {
+              "1": 10619,
+              "2": 0,
+              "3": 0,
+              "4": 0
+            },
+            "district_candidates": {
+              "1": 1,
+              "2": 0,
+              "3": 0,
+              "4": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0
+            }
+          },
+          {
+            "name": "Christian Solidarity Party",
+            "kind": "party",
+            "votes": 9425,
+            "candidates": 1,
+            "seats": 0,
+            "district_votes": {
+              "1": 9425,
+              "2": 0,
+              "3": 0,
+              "4": 0
+            },
+            "district_candidates": {
+              "1": 1,
+              "2": 0,
+              "3": 0,
+              "4": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0
+            }
+          },
+          {
+            "name": "Natural Law Party",
+            "kind": "party",
+            "votes": 7384,
+            "candidates": 4,
+            "seats": 0,
+            "district_votes": {
+              "1": 1006,
+              "2": 3191,
+              "3": 1267,
+              "4": 1920
+            },
+            "district_candidates": {
+              "1": 1,
+              "2": 1,
+              "3": 1,
+              "4": 1
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0
+            }
+          }
+        ],
+        "independents": {
+          "votes": 181577,
+          "candidates": 9,
+          "seats": 2,
+          "district_votes": {
+            "1": 6984,
+            "2": 0,
+            "3": 64961,
+            "4": 109632
+          },
+          "district_candidates": {
+            "1": 2,
+            "2": 0,
+            "3": 2,
+            "4": 5
+          },
+          "district_seats": {
+            "1": 0,
+            "2": 0,
+            "3": 1,
+            "4": 1
+          }
+        }
+      },
+      "flags": [
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "Munster position 3 has the European group label E.L.D.R. on the first count. The national summary includes these 63,954 votes and the seat under Non-Party. The nine non-party candidates received 181,577 first preferences and won two seats.",
+          "source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/0e86c42f-7e78-4e2b-81be-eefc0b891c19/download/european-parliament-election-results-1999.pdf"
         }
       ]
     }

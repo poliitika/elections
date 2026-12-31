@@ -50,14 +50,14 @@ class CountryTest(unittest.TestCase):
                     elif key in ('ee:election:assembly:1919', 'lt:election:parliament:2008',
                                  'hr:election:european-parliament:2014',
                                  'hr:election:european-parliament:2019', 'hr:election:european-parliament:2024',
-                                 'hu:election:european-parliament:2014',
+                                 'hu:election:european-parliament:2009', 'hu:election:european-parliament:2014',
                                  'hu:election:european-parliament:2019', 'hu:election:european-parliament:2024',
                                  'si:election:european-parliament:2009', 'si:election:european-parliament:2014',
                                  'si:election:european-parliament:2019', 'si:election:european-parliament:2024',
                                  'bg:election:european-parliament:2014',
                                  'bg:election:european-parliament:2019', 'bg:election:european-parliament:2024'):
                         gap = {'ee': 396, 'lt': 10, 'hr': {'2014': 320, '2019': 390, '2024': 224}.get(key[-4:]),
-                               'hu': {'2014': 765, '2019': 1304, '2024': 4829}.get(key[-4:]),
+                               'hu': {'2009': 831, '2014': 765, '2019': 1304, '2024': 4829}.get(key[-4:]),
                                'bg': {'2014': -23, '2019': -4, '2024': -568}.get(key[-4:]),
                                'si': {'2009': 78, '2014': 314, '2019': 161, '2024': 263}.get(key[-4:])}[cc]
                         self.assertEqual(row['voters'] - row['valid_ballots'] - row['invalid_ballots'], gap)
@@ -85,7 +85,7 @@ class CountryTest(unittest.TestCase):
             ('fr', 2014, 101, 74, 3753), ('gb', 2014, 39, 73, 747), ('ie', 2014, 10, 11, 41),
             ('it', 2014, 12, 73, 807), ('lu', 2014, 9, 6, 54), ('pl', 2014, 12, 51, 1277), ('pt', 2014, 16, 21, 336),
             ('si', 2014, 16, 8, 118),
-            ('at', 2009, 8, 17, 272), ('cz', 2009, 33, 22, 708), ('lu', 2009, 8, 6, 48),
+            ('at', 2009, 8, 17, 272), ('be', 2009, 29, 22, 246), ('cz', 2009, 33, 22, 708), ('lu', 2009, 8, 6, 48),
             ('es', 2009, 35, 50, 1750), ('ie', 2009, 7, 12, 44), ('pl', 2009, 12, 50, 1293),
             ('pt', 2009, 13, 22, 286), ('si', 2009, 12, 7, 81),
         ]:
@@ -128,11 +128,11 @@ class CountryTest(unittest.TestCase):
                     self.assertEqual(credited + other, row['valid_ballots'])
                 if cc == 'be':
                     # One label spans two colleges. Some lists share numbers across colleges.
-                    self.assertEqual(sum(v > 0 for g in groups for v in g['district_candidates'].values()),
-                                     25 if year == 2014 else 22)
-                    self.assertEqual(len({g['list_number'] for g in groups}), 21 if year == 2014 else 17)
-                    if year == 2014:
-                        self.assertEqual(row['valid_ballots'], 6690711)
+                    entries, numbers = {2009: (30, 26), 2014: (25, 21), 2019: (22, 17), 2024: (22, 17)}[year]
+                    self.assertEqual(sum(v > 0 for g in groups for v in g['district_candidates'].values()), entries)
+                    self.assertEqual(len({g['list_number'] for g in groups}), numbers)
+                    if year in (2009, 2014):
+                        self.assertEqual(row['valid_ballots'], 6571802 if year == 2009 else 6690711)
                 if year == 2019:
                     self.assertEqual(row['valid_ballots'], {'be': 6732157, 'gb': 17199701, 'ie': 1678003,
                                                             'it': 26784578, 'pl': 13647311}[cc])
@@ -257,8 +257,9 @@ class CountryTest(unittest.TestCase):
 
     def test_european_list_results_2009_to_2019(self):
         for cc, year, lists, seats, candidates, votes in [
-                ('dk', 2009, 9, 13, 102, 2342128), ('mt', 2009, 10, 5, 34, 248169),
-                ('fi', 2009, 13, 13, 241, 1664831), ('lv', 2009, 17, 8, 186, 777084),
+                ('dk', 2009, 9, 13, 102, 2342128), ('fi', 2009, 13, 13, 241, 1664831),
+                ('hu', 2009, 8, 22, 330, 2896179), ('lv', 2009, 17, 8, 186, 777084),
+                ('mt', 2009, 10, 5, 34, 248169), ('nl', 2009, 17, 25, 289, 4553864),
                 ('bg', 2014, 21, 17, 313, 2239430), ('cy', 2014, 10, 6, 61, 258914), ('dk', 2014, 8, 13, 100, 2276694),
                 ('fi', 2014, 14, 13, 251, 1728294), ('gr', 2014, 43, 21, 1298, 5715985),
                 ('hr', 2014, 25, 11, 275, 921904),

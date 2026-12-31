@@ -63,9 +63,40 @@
     "https://static.valasztas.hu/dyn/ep14/szavossz/hu/lis14.html",
     "https://static.valasztas.hu/dyn/ep14/szavossz/hu/lis15.html",
     "https://static.valasztas.hu/dyn/ep14/szavossz/hu/lis18.html",
-    "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l1.html"
+    "https://static.valasztas.hu/dyn/ep14/vertaj/hu/l1.html",
+    "https://www.valasztas.hu/61",
+    "https://magyarkozlony.hu/hivatalos-lapok/b70a3135158b574500e62b35e1e976c3cc264d79/dokumentumok/8b3cf17c0e17eeb379d52a60300443d350c31251/letoltes",
+    "https://magyarkozlony.hu/hivatalos-lapok/a0421b186bae76a66456fff7d1d048d43cd4ed7c/dokumentumok/9f785318f94a01837fba2cee0b4d1abedc93f783/letoltes",
+    "https://magyarkozlony.hu/hivatalos-lapok/535367730ff1f557c3333918eea3375652e65e38/dokumentumok/aaf1915bb316889afb865bf7851c4a3cb3a4a6b0/letoltes",
+    "https://static.valasztas.hu/ep09vt/start.jsp",
+    "https://static.valasztas.hu/ep09vt/start1.jsp",
+    "https://static.valasztas.hu/ep09vt/l1.html",
+    "https://static.valasztas.hu/dyn/ep09/outroot/hu/0/emjk.htm",
+    "https://static.valasztas.hu/dyn/ep09/outroot/hu/eredm.htm",
+    "https://static.valasztas.hu/dyn/ep09/outroot/hu/hatar.htm",
+    "https://static.valasztas.hu/dyn/ep09/outroot/hu/ter.htm",
+    "https://static.valasztas.hu/dyn/ep09/outroot/hu/termind.htm",
+    "https://static.valasztas.hu/dyn/ep09/outroot/hu/99/kuvijk99.htm",
+    "https://static.valasztas.hu/dyn/ep09/outroot/hu/patko.htm",
+    "https://static.valasztas.hu/dyn/ep09/outroot/hu/mand.htm",
+    "https://static.valasztas.hu/ep09vt/l2-tl5.html",
+    "https://static.valasztas.hu/ep09vt/l2-tl3.html",
+    "https://static.valasztas.hu/ep09vt/l2-tl8.html",
+    "https://static.valasztas.hu/ep09vt/l2-tl6.html",
+    "https://static.valasztas.hu/ep09vt/l2-tl2.html",
+    "https://static.valasztas.hu/ep09vt/l2-tl1.html",
+    "https://static.valasztas.hu/ep09vt/l2-tl7.html",
+    "https://static.valasztas.hu/ep09vt/l2-tl4.html",
+    "https://static.valasztas.hu/dyn/ep09/outroot/hu/lis15.htm",
+    "https://static.valasztas.hu/dyn/ep09/outroot/hu/lis12.htm",
+    "https://static.valasztas.hu/dyn/ep09/outroot/hu/lis11.htm",
+    "https://static.valasztas.hu/dyn/ep09/outroot/hu/lis14.htm",
+    "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/2009-2014/election-results/parties.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/2009-2014/election-results/results-parties/results-parties-hu.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/2009-2014/election-results/seats-breakdown-parties/hu.csv"
   ],
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "elections": {
     "hu:election:european-parliament:2014": {
       "election_date": "2014-05-25",
@@ -444,6 +475,130 @@
           "source": "https://vtr.valasztas.hu/ep2024/data/06201531/szavossz/ListasJkv.json",
           "checked_on": "2026-12-30",
           "comment": "NVI counts 4,640,398 participants, including 59,290 accepted postal voting documents. Its 4,635,569 counted papers fall short of participation by 4,829. The difference comprises 4,429 domestically, 175 at diplomatic missions and 225 by post. NVI counts 65,949 invalid papers separately."
+        }
+      ]
+    },
+    "hu:election:european-parliament:2009": {
+      "election_date": "2009-06-07",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 8046086,
+      "voters": 2921779,
+      "turnout_percent": 36.31,
+      "valid_ballots": 2896179,
+      "candidates": 330,
+      "invalid_ballots": 24769,
+      "electoral_districts": 1,
+      "voting_districts": 10932,
+      "polling_places_abroad": 95,
+      "candidate_basis": "stood",
+      "seats": 22,
+      "districts": {
+        "1": {
+          "name": "Magyarország",
+          "allocated_seats": 22,
+          "elected_candidates": 22,
+          "turnout_denominator": 8046086,
+          "voters": 2921779,
+          "turnout_percent": 36.31,
+          "valid_ballots": 2896179,
+          "candidates": 330
+        }
+      },
+      "results": {
+        "source": "https://magyarkozlony.hu/hivatalos-lapok/535367730ff1f557c3333918eea3375652e65e38/dokumentumok/aaf1915bb316889afb865bf7851c4a3cb3a4a6b0/letoltes",
+        "candidates_source": "https://static.valasztas.hu/ep09vt/l1.html",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "FIDESZ-KDNP",
+            "kind": "alliance",
+            "list_number": 1,
+            "votes": 1632309,
+            "candidates": 66,
+            "seats": 14
+          },
+          {
+            "name": "SZDSZ",
+            "kind": "party",
+            "list_number": 2,
+            "votes": 62527,
+            "candidates": 22,
+            "seats": 0
+          },
+          {
+            "name": "MCF ROMA Ö.",
+            "kind": "party",
+            "list_number": 3,
+            "votes": 13431,
+            "candidates": 34,
+            "seats": 0
+          },
+          {
+            "name": "MUNKÁSPÁRT",
+            "kind": "party",
+            "list_number": 4,
+            "votes": 27817,
+            "candidates": 29,
+            "seats": 0
+          },
+          {
+            "name": "MSZP",
+            "kind": "party",
+            "list_number": 5,
+            "votes": 503140,
+            "candidates": 66,
+            "seats": 4
+          },
+          {
+            "name": "JOBBIK",
+            "kind": "party",
+            "list_number": 6,
+            "votes": 427773,
+            "candidates": 24,
+            "seats": 3
+          },
+          {
+            "name": "LMP-HP",
+            "kind": "alliance",
+            "list_number": 7,
+            "votes": 75522,
+            "candidates": 23,
+            "seats": 0
+          },
+          {
+            "name": "MDF",
+            "kind": "party",
+            "list_number": 8,
+            "votes": 153660,
+            "candidates": 66,
+            "seats": 1
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "voters",
+          "checked_on": "2026-12-31",
+          "comment": "The final return reports 831 fewer papers than participants. The 20 domestic returns account for 807 and the mission return for 24. Invalid ballots are part of the 2,920,948 counted papers.",
+          "source": "https://magyarkozlony.hu/hivatalos-lapok/535367730ff1f557c3333918eea3375652e65e38/dokumentumok/aaf1915bb316889afb865bf7851c4a3cb3a4a6b0/letoltes"
+        },
+        {
+          "field": "voters",
+          "checked_on": "2026-12-31",
+          "comment": "Missions report 3,373 attendees, 3,347 valid and 24 invalid voting documents. The two document counts leave two attendees unexplained. The return reports 3,349 papers, two more than the valid documents.",
+          "source": "https://static.valasztas.hu/dyn/ep09/outroot/hu/99/kuvijk99.htm"
+        },
+        {
+          "field": "candidates",
+          "checked_on": "2026-12-31",
+          "comment": "The eight accepted lists contain 330 positions with no recorded withdrawals. Two non-winning positions on separate lists have identical spellings. All 22 winning names are unique in the register.",
+          "source": "https://static.valasztas.hu/ep09vt/l1.html"
         }
       ]
     }

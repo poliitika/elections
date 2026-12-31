@@ -1,6 +1,6 @@
 {
   "country_code": "nl",
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "sources": [
     "https://data.overheid.nl/dataset/verkiezingsuitslag-europees-parlement-2019",
     "https://data.overheid.nl/dataset/verkiezingsuitslag-van-het-europees-parlement-2014",
@@ -25,7 +25,16 @@
     "https://www.kiesraad.nl/documenten/2024/06/19/proces-verbaal-van-de-uitslag-van-de-europees-parlementsverkiezing-6-juni-2024",
     "https://www.kiesraad.nl/verkiezingen/europees-parlement/kandidaatstelling",
     "https://www.kiesraad.nl/verkiezingen/europees-parlement/uitslagen/zetelverdeling-over-kandidaten",
-    "https://www.kiesraad.nl/verkiezingen/europees-parlement/uitslagen/zetelverdeling-over-partijen"
+    "https://www.kiesraad.nl/verkiezingen/europees-parlement/uitslagen/zetelverdeling-over-partijen",
+    "https://data.overheid.nl/dataset/verkiezingsuitslagen-europees-parlement-2009",
+    "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip",
+    "https://www.kiesraad.nl/actueel/nieuws/2009/06/11/uitslag-verkiezing-leden-van-het-europees-parlement-van-4-juni-2009",
+    "https://www.kiesraad.nl/actueel/nieuws/2009/04/27/geldigheid-kandidatenlijsten-europees-parlement-vastgesteld",
+    "https://www.kiesraad.nl/documenten/2009/04/27/kandidatenlijst-verkiezingen-europees-parlement-2009",
+    "https://www.kiesraad.nl/actueel/nieuws/2009/06/11/restzetels-en-lijstencombinaties-verkiezing-europees-parlement",
+    "https://www.kiesraad.nl/actueel/nieuws/2009/06/11/verkiezing-europees-parlement-aantallen-kandidaten-en-man-vrouwverdeling",
+    "https://www.kiesraad.nl/copyright",
+    "https://results.elections.europa.eu/data-sheets/json/2009-2014/election-results/nl.json"
   ],
   "elections": {
     "nl:election:european-parliament:2019": {
@@ -624,6 +633,199 @@
           "checked_on": "2026-12-30",
           "source": "https://data.overheid.nl/sites/default/files/dataset/58f9ad84-ee16-467e-ac89-4ca0747f5747/resources/EML_bestanden_EP2014.zip",
           "comment": "Resultaat_EP2014.eml.xml numbers winners within each list. Eleven numbers differ from the original ballot positions. The nomination file and Staatscourant give the original order."
+        }
+      ]
+    },
+    "nl:election:european-parliament:2009": {
+      "election_date": "2009-06-04",
+      "list_vote_target": "candidate",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 12445497,
+      "voters": 4573743,
+      "turnout_percent": 36.75,
+      "valid_ballots": 4553864,
+      "candidates": 289,
+      "invalid_ballots": 19879,
+      "candidate_basis": "stood",
+      "electoral_districts": 1,
+      "seats": 25,
+      "districts": {
+        "1": {
+          "name": "Nederland",
+          "elected_candidates": 25,
+          "turnout_denominator": 12445497,
+          "voters": 4573743,
+          "turnout_percent": 36.75,
+          "valid_ballots": 4553864,
+          "candidates": 289
+        }
+      },
+      "results": {
+        "source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip",
+        "candidates_source": "https://www.kiesraad.nl/documenten/2009/04/27/kandidatenlijst-verkiezingen-europees-parlement-2009",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "CDA - Europese Volkspartij",
+            "kind": "party_or_association",
+            "list_number": 1,
+            "votes": 913233,
+            "seats": 5,
+            "candidates": 25
+          },
+          {
+            "name": "P.v.d.A./Europese Sociaaldemocraten",
+            "kind": "party_or_association",
+            "list_number": 2,
+            "votes": 548691,
+            "seats": 3,
+            "candidates": 13
+          },
+          {
+            "name": "VVD - Europese Liberaal-Democraten",
+            "kind": "party_or_association",
+            "list_number": 3,
+            "votes": 518643,
+            "seats": 3,
+            "candidates": 30
+          },
+          {
+            "name": "GROENLINKS",
+            "kind": "party_or_association",
+            "list_number": 4,
+            "votes": 404020,
+            "seats": 3,
+            "candidates": 19
+          },
+          {
+            "name": "SP (Socialistische Partij)",
+            "kind": "party_or_association",
+            "list_number": 5,
+            "votes": 323269,
+            "seats": 2,
+            "candidates": 30
+          },
+          {
+            "name": "ChristenUnie-SGP",
+            "kind": "party_or_association",
+            "list_number": 6,
+            "votes": 310540,
+            "seats": 2,
+            "candidates": 20
+          },
+          {
+            "name": "Democraten 66 (D66)",
+            "kind": "party_or_association",
+            "list_number": 7,
+            "votes": 515422,
+            "seats": 3,
+            "candidates": 30
+          },
+          {
+            "name": "Newropeans",
+            "kind": "party_or_association",
+            "list_number": 8,
+            "votes": 19840,
+            "seats": 0,
+            "candidates": 8
+          },
+          {
+            "name": "Europa Voordelig! & Duurzaam",
+            "kind": "party_or_association",
+            "list_number": 9,
+            "votes": 4431,
+            "seats": 0,
+            "candidates": 5
+          },
+          {
+            "name": "Solidara",
+            "kind": "party_or_association",
+            "list_number": 10,
+            "votes": 7533,
+            "seats": 0,
+            "candidates": 25
+          },
+          {
+            "name": "Partij voor de Dieren",
+            "kind": "party_or_association",
+            "list_number": 11,
+            "votes": 157735,
+            "seats": 0,
+            "candidates": 15
+          },
+          {
+            "name": "EUROPESE KLOKKENLUIDERS PARTIJ (EKP)",
+            "kind": "party_or_association",
+            "list_number": 12,
+            "votes": 21448,
+            "seats": 0,
+            "candidates": 10
+          },
+          {
+            "name": "De Groenen",
+            "kind": "party_or_association",
+            "list_number": 13,
+            "votes": 8517,
+            "seats": 0,
+            "candidates": 8
+          },
+          {
+            "name": "PVV (Partij voor de Vrijheid)",
+            "kind": "party_or_association",
+            "list_number": 14,
+            "votes": 772746,
+            "seats": 4,
+            "candidates": 10
+          },
+          {
+            "name": "Liberaal Democratische Partij",
+            "kind": "party_or_association",
+            "list_number": 15,
+            "votes": 10757,
+            "seats": 0,
+            "candidates": 11
+          },
+          {
+            "name": "Partij voor Europese Politiek (PEP)",
+            "kind": "party_or_association",
+            "list_number": 16,
+            "votes": 2427,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "Libertas",
+            "kind": "party_or_association",
+            "list_number": 17,
+            "votes": 14612,
+            "seats": 0,
+            "candidates": 24
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "invalid_ballots",
+          "checked_on": "2026-12-31",
+          "comment": "The total combines 10,013 blank and 9,866 invalid ballots. Neither enters the electoral quota.",
+          "source": "https://www.kiesraad.nl/actueel/nieuws/2009/06/11/uitslag-verkiezing-leden-van-het-europees-parlement-van-4-juni-2009"
+        },
+        {
+          "field": "seats",
+          "checked_on": "2026-12-31",
+          "comment": "Lists 1 and 6 shared seven seats, lists 2 and 4 shared six and lists 3 and 7 shared six. The results show the split across the original 25 seats.",
+          "source": "https://www.kiesraad.nl/actueel/nieuws/2009/06/11/restzetels-en-lijstencombinaties-verkiezing-europees-parlement"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "Resultaat_EP2009.eml.xml preserves the original candidate numbers. Ranking 1 identifies awards by preference and 2 identifies awards in list order.",
+          "source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip"
         }
       ]
     }

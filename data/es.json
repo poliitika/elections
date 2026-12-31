@@ -413,7 +413,7 @@
         {
           "field": "valid_ballots",
           "checked_on": "2026-12-31",
-          "comment": "Table I includes 357,567 blanks and 20,807,269 votes for lists. The published totals for the 36 lists sum to 20,807,033, a difference of 236. Both sets of figures are retained.",
+          "comment": "Table I includes 357,567 blanks and 20,807,269 votes for lists. The published totals for the 36 lists sum to 20,807,033, a difference of 236. The 36 entries for Barcelona sum to 2,074,185 against 2,074,421 in table I. Every other reporting area agrees. Both sets of figures are retained.",
           "source": "https://www.boe.es/boe/dias/1999/07/01/pdfs/A25068-25073.pdf"
         },
         {

@@ -253,7 +253,7 @@ The [15-country inventory](docs/EP-1999.md) accounts for all 626 seats. These fo
 
 In Finland the national voter total agrees with the regional and municipal returns. The voter subgroups add to one more. In Portugal the court excluded list 2 after the draw. We retained the other eleven numbers.
 
-In Spain the valid and invalid papers account for 607 fewer voters than reported. The 36 lists together received 236 fewer votes than the summary reports. The latter difference cannot affect a seat. The valid total includes 357,567 blanks.
+In Spain the valid and invalid papers account for 607 fewer voters than reported. In Barcelona the 36 lists add to 236 fewer votes than the summary reports. This difference cannot affect a seat. The valid total includes 357,567 blanks.
 
 ## Estonia
 

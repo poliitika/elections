@@ -10,6 +10,16 @@
     "https://data.riksdagen.se/dokument/H609100.html",
     "https://data.val.se/filer/euval2024/parti/deltagande-partier.csv",
     "https://data.val.se/filer/euval2024/parti/kandidaturer.zip",
+    "https://historik.val.se/val/ep2009/slutresultat/Beslut_med_bilagor_signerat.pdf",
+    "https://historik.val.se/val/ep2009/slutresultat/personroster.html",
+    "https://historik.val.se/val/ep2009/slutresultat/rike/index.html",
+    "https://historik.val.se/val/ep2009/slutresultat/slutresultat.zip",
+    "https://historik.val.se/val/ep2009/slutresultat/valda/index.html",
+    "https://historik.val.se/val/ep2009/statistik/ovrigt.html",
+    "https://historik.val.se/val/ep2009/statistik/rike/index.html",
+    "https://historik.val.se/val/ep2009/statistik/valresultat_slutligt_2009.skv",
+    "https://historik.val.se/val/ep2009/valsedlar/00E.xml",
+    "https://historik.val.se/val/ep2009/valsedlar/index.html",
     "https://historik.val.se/val/ep2014/alkon/alkandur_E.skv",
     "https://historik.val.se/val/ep2014/handskrivna/handskrivna.skv",
     "https://historik.val.se/val/ep2014/handskrivna/handskrivna.xls",
@@ -30,13 +40,21 @@
     "https://historik.val.se/val/ep2019/valsedlar/partier/deltagande_partier.skv",
     "https://historik.val.se/val/ep2019/valsedlar/partier/deltagande_partier_per_valomrade.skv",
     "https://historik.val.se/val/ep2019/valsedlar/partier/kandidaturer.skv",
+    "https://lagen.nu/2005:837/konsolidering/2008:1276",
     "https://lagen.nu/2005:837/konsolidering/2013:1159",
     "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv",
+    "https://results.elections.europa.eu/data-sheets/json/2009-2014/election-results/se.json",
+    "https://web.archive.org/web/20090912165245id_/http://www.val.se/val/ep2009/slutresultat/protokoll_00E.pdf",
+    "https://web.archive.org/web/20100921065950id_/http://www.val.se:80/val/ep2009/valsedlar/",
+    "https://web.archive.org/web/20180713013049id_/https://data.val.se/val/ep2009/slutresultat/personroster.html",
+    "https://web.archive.org/web/20190724072546id_/https://data.val.se/val/ep2009/slutresultat/valda/index.html",
     "https://www.boe.es/buscar/doc.php?id=DOUE-L-2018-81108",
     "https://www.europarl.europa.eu/legal-notice/en/",
     "https://www.expressen.se/nyheter/sverige/rosterna-fardigraknade-har-ar-dina-21-eu-parlamentariker/",
     "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1960729-om-upphovsratt-till-litterara-och_sfs-1960-729/",
     "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/vallag-2005837_sfs-2005-837/",
+    "https://www.scb.se/contentassets/8dcd0bc8c63b47de80edd5b97967d5b5/nominerade-och-valda-kandidater-i-europaparlamentsval.xlsx",
+    "https://www.scb.se/contentassets/9ad4806466f142079cfc428f8823e172/me0116_do_2009.pdf",
     "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/europaparlamentsval-nominerade-och-valda/pong/tabell-och-diagram/nominerade-och-valda-kandidater-i-europaparlamentsval/",
     "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/europaparlamentsval-valresultat/pong/tabell-och-diagram/huvudresultat-2019/valet-till-europaparlamentet-2019-lansvis.-rostberattigade-rostande-och-giltiga-valsedlars-fordelning-efter-parti",
     "https://www.val.se/det-svenska-valsystemet/grunderna-i-det-svenska-valsystemet/fria-hemliga-och-direkta-val",
@@ -47,7 +65,7 @@
     "https://www.val.se/valresultat-och-statistik/statistik-och-data/om-var-oppna-data",
     "https://www.val.se/valresultat-och-statistik/statistik-och-data/radata-fran-eu-val"
   ],
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "elections": {
     "se:election:european-parliament:2019": {
       "election_date": "2019-05-26",
@@ -1667,6 +1685,250 @@
           "source": "https://historik.val.se/val/ep2014/slutresultat/E/rike/personroster.html",
           "checked_on": "2026-12-30",
           "comment": "Fourteen initial winners qualified by preference and six by list order. In the national XML, KANDIDAT gives the position on the printed ballot and ORDNING in PERSONVAL ranks preferences."
+        }
+      ]
+    },
+    "se:election:european-parliament:2009": {
+      "election_date": "2009-06-07",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 7088303,
+      "voters": 3227561,
+      "turnout_percent": 45.53,
+      "valid_ballots": 3168546,
+      "invalid_ballots": 59015,
+      "electoral_districts": 1,
+      "candidates": 500,
+      "candidate_basis": "list_entries",
+      "seats": 18,
+      "districts": {
+        "00": {
+          "name": "EU - hela landet",
+          "allocated_seats": 18,
+          "elected_candidates": 18,
+          "turnout_denominator": 7088303,
+          "voters": 3227561,
+          "turnout_percent": 45.53,
+          "valid_ballots": 3168546,
+          "candidates": 500
+        }
+      },
+      "results": {
+        "source": "https://historik.val.se/val/ep2009/slutresultat/slutresultat.zip",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Arbetarepartiet-Socialdemokraterna",
+            "kind": "party",
+            "votes": 773513,
+            "seats": 5,
+            "candidates": 30
+          },
+          {
+            "name": "Moderata Samlingspartiet",
+            "kind": "party",
+            "votes": 596710,
+            "seats": 4,
+            "candidates": 43
+          },
+          {
+            "name": "Folkpartiet liberalerna",
+            "kind": "party",
+            "votes": 430385,
+            "seats": 3,
+            "candidates": 42
+          },
+          {
+            "name": "Miljöpartiet de gröna",
+            "kind": "party",
+            "votes": 349114,
+            "seats": 2,
+            "candidates": 30
+          },
+          {
+            "name": "Piratpartiet",
+            "kind": "party",
+            "votes": 225915,
+            "seats": 1,
+            "candidates": 20
+          },
+          {
+            "name": "Vänsterpartiet",
+            "kind": "party",
+            "votes": 179182,
+            "seats": 1,
+            "candidates": 42
+          },
+          {
+            "name": "Centerpartiet",
+            "kind": "party",
+            "votes": 173414,
+            "seats": 1,
+            "candidates": 45
+          },
+          {
+            "name": "Kristdemokraterna",
+            "kind": "party",
+            "votes": 148141,
+            "seats": 1,
+            "candidates": 54
+          },
+          {
+            "name": "Junilistan",
+            "kind": "party",
+            "votes": 112355,
+            "seats": 0,
+            "candidates": 46
+          },
+          {
+            "name": "Sverigedemokraterna",
+            "kind": "party",
+            "votes": 103584,
+            "seats": 0,
+            "candidates": 29
+          },
+          {
+            "name": "Feministiskt initiativ",
+            "kind": "party",
+            "votes": 70434,
+            "seats": 0,
+            "candidates": 5
+          },
+          {
+            "name": "ArbetarInitiativet Antikapitalistiskt EU-motstånd för jobb, välfärd och klimatet",
+            "kind": "party",
+            "votes": 2862,
+            "seats": 0,
+            "candidates": 55
+          },
+          {
+            "name": "Nationaldemokraterna",
+            "kind": "party",
+            "votes": 1329,
+            "seats": 0,
+            "candidates": 19
+          },
+          {
+            "name": "Europeiska Arbetarpartiet-EAP",
+            "kind": "party",
+            "votes": 196,
+            "seats": 0,
+            "candidates": 18
+          },
+          {
+            "name": "Socialisterna",
+            "kind": "party",
+            "votes": 78,
+            "seats": 0,
+            "candidates": 1
+          },
+          {
+            "name": "Sveriges Nationella Demokratiska Parti",
+            "kind": "party",
+            "votes": 57,
+            "seats": 0,
+            "candidates": 4
+          },
+          {
+            "name": "Partiet.se",
+            "kind": "party",
+            "votes": 32,
+            "seats": 0,
+            "candidates": 0
+          },
+          {
+            "name": "666 för en EU:s Super-state med frihet, jämlikhet, rättvisa, fred, kärlek och lyckan",
+            "kind": "party",
+            "votes": 28,
+            "seats": 0,
+            "candidates": 1
+          },
+          {
+            "name": "Lisabonfördraget är olagligt/ Frihetliga rättvisepartiet (FRP)",
+            "kind": "party",
+            "votes": 28,
+            "seats": 0,
+            "candidates": 2
+          },
+          {
+            "name": "Kommunistiska förbundet",
+            "kind": "party",
+            "votes": 18,
+            "seats": 0,
+            "candidates": 4
+          },
+          {
+            "name": "Democratic National Party",
+            "kind": "party",
+            "votes": 15,
+            "seats": 0,
+            "candidates": 1
+          },
+          {
+            "name": "Blankledamöterna",
+            "kind": "party",
+            "votes": 13,
+            "seats": 0,
+            "candidates": 0
+          },
+          {
+            "name": "Nordisk Union",
+            "kind": "party",
+            "votes": 11,
+            "seats": 0,
+            "candidates": 8
+          },
+          {
+            "name": "Republicans right",
+            "kind": "party",
+            "votes": 2,
+            "seats": 0,
+            "candidates": 1
+          },
+          {
+            "name": "Röster på partier som ej beställt valsedlar 2009",
+            "kind": "party_or_association",
+            "votes": 1130,
+            "seats": 0,
+            "candidates": 0
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0
+        },
+        "candidates_source": "https://historik.val.se/val/ep2009/valsedlar/00E.xml"
+      },
+      "flags": [
+        {
+          "field": "candidates",
+          "source": "https://historik.val.se/val/ep2009/valsedlar/00E.xml",
+          "checked_on": "2026-12-31",
+          "comment": "The 500 printed positions cover 25 ballot papers under 24 party labels. Thirteen parties, including all eight that won seats, filed formal nominations requiring signed consent. Printed positions alone do not establish consent for the remaining 88 entries."
+        },
+        {
+          "field": "candidates",
+          "source": "https://www.scb.se/contentassets/8dcd0bc8c63b47de80edd5b97967d5b5/nominerade-och-valda-kandidater-i-europaparlamentsval.xlsx",
+          "checked_on": "2026-12-31",
+          "comment": "Statistics Sweden counts 488 distinct nominees. Its party totals agree for all eight winning parties and Junilistan. The remaining group has 136 people across 148 printed positions. This snapshot counts printed positions."
+        },
+        {
+          "field": "results",
+          "source": "https://historik.val.se/val/ep2009/slutresultat/rike/index.html",
+          "checked_on": "2026-12-31",
+          "comment": "The final row groups 1,130 valid votes for parties that ordered no ballot papers. It forms part of the 5,799 votes for smaller parties. The other 4,669 votes appear under their own labels."
+        },
+        {
+          "field": "seats",
+          "source": "https://web.archive.org/web/20180713013049id_/https://data.val.se/val/ep2009/slutresultat/personroster.html",
+          "checked_on": "2026-12-31",
+          "comment": "Thirteen initial winners qualified by preference and five by list order. In the national XML, KANDIDAT gives the original printed position and ORDNING in PERSONVAL ranks preferences."
+        },
+        {
+          "field": "seats",
+          "source": "https://historik.val.se/val/ep2009/slutresultat/Beslut_med_bilagor_signerat.pdf",
+          "checked_on": "2026-12-31",
+          "comment": "The election decision awarded 18 seats. Two additional seats took effect on 1 December 2011. The historical summary includes those later seats in its total of 20."
         }
       ]
     }

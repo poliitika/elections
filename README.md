@@ -154,7 +154,7 @@ Czech turnout counts voters issued official envelopes. In Luxembourg, 203,772 va
 
 ## European Parliament in 2009
 
-The [27-country inventory](docs/EP-2009.md) covers all 736 initial seats. We verified 475 winners across [Estonia](#estonia) and the 22 countries below. The later allocation under the Lisbon Treaty is separate.
+The [27-country inventory](docs/EP-2009.md) covers all 736 initial seats. We verified 592 winners across [Estonia](#estonia) and the 25 countries below. The later allocation under the Lisbon Treaty is separate.
 
 | Country | Poll | Voters | Valid ballots | Candidates | Seats | Checks |
 | --- | --- | ---: | ---: | ---: | ---: | --- |
@@ -169,6 +169,7 @@ The [27-country inventory](docs/EP-2009.md) covers all 736 initial seats. We ver
 | [Greece](data/gr.json) | 7 June | 5,261,749 | 5,127,896 | Unverified | 22 | [National returns](docs/GR-EP-2009.md) |
 | [Hungary](data/hu.json) | 7 June | 2,921,779 | 2,896,179 | 330 | 22 | [National returns](docs/HU-EP-2009.md) |
 | [Ireland](data/ie.json) | 5 June | 1,875,920 | 1,829,313 | 44 | 12 | [National returns](docs/IE-EP-2009.md) |
+| [Italy](data/it.json) | 6–7 June | Unverified | 30,623,840 | Unverified | 72 | [District totals and declaration](docs/IT-EP-2009.md) |
 | [Latvia](data/lv.json) | 6 June | 797,219 | 777,084 | 186 | 8 | [National returns](docs/LV-EP-2009.md) |
 | [Lithuania](data/lt.json) | 7 June | 564,803 | 550,017 | 262 | 12 | [National returns](docs/LT-EP-2009.md) |
 | [Luxembourg](data/lu.json) | 7 June | 218,423 | 198,364 | 48 | 6 | [National returns](docs/LU-EP-2009.md) |
@@ -180,6 +181,10 @@ The [27-country inventory](docs/EP-2009.md) covers all 736 initial seats. We ver
 | [Slovakia](data/sk.json) | 6 June | 853,533 | 826,782 | 184 | 13 | [National returns](docs/SK-EP-2009.md) |
 | [Slovenia](data/si.json) | 7 June | 482,136 | 463,472 | 81 | 7 | [National returns](docs/SI-EP-2009.md) |
 | [Spain](data/es.json) | 7 June | 15,935,147 | 15,835,767 | 1,750 | 50 | [National returns](docs/ES-EP-2009.md) |
+| [Sweden](data/se.json) | 7 June | 3,227,561 | 3,168,546 | 500 | 18 | [National returns](docs/SE-EP-2009.md) |
+| [United Kingdom](data/gb.json) | 4 June | Unverified | 15,621,504 | Unverified | 72 | [Regional checks](docs/GB-EP-2009.md) |
+
+Sweden’s 500 printed list positions represent 488 distinct candidates. Italy’s 72 winners reflect district choices. The Italian vote tables differ from ParlGov by 465 votes for one list. The United Kingdom totals include all twelve regions. We verified 27 individual winners in London, South East, Scotland and Northern Ireland. The European Parliament reports turnout of 66.47% in Italy and 34.7% in the United Kingdom. Both national voter counts remain unverified.
 
 In Bulgaria the valid and invalid totals exceed participation by two. The options received eight more votes than the official valid count. In Romania participation exceeded the ballot totals by 640. The French candidate count uses the mandatory size of each of the 160 lists.
 
@@ -291,6 +296,10 @@ With `jsonschema` installed, run `python3 -B -m unittest discover -s tools` from
 We selected and reformatted election facts from the Department of Housing, Local Government and Heritage’s [2009](https://data.gov.ie/dataset/2009-european-parliament-election-results) and [2024 European Parliament election results](https://data.gov.ie/dataset/2024-european-parliament-election-results). The department publishes the data under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The same licence applies to adaptations of that material.
 
 For Cyprus in 2009 we summed polling centre returns from the [Ministry of the Interior](https://www.data.gov.cy/el/dataset/episima-apotelesmata-eyroeklogon-2009) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The Cyprus Mail reported the winners and three personal vote totals.
+
+For [Sweden in 2009](docs/SE-EP-2009.md) we used Valmyndigheten’s decision, results and archived ballots and checked the counts against Statistics Sweden. The [Italian declaration](docs/IT-EP-2009.md) comes from the Gazzetta Ufficiale. The [UK results](docs/GB-EP-2009.md) credit the Electoral Office for Northern Ireland, the South East and Scottish returning officers, Dover District Council and the City of Edinburgh Council. Contains Greater London Authority information © Greater London Authority 2009 under the [Open Government Licence v2.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/).
+
+The Italian and UK notes link the specific results tables by Wikipedia contributors. We checked and reformatted vote totals, corrected two UK figures and recalculated seats. Adaptations of the tables remain under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 For France in 2009 we checked the [national proclamation](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390) in the DILA archive under [Licence Ouverte 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf). The Ministry of the Interior’s [results](https://www.data.gouv.fr/datasets/elections-europeennes-2009-resultats-571327), updated 19 May 2014, use [Licence Ouverte 1.0](https://www.etalab.gouv.fr/wp-content/uploads/2014/05/Licence_Ouverte.pdf).
 

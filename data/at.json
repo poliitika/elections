@@ -83,7 +83,14 @@
     "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=1999-05-07",
     "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=1999-06-13",
     "https://results.elections.europa.eu/data-sheets/csv/1999-2004/election-results/parties.csv",
-    "https://results.elections.europa.eu/data-sheets/csv/1999-2004/election-results/seats-breakdown-parties/at.csv"
+    "https://results.elections.europa.eu/data-sheets/csv/1999-2004/election-results/seats-breakdown-parties/at.csv",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/index.html",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/4_euw_1996_broschuere_gemeindeergebnisse.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/euw_1996_endergebnis.xls",
+    "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000138&Artikel=23a&FassungVom=1996-10-13",
+    "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=1996-09-06",
+    "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=1996-10-13"
   ],
   "retrieved_on": "2026-12-31",
   "elections": {
@@ -697,6 +704,123 @@
           "checked_on": "2026-12-31",
           "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=1999-06-13",
           "comment": "We applied § 77 to the official list totals, nominations and preference votes. The European Parliament confirms the four list allocations. The Ministry archive lacks the separate § 78 declaration naming the initial winners."
+        }
+      ]
+    },
+    "at:election:european-parliament:1996": {
+      "election_date": "1996-10-13",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 5800377,
+      "voters": 3928538,
+      "turnout_percent": 67.73,
+      "valid_ballots": 3794145,
+      "candidates": 288,
+      "invalid_ballots": 134393,
+      "candidate_basis": "stood",
+      "electoral_districts": 1,
+      "voting_districts": 121,
+      "seats": 21,
+      "districts": {
+        "G00000": {
+          "name": "Österreich",
+          "allocated_seats": 21,
+          "elected_candidates": 21,
+          "turnout_denominator": 5800377,
+          "voters": 3928538,
+          "turnout_percent": 67.73,
+          "valid_ballots": 3794145,
+          "candidates": 288
+        }
+      },
+      "results": {
+        "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/index.html",
+        "candidates_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Sozialdemokratische Partei Österreichs",
+            "kind": "party",
+            "list_number": 1,
+            "votes": 1105910,
+            "seats": 6,
+            "candidates": 42
+          },
+          {
+            "name": "Österreichische Volkspartei",
+            "kind": "party",
+            "list_number": 2,
+            "votes": 1124921,
+            "seats": 7,
+            "candidates": 42
+          },
+          {
+            "name": "Freiheitliche Partei Österreichs",
+            "kind": "party",
+            "list_number": 3,
+            "votes": 1044604,
+            "seats": 6,
+            "candidates": 42
+          },
+          {
+            "name": "Liberales Forum - Heide Schmidt",
+            "kind": "party",
+            "list_number": 4,
+            "votes": 161583,
+            "seats": 1,
+            "candidates": 42
+          },
+          {
+            "name": "Die Grünen - Die Grüne Alternative",
+            "kind": "party",
+            "list_number": 5,
+            "votes": 258250,
+            "seats": 1,
+            "candidates": 42
+          },
+          {
+            "name": "Die Neutralen - Bürgerinitiative",
+            "kind": "party",
+            "list_number": 6,
+            "votes": 48600,
+            "seats": 0,
+            "candidates": 41
+          },
+          {
+            "name": "Forum Handicap",
+            "kind": "party",
+            "list_number": 7,
+            "votes": 32621,
+            "seats": 0,
+            "candidates": 14
+          },
+          {
+            "name": "Kommunistische Partei Österreichs",
+            "kind": "party",
+            "list_number": 8,
+            "votes": 17656,
+            "seats": 0,
+            "candidates": 23
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=1996-10-13",
+          "comment": "We applied § 77 to the official list totals, nominations and preferences. The separate § 78 declaration of 26 October 1996 remains unchecked."
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+          "comment": "The regional preferences differ from the state totals for 194 entries in Vienna and four in Lower Austria. Every federal total agrees with the nine states. We used the federal figures for the allocation."
         }
       ]
     }

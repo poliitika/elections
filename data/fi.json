@@ -169,7 +169,17 @@
     "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls",
     "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_valitutjaaanet.xls",
     "https://stat.fi/tk/he/vaalit/vaalit99euro/ehdoaanetkunnittainindex.html",
-    "https://results.elections.europa.eu/data-sheets/json/1999-2004/election-results/fi.json"
+    "https://results.elections.europa.eu/data-sheets/json/1999-2004/election-results/fi.json",
+    "https://otos.stat.fi/server/api/core/bitstreams/406f273d-5e9e-42ff-ad27-913fe831e44e/content",
+    "https://otos.stat.fi/server/api/core/bitstreams/406f273d-5e9e-42ff-ad27-913fe831e44e/content#page=102",
+    "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv",
+    "https://stat.fi/tk/he/vaalit/vaalit96euro/eued96.html",
+    "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1995/1643",
+    "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1995/1645",
+    "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1995/272",
+    "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/30",
+    "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767",
+    "https://www.finlex.fi/sv/lagstiftning/forfattningssamling/1996/767"
   ],
   "retrieved_on": "2026-12-31",
   "elections": {
@@ -4884,6 +4894,149 @@
           "comment": "StatFin 14gu reports 1,248,122 voters. The three citizenship and residence subtotals add to 1,248,123. The 15 regional totals, 452 municipal totals and the valid and invalid ballots all support the published total."
         }
       ]
+    },
+    "fi:election:european-parliament:1996": {
+      "election_date": "1996-10-20",
+      "list_vote_target": "candidate",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 4108703,
+      "voters": 2366504,
+      "turnout_percent": 57.6,
+      "valid_ballots": 2249411,
+      "invalid_ballots": 117093,
+      "electoral_districts": 1,
+      "candidates": 207,
+      "candidate_basis": "stood",
+      "seats": 16,
+      "districts": {
+        "FI": {
+          "name": "Koko maa",
+          "allocated_seats": 16,
+          "elected_candidates": 16,
+          "turnout_denominator": 4108703,
+          "voters": 2366504,
+          "turnout_percent": 57.6,
+          "valid_ballots": 2249411,
+          "candidates": 207
+        }
+      },
+      "results": {
+        "source": "https://otos.stat.fi/server/api/core/bitstreams/406f273d-5e9e-42ff-ad27-913fe831e44e/content#page=102",
+        "candidates_source": "https://otos.stat.fi/server/api/core/bitstreams/406f273d-5e9e-42ff-ad27-913fe831e44e/content#page=102",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Kansallinen Kokoomus",
+            "kind": "party",
+            "votes": 453729,
+            "seats": 4,
+            "candidates": 16
+          },
+          {
+            "name": "Vapaan Suomen Liitto",
+            "kind": "party",
+            "votes": 13746,
+            "seats": 0,
+            "candidates": 16
+          },
+          {
+            "name": "Vasemmistoliitto",
+            "kind": "party",
+            "votes": 236490,
+            "seats": 2,
+            "candidates": 16
+          },
+          {
+            "name": "Suomen Keskusta",
+            "kind": "party",
+            "votes": 548041,
+            "seats": 4,
+            "candidates": 16
+          },
+          {
+            "name": "Perussuomalaiset",
+            "kind": "party",
+            "votes": 15004,
+            "seats": 0,
+            "candidates": 4
+          },
+          {
+            "name": "Suomen Kristillinen Liitto",
+            "kind": "party",
+            "votes": 63279,
+            "seats": 0,
+            "candidates": 12
+          },
+          {
+            "name": "Suomen Sosialidemokraattinen Puolue",
+            "kind": "party",
+            "votes": 482577,
+            "seats": 4,
+            "candidates": 16
+          },
+          {
+            "name": "Ruotsalainen Kansanpuolue",
+            "kind": "party",
+            "votes": 129425,
+            "seats": 1,
+            "candidates": 16
+          },
+          {
+            "name": "Liberaalinen Kansanpuolue",
+            "kind": "party",
+            "votes": 8305,
+            "seats": 0,
+            "candidates": 16
+          },
+          {
+            "name": "Vihreä liitto",
+            "kind": "party",
+            "votes": 170670,
+            "seats": 1,
+            "candidates": 16
+          },
+          {
+            "name": "Suomen Eläkeläisten Puolue",
+            "kind": "party",
+            "votes": 6357,
+            "seats": 0,
+            "candidates": 15
+          },
+          {
+            "name": "Eläkeläiset Kansan Asialla",
+            "kind": "party",
+            "votes": 2640,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "Nuorsuomalainen Puolue",
+            "kind": "party",
+            "votes": 68134,
+            "seats": 0,
+            "candidates": 16
+          },
+          {
+            "name": "Luonnonlain puolue",
+            "kind": "party",
+            "votes": 3327,
+            "seats": 0,
+            "candidates": 16
+          },
+          {
+            "name": "Vaihtoehto EU:lle",
+            "kind": "joint_list",
+            "votes": 47687,
+            "seats": 0,
+            "candidates": 10
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      }
     }
   }
 }

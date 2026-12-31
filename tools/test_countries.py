@@ -105,7 +105,7 @@ class CountryTest(unittest.TestCase):
             ('fr', 2004, 66, 78, 3458), ('ie', 2004, 7, 13, 44), ('lu', 2004, 7, 6, 84),
             ('pl', 2004, 21, 54, 1887), ('pt', 2004, 13, 24, 311),
             ('se', 2004, 28, 19, 372), ('si', 2004, 13, 7, 91),
-            ('at', 1999, 7, 21, 238), ('es', 1999, 36, 64, 2304), ('fr', 1999, 20, 87, 1740),
+            ('at', 1996, 8, 21, 288), ('at', 1999, 7, 21, 238), ('es', 1999, 36, 64, 2304), ('fr', 1999, 20, 87, 1740),
             ('es', 1994, 32, 64, 2042), ('fr', 1994, 20, 87, 1740),
             ('ie', 1994, 9, 15, 52), ('lu', 1994, 10, 6, 120), ('se', 1995, 8, 22, 704),
             ('ie', 1999, 8, 15, 42), ('lu', 1999, 7, 6, 84), ('se', 1999, 8, 22, 374),
@@ -164,6 +164,10 @@ class CountryTest(unittest.TestCase):
                         self.assertIn('valid_ballots', {f['field'] for f in row['flags']})
                     else:
                         self.assertEqual(credited + other, row['valid_ballots'])
+                if year == 1996 and cc == 'at':
+                    self.assertEqual(row['election_date'], '1996-10-13')
+                    self.assertEqual([g['seats'] for g in groups], [6, 7, 6, 1, 1, 0, 0, 0])
+                    self.assertEqual(row['valid_ballots'], 3794145)
                 if year == 1999 and cc == 'at':
                     self.assertEqual([g['seats'] for g in groups], [7, 7, 5, 2, 0, 0, 0])
                     self.assertEqual(row['valid_ballots'], 2801353)
@@ -465,7 +469,8 @@ class CountryTest(unittest.TestCase):
     def test_european_list_results_1994_to_2019(self):
         for cc, year, lists, seats, candidates, votes in [
                 ('dk', 1994, 10, 16, 183, 2079937), ('pt', 1994, 14, 25, None, 2949765),
-                ('gr', 1994, 24, 25, None, 6532591), ('nl', 1994, 11, 31, None, 4133557),
+                ('gr', 1994, 24, 25, None, 6532591), ('nl', 1994, 11, 31, 246, 4133557),
+                ('fi', 1996, 15, 16, 207, 2249411),
                 ('dk', 1999, 11, 16, 205, 1970276), ('fi', 1999, 11, 16, 140, 1242303),
                 ('gr', 1999, 24, 25, None, 6428696), ('nl', 1999, 11, 31, 252, 3544408),
                 ('pt', 1999, 11, 25, None, 3353951),

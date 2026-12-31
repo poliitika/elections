@@ -273,13 +273,24 @@ In the Netherlands the local returns fall twelve votes short on list 8. We used 
 
 In Spain the valid and invalid papers account for 607 fewer voters than reported. In Barcelona the 36 lists add to 236 fewer votes than the summary reports. This difference cannot affect a seat. The valid total includes 357,567 blanks.
 
+## European Parliament in 1996
+
+[Austria](data/at.json) and [Finland](data/fi.json) held their first direct European elections in October. Their 37 seats are separate from the [June 1994 results](docs/EP-1994.md).
+
+| Country | Poll | Voters | Valid ballots | Candidates | Seats | Checks |
+| --- | --- | ---: | ---: | ---: | ---: | --- |
+| [Austria](docs/AT-EP-1996.md) | 13 October | 3,928,538 | 3,794,145 | 288 | 21 | [Calculated from nominations and preferences](docs/AT-EP-1996.md#initial-allocation) |
+| [Finland](docs/FI-EP-1996.md) | 20 October | 2,366,504 | 2,249,411 | 207 | 16 | [Ministry declaration and candidate totals](docs/FI-EP-1996.md#initial-awards) |
+
+Austria’s national preference counts agree with the nine state totals. We flagged differences within two states and have yet to check the separate proclamation. Finland used the same nominations in all four electoral areas. We checked two transcription errors in the Finnish web text against the Swedish notice and Statistics Finland.
+
 ## European Parliament in 1995
 
 [Sweden](data/se.json) voted on [17 September](docs/SE-EP-1995.md) after joining the European Union. The 2,727,317 voters cast 2,683,151 valid ballots. Six parties won the 22 seats. We checked the allocation, 704 nominations and all 22 winners against Statistics Sweden’s tables. Eleven winners met the 5% personal threshold.
 
 ## European Parliament in 1994
 
-The [twelve-country inventory](docs/EP-1994.md) accounts for all 567 seats. Eleven national results cover 468 seats. We verified 437 initial winners in ten countries and the allocation of 31 seats by list in the Netherlands.
+The [twelve-country inventory](docs/EP-1994.md) accounts for all 567 seats. Eleven national results cover 468 initial winners, including 31 Dutch awards from secondary tables.
 
 | Country | Poll | Voters | Valid ballots | Candidates | Seats | Checks |
 | --- | --- | ---: | ---: | ---: | ---: | --- |
@@ -290,7 +301,7 @@ The [twelve-country inventory](docs/EP-1994.md) accounts for all 567 seats. Elev
 | [Ireland](data/ie.json) | 9 June | 1,157,296 | 1,137,490 | 52 | 15 | [Four constituencies and 36 counts](docs/IE-EP-1994.md) |
 | [Italy](data/it.json) | 12 June | 35,667,440 | 32,949,725 | Unknown | 87 | [Five districts and two declarations](docs/IT-EP-1994.md) |
 | [Luxembourg](data/lu.json) | 12 June | 198,370 | 178,643 | 120 | 6 | [Government bulletin and personal votes](docs/LU-EP-1994.md) |
-| [Netherlands](data/nl.json) | 9 June | 4,146,730 | 4,133,557 | Unknown | 31 | [National allocation and 6,908 local rows](docs/NL-EP-1994.md) |
+| [Netherlands](data/nl.json) | 9 June | 4,146,730 | 4,133,557 | 246 | 31 | [National allocation, 6,908 local rows and reported winners](docs/NL-EP-1994.md) |
 | [Portugal](data/pt.json) | 12 June | 3,044,001 | 2,949,765 | Unknown | 25 | [Fourteen admitted lists and national declaration](docs/PT-EP-1994.md) |
 | [Spain](data/es.json) | 12 June | 18,664,053 | 18,578,415 | 2,042 entries | 64 | [Nominations, 52 reporting areas and proclamation](docs/ES-EP-1994.md) |
 | [United Kingdom](data/gb.json) | 9 June | Unknown | 15,852,232 | 554 | 87 | [84 single-member constituencies and the Northern Ireland count](docs/GB-EP-1994.md) |
@@ -299,9 +310,13 @@ In Belgium we checked all 208 cantons and recalculated seats by language college
 
 The Greek count gives 71.24% turnout against Parliament’s 73.18%. Italy’s five districts balance and give 35,769 more valid votes than ParlGov. In the United Kingdom the constituency totals fall 357 votes short of the national compilation. We used the district figures in both cases.
 
-The Dutch national and local totals agree. The European Parliament decision lists 30 Dutch mandates as of 25 October. We left the individual results open pending the original declaration.
+The Dutch national and local totals agree. The European Parliament decision lists 30 Dutch mandates as of 25 October. The candidate tables mark 31 winners. Their lists match the official seat counts. The individual votes fall 27,307 short across the eleven lists, so we omitted them.
 
 Ireland’s cumulative totals balance in all 36 counts. Individual transfers differ by one vote in Dublin and 500 in Munster. In Spain the papers exceed the voter count by two. We traced the difference to Albacete, Alicante and Ávila. The return reports votes for 32 of the 35 numbered lists. We counted regular positions on those 32 lists.
+
+## European Parliament in 1989
+
+The [twelve-country inventory](docs/EP-1989.md) separates 515 seats chosen by voters from three Berlin seats chosen by the local parliament. National returns and individual winners still need checking.
 
 ## Estonia
 
@@ -407,9 +422,11 @@ With `jsonschema` installed, run `python3 -B -m unittest discover -s tools` from
 
 ## License
 
+For 1996 we checked the [Austrian Interior Ministry’s returns](docs/AT-EP-1996.md#reuse), [Statistics Finland and the Finnish Ministry of Justice](docs/FI-EP-1996.md#reuse). Statistics Finland publishes its tables under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
 For 1994 we used [Ikaria News and ParlGov](docs/GR-EP-1994.md#reuse), the [Italian declarations and district returns](docs/IT-EP-1994.md#identity-and-reuse) and [British constituency tables and the ARK count](docs/GB-EP-1994.md#identity-and-reuse). Adaptations of the cited Wikipedia tables remain under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). For 1995 we selected election facts from [Statistics Sweden](docs/SE-EP-1995.md). Källa: SCB.
 
-For 1994 we checked the [Belgian federal returns and CRISP studies](docs/BE-EP-1994.md#reuse), the [French Ministry, DILA and France Politique](docs/FR-EP-1994.md#identity-and-reuse) and [Luxembourg’s government bulletin, election portal and STATEC tables](docs/LU-EP-1994.md#reuse). The French ministry workbooks and DILA texts use Licence Ouverte 1.0 and 2.0 respectively. We compared [Dutch list totals and order](docs/NL-EP-1994.md) using the Kiesraad (CC0), DNPP and the cited revisions by Wikipedia contributors. Adaptations of those tables remain under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+For 1994 we checked the [Belgian federal returns and CRISP studies](docs/BE-EP-1994.md#reuse), the [French Ministry, DILA and France Politique](docs/FR-EP-1994.md#identity-and-reuse) and [Luxembourg’s government bulletin, election portal and STATEC tables](docs/LU-EP-1994.md#reuse). The French ministry workbooks and DILA texts use Licence Ouverte 1.0 and 2.0 respectively. We compared [Dutch list totals, order and reported winners](docs/NL-EP-1994.md) using the Kiesraad (CC0), DNPP and the cited revisions by Wikipedia contributors. Adaptations of those tables remain under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 For 1994 we recalculated seat allocations and checked the winners against the returns of [Denmark’s Ministry of the Interior](docs/DK-EP-1994.md#reuse), [Portugal’s Comissão Nacional de Eleições](docs/PT-EP-1994.md#sources-and-reuse) and [Spain’s Junta Electoral Central](docs/ES-EP-1994.md#reuse). Basado en datos de la Agencia Estatal Boletín Oficial del Estado. Checked on 31 December 2026. Seat totals and directory checks © European Union – Source: European Parliament.
 

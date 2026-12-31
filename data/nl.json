@@ -77,7 +77,8 @@
     "https://en.wikipedia.org/wiki/Special:PermanentLink/1366126906",
     "https://nl.wikipedia.org/wiki/Special:PermanentLink/68300076",
     "https://publications.europa.eu/resource/cellar/6718f7c1-a055-4180-9c27-14a016690baf.0004.01/DOC_1",
-    "https://www.europarl.europa.eu/meps/en/directory/4"
+    "https://www.europarl.europa.eu/meps/en/directory/4",
+    "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049"
   ],
   "elections": {
     "nl:election:european-parliament:2019": {
@@ -1215,9 +1216,10 @@
       "turnout_percent": 35.69,
       "valid_ballots": 4133557,
       "invalid_ballots": 13173,
-      "candidate_basis": "unverified",
+      "candidate_basis": "stood",
       "electoral_districts": 1,
       "seats": 31,
+      "candidates": 246,
       "districts": {
         "1": {
           "name": "Nederland",
@@ -1226,7 +1228,8 @@
           "turnout_denominator": 11618677,
           "voters": 4146730,
           "turnout_percent": 35.69,
-          "valid_ballots": 4133557
+          "valid_ballots": 4133557,
+          "candidates": 246
         }
       },
       "results": {
@@ -1238,77 +1241,88 @@
             "kind": "party_or_association",
             "list_number": 1,
             "votes": 1271855,
-            "seats": 10
+            "seats": 10,
+            "candidates": 30
           },
           {
             "name": "PvdA",
             "kind": "party_or_association",
             "list_number": 2,
             "votes": 945869,
-            "seats": 8
+            "seats": 8,
+            "candidates": 15
           },
           {
             "name": "VVD",
             "kind": "party_or_association",
             "list_number": 3,
             "votes": 740443,
-            "seats": 6
+            "seats": 6,
+            "candidates": 25
           },
           {
             "name": "D66",
             "kind": "party_or_association",
             "list_number": 4,
             "votes": 481843,
-            "seats": 4
+            "seats": 4,
+            "candidates": 23
           },
           {
             "name": "SGP/GPV/RPF",
             "kind": "party_or_association",
             "list_number": 5,
             "votes": 322793,
-            "seats": 2
+            "seats": 2,
+            "candidates": 30
           },
           {
             "name": "Een Betere Toekomst",
             "kind": "party_or_association",
             "list_number": 6,
             "votes": 11547,
-            "seats": 0
+            "seats": 0,
+            "candidates": 1
           },
           {
             "name": "SP",
             "kind": "party_or_association",
             "list_number": 7,
             "votes": 55311,
-            "seats": 0
+            "seats": 0,
+            "candidates": 30
           },
           {
             "name": "De Groenen",
             "kind": "party_or_association",
             "list_number": 8,
             "votes": 97206,
-            "seats": 0
+            "seats": 0,
+            "candidates": 30
           },
           {
             "name": "Lijst de Groen",
             "kind": "party_or_association",
             "list_number": 9,
             "votes": 8844,
-            "seats": 0
+            "seats": 0,
+            "candidates": 13
           },
           {
             "name": "Centrumdemocraten",
             "kind": "party_or_association",
             "list_number": 10,
             "votes": 43299,
-            "seats": 0
+            "seats": 0,
+            "candidates": 22
           },
           {
             "name": "GROENLINKS",
             "kind": "party_or_association",
             "list_number": 11,
             "votes": 154547,
-            "seats": 1
+            "seats": 1,
+            "candidates": 27
           }
         ],
         "independents": {
@@ -1325,10 +1339,10 @@
           "source": "https://www.rug.nl/research/dnpp/verkiezingen/europees-parlement/europese-verkiezingen-1994"
         },
         {
-          "field": "candidate_basis",
+          "field": "candidates",
           "checked_on": "2026-12-31",
-          "comment": "The Kiesraad return covers eleven lists. It gives no individual results or count of candidates. The original nominations remain unverified.",
-          "source": "https://www.verkiezingsuitslagen.nl/verkiezingen/detail/EP19940609"
+          "comment": "The eleven numbered tables contain 246 positions. The Kiesraad national return omits individual rows. The original nomination register remains unverified.",
+          "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049"
         },
         {
           "field": "results",
@@ -1339,8 +1353,14 @@
         {
           "field": "results",
           "checked_on": "2026-12-31",
-          "comment": "The national return gives 31 seats. Annex 1 to the European Parliament decision lists 30 Dutch mandates as of 25 October. All individual awards await verification against the Dutch declaration.",
+          "comment": "The annex corroborates 30 of the 31 marked winners as of 25 October. List 1 position 3 appears in the initial results and the opening delegation but is absent from the annex.",
           "source": "https://publications.europa.eu/resource/cellar/6718f7c1-a055-4180-9c27-14a016690baf.0004.01/DOC_1"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "The result tables mark 31 winners and reproduce all six seat totals. The individual votes sum to 4,106,250, below the national total of 4,133,557. All eleven lists differ. We omit individual votes pending the Dutch declaration.",
+          "source": "https://en.wikipedia.org/wiki/Special:PermanentLink/1366127049"
         }
       ]
     }

@@ -54,9 +54,28 @@
     "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art24!vig=2019-05-26",
     "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art24!vig=2024-06-08",
     "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art41!vig=2019-05-26",
-    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art41!vig=2024-06-08"
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art41!vig=2024-06-08",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art1!vig=2014-05-25",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art2!vig=2014-05-25",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art12!vig=2014-05-25",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art14!vig=2014-05-25",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art20!vig=2014-05-25",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art21!vig=2014-05-25",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art22!vig=2014-05-25",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art23!vig=2014-05-25",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art24!vig=2014-05-25",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1979-01-24;18~art41!vig=2014-05-25",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2014-04-22;65~art1!vig=2014-05-25",
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941-04-22;633~art5!vig=2014-05-25",
+    "https://www.cortedicassazione.it/it/dettaglio_elezioni.page?contentId=ELE20564",
+    "https://www.cortedicassazione.it/resources/cms/documents/08_06_2014_VERBALE_PE_e_PROSPETTI.pdf",
+    "https://www.gazzettaufficiale.it/eli/id/2014/06/19/14A04684/sg",
+    "https://www.gazzettaufficiale.it/eli/gu/2014/06/19/140/sg/pdf",
+    "https://results.elections.europa.eu/data-sheets/csv/2014-2019/election-results/parties.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/2014-2019/election-results/seats-breakdown-parties/it.csv",
+    "https://www.eunews.it/2014/05/26/europee-i-nomi-degli-eletti-in-italia/"
   ],
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "elections": {
     "it:election:european-parliament:2019": {
       "election_date": "2019-05-26",
@@ -1186,6 +1205,451 @@
           "checked_on": "2026-12-30",
           "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
           "comment": "The initial 76 proclamations on pp. 2–7 cover 61 people. Seven won in multiple constituencies. The 3 July list on pp. 12–17 and the gazette cover 76 people after options and replacements."
+        }
+      ]
+    },
+    "it:election:european-parliament:2014": {
+      "election_date": "2014-05-25",
+      "list_vote_target": "list",
+      "turnout_basis": "unverified",
+      "turnout_percent": 57.22,
+      "valid_ballots": 27457733,
+      "electoral_districts": 5,
+      "candidates": 807,
+      "candidate_basis": "list_entries",
+      "seats": 73,
+      "districts": {
+        "I": {
+          "name": "Italia nord-occidentale",
+          "allocated_seats": 20,
+          "elected_candidates": 20,
+          "valid_ballots": 7981570,
+          "candidates": 220
+        },
+        "II": {
+          "name": "Italia nord-orientale",
+          "allocated_seats": 14,
+          "elected_candidates": 14,
+          "valid_ballots": 5701922,
+          "candidates": 159
+        },
+        "III": {
+          "name": "Italia centrale",
+          "allocated_seats": 14,
+          "elected_candidates": 14,
+          "valid_ballots": 5715057,
+          "candidates": 154
+        },
+        "IV": {
+          "name": "Italia meridionale",
+          "allocated_seats": 17,
+          "elected_candidates": 17,
+          "valid_ballots": 5775500,
+          "candidates": 186
+        },
+        "V": {
+          "name": "Italia insulare",
+          "allocated_seats": 8,
+          "elected_candidates": 8,
+          "valid_ballots": 2283684,
+          "candidates": 88
+        }
+      },
+      "results": {
+        "source": "https://www.cortedicassazione.it/resources/cms/documents/08_06_2014_VERBALE_PE_e_PROSPETTI.pdf",
+        "candidates_source": "https://www.cortedicassazione.it/resources/cms/documents/08_06_2014_VERBALE_PE_e_PROSPETTI.pdf",
+        "district_votes_source": "https://www.cortedicassazione.it/resources/cms/documents/08_06_2014_VERBALE_PE_e_PROSPETTI.pdf",
+        "district_candidates_source": "https://www.cortedicassazione.it/resources/cms/documents/08_06_2014_VERBALE_PE_e_PROSPETTI.pdf",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Partito Democratico",
+            "kind": "party_or_association",
+            "votes": 11206281,
+            "district_votes": {
+              "I": 3241641,
+              "II": 2481650,
+              "III": 2661902,
+              "IV": 2024065,
+              "V": 797023
+            },
+            "seats": 31,
+            "district_seats": {
+              "I": 9,
+              "II": 6,
+              "III": 7,
+              "IV": 6,
+              "V": 3
+            },
+            "candidates": 73,
+            "district_candidates": {
+              "I": 20,
+              "II": 14,
+              "III": 14,
+              "IV": 17,
+              "V": 8
+            }
+          },
+          {
+            "name": "Südtiroler Volkspartei – SVP",
+            "kind": "party_or_association",
+            "votes": 137757,
+            "district_votes": {
+              "I": 0,
+              "II": 137757,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "seats": 1,
+            "district_seats": {
+              "I": 0,
+              "II": 1,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "candidates": 5,
+            "district_candidates": {
+              "I": 0,
+              "II": 5,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            }
+          },
+          {
+            "name": "Movimento 5 Stelle",
+            "kind": "party_or_association",
+            "votes": 5808604,
+            "district_votes": {
+              "I": 1470831,
+              "II": 1081088,
+              "III": 1245245,
+              "IV": 1388007,
+              "V": 623433
+            },
+            "seats": 17,
+            "district_seats": {
+              "I": 4,
+              "II": 3,
+              "III": 3,
+              "IV": 5,
+              "V": 2
+            },
+            "candidates": 73,
+            "district_candidates": {
+              "I": 20,
+              "II": 14,
+              "III": 14,
+              "IV": 17,
+              "V": 8
+            }
+          },
+          {
+            "name": "FORZA ITALIA",
+            "kind": "party_or_association",
+            "votes": 4615502,
+            "district_votes": {
+              "I": 1295175,
+              "II": 738649,
+              "III": 842353,
+              "IV": 1281718,
+              "V": 457607
+            },
+            "seats": 13,
+            "district_seats": {
+              "I": 3,
+              "II": 2,
+              "III": 2,
+              "IV": 4,
+              "V": 2
+            },
+            "candidates": 73,
+            "district_candidates": {
+              "I": 20,
+              "II": 14,
+              "III": 14,
+              "IV": 17,
+              "V": 8
+            }
+          },
+          {
+            "name": "Lega Nord per l’indipendenza della Padania",
+            "kind": "party_or_association",
+            "votes": 1688968,
+            "district_votes": {
+              "I": 934046,
+              "II": 565723,
+              "III": 122793,
+              "IV": 43711,
+              "V": 22695
+            },
+            "seats": 5,
+            "district_seats": {
+              "I": 2,
+              "II": 2,
+              "III": 1,
+              "IV": 0,
+              "V": 0
+            },
+            "candidates": 73,
+            "district_candidates": {
+              "I": 20,
+              "II": 14,
+              "III": 14,
+              "IV": 17,
+              "V": 8
+            }
+          },
+          {
+            "name": "NUOVO CENTRO DESTRA (NCD) – UNIONE DEI DEMOCRATICI CRISTIANI E DEMOCRATICI DI CENTRO (UDC)",
+            "kind": "party_or_association",
+            "votes": 1202523,
+            "district_votes": {
+              "I": 277173,
+              "II": 175324,
+              "III": 200159,
+              "IV": 378847,
+              "V": 171020
+            },
+            "seats": 3,
+            "district_seats": {
+              "I": 1,
+              "II": 0,
+              "III": 0,
+              "IV": 1,
+              "V": 1
+            },
+            "candidates": 73,
+            "district_candidates": {
+              "I": 20,
+              "II": 14,
+              "III": 14,
+              "IV": 17,
+              "V": 8
+            }
+          },
+          {
+            "name": "L’ALTRA EUROPA CON TSIPRAS",
+            "kind": "party_or_association",
+            "votes": 1108807,
+            "district_votes": {
+              "I": 305165,
+              "II": 209231,
+              "III": 269727,
+              "IV": 240045,
+              "V": 84639
+            },
+            "seats": 3,
+            "district_seats": {
+              "I": 1,
+              "II": 0,
+              "III": 1,
+              "IV": 1,
+              "V": 0
+            },
+            "candidates": 73,
+            "district_candidates": {
+              "I": 20,
+              "II": 14,
+              "III": 14,
+              "IV": 17,
+              "V": 8
+            }
+          },
+          {
+            "name": "FRATELLI D' ITALIA - ALLEANZA NAZIONALE",
+            "kind": "party_or_association",
+            "votes": 1007105,
+            "district_votes": {
+              "I": 255165,
+              "II": 175065,
+              "III": 261348,
+              "IV": 239846,
+              "V": 75681
+            },
+            "seats": 0,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "candidates": 73,
+            "district_candidates": {
+              "I": 20,
+              "II": 14,
+              "III": 14,
+              "IV": 17,
+              "V": 8
+            }
+          },
+          {
+            "name": "Federazione dei Verdi - Green Italia",
+            "kind": "party_or_association",
+            "votes": 250548,
+            "district_votes": {
+              "I": 81797,
+              "II": 64976,
+              "III": 44841,
+              "IV": 45353,
+              "V": 13581
+            },
+            "seats": 0,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "candidates": 72,
+            "district_candidates": {
+              "I": 20,
+              "II": 14,
+              "III": 14,
+              "IV": 16,
+              "V": 8
+            }
+          },
+          {
+            "name": "SCELTA EUROPEA CON GUY VERHOFSTADT",
+            "kind": "party_or_association",
+            "votes": 198090,
+            "district_votes": {
+              "I": 53569,
+              "II": 37865,
+              "III": 28511,
+              "IV": 63040,
+              "V": 15105
+            },
+            "seats": 0,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "candidates": 73,
+            "district_candidates": {
+              "I": 20,
+              "II": 14,
+              "III": 14,
+              "IV": 17,
+              "V": 8
+            }
+          },
+          {
+            "name": "ITALIA DEI VALORI (IDV)",
+            "kind": "party_or_association",
+            "votes": 181182,
+            "district_votes": {
+              "I": 52083,
+              "II": 24126,
+              "III": 29030,
+              "IV": 57265,
+              "V": 18678
+            },
+            "seats": 0,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "candidates": 73,
+            "district_candidates": {
+              "I": 20,
+              "II": 14,
+              "III": 14,
+              "IV": 17,
+              "V": 8
+            }
+          },
+          {
+            "name": "IO CAMBIO – MAIE",
+            "kind": "party_or_association",
+            "votes": 52366,
+            "district_votes": {
+              "I": 14925,
+              "II": 10468,
+              "III": 9148,
+              "IV": 13603,
+              "V": 4222
+            },
+            "seats": 0,
+            "district_seats": {
+              "I": 0,
+              "II": 0,
+              "III": 0,
+              "IV": 0,
+              "V": 0
+            },
+            "candidates": 73,
+            "district_candidates": {
+              "I": 20,
+              "II": 14,
+              "III": 14,
+              "IV": 17,
+              "V": 8
+            }
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0,
+          "district_votes": {
+            "I": 0,
+            "II": 0,
+            "III": 0,
+            "IV": 0,
+            "V": 0
+          },
+          "district_seats": {
+            "I": 0,
+            "II": 0,
+            "III": 0,
+            "IV": 0,
+            "V": 0
+          },
+          "district_candidates": {
+            "I": 0,
+            "II": 0,
+            "III": 0,
+            "IV": 0,
+            "V": 0
+          }
+        }
+      },
+      "flags": [
+        {
+          "field": "turnout_basis",
+          "checked_on": "2026-12-31",
+          "source": "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv",
+          "comment": "The European Parliament reports 57.22%. The electorate, voter count and invalid ballot total remain unverified."
+        },
+        {
+          "field": "candidates",
+          "checked_on": "2026-12-31",
+          "source": "https://www.cortedicassazione.it/resources/cms/documents/08_06_2014_VERBALE_PE_e_PROSPETTI.pdf",
+          "comment": "Pages 18–28 record 807 entries on 56 district lists. A candidate could stand in several districts. The two linked lists in district II have separate entries."
+        },
+        {
+          "field": "seats",
+          "checked_on": "2026-12-31",
+          "source": "https://www.cortedicassazione.it/resources/cms/documents/08_06_2014_VERBALE_PE_e_PROSPETTI.pdf",
+          "comment": "Page 15 describes three transfers from the provisional distribution on page 35. The final allocation on page 16 agrees with the declaration of 18 June."
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "source": "https://results.elections.europa.eu/data-sheets/csv/2014-2019/election-results/seats-breakdown-parties/it.csv",
+          "comment": "The declaration groups seven winners in district II. The European Parliament reports 31 PD seats and one SVP seat nationally. All three NCD–UDC seats belong to one electoral list."
         }
       ]
     }

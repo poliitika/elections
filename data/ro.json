@@ -26,10 +26,153 @@
     "https://www.ilegis.ro/oficiale/index/act/140957",
     "https://results.elections.europa.eu/en/national-results/romania/2019-2024/constitutive-session/",
     "https://www.europarl.europa.eu/news/en/press-room/20200130IPR71407/redistribution-of-seats-in-the-european-parliament-after-brexit",
-    "https://www.legislation.gov.uk/eudn/2018/937/adopted"
+    "https://www.legislation.gov.uk/eudn/2018/937/adopted",
+    "https://www.cdep.ro/ords/pls/legis/legis_pck.lista_mof?idp=23765",
+    "https://www.cdep.ro/ords/pls/legis/legis_pck.htp_act?ida=124225",
+    "https://www.cdep.ro/ords/pls/legis/legis_pck.htp_act?ida=124226",
+    "https://www.ilegis.ro/oficiale/index/act/158617",
+    "https://results.elections.europa.eu/data-sheets/json/2014-2019/election-results/ro.json"
   ],
   "retrieved_on": "2026-12-30",
   "elections": {
+    "ro:election:european-parliament:2014": {
+      "election_date": "2014-05-25",
+      "list_vote_target": "list",
+      "turnout_basis": "unverified",
+      "turnout_percent": 32.44,
+      "valid_ballots": 5566616,
+      "electoral_districts": 1,
+      "candidate_basis": "unverified",
+      "seats": 32,
+      "districts": {
+        "1": {
+          "name": "România",
+          "elected_candidates": 32,
+          "valid_ballots": 5566616
+        }
+      },
+      "results": {
+        "source": "https://www.ilegis.ro/oficiale/index/act/158617",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "ALIANŢA ELECTORALĂ PSD-UNPR-PC",
+            "kind": "party_or_association",
+            "votes": 2093234,
+            "seats": 16
+          },
+          {
+            "name": "PARTIDUL NAŢIONAL LIBERAL",
+            "kind": "party_or_association",
+            "votes": 835531,
+            "seats": 6
+          },
+          {
+            "name": "PARTIDUL DEMOCRAT LIBERAL",
+            "kind": "party_or_association",
+            "votes": 680853,
+            "seats": 5
+          },
+          {
+            "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+            "kind": "party_or_association",
+            "votes": 350689,
+            "seats": 2
+          },
+          {
+            "name": "PARTIDUL MIŞCAREA POPULARĂ",
+            "kind": "party_or_association",
+            "votes": 345973,
+            "seats": 2
+          },
+          {
+            "name": "PARTIDUL POPORULUI - DAN DIACONESCU",
+            "kind": "party_or_association",
+            "votes": 204310,
+            "seats": 0
+          },
+          {
+            "name": "PARTIDUL ROMÂNIA MARE",
+            "kind": "party_or_association",
+            "votes": 150484,
+            "seats": 0
+          },
+          {
+            "name": "FORŢA CIVICĂ",
+            "kind": "party_or_association",
+            "votes": 145181,
+            "seats": 0
+          },
+          {
+            "name": "PARTIDUL ECOLOGIST ROMÂN",
+            "kind": "party_or_association",
+            "votes": 64232,
+            "seats": 0
+          },
+          {
+            "name": "ALIANŢA NAŢIONALĂ A AGRICULTORILOR",
+            "kind": "party_or_association",
+            "votes": 53273,
+            "seats": 0
+          },
+          {
+            "name": "PARTIDUL NAŢIONAL ŢĂRĂNESC CREŞTIN DEMOCRAT",
+            "kind": "party_or_association",
+            "votes": 49983,
+            "seats": 0
+          },
+          {
+            "name": "PARTIDUL VERDE",
+            "kind": "party_or_association",
+            "votes": 19148,
+            "seats": 0
+          },
+          {
+            "name": "PARTIDUL NOUA REPUBLICĂ",
+            "kind": "party_or_association",
+            "votes": 15419,
+            "seats": 0
+          },
+          {
+            "name": "PARTIDUL DREPTĂŢII SOCIALE",
+            "kind": "party_or_association",
+            "votes": 13537,
+            "seats": 0
+          },
+          {
+            "name": "PARTIDUL ALTERNATIVA SOCIALISTĂ",
+            "kind": "party_or_association",
+            "votes": 9803,
+            "seats": 0
+          }
+        ],
+        "independents": {
+          "votes": 534966,
+          "candidates": 8,
+          "seats": 1
+        }
+      },
+      "flags": [
+        {
+          "field": "turnout_basis",
+          "checked_on": "2026-12-30",
+          "comment": "The European Parliament reports 32.44%. The national number of participants, denominator and invalid ballot count are unverified.",
+          "source": "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv"
+        },
+        {
+          "field": "candidate_basis",
+          "checked_on": "2026-12-30",
+          "comment": "The BEC communication identifies 15 lists and eight independents. It does not give the list lengths or original ballot positions.",
+          "source": "https://www.ilegis.ro/oficiale/index/act/158617"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-30",
+          "comment": "The BEC communication groups the options by threshold status and vote count. We recalculated the seats under articles 51 and 52. The published seat totals agree. Individual awards still need the allocation record.",
+          "source": "https://www.cdep.ro/ords/pls/legis/legis_pck.htp_act?ida=124226"
+        }
+      ]
+    },
     "ro:election:european-parliament:2019": {
       "election_date": "2019-05-26",
       "list_vote_target": "list",

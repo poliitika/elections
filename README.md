@@ -116,7 +116,7 @@ The initial counts exclude all seats that took effect on 1 February 2020. Austri
 
 ## European Parliament in 2014
 
-The [28-country inventory](docs/EP-2014.md) lists polling dates, turnout and all 751 initial seats. We verified 466 initial winners in 23 countries. In Estonia and Finland a personal vote counted towards a candidate’s electoral group. Latvia allocated seats to lists using a threshold of 5% of the 443,802 valid envelopes. Croatia counts participants here and papers in the turnout inventory. Sweden’s candidate total counts printed positions. Belgium counts principal positions only. The French poll began on 24 May in some overseas territories and at polling stations in the Americas.
+The [28-country inventory](docs/EP-2014.md) lists polling dates, turnout and all 751 initial seats. We verified 623 initial winners in 26 countries. In Estonia and Finland a personal vote counted towards a candidate’s electoral group. Latvia allocated seats to lists using a threshold of 5% of the 443,802 valid envelopes. Croatia counts participants here and papers in the turnout inventory. Sweden’s candidate total counts printed positions. Belgium counts principal positions only. The French poll began on 24 May in some overseas territories and at polling stations in the Americas. Italy counts list entries across five districts.
 
 | Country | Poll | Voters | Valid ballots | Candidates | Seats | Checks |
 | --- | --- | ---: | ---: | ---: | ---: | --- |
@@ -133,7 +133,9 @@ The [28-country inventory](docs/EP-2014.md) lists polling dates, turnout and all
 | [Greece](data/gr.json) | 25 May | 5,941,636 | 5,715,985 | 1,298 | 21 | [National returns](docs/GR-EP-2014.md) |
 | [Hungary](data/hu.json) | 25 May | 2,329,304 | 2,319,493 | 274 | 21 | [National returns](docs/HU-EP-2014.md) |
 | [Ireland](data/ie.json) | 23 May | 1,701,942 | 1,656,518 | 41 | 11 | [National returns](docs/IE-EP-2014.md) |
+| [Italy](data/it.json) | 25 May | Unverified | 27,457,733 | 807 | 73 | [National returns](docs/IT-EP-2014.md) |
 | [Latvia](data/lv.json) | 24 May | 445,225 | 440,288 | 170 | 8 | [CVK returns and Decision 50](docs/LV-EP-2014.md) |
+| [Lithuania](data/lt.json) | 25 May | 1,211,279 | 1,144,131 | 215 | 11 | [National returns](docs/LT-EP-2014.md) |
 | [Luxembourg](data/lu.json) | 25 May | 226,218 | 203,772 | 54 | 6 | [National returns](docs/LU-EP-2014.md) |
 | [Malta](data/mt.json) | 24 May | 257,588 | 251,851 | 32 | 6 | [National returns](docs/MT-EP-2014.md) |
 | [Netherlands](data/nl.json) | 22 May | 4,782,251 | 4,753,746 | 345 | 26 | [National returns](docs/NL-EP-2014.md) |
@@ -143,6 +145,9 @@ The [28-country inventory](docs/EP-2014.md) lists polling dates, turnout and all
 | [Slovenia](data/si.json) | 25 May | 419,975 | 402,071 | 118 | 8 | [National returns](docs/SI-EP-2014.md) |
 | [Spain](data/es.json) | 25 May | 15,998,141 | 15,710,216 | 2,106 | 54 | [National returns](docs/ES-EP-2014.md) |
 | [Sweden](data/se.json) | 25 May | 3,758,951 | 3,716,778 | 376 | 20 | [National returns](docs/SE-EP-2014.md) |
+| [United Kingdom](data/gb.json) | 22 May | Unverified | 16,454,949 | 747 | 73 | [National returns](docs/GB-EP-2014.md) |
+
+For [Romania](docs/RO-EP-2014.md), we verified 5,566,616 valid votes and the distribution of 32 seats. The national candidate count and individual awards remain open.
 
 Czech turnout counts voters issued official envelopes. In Luxembourg, 203,772 valid papers yielded 1,172,614 votes across lists and candidates. In Slovenia the number of participants exceeded the number of papers by 314. We use the final national totals for the allocation.
 

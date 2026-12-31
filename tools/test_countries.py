@@ -22,9 +22,12 @@ class CountryTest(unittest.TestCase):
                     self.assertTrue(key.startswith(cc + ':election:'))
                     self.assertTrue(all(f['source'] in data['sources'] for f in row.get('flags', [])))
                     if 'voters' not in row:
-                        expected = {'it:election:european-parliament:2019': (54.5, 26784578),
+                        expected = {'gb:election:european-parliament:2014': (35.6, 16454949),
+                                    'gb:election:european-parliament:2019': (37.18, 17199701),
+                                    'it:election:european-parliament:2014': (57.22, 27457733),
+                                    'it:election:european-parliament:2019': (54.5, 26784578),
                                     'it:election:european-parliament:2024': (48.31, 23414083),
-                                    'gb:election:european-parliament:2019': (37.18, 17199701)}
+                                    'ro:election:european-parliament:2014': (32.44, 5566616)}
                         self.assertEqual(row['turnout_basis'], 'unverified')
                         self.assertEqual((row['turnout_percent'], row['valid_ballots']), expected[key])
                         self.assertFalse({'voters', 'invalid_ballots', 'turnout_denominator'} & row.keys())
@@ -79,7 +82,8 @@ class CountryTest(unittest.TestCase):
             ('be', 2019, 21, 21, 158), ('gb', 2019, 25, 73, 591), ('ie', 2019, 12, 11, 59),
             ('it', 2019, 18, 73, 1076), ('pl', 2019, 9, 51, 866),
             ('at', 2014, 9, 18, 348), ('be', 2014, 24, 21, 179), ('cz', 2014, 38, 21, 849), ('es', 2014, 39, 54, 2106),
-            ('fr', 2014, 101, 74, 3753), ('ie', 2014, 10, 11, 41), ('lu', 2014, 9, 6, 54), ('pl', 2014, 12, 51, 1277), ('pt', 2014, 16, 21, 336),
+            ('fr', 2014, 101, 74, 3753), ('gb', 2014, 39, 73, 747), ('ie', 2014, 10, 11, 41),
+            ('it', 2014, 12, 73, 807), ('lu', 2014, 9, 6, 54), ('pl', 2014, 12, 51, 1277), ('pt', 2014, 16, 21, 336),
             ('si', 2014, 16, 8, 118),
         ]:
             with self.subTest(country=cc, year=year):
@@ -102,7 +106,8 @@ class CountryTest(unittest.TestCase):
                 self.assertEqual(len(groups), lists)
                 self.assertEqual(len({g['name'] for g in groups}), lists)
                 independent = results['independents']
-                totals = {'bg': (11057, 1, 0), 'cy': (71774, 2, 1), 'gb': (80280, 25, 0), 'mt': (22352, 13, 0),
+                totals = {'bg': (11057, 1, 0), 'cy': (71774, 2, 1), 'mt': (22352, 13, 0),
+                          'gb': (0, 0, 0) if year == 2014 else (80280, 25, 0),
                           'ie': {2014: (328766, 11, 3), 2019: (264087, 26, 1),
                                  2024: (255163, 23, 2)}.get(year),
                           'ro': (628757, 4, 1), 'se': (0, None, 0)}
@@ -140,7 +145,7 @@ class CountryTest(unittest.TestCase):
                 if cc == 'it':
                     self.assertEqual(row['candidate_basis'], 'list_entries')
                     self.assertEqual(sum(v > 0 for g in groups for v in g['district_candidates'].values()),
-                                     78 if year == 2019 else 59)
+                                     {2014: 56, 2019: 78, 2024: 59}[year])
                 if row['electoral_districts'] > 1:
                     local_groups = groups + [independent]
                     for field, local in [('votes', 'valid_ballots'), ('seats', 'elected_candidates'),
@@ -184,12 +189,22 @@ class CountryTest(unittest.TestCase):
 
     def test_uk_regional_allocations(self):
         data = json.loads((ROOT / 'data/gb.json').read_text(encoding='utf-8'))
-        row = data['elections']['gb:election:european-parliament:2019']
+        validator = Draft202012Validator(json.loads((ROOT / 'elections.schema.json').read_text(encoding='utf-8')))
+        self.assertTrue(validator.is_valid(data))
+        for year, votes, candidates, independent in [(2014, 626125, 10, 0), (2019, 572447, 11, 2667)]:
+            row = data['elections'][f'gb:election:european-parliament:{year}']
+            with self.subTest(year=year):
+                self.check_uk_regions(row, votes, candidates, independent)
+                row['list_vote_target'] = 'list'
+                self.assertFalse(validator.is_valid(data))
+                del row['list_vote_target']
+
+    def check_uk_regions(self, row, votes, candidates, independent):
         groups = row['results']['other_lists']
         ni = row['districts']['NI']
         self.assertEqual((ni['list_vote_target'], ni['valid_ballots'], ni['candidates'], ni['elected_candidates']),
-                         ('candidate', 572447, 11, 3))
-        self.assertEqual(row['results']['independents']['district_votes']['NI'], 2667)
+                         ('candidate', votes, candidates, 3))
+        self.assertEqual(row['results']['independents']['district_votes']['NI'], independent)
         for code, district in row['districts'].items():
             if code == 'NI':
                 continue
@@ -203,17 +218,33 @@ class CountryTest(unittest.TestCase):
                 self.assertLessEqual(seats, g['district_candidates'][code])
                 if seats < g['district_candidates'][code]:
                     self.assertLess(Fraction(g['district_votes'][code], seats + 1), last)
-        validator = Draft202012Validator(json.loads((ROOT / 'elections.schema.json').read_text(encoding='utf-8')))
-        self.assertTrue(validator.is_valid(data))
-        row['list_vote_target'] = 'list'
-        self.assertFalse(validator.is_valid(data))
+
+    def test_romanian_allocation_2014(self):
+        data = json.loads((ROOT / 'data/ro.json').read_text(encoding='utf-8'))
+        row = data['elections']['ro:election:european-parliament:2014']
+        self.assertEqual(row['candidate_basis'], 'unverified')
+        self.assertNotIn('candidates', row)
+        self.assertIn(row['results']['source'], data['sources'])
+        groups = row['results']['other_lists']
+        self.assertEqual(len(groups), 15)
+        self.assertEqual(len({g['name'] for g in groups}), 15)
+        self.assertEqual(row['results']['independents'], dict(votes=534966, candidates=8, seats=1))
+        self.assertEqual(sum(g['votes'] for g in groups) + 534966, row['valid_ballots'])
+        self.assertEqual(sum(g['seats'] for g in groups) + 1, row['seats'])
+        self.assertEqual(row['districts']['1']['elected_candidates'], 32)
+        # One qualifying independent takes one seat. The remaining 31 go to the lists.
+        elected = [g for g in groups if g['votes'] * 20 >= row['valid_ballots']]
+        self.assertEqual(sorted(g['seats'] for g in elected), [2, 2, 5, 6, 16])
+        last = min(Fraction(g['votes'], g['seats']) for g in elected)
+        self.assertEqual(last, Fraction(2093234, 16))
+        self.assertLess(max(Fraction(g['votes'], g['seats'] + 1) for g in elected), last)
 
     def test_european_list_results_2014_and_2019(self):
         for cc, year, lists, seats, candidates, votes in [
                 ('bg', 2014, 21, 17, 313, 2239430), ('cy', 2014, 10, 6, 61, 258914), ('dk', 2014, 8, 13, 100, 2276694),
                 ('fi', 2014, 14, 13, 251, 1728294), ('gr', 2014, 43, 21, 1298, 5715985),
                 ('hr', 2014, 25, 11, 275, 921904),
-                ('hu', 2014, 8, 21, 274, 2319493), ('lv', 2014, 14, 8, 170, 440288),
+                ('hu', 2014, 8, 21, 274, 2319493), ('lt', 2014, 10, 11, 215, 1144131), ('lv', 2014, 14, 8, 170, 440288),
                 ('mt', 2014, 7, 6, 32, 251851), ('nl', 2014, 19, 26, 345, 4753746),
                 ('se', 2014, 22, 20, 376, 3716778), ('sk', 2014, 29, 13, 332, 560603),
                 ('at', 2019, 7, 18, 260, 3779764), ('bg', 2019, 21, 17, 318, 1954291),

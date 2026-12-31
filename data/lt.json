@@ -311,7 +311,34 @@
     "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3573.html",
     "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3616.html",
     "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3612.html",
-    "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3570.html"
+    "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3570.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/index.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/kandidatai.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/kandidatai_e.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai_e.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/grafikas.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_l_18.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_e_18.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_isrinkti_l_18_1.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_isrinkti_e_18_1.htm",
+    "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/2004-2009/election-results/seats-breakdown-parties/lt.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/2004-2009/election-results/parties.csv",
+    "https://www.europarl.europa.eu/RegData/docs_autres_institutions/commission_europeenne/sec/2006/1646/COM_SEC(2006)1646_EN.pdf",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1781.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1698.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1739.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1738.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1730.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1737.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1785.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1734.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1727.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1783.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1714.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1784.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/vrk_prtkl_18.pdf"
   ],
   "retrieved_on": "2026-12-31",
   "elections": {
@@ -2148,6 +2175,154 @@
           "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/404_lt/KandidatuSarasai/index.html",
           "checked_on": "2026-12-31",
           "comment": "The register and the preference tables omit positions 8 and 12 on list 2 and position 8 on list 5. The 262 entries retain their original numbers. The reason for the gaps is unverified."
+        }
+      ]
+    },
+    "lt:election:european-parliament:2004": {
+      "election_date": "2004-06-13",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 2654311,
+      "voters": 1284050,
+      "turnout_percent": 48.38,
+      "valid_ballots": 1207070,
+      "candidates": 241,
+      "invalid_ballots": 76980,
+      "electoral_districts": 1,
+      "voting_districts": 2038,
+      "candidate_basis": "stood",
+      "seats": 13,
+      "districts": {
+        "1": {
+          "name": "Lietuva",
+          "elected_candidates": 13,
+          "turnout_denominator": 2654311,
+          "voters": 1284050,
+          "turnout_percent": 48.38,
+          "valid_ballots": 1207070,
+          "candidates": 241
+        }
+      },
+      "results": {
+        "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_l_18.htm",
+        "candidates_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_l_18.htm",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Valstiečių ir Naujosios demokratijos partijų sąjunga",
+            "kind": "party",
+            "list_number": 1,
+            "votes": 89452,
+            "seats": 1,
+            "candidates": 26
+          },
+          {
+            "name": "Lietuvos socialdemokratų partija",
+            "kind": "party",
+            "list_number": 2,
+            "votes": 174124,
+            "seats": 2,
+            "candidates": 26
+          },
+          {
+            "name": "Liberalų ir centro sąjunga",
+            "kind": "party",
+            "list_number": 3,
+            "votes": 135601,
+            "seats": 2,
+            "candidates": 25
+          },
+          {
+            "name": "Lietuvos krikščionys demokratai",
+            "kind": "party",
+            "list_number": 4,
+            "votes": 33162,
+            "seats": 0,
+            "candidates": 15
+          },
+          {
+            "name": "Naujoji sąjunga (socialliberalai)",
+            "kind": "party",
+            "list_number": 5,
+            "votes": 58527,
+            "seats": 0,
+            "candidates": 23
+          },
+          {
+            "name": "Lietuvos lenkų rinkimų akcijos ir Lietuvos rusų sąjungos koalicija „Kartu mes jėga!“",
+            "kind": "joint_list",
+            "list_number": 6,
+            "votes": 68937,
+            "seats": 0,
+            "candidates": 21
+          },
+          {
+            "name": "Tautos pažangos partija",
+            "kind": "party",
+            "list_number": 7,
+            "votes": 14294,
+            "seats": 0,
+            "candidates": 14
+          },
+          {
+            "name": "Nacionalinė centro partija",
+            "kind": "party",
+            "list_number": 8,
+            "votes": 3663,
+            "seats": 0,
+            "candidates": 9
+          },
+          {
+            "name": "Tėvynės sąjunga (konservatoriai, politiniai kaliniai ir tremtiniai, krikščioniškieji demokratai)",
+            "kind": "party",
+            "list_number": 9,
+            "votes": 151833,
+            "seats": 2,
+            "candidates": 24
+          },
+          {
+            "name": "Krikščionių konservatorių socialinė sąjunga",
+            "kind": "party",
+            "list_number": 10,
+            "votes": 31061,
+            "seats": 0,
+            "candidates": 26
+          },
+          {
+            "name": "Darbo partija",
+            "kind": "party",
+            "list_number": 11,
+            "votes": 363996,
+            "seats": 5,
+            "candidates": 13
+          },
+          {
+            "name": "Liberalų demokratų partija",
+            "kind": "party",
+            "list_number": 12,
+            "votes": 82420,
+            "seats": 1,
+            "candidates": 19
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "districts",
+          "checked_on": "2026-12-31",
+          "comment": "The 60 reporting areas form one national constituency. The return adds two valid votes outside the 60 area totals, bringing national participation to 1,284,050.",
+          "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_l_18.htm"
+        },
+        {
+          "field": "candidates",
+          "checked_on": "2026-12-31",
+          "comment": "The twelve preference tables give 241 candidates. The original positions skip number 5 on list 3 and number 19 on list 12. The tables do not establish why.",
+          "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1738.htm"
         }
       ]
     }

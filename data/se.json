@@ -10,6 +10,11 @@
     "https://data.riksdagen.se/dokument/H609100.html",
     "https://data.val.se/filer/euval2024/parti/deltagande-partier.csv",
     "https://data.val.se/filer/euval2024/parti/kandidaturer.zip",
+    "https://historik.val.se/val/ep2004/resultat/slutresultat/index.html",
+    "https://historik.val.se/val/ep2004/resultat/slutresultat/slutresultat_00E.xml",
+    "https://historik.val.se/val/ep2004/resultat_distrikt/listroster.html",
+    "https://historik.val.se/val/ep2004/resultat_distrikt/personroster.html",
+    "https://historik.val.se/val/ep2004/resultat_distrikt/radata.html",
     "https://historik.val.se/val/ep2009/slutresultat/Beslut_med_bilagor_signerat.pdf",
     "https://historik.val.se/val/ep2009/slutresultat/personroster.html",
     "https://historik.val.se/val/ep2009/slutresultat/rike/index.html",
@@ -40,10 +45,19 @@
     "https://historik.val.se/val/ep2019/valsedlar/partier/deltagande_partier.skv",
     "https://historik.val.se/val/ep2019/valsedlar/partier/deltagande_partier_per_valomrade.skv",
     "https://historik.val.se/val/ep2019/valsedlar/partier/kandidaturer.skv",
+    "https://lagen.nu/1997:157/konsolidering/2004:195",
     "https://lagen.nu/2005:837/konsolidering/2008:1276",
     "https://lagen.nu/2005:837/konsolidering/2013:1159",
     "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv",
+    "https://results.elections.europa.eu/data-sheets/json/2004-2009/election-results/se.json",
     "https://results.elections.europa.eu/data-sheets/json/2009-2014/election-results/se.json",
+    "https://web.archive.org/web/20041109014504id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_2.pdf",
+    "https://web.archive.org/web/20050520072141id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_4.pdf",
+    "https://web.archive.org/web/20050520072440id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_1.pdf",
+    "https://web.archive.org/web/20050520083227id_/http://www.val.se:80/val/ep2004/resultat/protokoll/huvudprotokoll.pdf",
+    "https://web.archive.org/web/20050520110537id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_5.pdf",
+    "https://web.archive.org/web/20050520114116id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_3.pdf",
+    "https://web.archive.org/web/20050520120312id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_6.pdf",
     "https://web.archive.org/web/20090912165245id_/http://www.val.se/val/ep2009/slutresultat/protokoll_00E.pdf",
     "https://web.archive.org/web/20100921065950id_/http://www.val.se:80/val/ep2009/valsedlar/",
     "https://web.archive.org/web/20180713013049id_/https://data.val.se/val/ep2009/slutresultat/personroster.html",
@@ -1929,6 +1943,246 @@
           "source": "https://historik.val.se/val/ep2009/slutresultat/Beslut_med_bilagor_signerat.pdf",
           "checked_on": "2026-12-31",
           "comment": "The election decision awarded 18 seats. Two additional seats took effect on 1 December 2011. The historical summary includes those later seats in its total of 20."
+        }
+      ]
+    },
+    "se:election:european-parliament:2004": {
+      "election_date": "2004-06-13",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 6827870,
+      "voters": 2584464,
+      "turnout_percent": 37.85,
+      "valid_ballots": 2512069,
+      "invalid_ballots": 72395,
+      "electoral_districts": 1,
+      "voting_districts": 6271,
+      "candidates": 372,
+      "candidate_basis": "registered",
+      "seats": 19,
+      "districts": {
+        "00": {
+          "name": "Sverige",
+          "allocated_seats": 19,
+          "elected_candidates": 19,
+          "turnout_denominator": 6827870,
+          "voters": 2584464,
+          "turnout_percent": 37.85,
+          "valid_ballots": 2512069,
+          "candidates": 372
+        }
+      },
+      "results": {
+        "source": "https://historik.val.se/val/ep2004/resultat/slutresultat/slutresultat_00E.xml",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Arbetarepartiet-Socialdemokraterna",
+            "kind": "party",
+            "votes": 616963,
+            "seats": 5,
+            "candidates": 35
+          },
+          {
+            "name": "Moderata Samlingspartiet",
+            "kind": "party",
+            "votes": 458398,
+            "seats": 4,
+            "candidates": 22
+          },
+          {
+            "name": "Junilistan",
+            "kind": "party",
+            "votes": 363472,
+            "seats": 3,
+            "candidates": 8
+          },
+          {
+            "name": "Vänsterpartiet",
+            "kind": "party",
+            "votes": 321344,
+            "seats": 2,
+            "candidates": 26
+          },
+          {
+            "name": "Folkpartiet liberalerna",
+            "kind": "party",
+            "votes": 247750,
+            "seats": 2,
+            "candidates": 54
+          },
+          {
+            "name": "Centerpartiet",
+            "kind": "party",
+            "votes": 157258,
+            "seats": 1,
+            "candidates": 27
+          },
+          {
+            "name": "Miljöpartiet de gröna",
+            "kind": "party",
+            "votes": 149603,
+            "seats": 1,
+            "candidates": 33
+          },
+          {
+            "name": "Kristdemokraterna",
+            "kind": "party",
+            "votes": 142704,
+            "seats": 1,
+            "candidates": 27
+          },
+          {
+            "name": "Sverigedemokraterna",
+            "kind": "party",
+            "votes": 28303,
+            "seats": 0
+          },
+          {
+            "name": "EU-motståndarna",
+            "kind": "party",
+            "votes": 15505,
+            "seats": 0
+          },
+          {
+            "name": "Nationaldemokraterna",
+            "kind": "party",
+            "votes": 7209,
+            "seats": 0
+          },
+          {
+            "name": "Rättvisepartiet Socialisterna - EU-motståndare mot nedskärningar",
+            "kind": "party",
+            "votes": 2087,
+            "seats": 0
+          },
+          {
+            "name": "Övriga partier",
+            "kind": "party_or_association",
+            "votes": 943,
+            "seats": 0
+          },
+          {
+            "name": "Sverige ut ur EU (UT) / Frihetliga rättvisepartiet (FRP)",
+            "kind": "party",
+            "votes": 147,
+            "seats": 0
+          },
+          {
+            "name": "Europeiska Arbetarpartiet-EAP",
+            "kind": "party",
+            "votes": 137,
+            "seats": 0
+          },
+          {
+            "name": "Sveriges Nationella Demokratiska Parti",
+            "kind": "party",
+            "votes": 66,
+            "seats": 0
+          },
+          {
+            "name": "Insynspartiet",
+            "kind": "party",
+            "votes": 37,
+            "seats": 0
+          },
+          {
+            "name": "Unionens medborgares kamp för en EU:s Super-State",
+            "kind": "party",
+            "votes": 36,
+            "seats": 0
+          },
+          {
+            "name": "Högerpartiet de konservativa",
+            "kind": "party",
+            "votes": 29,
+            "seats": 0
+          },
+          {
+            "name": "VISION EUROPA PARTIET",
+            "kind": "party",
+            "votes": 25,
+            "seats": 0
+          },
+          {
+            "name": "EU-KRITISKA TOMTEPARTIET - BARNENS OCH DJURENS BÄSTA VÄN",
+            "kind": "party",
+            "votes": 19,
+            "seats": 0
+          },
+          {
+            "name": "VIKINGAPARTIET - SVERIGE UT UR EU",
+            "kind": "party",
+            "votes": 9,
+            "seats": 0
+          },
+          {
+            "name": "MOTBOKSPARTIET - SVERIGE UT UR EU",
+            "kind": "party",
+            "votes": 8,
+            "seats": 0
+          },
+          {
+            "name": "IIP: Internationella IntegrationsPartiet",
+            "kind": "party",
+            "votes": 8,
+            "seats": 0
+          },
+          {
+            "name": "EU UT UR SVERIGE-PARTIET - NEJ TILL NATO - ALLIANSFRIHET: JA",
+            "kind": "party",
+            "votes": 4,
+            "seats": 0
+          },
+          {
+            "name": "EU-Kritiska Partiet: Ryssland Ja - Turkiet Nej",
+            "kind": "party",
+            "votes": 2,
+            "seats": 0
+          },
+          {
+            "name": "Kommunistiska förbundet",
+            "kind": "party",
+            "votes": 2,
+            "seats": 0
+          },
+          {
+            "name": "Republicans right",
+            "kind": "party",
+            "votes": 1,
+            "seats": 0
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0
+        },
+        "candidates_source": "https://www.scb.se/contentassets/8dcd0bc8c63b47de80edd5b97967d5b5/nominerade-och-valda-kandidater-i-europaparlamentsval.xlsx"
+      },
+      "flags": [
+        {
+          "field": "candidates",
+          "source": "https://www.scb.se/contentassets/8dcd0bc8c63b47de80edd5b97967d5b5/nominerade-och-valda-kandidater-i-europaparlamentsval.xlsx",
+          "checked_on": "2026-12-31",
+          "comment": "Statistics Sweden reports 372 nominees. The eight winning lists account for 232. Its table groups the other 140 together. The number of printed positions across all lists remains unverified."
+        },
+        {
+          "field": "candidates",
+          "source": "https://web.archive.org/web/20050520072141id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_4.pdf",
+          "checked_on": "2026-12-31",
+          "comment": "Annex 4 identifies one formally submitted list for each winning party. All 232 printed positions on these lists required written permission. A name written in on another ballot does not establish consent."
+        },
+        {
+          "field": "results",
+          "source": "https://historik.val.se/val/ep2004/resultat/slutresultat/index.html",
+          "checked_on": "2026-12-31",
+          "comment": "Of 26,274 votes for smaller parties, 25,331 appear under 18 party labels. The remaining 943 were handwritten votes for parties that ordered no ballots. They appear together under Övriga partier."
+        },
+        {
+          "field": "seats",
+          "source": "https://web.archive.org/web/20050520120312id_/http://www.val.se:80/val/ep2004/resultat/protokoll/bilaga_6.pdf",
+          "checked_on": "2026-12-31",
+          "comment": "Fourteen initial winners qualified by preference and five by list order. Annex 6 reports the order of election. Annex 4 gives the original printed positions and personal votes."
         }
       ]
     }

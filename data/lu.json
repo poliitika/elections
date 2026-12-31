@@ -30,7 +30,18 @@
     "https://elections.public.lu/fr/elections-europeennes/2009/bureaux-vote.html",
     "https://data.legilux.public.lu/file/eli-etat-leg-memorial-2009-38-fr-pdf.pdf",
     "https://results.elections.europa.eu/data-sheets/json/turnout.json",
-    "https://results.elections.europa.eu/data-sheets/json/2009-2014/election-results/lu.json"
+    "https://results.elections.europa.eu/data-sheets/json/2009-2014/election-results/lu.json",
+    "https://elections.public.lu/fr/elections-europeennes/2004.html",
+    "https://elections.public.lu/fr/elections-europeennes/2004/resultats-officiels.html",
+    "https://elections.public.lu/dam-assets/fr/elections-europeennes/2004/resultats-officiels/resultats_officiels_eu_2004.pdf",
+    "https://elections.public.lu/fr/elections-europeennes/2004/candidats.html",
+    "https://elections.public.lu/fr/elections-europeennes/2004/resultats/circonscriptions/unique.html",
+    "https://elections.public.lu/fr/elections-europeennes/2004/bureaux-vote.html",
+    "https://elections.public.lu/fr/elections-europeennes/2004/electeurs-inscrits.html",
+    "https://legilux.public.lu/eli/etat/leg/loi/2003/02/18/n2/jo",
+    "https://guichet.public.lu/fr/citoyens/citoyennete/elections/elections-europeennes/candidat-election-europeennes.html",
+    "https://results.elections.europa.eu/data-sheets/csv/2004-2009/election-results/seats-breakdown-parties/lu.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/2004-2009/election-results/parties.csv"
   ],
   "elections": {
     "lu:election:european-parliament:2014": {
@@ -601,6 +612,108 @@
           "checked_on": "2026-12-31",
           "comment": "The European Parliament agrees on seats but gives different vote shares. The leading list has 31.33% there and 31.36% in the national final count.",
           "source": "https://results.elections.europa.eu/data-sheets/json/2009-2014/election-results/lu.json"
+        }
+      ]
+    },
+    "lu:election:european-parliament:2004": {
+      "election_date": "2004-06-13",
+      "list_vote_target": "list_or_candidates",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 229550,
+      "voters": 209689,
+      "turnout_percent": 91.35,
+      "valid_ballots": 192185,
+      "invalid_ballots": 17504,
+      "electoral_districts": 1,
+      "voting_districts": 787,
+      "candidates": 84,
+      "candidate_basis": "stood",
+      "seats": 6,
+      "districts": {
+        "1": {
+          "name": "Le Grand-Duché de Luxembourg",
+          "elected_candidates": 6,
+          "turnout_denominator": 229550,
+          "voters": 209689,
+          "turnout_percent": 91.35,
+          "valid_ballots": 192185,
+          "candidates": 84
+        }
+      },
+      "results": {
+        "source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2004/resultats-officiels/resultats_officiels_eu_2004.pdf",
+        "candidates_source": "https://elections.public.lu/fr/elections-europeennes/2004/candidats.html",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "ADR - Aktiounskomitee fir Demokratie a Rentegerechtegkeet",
+            "kind": "party_or_association",
+            "list_number": 1,
+            "votes": 87666,
+            "seats": 0,
+            "candidates": 12
+          },
+          {
+            "name": "DP - Demokratesch Partei",
+            "kind": "party_or_association",
+            "list_number": 2,
+            "votes": 162064,
+            "seats": 1,
+            "candidates": 12
+          },
+          {
+            "name": "LSAP - d'Sozialisten",
+            "kind": "party_or_association",
+            "list_number": 3,
+            "votes": 240484,
+            "seats": 1,
+            "candidates": 12
+          },
+          {
+            "name": "Déi Gréng",
+            "kind": "party_or_association",
+            "list_number": 4,
+            "votes": 163754,
+            "seats": 1,
+            "candidates": 12
+          },
+          {
+            "name": "CSV - Chrëschtlech Sozial Vollekspartei",
+            "kind": "party_or_association",
+            "list_number": 5,
+            "votes": 404823,
+            "seats": 3,
+            "candidates": 12
+          },
+          {
+            "name": "déi Lénk - la Gauche",
+            "kind": "party_or_association",
+            "list_number": 6,
+            "votes": 18345,
+            "seats": 0,
+            "candidates": 12
+          },
+          {
+            "name": "d'Kommunisten (KPL)",
+            "kind": "party_or_association",
+            "list_number": 7,
+            "votes": 12800,
+            "seats": 0,
+            "candidates": 12
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2004/resultats-officiels/resultats_officiels_eu_2004.pdf",
+          "comment": "The electoral bureau’s final results report 209,689 voters and 1,089,936 votes. The provisional online results give 209,402 voters and 1,086,361 votes. We use the final counts and the candidate register for list labels and positions."
         }
       ]
     }

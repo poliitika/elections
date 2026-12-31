@@ -31,16 +31,132 @@
     "https://www.cdep.ro/ords/pls/legis/legis_pck.htp_act?ida=124225",
     "https://www.cdep.ro/ords/pls/legis/legis_pck.htp_act?ida=124226",
     "https://www.ilegis.ro/oficiale/index/act/158617",
-    "https://results.elections.europa.eu/data-sheets/json/2014-2019/election-results/ro.json"
+    "https://results.elections.europa.eu/data-sheets/json/2014-2019/election-results/ro.json",
+    "https://www.ilegis.ro/oficiale/index/act/158680",
+    "https://www.ilegis.ro/oficiale/index/act/106941",
+    "https://www.ilegis.ro/oficiale/index/act/106921",
+    "https://www.cdep.ro/ords/pls/legis/legis_pck.lista_mof?idp=18953",
+    "https://www.cdep.ro/ords/pls/legis/legis_pck.htp_act?ida=89191",
+    "https://www.cdep.ro/ords/pls/legis/legis_pck.htp_act?ida=89192",
+    "https://www.ilegis.ro/oficiale/index/act/78622",
+    "https://www.ilegis.ro/oficiale/index/act/103009",
+    "https://www.ilegis.ro/oficiale/index/act/90301",
+    "https://results.elections.europa.eu/data-sheets/json/2009-2014/election-results/ro.json"
   ],
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "elections": {
+    "ro:election:european-parliament:2009": {
+      "election_date": "2009-06-07",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 18197316,
+      "voters": 5035299,
+      "turnout_percent": 27.67,
+      "valid_ballots": 4840033,
+      "invalid_ballots": 194626,
+      "electoral_districts": 1,
+      "candidate_basis": "unverified",
+      "seats": 33,
+      "districts": {
+        "1": {
+          "name": "România",
+          "elected_candidates": 33,
+          "turnout_denominator": 18197316,
+          "voters": 5035299,
+          "turnout_percent": 27.67,
+          "valid_ballots": 4840033
+        }
+      },
+      "results": {
+        "source": "https://www.ilegis.ro/oficiale/index/act/106941",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "PARTIDUL NAŢIONAL LIBERAL",
+            "kind": "party_or_association",
+            "list_number": 1,
+            "votes": 702974,
+            "seats": 5
+          },
+          {
+            "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+            "kind": "party_or_association",
+            "list_number": 2,
+            "votes": 431739,
+            "seats": 3
+          },
+          {
+            "name": "PARTIDUL DEMOCRAT LIBERAL",
+            "kind": "party_or_association",
+            "list_number": 3,
+            "votes": 1438000,
+            "seats": 10
+          },
+          {
+            "name": "ALIANŢA ELECTORALĂ PSD+PC",
+            "kind": "alliance",
+            "list_number": 4,
+            "votes": 1504218,
+            "seats": 11
+          },
+          {
+            "name": "PARTIDUL NAŢIONAL ŢĂRĂNESC CREŞTIN DEMOCRAT",
+            "kind": "party_or_association",
+            "list_number": 5,
+            "votes": 70428,
+            "seats": 0
+          },
+          {
+            "name": "FORŢA CIVICĂ",
+            "kind": "party_or_association",
+            "list_number": 6,
+            "votes": 19436,
+            "seats": 0
+          },
+          {
+            "name": "PARTIDUL ROMÂNIA MARE",
+            "kind": "party_or_association",
+            "list_number": 7,
+            "votes": 419094,
+            "seats": 3
+          }
+        ],
+        "independents": {
+          "votes": 254144,
+          "candidates": 2,
+          "seats": 1
+        }
+      },
+      "flags": [
+        {
+          "field": "invalid_ballots",
+          "checked_on": "2026-12-31",
+          "comment": "Sections b, e and f give 5,035,299 voters, 4,840,033 valid votes and 194,626 invalid votes. The last two figures total 640 fewer than the number of voters. The printed check permits this difference.",
+          "source": "https://www.ilegis.ro/oficiale/index/act/106941"
+        },
+        {
+          "field": "candidate_basis",
+          "checked_on": "2026-12-31",
+          "comment": "Sections l and m identify the winners and substitutes. The lists without seats have no entries in either section. The full candidate count and original positions within lists remain unverified.",
+          "source": "https://www.ilegis.ro/oficiale/index/act/106941"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "The European Parliament vote shares total 104.22% when all seven entries are added, including the independent at 4.22%. We use the nine BEC vote counts, which sum to 4,840,033.",
+          "source": "https://results.elections.europa.eu/data-sheets/json/2009-2014/election-results/ro.json"
+        }
+      ]
+    },
     "ro:election:european-parliament:2014": {
       "election_date": "2014-05-25",
       "list_vote_target": "list",
-      "turnout_basis": "unverified",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 18221061,
+      "voters": 5911794,
       "turnout_percent": 32.44,
       "valid_ballots": 5566616,
+      "invalid_ballots": 345011,
       "electoral_districts": 1,
       "candidate_basis": "unverified",
       "seats": 32,
@@ -48,101 +164,119 @@
         "1": {
           "name": "România",
           "elected_candidates": 32,
+          "turnout_denominator": 18221061,
+          "voters": 5911794,
+          "turnout_percent": 32.44,
           "valid_ballots": 5566616
         }
       },
       "results": {
-        "source": "https://www.ilegis.ro/oficiale/index/act/158617",
+        "source": "https://www.ilegis.ro/oficiale/index/act/158680",
         "parties": {},
         "other_lists": [
           {
-            "name": "ALIANŢA ELECTORALĂ PSD-UNPR-PC",
+            "name": "PARTIDUL DEMOCRAT LIBERAL",
             "kind": "party_or_association",
+            "list_number": 1,
+            "votes": 680853,
+            "seats": 5
+          },
+          {
+            "name": "PARTIDUL MIŞCAREA POPULARĂ",
+            "kind": "party_or_association",
+            "list_number": 2,
+            "votes": 345973,
+            "seats": 2
+          },
+          {
+            "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+            "kind": "party_or_association",
+            "list_number": 3,
+            "votes": 350689,
+            "seats": 2
+          },
+          {
+            "name": "ALIANŢA ELECTORALĂ PSD-UNPR-PC",
+            "kind": "alliance",
+            "list_number": 4,
             "votes": 2093234,
             "seats": 16
           },
           {
             "name": "PARTIDUL NAŢIONAL LIBERAL",
             "kind": "party_or_association",
+            "list_number": 5,
             "votes": 835531,
             "seats": 6
           },
           {
-            "name": "PARTIDUL DEMOCRAT LIBERAL",
+            "name": "PARTIDUL ROMÂNIA MARE",
             "kind": "party_or_association",
-            "votes": 680853,
-            "seats": 5
-          },
-          {
-            "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
-            "kind": "party_or_association",
-            "votes": 350689,
-            "seats": 2
-          },
-          {
-            "name": "PARTIDUL MIŞCAREA POPULARĂ",
-            "kind": "party_or_association",
-            "votes": 345973,
-            "seats": 2
-          },
-          {
-            "name": "PARTIDUL POPORULUI - DAN DIACONESCU",
-            "kind": "party_or_association",
-            "votes": 204310,
+            "list_number": 6,
+            "votes": 150484,
             "seats": 0
           },
           {
-            "name": "PARTIDUL ROMÂNIA MARE",
+            "name": "ALIANŢA NAŢIONALĂ A AGRICULTORILOR",
             "kind": "party_or_association",
-            "votes": 150484,
+            "list_number": 7,
+            "votes": 53273,
+            "seats": 0
+          },
+          {
+            "name": "PARTIDUL DREPTĂŢII SOCIALE",
+            "kind": "party_or_association",
+            "list_number": 8,
+            "votes": 13537,
+            "seats": 0
+          },
+          {
+            "name": "PARTIDUL NOUA REPUBLICĂ",
+            "kind": "party_or_association",
+            "list_number": 9,
+            "votes": 15419,
+            "seats": 0
+          },
+          {
+            "name": "PARTIDUL VERDE",
+            "kind": "party_or_association",
+            "list_number": 10,
+            "votes": 19148,
             "seats": 0
           },
           {
             "name": "FORŢA CIVICĂ",
             "kind": "party_or_association",
+            "list_number": 11,
             "votes": 145181,
             "seats": 0
           },
           {
             "name": "PARTIDUL ECOLOGIST ROMÂN",
             "kind": "party_or_association",
+            "list_number": 12,
             "votes": 64232,
-            "seats": 0
-          },
-          {
-            "name": "ALIANŢA NAŢIONALĂ A AGRICULTORILOR",
-            "kind": "party_or_association",
-            "votes": 53273,
-            "seats": 0
-          },
-          {
-            "name": "PARTIDUL NAŢIONAL ŢĂRĂNESC CREŞTIN DEMOCRAT",
-            "kind": "party_or_association",
-            "votes": 49983,
-            "seats": 0
-          },
-          {
-            "name": "PARTIDUL VERDE",
-            "kind": "party_or_association",
-            "votes": 19148,
-            "seats": 0
-          },
-          {
-            "name": "PARTIDUL NOUA REPUBLICĂ",
-            "kind": "party_or_association",
-            "votes": 15419,
-            "seats": 0
-          },
-          {
-            "name": "PARTIDUL DREPTĂŢII SOCIALE",
-            "kind": "party_or_association",
-            "votes": 13537,
             "seats": 0
           },
           {
             "name": "PARTIDUL ALTERNATIVA SOCIALISTĂ",
             "kind": "party_or_association",
+            "list_number": 13,
             "votes": 9803,
+            "seats": 0
+          },
+          {
+            "name": "PARTIDUL NAŢIONAL ŢĂRĂNESC CREŞTIN DEMOCRAT",
+            "kind": "party_or_association",
+            "list_number": 14,
+            "votes": 49983,
+            "seats": 0
+          },
+          {
+            "name": "PARTIDUL POPORULUI - DAN DIACONESCU",
+            "kind": "party_or_association",
+            "list_number": 15,
+            "votes": 204310,
             "seats": 0
           }
         ],
@@ -154,22 +288,22 @@
       },
       "flags": [
         {
-          "field": "turnout_basis",
-          "checked_on": "2026-12-30",
-          "comment": "The European Parliament reports 32.44%. The national number of participants, denominator and invalid ballot count are unverified.",
-          "source": "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv"
+          "field": "invalid_ballots",
+          "checked_on": "2026-12-31",
+          "comment": "Sections b, e and f give 5,911,794 voters, 5,566,616 valid votes and 345,011 invalid votes. The last two figures total 167 fewer than the number of voters. The printed check permits this difference.",
+          "source": "https://www.ilegis.ro/oficiale/index/act/158680"
         },
         {
           "field": "candidate_basis",
-          "checked_on": "2026-12-30",
-          "comment": "The BEC communication identifies 15 lists and eight independents. It does not give the list lengths or original ballot positions.",
-          "source": "https://www.ilegis.ro/oficiale/index/act/158617"
+          "checked_on": "2026-12-31",
+          "comment": "Sections l and m identify the winners and substitutes. The lists without seats have no entries in either section. The full candidate count and original positions within lists remain unverified.",
+          "source": "https://www.ilegis.ro/oficiale/index/act/158680"
         },
         {
           "field": "results",
-          "checked_on": "2026-12-30",
-          "comment": "The BEC communication groups the options by threshold status and vote count. We recalculated the seats under articles 51 and 52. The published seat totals agree. Individual awards still need the allocation record.",
-          "source": "https://www.cdep.ro/ords/pls/legis/legis_pck.htp_act?ida=124226"
+          "checked_on": "2026-12-31",
+          "comment": "Section j, row 111, omits MAGHIARĂ from the name of list 3. The quotient agrees with section i and the shorter label occurs below the last award.",
+          "source": "https://www.ilegis.ro/oficiale/index/act/158680"
         }
       ]
     },

@@ -116,7 +116,7 @@ The initial counts exclude all seats that took effect on 1 February 2020. Austri
 
 ## European Parliament in 2014
 
-The [28-country inventory](docs/EP-2014.md) lists polling dates, turnout and all 751 initial seats. We verified 623 initial winners in 26 countries. In Estonia and Finland a personal vote counted towards a candidate’s electoral group. Latvia allocated seats to lists using a threshold of 5% of the 443,802 valid envelopes. Croatia counts participants here and papers in the turnout inventory. Sweden’s candidate total counts printed positions. Belgium counts principal positions only. The French poll began on 24 May in some overseas territories and at polling stations in the Americas. Italy counts list entries across five districts.
+The [28-country inventory](docs/EP-2014.md) lists polling dates, turnout and all 751 initial seats. We verified 655 initial winners in 27 countries. In Estonia and Finland a personal vote counted towards a candidate’s electoral group. Latvia allocated seats to lists using a threshold of 5% of the 443,802 valid envelopes. Croatia counts participants here and papers in the turnout inventory. Sweden’s candidate total counts printed positions. Belgium counts principal positions only. The French poll began on 24 May in some overseas territories and at polling stations in the Americas. Italy counts list entries across five districts.
 
 | Country | Poll | Voters | Valid ballots | Candidates | Seats | Checks |
 | --- | --- | ---: | ---: | ---: | ---: | --- |
@@ -141,28 +141,31 @@ The [28-country inventory](docs/EP-2014.md) lists polling dates, turnout and all
 | [Netherlands](data/nl.json) | 22 May | 4,782,251 | 4,753,746 | 345 | 26 | [National returns](docs/NL-EP-2014.md) |
 | [Poland](data/pl.json) | 25 May | 7,297,490 | 7,069,485 | 1,277 | 51 | [National returns](docs/PL-EP-2014.md) |
 | [Portugal](data/pt.json) | 25 May | 3,284,453 | 3,040,772 | 336 | 21 | [National returns](docs/PT-EP-2014.md) |
+| [Romania](data/ro.json) | 25 May | 5,911,794 | 5,566,616 | Unverified | 32 | [National returns](docs/RO-EP-2014.md) |
 | [Slovakia](data/sk.json) | 24 May | 576,437 | 560,603 | 332 | 13 | [National returns](docs/SK-EP-2014.md) |
 | [Slovenia](data/si.json) | 25 May | 419,975 | 402,071 | 118 | 8 | [National returns](docs/SI-EP-2014.md) |
 | [Spain](data/es.json) | 25 May | 15,998,141 | 15,710,216 | 2,106 | 54 | [National returns](docs/ES-EP-2014.md) |
 | [Sweden](data/se.json) | 25 May | 3,758,951 | 3,716,778 | 376 | 20 | [National returns](docs/SE-EP-2014.md) |
 | [United Kingdom](data/gb.json) | 22 May | Unverified | 16,454,949 | 747 | 73 | [National returns](docs/GB-EP-2014.md) |
 
-For [Romania](docs/RO-EP-2014.md), we verified 5,566,616 valid votes and the distribution of 32 seats. The national candidate count and individual awards remain open.
+Romania’s published voter count exceeds the sum of valid and invalid ballots by 167. The declaration confirms all 32 winners and lists substitutes separately. It does not establish the total number of registered candidates.
 
 Czech turnout counts voters issued official envelopes. In Luxembourg, 203,772 valid papers yielded 1,172,614 votes across lists and candidates. In Slovenia the number of participants exceeded the number of papers by 314. We use the final national totals for the allocation.
 
 ## European Parliament in 2009
 
-The [27-country inventory](docs/EP-2009.md) covers all 736 initial seats. We verified 353 winners across [Estonia](#estonia) and the 19 countries below. The later allocation under the Lisbon Treaty is separate.
+The [27-country inventory](docs/EP-2009.md) covers all 736 initial seats. We verified 475 winners across [Estonia](#estonia) and the 22 countries below. The later allocation under the Lisbon Treaty is separate.
 
 | Country | Poll | Voters | Valid ballots | Candidates | Seats | Checks |
 | --- | --- | ---: | ---: | ---: | ---: | --- |
 | [Austria](data/at.json) | 7 June | 2,925,132 | 2,864,621 | 272 | 17 | [National returns](docs/AT-EP-2009.md) |
 | [Belgium](data/be.json) | 7 June | 7,014,415 | 6,571,802 | 246 | 22 | [National returns](docs/BE-EP-2009.md) |
+| [Bulgaria](data/bg.json) | 7 June | 2,601,677 | 2,576,434 | 215 | 17 | [National returns](docs/BG-EP-2009.md) |
 | [Cyprus](data/cy.json) | 6 June | 312,479 | 306,325 | 47 | 6 | [National returns](docs/CY-EP-2009.md) |
 | [Czechia](data/cz.json) | 5–6 June | 2,371,009 | 2,358,934 | 708 | 22 | [National returns](docs/CZ-EP-2009.md) |
 | [Denmark](data/dk.json) | 7 June | 2,415,568 | 2,342,128 | 102 | 13 | [National returns](docs/DK-EP-2009.md) |
 | [Finland](data/fi.json) | 7 June | 1,672,434 | 1,664,831 | 241 | 13 | [National returns](docs/FI-EP-2009.md) |
+| [France](data/fr.json) | 6–7 June | 17,992,161 | 17,218,614 | 3,089 | 72 | [National returns](docs/FR-EP-2009.md) |
 | [Greece](data/gr.json) | 7 June | 5,261,749 | 5,127,896 | Unverified | 22 | [National returns](docs/GR-EP-2009.md) |
 | [Hungary](data/hu.json) | 7 June | 2,921,779 | 2,896,179 | 330 | 22 | [National returns](docs/HU-EP-2009.md) |
 | [Ireland](data/ie.json) | 5 June | 1,875,920 | 1,829,313 | 44 | 12 | [National returns](docs/IE-EP-2009.md) |
@@ -173,9 +176,12 @@ The [27-country inventory](docs/EP-2009.md) covers all 736 initial seats. We ver
 | [Netherlands](data/nl.json) | 4 June | 4,573,743 | 4,553,864 | 289 | 25 | [National returns](docs/NL-EP-2009.md) |
 | [Poland](data/pl.json) | 7 June | 7,497,296 | 7,364,763 | 1,293 | 50 | [National returns](docs/PL-EP-2009.md) |
 | [Portugal](data/pt.json) | 7 June | 3,568,943 | 3,333,195 | 286 | 22 | [National returns](docs/PT-EP-2009.md) |
+| [Romania](data/ro.json) | 7 June | 5,035,299 | 4,840,033 | Unverified | 33 | [National returns](docs/RO-EP-2009.md) |
 | [Slovakia](data/sk.json) | 6 June | 853,533 | 826,782 | 184 | 13 | [National returns](docs/SK-EP-2009.md) |
 | [Slovenia](data/si.json) | 7 June | 482,136 | 463,472 | 81 | 7 | [National returns](docs/SI-EP-2009.md) |
 | [Spain](data/es.json) | 7 June | 15,935,147 | 15,835,767 | 1,750 | 50 | [National returns](docs/ES-EP-2009.md) |
+
+In Bulgaria the valid and invalid totals exceed participation by two. The options received eight more votes than the official valid count. In Romania participation exceeded the ballot totals by 640. The French candidate count uses the mandatory size of each of the 160 lists.
 
 Czech turnout counts envelopes issued. Of the 740 registered candidates, 708 remained eligible. Luxembourg’s voters could cast up to six votes each. The final count gives 1,126,032 votes on 198,364 valid papers. Spain counts blank ballots as valid. Slovenia’s final count includes a supplementary poll on 5 July.
 
@@ -286,7 +292,9 @@ We selected and reformatted election facts from the Department of Housing, Local
 
 For Cyprus in 2009 we summed polling centre returns from the [Ministry of the Interior](https://www.data.gov.cy/el/dataset/episima-apotelesmata-eyroeklogon-2009) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The Cyprus Mail reported the winners and three personal vote totals.
 
-For Belgium we used the Service public fédéral Intérieur / Federale Overheidsdienst Binnenlandse Zaken college returns. For Romania we used the Central Electoral Bureau’s ballot and declaration. For Malta in 2009 we used the University of Malta’s [Malta Elections project](https://www.um.edu.mt/r/projects/maltaelections/elections/mep/elect2009). For later elections we checked the first counts reported by the Times of Malta, the TVM declaration report and the European Parliament’s [election confirmation](https://valletta.europarl.europa.eu/home/meps.html).
+For France in 2009 we checked the [national proclamation](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390) in the DILA archive under [Licence Ouverte 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf). The Ministry of the Interior’s [results](https://www.data.gouv.fr/datasets/elections-europeennes-2009-resultats-571327), updated 19 May 2014, use [Licence Ouverte 1.0](https://www.etalab.gouv.fr/wp-content/uploads/2014/05/Licence_Ouverte.pdf).
+
+For Belgium we used the Service public fédéral Intérieur / Federale Overheidsdienst Binnenlandse Zaken college returns. For Romania we used the Central Electoral Bureau’s returns and declarations. The returns for 2009 and 2014 establish the order of winners within each list. For Malta in 2009 we used the University of Malta’s [Malta Elections project](https://www.um.edu.mt/r/projects/maltaelections/elections/mep/elect2009). For later elections we checked the first counts reported by the Times of Malta, the TVM declaration report and the European Parliament’s [election confirmation](https://valletta.europarl.europa.eu/home/meps.html).
 
 [![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-blue)](LICENSE)
 

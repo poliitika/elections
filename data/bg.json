@@ -28,9 +28,30 @@
     "https://arquivo.pt/wayback/20150816165714id_/http://www.europarl.europa.eu/meps/pt/full-list.html?filter=P&leg=",
     "https://www.europarl.europa.eu/meps/en/directory/8",
     "https://www.europarl.europa.eu/meps/en/directory/9",
-    "https://www.europarl.europa.eu/meps/en/directory/10"
+    "https://www.europarl.europa.eu/meps/en/directory/10",
+    "https://ep2009.cik.bg/ukaz82.html",
+    "https://ep2009.cik.bg/documents/zakon_evroparlament.pdf",
+    "https://ep2009.cik.bg/resolutions/r9.html",
+    "https://ep2009.cik.bg/metodika.html",
+    "https://ep2009.cik.bg/candidates.html",
+    "https://ep2009.cik.bg/results/",
+    "https://ep2009.cik.bg/exports.zip",
+    "https://ep2009.cik.bg/results/rik_13.html",
+    "https://ep2009.cik.bg/results/rik_21.html",
+    "https://ep2009.cik.bg/results/rik_24.html",
+    "https://ep2009.cik.bg/results/rik_32.html",
+    "https://ep2009.cik.bg/mandates/index.html",
+    "https://ep2009.cik.bg/elected/index.html",
+    "https://results.elections.europa.eu/data-sheets/json/2009-2014/election-results/bg.json",
+    "https://results.elections.europa.eu/data-sheets/csv/2009-2014/election-results/parties.csv",
+    "https://ep2009.cik.bg/elected/list_3.html",
+    "https://ep2009.cik.bg/elected/list_4.html",
+    "https://ep2009.cik.bg/elected/list_5.html",
+    "https://ep2009.cik.bg/elected/list_6.html",
+    "https://ep2009.cik.bg/elected/list_8.html",
+    "https://ep2009.cik.bg/elected/list_11.html"
   ],
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "elections": {
     "bg:election:european-parliament:2014": {
       "election_date": "2014-05-25",
@@ -791,6 +812,182 @@
           "checked_on": "2026-12-30",
           "source": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=218680",
           "comment": "The first declaration names positions 2–6 on list 22 and 2, 4 and 5 on list 28. Bulgarian National Television reported the withdrawals of positions 22/1, 28/1 and 28/3 before the proclamation. The individual CIK decisions cited in the declaration have not been independently checked."
+        }
+      ]
+    },
+    "bg:election:european-parliament:2009": {
+      "election_date": "2009-06-07",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 6684770,
+      "voters": 2601677,
+      "turnout_percent": 38.92,
+      "valid_ballots": 2576434,
+      "invalid_ballots": 25245,
+      "candidates": 215,
+      "candidate_basis": "stood",
+      "electoral_districts": 1,
+      "voting_districts": 11639,
+      "polling_places_abroad": 53,
+      "seats": 17,
+      "districts": {
+        "1": {
+          "name": "България",
+          "allocated_seats": 17,
+          "elected_candidates": 17,
+          "turnout_denominator": 6684770,
+          "voters": 2601677,
+          "turnout_percent": 38.92,
+          "valid_ballots": 2576434,
+          "candidates": 215
+        }
+      },
+      "results": {
+        "source": "https://ep2009.cik.bg/results/",
+        "candidates_source": "https://ep2009.cik.bg/candidates.html",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "\"Ред, законност и справедливост\"",
+            "kind": "party_or_association",
+            "list_number": 1,
+            "votes": 120280,
+            "candidates": 17,
+            "seats": 0
+          },
+          {
+            "name": "ПП \"ЛИДЕР\"",
+            "kind": "party_or_association",
+            "list_number": 2,
+            "votes": 146984,
+            "candidates": 17,
+            "seats": 0
+          },
+          {
+            "name": "ГЕРБ",
+            "kind": "party_or_association",
+            "list_number": 3,
+            "votes": 627693,
+            "candidates": 17,
+            "seats": 5
+          },
+          {
+            "name": "ДПС \"Движение за права и свободи\"",
+            "kind": "party_or_association",
+            "list_number": 4,
+            "votes": 364197,
+            "candidates": 17,
+            "seats": 3
+          },
+          {
+            "name": "Партия АТАКА",
+            "kind": "party_or_association",
+            "list_number": 5,
+            "votes": 308052,
+            "candidates": 17,
+            "seats": 2
+          },
+          {
+            "name": "КОАЛИЦИЯ ЗА БЪЛГАРИЯ",
+            "kind": "party_or_association",
+            "list_number": 6,
+            "votes": 476618,
+            "candidates": 17,
+            "seats": 4
+          },
+          {
+            "name": "СЪЮЗ НА ПАТРИОТИЧНИТЕ СИЛИ \"ЗАЩИТА\"",
+            "kind": "party_or_association",
+            "list_number": 7,
+            "votes": 11904,
+            "candidates": 17,
+            "seats": 0
+          },
+          {
+            "name": "НДСВ",
+            "kind": "party_or_association",
+            "list_number": 8,
+            "votes": 205146,
+            "candidates": 17,
+            "seats": 2
+          },
+          {
+            "name": "БЪЛГАРСКА СОЦИАЛДЕМОКРАЦИЯ",
+            "kind": "party_or_association",
+            "list_number": 9,
+            "votes": 14132,
+            "candidates": 13,
+            "seats": 0
+          },
+          {
+            "name": "\"Българска нова демокрация\" (БНД)",
+            "kind": "party_or_association",
+            "list_number": 10,
+            "votes": 11679,
+            "candidates": 17,
+            "seats": 0
+          },
+          {
+            "name": "\"СИНЯТА КОАЛИЦИЯ\"",
+            "kind": "party_or_association",
+            "list_number": 11,
+            "votes": 204817,
+            "candidates": 17,
+            "seats": 1
+          },
+          {
+            "name": "ПП ЗЕЛЕНИТЕ",
+            "kind": "party_or_association",
+            "list_number": 12,
+            "votes": 18444,
+            "candidates": 14,
+            "seats": 0
+          },
+          {
+            "name": "НАПРЕД ВМРО - Българско национално движение, Земеделски народен съюз, Движение Гергьовден, Единна Народна Партия",
+            "kind": "party_or_association",
+            "list_number": 13,
+            "votes": 57931,
+            "candidates": 17,
+            "seats": 0
+          }
+        ],
+        "independents": {
+          "votes": 8565,
+          "candidates": 1,
+          "seats": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "turnout_denominator",
+          "checked_on": "2026-12-31",
+          "source": "https://ep2009.cik.bg/exports.zip",
+          "comment": "The national figures exceed the domestic rolls of 6,672,274 and 2,589,181 signatures by 12,496 each. The 53 sections abroad report 12,496 envelopes and omit roll and signature counts in the regional return."
+        },
+        {
+          "field": "turnout_percent",
+          "checked_on": "2026-12-31",
+          "source": "https://results.elections.europa.eu/data-sheets/json/turnout.json",
+          "comment": "The CIK national figures give 38.92%. The European Parliament reports 38.99%, reproducible using the same numerator and the domestic rolls alone. The reason remains unverified."
+        },
+        {
+          "field": "voters",
+          "checked_on": "2026-12-31",
+          "source": "https://ep2009.cik.bg/results/rik_13.html",
+          "comment": "The national 2,601,677 participants equal the envelope count. Valid and invalid votes total 2,601,679. One section in region 13 accounts for the two extra votes."
+        },
+        {
+          "field": "valid_ballots",
+          "checked_on": "2026-12-31",
+          "source": "https://ep2009.cik.bg/exports.zip",
+          "comment": "The 14 options received 2,576,442 votes, eight above the official 2,576,434 valid votes. One section in region 21 has ten more credited votes and one in region 24 has two fewer. We retained both the official count and all credited votes."
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "source": "https://ep2009.cik.bg/candidates.html",
+          "comment": "The preference tables differ from the register in the names at position 5 on list 4 and position 13 on list 6. Neither won. The section totals confirm both preference counts at their original positions."
         }
       ]
     }

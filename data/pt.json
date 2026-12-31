@@ -24,9 +24,22 @@
     "https://www.cne.pt/sites/default/files/dl/pe_2014_sorteio_candidaturas.pdf",
     "https://www.cne.pt/sites/default/files/dl/legis_lear_2012_0.pdf",
     "https://www.eleicoes.mai.gov.pt/europeias2014/candidatos.html",
-    "https://www.eleicoes.mai.gov.pt/europeias2014/static-data/candidates/PARTIES-CANDIDATES-EUR-PAGE-1.json"
+    "https://www.eleicoes.mai.gov.pt/europeias2014/static-data/candidates/PARTIES-CANDIDATES-EUR-PAGE-1.json",
+    "https://www.cne.pt/content/eleicoes-para-o-parlamento-europeu-2009",
+    "https://www.cne.pt/sites/default/files/dl/resultados_pe_2009_.pdf",
+    "https://www.cne.pt/sites/default/files/dl/2009_pe_resultados_distrito.pdf",
+    "https://www.cne.pt/sites/default/files/dl/legis_lepe_2009.pdf",
+    "https://www.cne.pt/sites/default/files/dl/lear2002.pdf",
+    "https://www.cne.pt/sites/default/files/dl/legis_acto1976_2004.pdf",
+    "https://www.eleicoes.mai.gov.pt/europeias2009/boletim-voto.html",
+    "https://www.eleicoes.mai.gov.pt/europeias2009/images/PE2009-boletim-voto-rev.png",
+    "https://www.eleicoes.mai.gov.pt/europeias2009/candidatos.html",
+    "https://www.eleicoes.mai.gov.pt/europeias2009/data/PartiesCandidates",
+    "https://www.eleicoes.mai.gov.pt/europeias2009/data/Parties",
+    "https://results.elections.europa.eu/data-sheets/json/turnout.json",
+    "https://results.elections.europa.eu/data-sheets/json/2009-2014/election-results/pt.json"
   ],
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "elections": {
     "pt:election:european-parliament:2014": {
       "election_date": "2014-05-25",
@@ -593,6 +606,168 @@
           "checked_on": "2026-12-30",
           "source": "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv",
           "comment": "The European Parliament lists final turnout as 36.47%. We retain the official national figure of 36.63%, which agrees with 3,951,979 voters out of 10,789,781 registered. The reason for the difference remains unclear."
+        }
+      ]
+    },
+    "pt:election:european-parliament:2009": {
+      "election_date": "2009-06-07",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 9704559,
+      "voters": 3568943,
+      "turnout_percent": 36.78,
+      "valid_ballots": 3333195,
+      "candidates": 286,
+      "invalid_ballots": 235748,
+      "candidate_basis": "registered",
+      "electoral_districts": 1,
+      "seats": 22,
+      "districts": {
+        "1": {
+          "name": "Portugal",
+          "allocated_seats": 22,
+          "elected_candidates": 22,
+          "turnout_denominator": 9704559,
+          "voters": 3568943,
+          "turnout_percent": 36.78,
+          "valid_ballots": 3333195,
+          "candidates": 286
+        }
+      },
+      "results": {
+        "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_2009_.pdf",
+        "candidates_source": "https://www.eleicoes.mai.gov.pt/europeias2009/candidatos.html",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Bloco de Esquerda",
+            "kind": "party",
+            "list_number": 1,
+            "votes": 382667,
+            "seats": 3,
+            "candidates": 22
+          },
+          {
+            "name": "CDU – Coligação Democrática Unitária",
+            "kind": "alliance",
+            "list_number": 2,
+            "votes": 379787,
+            "seats": 2,
+            "candidates": 22
+          },
+          {
+            "name": "Partido Social Democrata",
+            "kind": "party",
+            "list_number": 3,
+            "votes": 1131744,
+            "seats": 8,
+            "candidates": 22
+          },
+          {
+            "name": "Partido da Terra",
+            "kind": "party",
+            "list_number": 4,
+            "votes": 24062,
+            "seats": 0,
+            "candidates": 22
+          },
+          {
+            "name": "Partido Popular Monárquico",
+            "kind": "party",
+            "list_number": 5,
+            "votes": 14414,
+            "seats": 0,
+            "candidates": 22
+          },
+          {
+            "name": "Movimento Esperança Portugal",
+            "kind": "party",
+            "list_number": 6,
+            "votes": 55072,
+            "seats": 0,
+            "candidates": 22
+          },
+          {
+            "name": "Partido Socialista",
+            "kind": "party",
+            "list_number": 7,
+            "votes": 946818,
+            "seats": 7,
+            "candidates": 22
+          },
+          {
+            "name": "Partido Popular",
+            "kind": "party",
+            "list_number": 8,
+            "votes": 298423,
+            "seats": 2,
+            "candidates": 22
+          },
+          {
+            "name": "Partido Nacional Renovador",
+            "kind": "party",
+            "list_number": 9,
+            "votes": 13214,
+            "seats": 0,
+            "candidates": 22
+          },
+          {
+            "name": "Movimento Mérito e Sociedade",
+            "kind": "party",
+            "list_number": 10,
+            "votes": 21738,
+            "seats": 0,
+            "candidates": 22
+          },
+          {
+            "name": "Partido Comunista dos Trabalhadores Portugueses",
+            "kind": "party",
+            "list_number": 11,
+            "votes": 42940,
+            "seats": 0,
+            "candidates": 22
+          },
+          {
+            "name": "Partido Operário de Unidade Socialista",
+            "kind": "party",
+            "list_number": 12,
+            "votes": 5177,
+            "seats": 0,
+            "candidates": 22
+          },
+          {
+            "name": "Partido Humanista",
+            "kind": "party",
+            "list_number": 13,
+            "votes": 17139,
+            "seats": 0,
+            "candidates": 22
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "turnout_percent",
+          "checked_on": "2026-12-31",
+          "comment": "The final national count gives 36.78% turnout. The European Parliament series reports 36.77%.",
+          "source": "https://results.elections.europa.eu/data-sheets/json/turnout.json"
+        },
+        {
+          "field": "invalid_ballots",
+          "checked_on": "2026-12-31",
+          "comment": "The total combines 165,830 blank ballots and 69,918 null ballots.",
+          "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_2009_.pdf"
+        },
+        {
+          "field": "candidates",
+          "checked_on": "2026-12-31",
+          "comment": "Each of the 13 lists had 22 regular candidates. The count excludes 77 substitutes.",
+          "source": "https://www.eleicoes.mai.gov.pt/europeias2009/data/PartiesCandidates"
         }
       ]
     }

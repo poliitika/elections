@@ -1,6 +1,6 @@
 {
   "country_code": "si",
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "sources": [
     "https://www.dvk-rs.si/fileadmin/user_upload/Zapisnik_o_ugotovitvi_izida_VEP_2024_Uradni_list_RS.pdf",
     "https://dvk-rs.si/arhivi/ep2024/data/udelezba.json",
@@ -44,7 +44,26 @@
     "https://dvk-rs.si/arhivi/ep2014/rez_kan.html",
     "https://dvk-rs.si/arhivi/ep2014/en/rez_kan.html",
     "https://www.dvk-rs.si/pravno-obvestilo/",
-    "https://www.cne.pt/sites/default/files/dl/legis_pe_ato1976_atualizado2013.pdf"
+    "https://www.cne.pt/sites/default/files/dl/legis_pe_ato1976_atualizado2013.pdf",
+    "https://www.dvk-rs.si/volitve-in-referendumi/evropski-parlament/volitve-evropskega-parlamenta/volitve-v-evropski-parlament-2009/",
+    "https://dvk-rs.si/arhivi/ep2009/",
+    "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2009/Porocilo-o-izidu-EP-2009----koncno.pdf",
+    "https://dvk-rs.si/arhivi/ep2009/rez_sl.html",
+    "https://dvk-rs.si/arhivi/ep2009/udel_ve.html",
+    "https://dvk-rs.si/arhivi/ep2009/udel_vo.html",
+    "https://dvk-rs.si/arhivi/ep2009/rez_ve.html",
+    "https://dvk-rs.si/arhivi/ep2009/rez_vo1.html",
+    "https://dvk-rs.si/arhivi/ep2009/rez_vo2.html",
+    "https://dvk-rs.si/arhivi/ep2009/rez_vo3.html",
+    "https://dvk-rs.si/arhivi/ep2009/rez_vo4.html",
+    "https://dvk-rs.si/arhivi/ep2009/rez_vo5.html",
+    "https://dvk-rs.si/arhivi/ep2009/rez_vo6.html",
+    "https://dvk-rs.si/arhivi/ep2009/rez_vo7.html",
+    "https://dvk-rs.si/arhivi/ep2009/rez_vo8.html",
+    "https://dvk-rs.si/arhivi/ep2009/rez_kan.html",
+    "https://dvk-rs.si/arhivi/ep2009/en/rez_kan.html",
+    "https://www.cne.pt/sites/default/files/dl/legis_acto1976_2004.pdf",
+    "https://www.gov.si/en/topics/european-parliament-elections/"
   ],
   "elections": {
     "si:election:european-parliament:2014": {
@@ -507,6 +526,165 @@
           "checked_on": "2026-12-30",
           "source": "https://www.dvk-rs.si/fileadmin/user_upload/Zapisnik_o_ugotovitvi_izida_VEP_2024_Uradni_list_RS.pdf",
           "comment": "The final report counts 706,204 participants and 705,941 ballot papers. It does not explain the difference of 263. The invalid count covers papers only."
+        }
+      ]
+    },
+    "si:election:european-parliament:2009": {
+      "election_date": "2009-06-07",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 1699755,
+      "voters": 482136,
+      "turnout_percent": 28.37,
+      "valid_ballots": 463472,
+      "invalid_ballots": 18586,
+      "electoral_districts": 1,
+      "candidates": 81,
+      "candidate_basis": "stood",
+      "seats": 7,
+      "districts": {
+        "1": {
+          "name": "Slovenija",
+          "elected_candidates": 7,
+          "turnout_denominator": 1699755,
+          "voters": 482136,
+          "turnout_percent": 28.37,
+          "valid_ballots": 463472,
+          "candidates": 81
+        }
+      },
+      "results": {
+        "source": "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2009/Porocilo-o-izidu-EP-2009----koncno.pdf",
+        "candidates_source": "https://dvk-rs.si/arhivi/ep2009/rez_kan.html",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "NOVA SLOVENIJA - KRŠČANSKA LJUDSKA STRANKA",
+            "kind": "party",
+            "list_number": 1,
+            "votes": 76866,
+            "seats": 1,
+            "candidates": 7
+          },
+          {
+            "name": "SMS - STRANKA MLADIH SLOVENIJE",
+            "kind": "party",
+            "list_number": 2,
+            "votes": 9093,
+            "seats": 0,
+            "candidates": 7
+          },
+          {
+            "name": "SLS SLOVENSKA LJUDSKA STRANKA",
+            "kind": "party",
+            "list_number": 3,
+            "votes": 16601,
+            "seats": 0,
+            "candidates": 7
+          },
+          {
+            "name": "KRŠČANSKI SOCIALISTI SLOVENIJE",
+            "kind": "party_or_association",
+            "list_number": 4,
+            "votes": 1527,
+            "seats": 0,
+            "candidates": 7
+          },
+          {
+            "name": "SOCIALNI DEMOKRATI",
+            "kind": "party_or_association",
+            "list_number": 5,
+            "votes": 85407,
+            "seats": 2,
+            "candidates": 7
+          },
+          {
+            "name": "ZDRUŽENI ZELENI",
+            "kind": "party_or_association",
+            "list_number": 6,
+            "votes": 3382,
+            "seats": 0,
+            "candidates": 7
+          },
+          {
+            "name": "DeSUS - DEMOKRATIČNA STRANKA UPOKOJENCEV SLOVENIJE",
+            "kind": "party",
+            "list_number": 7,
+            "votes": 33292,
+            "seats": 0,
+            "candidates": 7
+          },
+          {
+            "name": "SLOVENSKA DEMOKRATSKA STRANKA - SDS",
+            "kind": "party",
+            "list_number": 8,
+            "votes": 123563,
+            "seats": 2,
+            "candidates": 7
+          },
+          {
+            "name": "ZARES - nova politika",
+            "kind": "party_or_association",
+            "list_number": 9,
+            "votes": 45238,
+            "seats": 1,
+            "candidates": 7
+          },
+          {
+            "name": "NEODVISNA LISTA ZA PRAVICE BOLNIKOV",
+            "kind": "party_or_association",
+            "list_number": 10,
+            "votes": 2064,
+            "seats": 0,
+            "candidates": 4
+          },
+          {
+            "name": "LDS LIBERALNA DEMOKRACIJA SLOVENIJE",
+            "kind": "party_or_association",
+            "list_number": 11,
+            "votes": 53212,
+            "seats": 1,
+            "candidates": 7
+          },
+          {
+            "name": "SLOVENSKA NACIONALNA STRANKA - SNS",
+            "kind": "party",
+            "list_number": 12,
+            "votes": 13227,
+            "seats": 0,
+            "candidates": 7
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "election_date",
+          "checked_on": "2026-12-31",
+          "comment": "The final declaration includes 481,559 voters on 7 June and 577 at the supplementary poll on 5 July.",
+          "source": "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2009/Porocilo-o-izidu-EP-2009----koncno.pdf"
+        },
+        {
+          "field": "turnout_denominator",
+          "checked_on": "2026-12-31",
+          "comment": "The national return counts 1,699,744 registered electors and 11 voting by certificate. The archived area totals sum to 1,699,753, two fewer than the national total.",
+          "source": "https://dvk-rs.si/arhivi/ep2009/udel_ve.html"
+        },
+        {
+          "field": "voters",
+          "checked_on": "2026-12-31",
+          "comment": "The final return records 482,136 voters and 482,058 ballot papers. It does not explain the gap of 78.",
+          "source": "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2009/Porocilo-o-izidu-EP-2009----koncno.pdf"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "Preferences sum to 358,040 in the numbered return and 357,994 in the archive. Two unelected candidates account for the difference. All seven winners’ preference totals agree.",
+          "source": "https://dvk-rs.si/arhivi/ep2009/rez_kan.html"
         }
       ]
     }

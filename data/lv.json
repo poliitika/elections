@@ -188,9 +188,21 @@
     "https://arhivs.cvk.lv/lv/ep-2014-kandidatu-saraksti/",
     "https://likumi.lv/ta/id/84185-eiropas-parlamenta-velesanu-likums?version_date=24.05.2014",
     "https://www.vestnesis.lv/laidiens/2014/04/30/nr/84",
-    "https://www.vestnesis.lv/op/2014/107.14"
+    "https://www.vestnesis.lv/op/2014/107.14",
+    "https://likumi.lv/ta/id/84185-eiropas-parlamenta-velesanu-likums?version_date=06.06.2009",
+    "https://arhivs.cvk.lv/lv/2009-gada-velesanas/",
+    "https://arhivs.cvk.lv/lv/ep-2009-rezultati/",
+    "https://arhivs.cvk.lv/lv/ep-2009-kandidatu-saraksti/",
+    "https://www.vestnesis.lv/laidiens/2009/05/17/nr/76",
+    "https://www.vestnesis.lv/ta/id/193609",
+    "https://www.vestnesis.lv/ta/id/192234",
+    "https://www.vestnesis.lv/ta/id/192237",
+    "https://www.vestnesis.lv/ta/id/192238",
+    "https://www.vestnesis.lv/ta/id/192241",
+    "https://www.vestnesis.lv/ta/id/192243",
+    "https://www.vestnesis.lv/ta/id/192249"
   ],
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "elections": {
     "lv:election:parliament:1993": {
       "election_date": "1993-06-05",
@@ -854,6 +866,180 @@
           "source": "https://www.cvk.lv/jaunums/cvk-apstiprina-15-saeimas-velesanu-rezultatus"
         }
       ]
+    },
+    "lv:election:european-parliament:2009": {
+      "election_date": "2009-06-06",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 1484781,
+      "voters": 797219,
+      "turnout_percent": 53.69,
+      "valid_ballots": 777084,
+      "valid_envelopes": 791597,
+      "electoral_districts": 1,
+      "candidates": 186,
+      "candidate_basis": "stood",
+      "seats": 8,
+      "districts": {
+        "1": {
+          "name": "Latvija",
+          "elected_candidates": 8,
+          "turnout_denominator": 1484781,
+          "voters": 797219,
+          "turnout_percent": 53.69,
+          "valid_envelopes": 791597,
+          "valid_ballots": 777084,
+          "candidates": 186
+        }
+      },
+      "results": {
+        "source": "https://arhivs.cvk.lv/lv/ep-2009-rezultati/",
+        "candidates_source": "https://arhivs.cvk.lv/lv/ep-2009-kandidatu-saraksti/",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Politisko partiju apvienība \"Libertas.lv\"",
+            "kind": "party_or_association",
+            "list_number": 1,
+            "votes": 34073,
+            "seats": 0,
+            "candidates": 8
+          },
+          {
+            "name": "Partija \"LPP/LC\"",
+            "kind": "party_or_association",
+            "list_number": 2,
+            "votes": 59326,
+            "seats": 1,
+            "candidates": 16
+          },
+          {
+            "name": "\"Tautas partija\"",
+            "kind": "party_or_association",
+            "list_number": 3,
+            "votes": 21968,
+            "seats": 0,
+            "candidates": 14
+          },
+          {
+            "name": "Latvijas Sociāldemokrātiskā strādnieku partija",
+            "kind": "party_or_association",
+            "list_number": 4,
+            "votes": 30004,
+            "seats": 0,
+            "candidates": 16
+          },
+          {
+            "name": "\"PCTVL - Par cilvēka tiesībām vienotā Latvijā\"",
+            "kind": "party_or_association",
+            "list_number": 5,
+            "votes": 76436,
+            "seats": 1,
+            "candidates": 11
+          },
+          {
+            "name": "\"Pilsoniskā savienība\"",
+            "kind": "party_or_association",
+            "list_number": 6,
+            "votes": 192537,
+            "seats": 2,
+            "candidates": 15
+          },
+          {
+            "name": "Osipova partija",
+            "kind": "party_or_association",
+            "list_number": 7,
+            "votes": 2102,
+            "seats": 0,
+            "candidates": 1
+          },
+          {
+            "name": "Partija \"Visu Latvijai!\"",
+            "kind": "party_or_association",
+            "list_number": 8,
+            "votes": 22240,
+            "seats": 0,
+            "candidates": 8
+          },
+          {
+            "name": "\"Jaunais laiks\"",
+            "kind": "party_or_association",
+            "list_number": 9,
+            "votes": 52751,
+            "seats": 1,
+            "candidates": 16
+          },
+          {
+            "name": "PAR DZIMTENI!",
+            "kind": "party_or_association",
+            "list_number": 10,
+            "votes": 4409,
+            "seats": 0,
+            "candidates": 11
+          },
+          {
+            "name": "Politisko partiju apvienība \"Saskaņas Centrs\"",
+            "kind": "party_or_association",
+            "list_number": 11,
+            "votes": 154894,
+            "seats": 2,
+            "candidates": 16
+          },
+          {
+            "name": "\"SABIEDRĪBA CITAI POLITIKAI\"",
+            "kind": "party_or_association",
+            "list_number": 12,
+            "votes": 30444,
+            "seats": 0,
+            "candidates": 9
+          },
+          {
+            "name": "Rīcības partija",
+            "kind": "party_or_association",
+            "list_number": 13,
+            "votes": 3373,
+            "seats": 0,
+            "candidates": 3
+          },
+          {
+            "name": "Zaļo un Zemnieku savienība",
+            "kind": "party_or_association",
+            "list_number": 14,
+            "votes": 29463,
+            "seats": 0,
+            "candidates": 11
+          },
+          {
+            "name": "\"Latvijas Atdzimšanas partija\"",
+            "kind": "party_or_association",
+            "list_number": 15,
+            "votes": 1712,
+            "seats": 0,
+            "candidates": 8
+          },
+          {
+            "name": "\"Kristīgi demokrātiskā savienība\"",
+            "kind": "party_or_association",
+            "list_number": 16,
+            "votes": 2361,
+            "seats": 0,
+            "candidates": 7
+          },
+          {
+            "name": "Apvienība \"Tēvzemei un Brīvībai\"/LNNK",
+            "kind": "party_or_association",
+            "list_number": 17,
+            "votes": 58991,
+            "seats": 1,
+            "candidates": 16
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      }
     },
     "lv:election:european-parliament:2014": {
       "election_date": "2014-05-24",

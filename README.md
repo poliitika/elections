@@ -153,15 +153,20 @@ Czech turnout counts voters issued official envelopes. In Luxembourg, 203,772 va
 
 ## European Parliament in 2009
 
-The [27-country inventory](docs/EP-2009.md) covers all 736 initial seats. We verified 51 winners across [Estonia](#estonia) and the three countries below. The later allocation under the Lisbon Treaty is separate.
+The [27-country inventory](docs/EP-2009.md) covers all 736 initial seats. We verified 151 winners across [Estonia](#estonia) and the eight countries below. The later allocation under the Lisbon Treaty is separate.
 
 | Country | Poll | Voters | Valid ballots | Candidates | Seats | Checks |
 | --- | --- | ---: | ---: | ---: | ---: | --- |
 | [Austria](data/at.json) | 7 June | 2,925,132 | 2,864,621 | 272 | 17 | [National returns](docs/AT-EP-2009.md) |
 | [Czechia](data/cz.json) | 5–6 June | 2,371,009 | 2,358,934 | 708 | 22 | [National returns](docs/CZ-EP-2009.md) |
+| [Finland](data/fi.json) | 7 June | 1,672,434 | 1,664,831 | 241 | 13 | [National returns](docs/FI-EP-2009.md) |
+| [Latvia](data/lv.json) | 6 June | 797,219 | 777,084 | 186 | 8 | [National returns](docs/LV-EP-2009.md) |
 | [Luxembourg](data/lu.json) | 7 June | 218,423 | 198,364 | 48 | 6 | [National returns](docs/LU-EP-2009.md) |
+| [Portugal](data/pt.json) | 7 June | 3,568,943 | 3,333,195 | 286 | 22 | [National returns](docs/PT-EP-2009.md) |
+| [Slovenia](data/si.json) | 7 June | 482,136 | 463,472 | 81 | 7 | [National returns](docs/SI-EP-2009.md) |
+| [Spain](data/es.json) | 7 June | 15,935,147 | 15,835,767 | 1,750 | 50 | [National returns](docs/ES-EP-2009.md) |
 
-Czech turnout counts envelopes issued. Of the 740 registered candidates, 708 remained eligible. Luxembourg’s voters could cast up to six votes each. The final count gives 1,126,032 votes on 198,364 valid papers.
+Czech turnout counts envelopes issued. Of the 740 registered candidates, 708 remained eligible. Luxembourg’s voters could cast up to six votes each. The final count gives 1,126,032 votes on 198,364 valid papers. Spain counts blank ballots as valid. Slovenia’s final count includes a supplementary poll on 5 July.
 
 ## Estonia
 

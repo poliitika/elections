@@ -129,9 +129,24 @@
     "https://tulospalvelu.vaalit.fi/EPV-2014/ohje/EPV2014_CSV_record_description_en.pdf",
     "https://tulospalvelu.vaalit.fi/en/index.html",
     "https://www.finlex.fi/fi/lainsaadanto/1999/731",
-    "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2013/1213"
+    "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2013/1213",
+    "https://tulospalvelu.vaalit.fi/EP2009/e/tulospalvelu.html",
+    "https://stat.fi/til/euvaa/2009/euvaa_2009_2009-06-12_laa_001_fi.html",
+    "https://stat.fi/til/euvaa/2009/01/euvaa_2009_01_2009-05-14_tie_001_fi.html",
+    "https://stat.fi/til/euvaa/2009/01/euvaa_2009_01_2009-05-14_tau_001_fi.html",
+    "https://stat.fi/til/euvaa/2009/euvaa_2009_2009-06-12_tie_001_fi.html",
+    "https://stat.fi/til/euvaa/2009/euvaa_2009_2009-06-12_tau_001_fi.html",
+    "https://tulospalvelu.vaalit.fi/EP2009/e/aanaktiivisuus/aanestys1.htm",
+    "https://tulospalvelu.vaalit.fi/EP2009/e/ehd_listat/kokomaa.html",
+    "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/610_euvaa_2009_2014-05-26_tau_137.px",
+    "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/620_euvaa_2009_2014-05-26_tau_138.px",
+    "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/630_euvaa_2009_2014-05-26_tau_138.px",
+    "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/410_euvaa_2009_2014-05-26_tau_123.px",
+    "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/420_euvaa_2009_2014-05-26_tau_124.px",
+    "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/430_euvaa_2009_2014-05-26_tau_125.px",
+    "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/440_euvaa_2009_2014-05-26_tau_126.px"
   ],
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "elections": {
     "fi:election:parliament:1966": {
       "election_date": "1966-03-20",
@@ -4404,6 +4419,154 @@
           "checked_on": "2026-12-30",
           "source": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_alu_maa.xml.zip",
           "comment": "The turnout count records 1,108,573 advance voters. The Ministry assigns 1,099,715 valid and 3,853 invalid ballots to advance counting. The 81 polling districts with joined-area set to 1 combined their 5,005 advance votes with election-day votes for counting."
+        }
+      ]
+    },
+    "fi:election:european-parliament:2009": {
+      "election_date": "2009-06-07",
+      "list_vote_target": "candidate",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 4332457,
+      "voters": 1672434,
+      "turnout_percent": 38.6,
+      "valid_ballots": 1664831,
+      "invalid_ballots": 7603,
+      "electoral_districts": 1,
+      "candidates": 241,
+      "candidate_basis": "registered",
+      "seats": 13,
+      "voting_districts": 2503,
+      "advance_voting": {
+        "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/610_euvaa_2009_2014-05-26_tau_137.px",
+        "total": 733098
+      },
+      "districts": {
+        "FI": {
+          "name": "Koko maa",
+          "allocated_seats": 13,
+          "elected_candidates": 13,
+          "turnout_denominator": 4332457,
+          "voters": 1672434,
+          "turnout_percent": 38.6,
+          "valid_ballots": 1664831,
+          "candidates": 241
+        }
+      },
+      "results": {
+        "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/620_euvaa_2009_2014-05-26_tau_138.px",
+        "candidates_source": "https://stat.fi/til/euvaa/2009/01/euvaa_2009_01_2009-05-14_tau_001_fi.html",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Köyhien Asialla",
+            "kind": "party",
+            "votes": 4338,
+            "seats": 0,
+            "candidates": 20
+          },
+          {
+            "name": "Suomen Työväenpuolue STP",
+            "kind": "party",
+            "votes": 3169,
+            "seats": 0,
+            "candidates": 20
+          },
+          {
+            "name": "Kansallinen Kokoomus",
+            "kind": "party",
+            "votes": 386416,
+            "seats": 3,
+            "candidates": 20
+          },
+          {
+            "name": "Suomen Kommunistinen Puolue",
+            "kind": "party",
+            "votes": 8089,
+            "seats": 0,
+            "candidates": 20
+          },
+          {
+            "name": "Suomen Senioripuolue",
+            "kind": "party",
+            "votes": 2974,
+            "seats": 0,
+            "candidates": 20
+          },
+          {
+            "name": "Vasemmistoliitto",
+            "kind": "party",
+            "votes": 98690,
+            "seats": 0,
+            "candidates": 20
+          },
+          {
+            "name": "Ruotsalainen kansanpuolue",
+            "kind": "party",
+            "votes": 101453,
+            "seats": 1,
+            "candidates": 20
+          },
+          {
+            "name": "Suomen Keskusta",
+            "kind": "party",
+            "votes": 316798,
+            "seats": 3,
+            "candidates": 20
+          },
+          {
+            "name": "Suomen Sosialidemokraattinen Puolue",
+            "kind": "party",
+            "votes": 292051,
+            "seats": 2,
+            "candidates": 20
+          },
+          {
+            "name": "Suomen Kristillisdemokraatit (KD)",
+            "kind": "party",
+            "votes": 69458,
+            "seats": 1,
+            "candidates": 10
+          },
+          {
+            "name": "Perussuomalaiset",
+            "kind": "party",
+            "votes": 162930,
+            "seats": 1,
+            "candidates": 10
+          },
+          {
+            "name": "Itsenäisyyspuolue",
+            "kind": "party",
+            "votes": 3563,
+            "seats": 0,
+            "candidates": 20
+          },
+          {
+            "name": "Vihreä liitto",
+            "kind": "party",
+            "votes": 206439,
+            "seats": 2,
+            "candidates": 20
+          }
+        ],
+        "independents": {
+          "votes": 8463,
+          "seats": 0,
+          "candidates": 1
+        }
+      },
+      "flags": [
+        {
+          "field": "advance_voting",
+          "checked_on": "2026-12-31",
+          "source": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/610_euvaa_2009_2014-05-26_tau_137.px",
+          "comment": "Of 733,098 advance voters, 15,080 were in 369 polling districts reporting no separately counted advance ballots. The national count shows 715,118 valid and 2,900 invalid advance ballots counted separately."
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "source": "https://stat.fi/til/euvaa/2009/01/euvaa_2009_01_2009-05-14_tau_001_fi.html",
+          "comment": "The two lists covering ballot numbers 182–191 and 192–201 formed an electoral alliance. Their combined 232,388 votes earned two seats, one for each list. Results show the individual nominators. The nomination report gives candidate number ranges without separate list numbers."
         }
       ]
     }

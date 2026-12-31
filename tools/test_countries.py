@@ -23,6 +23,7 @@ class CountryTest(unittest.TestCase):
                     self.assertTrue(all(f['source'] in data['sources'] for f in row.get('flags', [])))
                     if 'voters' not in row:
                         expected = {'be:election:european-parliament:1999': (91.05, 6223142),
+                                    'gb:election:european-parliament:1994': (36.43, 15852232),
                                     'gb:election:european-parliament:1999': (24.0, 10681083),
                                     'gb:election:european-parliament:2004': (38.52, 17007880),
                                     'gb:election:european-parliament:2009': (34.7, 15621504),
@@ -106,7 +107,7 @@ class CountryTest(unittest.TestCase):
             ('se', 2004, 28, 19, 372), ('si', 2004, 13, 7, 91),
             ('at', 1999, 7, 21, 238), ('es', 1999, 36, 64, 2304), ('fr', 1999, 20, 87, 1740),
             ('es', 1994, 32, 64, 2042), ('fr', 1994, 20, 87, 1740),
-            ('ie', 1994, 9, 15, 52), ('lu', 1994, 10, 6, 120),
+            ('ie', 1994, 9, 15, 52), ('lu', 1994, 10, 6, 120), ('se', 1995, 8, 22, 704),
             ('ie', 1999, 8, 15, 42), ('lu', 1999, 7, 6, 84), ('se', 1999, 8, 22, 374),
         ]:
             with self.subTest(country=cc, year=year):
@@ -275,10 +276,15 @@ class CountryTest(unittest.TestCase):
                 if cc == 'se':
                     # Nominee totals are available separately for winning lists.
                     self.assertEqual(sum(g['candidates'] for g in groups if g['seats']),
-                                     {1999: 249, 2004: 232, 2024: 350}[year])
-                    if year == 1999:
+                                     {1995: 394, 1999: 249, 2004: 232, 2024: 350}[year])
+                    if year in (1995, 1999):
                         self.assertEqual(sum(g['candidates'] for g in groups), candidates)
-                        self.assertEqual(row['valid_ballots'], 2529437)
+                        self.assertEqual(row['valid_ballots'], {1995: 2683151, 1999: 2529437}[year])
+                        quotients = sorted((Fraction(g['votes'] * 5, 7 if i == 0 else 5 * (2 * i + 1)), g['name'])
+                                           for g in groups if g['votes'] * 25 >= credited for i in range(seats))
+                        winners = [name for _, name in quotients[-seats:]]
+                        for g in groups:
+                            self.assertEqual(winners.count(g['name']), g['seats'])
                 else:
                     self.assertEqual(sum(g['candidates'] for g in groups) + independent['candidates'], candidates)
 
@@ -304,6 +310,24 @@ class CountryTest(unittest.TestCase):
                 self.assertEqual(sum(v > 0 for v, _ in lists), entries)
                 self.assertEqual(sum(s for _, s in lists), seats)
                 self.assertLess(max(Fraction(v, s + 1) for v, s in lists), min(Fraction(v, s) for v, s in lists if s))
+
+    def test_uk_constituencies_1994(self):
+        data = json.loads((ROOT / 'data/gb.json').read_text(encoding='utf-8'))
+        row = data['elections']['gb:election:european-parliament:1994']
+        results = row['results']
+        groups = [*results['other_lists'], results['independents'], results['unclassified_nominations']]
+        self.assertEqual((row['list_vote_target'], row['electoral_districts']), ('candidate', 85))
+        self.assertEqual((len(row['districts']), row['seats'], row['candidates']), (85, 87, 554))
+        self.assertEqual(sorted(g['seats'] for g in groups if g['seats']), [1, 1, 1, 2, 2, 18, 62])
+        for column, field in [('votes', 'valid_ballots'), ('candidates', 'candidates'), ('seats', 'elected_candidates')]:
+            for group in groups:
+                self.assertEqual(sum(group['district_' + column].values()), group[column])
+            self.assertEqual(sum(g[column] for g in groups), row[column if column == 'seats' else field])
+            for code, district in row['districts'].items():
+                self.assertEqual(sum(g['district_' + column][code] for g in groups), district[field])
+                self.assertEqual(district['elected_candidates'], 3 if code == 'NI' else 1)
+        ni = row['districts']['NI']
+        self.assertEqual((ni['valid_ballots'], ni['candidates']), (559867, 17))
 
     def test_uk_regional_allocations(self):
         data = json.loads((ROOT / 'data/gb.json').read_text(encoding='utf-8'))
@@ -375,8 +399,11 @@ class CountryTest(unittest.TestCase):
                 if positions_only or seats < g['district_candidates'][code]:
                     self.assertLess(Fraction(g['district_votes'][code], seats + 1), last)
 
-    def test_italian_district_choices_1999_to_2009(self):
+    def test_italian_district_choices_1994_to_2009(self):
         data = json.loads((ROOT / 'data/it.json').read_text(encoding='utf-8'))
+        self.check_italian_choices(data, 1994, 19, 87, [
+            ('I', 9395343, 17, 23, 25), ('II', 6860170, 17, 16, 18), ('III', 6787440, 16, 17, 20),
+            ('IV', 6606956, 16, 21, 16), ('V', 3299816, 18, 10, 8)])
         self.check_italian_choices(data, 1999, 26, 87, [
             ('I', 8712856, 22, 23, 26), ('II', 6353809, 22, 16, 16), ('III', 6146112, 22, 17, 18),
             ('IV', 6784245, 20, 21, 21), ('V', 3065404, 21, 10, 6)])
@@ -438,7 +465,7 @@ class CountryTest(unittest.TestCase):
     def test_european_list_results_1994_to_2019(self):
         for cc, year, lists, seats, candidates, votes in [
                 ('dk', 1994, 10, 16, 183, 2079937), ('pt', 1994, 14, 25, None, 2949765),
-                ('nl', 1994, 11, 31, None, 4133557),
+                ('gr', 1994, 24, 25, None, 6532591), ('nl', 1994, 11, 31, None, 4133557),
                 ('dk', 1999, 11, 16, 205, 1970276), ('fi', 1999, 11, 16, 140, 1242303),
                 ('gr', 1999, 24, 25, None, 6428696), ('nl', 1999, 11, 31, 252, 3544408),
                 ('pt', 1999, 11, 25, None, 3353951),
@@ -509,23 +536,24 @@ class CountryTest(unittest.TestCase):
             if cc == 'lv' and year == 2004:
                 self.assertEqual({g['list_number']: g['seats'] for g in groups if g['seats']},
                                  {2: 1, 5: 4, 6: 1, 12: 2, 13: 1})
-            if cc == 'gr' and year in (1999, 2004, 2009):
+            if cc == 'gr' and year in (1994, 1999, 2004, 2009):
                 eligible = [g for g in groups if 100 * g['votes'] >= 3 * votes]
                 first = votes // seats
                 awarded = sum(g['votes'] // first for g in eligible)
                 # Article 6(3) counts the unused votes of all lists for the second quota.
                 second = (votes - first * awarded) // (seats - awarded + 1)
-                self.assertEqual((first, second), {1999: (257147, 205721), 2004: (255109, 204090),
-                                                   2009: (233086, 186469)}[year])
+                self.assertEqual((first, second), {1994: (261303, 209045), 1999: (257147, 205721),
+                                                   2004: (255109, 204090), 2009: (233086, 186469)}[year])
                 awards = [g['votes'] // first + g['votes'] % first // second for g in eligible]
                 order = sorted(range(len(eligible)), key=lambda i: eligible[i]['votes'] % first % second, reverse=True)
                 for i in order[:seats - sum(awards)]:
                     awards[i] += 1
                 self.assertEqual([g['seats'] for g in eligible], awards)
-                if year == 1999:
+                if year in (1994, 1999):
                     other = row['results']['unclassified_nominations']
-                    self.assertEqual(other, dict(votes=56879, seats=0,
-                                                 district_votes={'1': 56879}, district_seats={'1': 0}))
+                    count = {1994: 25736, 1999: 56879}[year]
+                    self.assertEqual(other, dict(votes=count, seats=0,
+                                                 district_votes={'1': count}, district_seats={'1': 0}))
                     self.assertLess(100 * other['votes'], 3 * votes)
             if cc == 'lt' and year == 2004:
                 eligible = {g['list_number']: g['votes'] for g in groups if 20 * g['votes'] >= row['voters']}

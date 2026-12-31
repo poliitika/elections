@@ -86,7 +86,13 @@
     "https://statistikdatabasen.scb.se/api/v2/tables/TAB2784/data?lang=sv&outputFormat=json-stat2&valueCodes%5BParti%5D=%2A&valueCodes%5BContentsCode%5D=%2A&valueCodes%5BTid%5D=1999",
     "https://statistikdatabasen.scb.se/api/v2/tables/TAB2792/data?lang=sv&outputFormat=json-stat2&valueCodes%5BRegion%5D=00&valueCodes%5BParti%5D=%2A&valueCodes%5BKon%5D=%2A&valueCodes%5BContentsCode%5D=%2A&valueCodes%5BTid%5D=1999",
     "https://results.elections.europa.eu/data-sheets/json/1999-2004/election-results/se.json",
-    "https://results.elections.europa.eu/data-sheets/csv/1999-2004/election-results/parties.csv"
+    "https://results.elections.europa.eu/data-sheets/csv/1999-2004/election-results/parties.csv",
+    "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1995374-om-val-till-europaparlamentet_sfs-1995-374/",
+    "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/vallag-1972620_sfs-1972-620/",
+    "https://share.scb.se/ov9993/data/historisk%20statistik/SOS%201911-/Valstatistiken/Valet%20till%20Europaparlamentet%20%28SOS%29%201995-1999/Valstatistik-Valet-till-Europaparlamentet-1995.pdf",
+    "https://statistikdatabasen.scb.se/api/v2/tables/TAB1100/data?lang=sv&outputFormat=json-stat2&valueCodes%5BRegion%5D=00&valueCodes%5BPartimm%5D=%2A&valueCodes%5BContentsCode%5D=%2A&valueCodes%5BTid%5D=1995",
+    "https://statistikdatabasen.scb.se/api/v2/tables/TAB2784/data?lang=sv&outputFormat=json-stat2&valueCodes%5BParti%5D=%2A&valueCodes%5BContentsCode%5D=%2A&valueCodes%5BTid%5D=1995",
+    "https://statistikdatabasen.scb.se/api/v2/tables/TAB2792/data?lang=sv&outputFormat=json-stat2&valueCodes%5BRegion%5D=00&valueCodes%5BParti%5D=%2A&valueCodes%5BKon%5D=%2A&valueCodes%5BContentsCode%5D=%2A&valueCodes%5BTid%5D=1995"
   ],
   "retrieved_on": "2026-12-31",
   "elections": {
@@ -2299,6 +2305,113 @@
           "checked_on": "2026-12-31",
           "source": "https://statistikdatabasen.scb.se/api/v2/tables/TAB1100/data?lang=sv&outputFormat=json-stat2&valueCodes%5BRegion%5D=00&valueCodes%5BPartimm%5D=%2A&valueCodes%5BContentsCode%5D=%2A&valueCodes%5BTid%5D=1999",
           "comment": "Statistics Sweden groups 12,031 votes for the remaining parties. The contemporary tables use Folkpartiet for the group coded FP, now labelled Liberalerna in the database."
+        }
+      ]
+    },
+    "se:election:european-parliament:1995": {
+      "election_date": "1995-09-17",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 6551781,
+      "voters": 2727317,
+      "turnout_percent": 41.63,
+      "valid_ballots": 2683151,
+      "invalid_ballots": 44166,
+      "electoral_districts": 1,
+      "candidates": 704,
+      "candidate_basis": "registered",
+      "seats": 22,
+      "districts": {
+        "00": {
+          "name": "Sverige",
+          "allocated_seats": 22,
+          "elected_candidates": 22,
+          "turnout_denominator": 6551781,
+          "voters": 2727317,
+          "turnout_percent": 41.63,
+          "valid_ballots": 2683151,
+          "candidates": 704
+        }
+      },
+      "results": {
+        "source": "https://statistikdatabasen.scb.se/api/v2/tables/TAB1100/data?lang=sv&outputFormat=json-stat2&valueCodes%5BRegion%5D=00&valueCodes%5BPartimm%5D=%2A&valueCodes%5BContentsCode%5D=%2A&valueCodes%5BTid%5D=1995",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Socialdemokraterna",
+            "kind": "party",
+            "votes": 752817,
+            "seats": 7,
+            "candidates": 88
+          },
+          {
+            "name": "Moderaterna",
+            "kind": "party",
+            "votes": 621568,
+            "seats": 5,
+            "candidates": 22
+          },
+          {
+            "name": "Miljöpartiet",
+            "kind": "party",
+            "votes": 462092,
+            "seats": 4,
+            "candidates": 26
+          },
+          {
+            "name": "Vänsterpartiet",
+            "kind": "party",
+            "votes": 346764,
+            "seats": 3,
+            "candidates": 22
+          },
+          {
+            "name": "Centerpartiet",
+            "kind": "party",
+            "votes": 192077,
+            "seats": 2,
+            "candidates": 28
+          },
+          {
+            "name": "Folkpartiet",
+            "kind": "party",
+            "votes": 129376,
+            "seats": 1,
+            "candidates": 208
+          },
+          {
+            "name": "Kristdemokraterna",
+            "kind": "party",
+            "votes": 105173,
+            "seats": 0,
+            "candidates": 43
+          },
+          {
+            "name": "Övriga partier",
+            "kind": "party_or_association",
+            "votes": 73284,
+            "seats": 0,
+            "candidates": 267
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0
+        },
+        "candidates_source": "https://www.scb.se/contentassets/8dcd0bc8c63b47de80edd5b97967d5b5/nominerade-och-valda-kandidater-i-europaparlamentsval.xlsx"
+      },
+      "flags": [
+        {
+          "field": "candidates",
+          "checked_on": "2026-12-31",
+          "source": "https://www.scb.se/contentassets/8dcd0bc8c63b47de80edd5b97967d5b5/nominerade-och-valda-kandidater-i-europaparlamentsval.xlsx",
+          "comment": "Statistics Sweden reports 704 nominees, including 394 across the six parties that won seats. Several parties used multiple ballot versions. The nominee count does not measure printed positions."
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "source": "https://statistikdatabasen.scb.se/api/v2/tables/TAB1100/data?lang=sv&outputFormat=json-stat2&valueCodes%5BRegion%5D=00&valueCodes%5BPartimm%5D=%2A&valueCodes%5BContentsCode%5D=%2A&valueCodes%5BTid%5D=1995",
+          "comment": "Statistics Sweden groups 73,284 votes for the remaining parties. The contemporary tables use Folkpartiet for FP, now labelled Liberalerna in the database."
         }
       ]
     }

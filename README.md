@@ -273,22 +273,31 @@ In the Netherlands the local returns fall twelve votes short on list 8. We used 
 
 In Spain the valid and invalid papers account for 607 fewer voters than reported. In Barcelona the 36 lists add to 236 fewer votes than the summary reports. This difference cannot affect a seat. The valid total includes 357,567 blanks.
 
+## European Parliament in 1995
+
+[Sweden](data/se.json) voted on [17 September](docs/SE-EP-1995.md) after joining the European Union. The 2,727,317 voters cast 2,683,151 valid ballots. Six parties won the 22 seats. We checked the allocation, 704 nominations and all 22 winners against Statistics Sweden’s tables. Eleven winners met the 5% personal threshold.
+
 ## European Parliament in 1994
 
-The [twelve-country inventory](docs/EP-1994.md) accounts for all 567 seats. Eight national results cover 269 seats. We verified 238 initial winners in seven countries and the allocation of 31 seats by list in the Netherlands.
+The [twelve-country inventory](docs/EP-1994.md) accounts for all 567 seats. Eleven national results cover 468 seats. We verified 437 initial winners in ten countries and the allocation of 31 seats by list in the Netherlands.
 
 | Country | Poll | Voters | Valid ballots | Candidates | Seats | Checks |
 | --- | --- | ---: | ---: | ---: | ---: | --- |
 | [Belgium](data/be.json) | 12 June | 6,537,968 | 5,966,755 | Unknown | 25 | [Three colleges and reported winners](docs/BE-EP-1994.md) |
 | [Denmark](data/dk.json) | 9 June | 2,113,780 | 2,079,937 | 183 | 16 | [Three alliances and 183 personal vote totals](docs/DK-EP-1994.md) |
 | [France](data/fr.json) | 12 June | 20,603,735 | 19,502,840 | 1,740 | 87 | [Closed lists and gaps in the electronic notices](docs/FR-EP-1994.md) |
+| [Greece](data/gr.json) | 12 June | 6,803,884 | 6,532,591 | Unknown | 25 | [Two quotas and the list of winners](docs/GR-EP-1994.md) |
 | [Ireland](data/ie.json) | 9 June | 1,157,296 | 1,137,490 | 52 | 15 | [Four constituencies and 36 counts](docs/IE-EP-1994.md) |
+| [Italy](data/it.json) | 12 June | 35,667,440 | 32,949,725 | Unknown | 87 | [Five districts and two declarations](docs/IT-EP-1994.md) |
 | [Luxembourg](data/lu.json) | 12 June | 198,370 | 178,643 | 120 | 6 | [Government bulletin and personal votes](docs/LU-EP-1994.md) |
 | [Netherlands](data/nl.json) | 9 June | 4,146,730 | 4,133,557 | Unknown | 31 | [National allocation and 6,908 local rows](docs/NL-EP-1994.md) |
 | [Portugal](data/pt.json) | 12 June | 3,044,001 | 2,949,765 | Unknown | 25 | [Fourteen admitted lists and national declaration](docs/PT-EP-1994.md) |
 | [Spain](data/es.json) | 12 June | 18,664,053 | 18,578,415 | 2,042 entries | 64 | [Nominations, 52 reporting areas and proclamation](docs/ES-EP-1994.md) |
+| [United Kingdom](data/gb.json) | 9 June | Unknown | 15,852,232 | 554 | 87 | [84 single-member constituencies and the Northern Ireland count](docs/GB-EP-1994.md) |
 
 In Belgium we checked all 208 cantons and recalculated seats by language college. In France we used the Ministry’s 106 reporting areas. They give 52.76% turnout against the European Parliament’s 52.71%. The electronic proclamation omits 39 winning names. In Luxembourg the government bulletin supplies all 120 personal vote counts.
+
+The Greek count gives 71.24% turnout against Parliament’s 73.18%. Italy’s five districts balance and give 35,769 more valid votes than ParlGov. In the United Kingdom the constituency totals fall 357 votes short of the national compilation. We used the district figures in both cases.
 
 The Dutch national and local totals agree. The European Parliament decision lists 30 Dutch mandates as of 25 October. We left the individual results open pending the original declaration.
 
@@ -328,7 +337,7 @@ In Finland from 1966 and Latvia from 1993, `district_votes` and `district_seats`
 - `parties` contains Estonian results keyed by [registration ID](https://github.com/poliitika/parties/blob/main/data/ee.json) from 1999 onward.
 - `other_lists` contains election-time lists without a verified registration ID. The `kind` can be `alliance`, `joint_list`, `party` or `party_or_association`. The last covers historical groups and the combined category in Estonia's 1992 source, as well as Latvian ballot lists and two Finnish categories, KESK/LKP in 1983 and Vihreät in 1987. In Finland in 2023, keep the 22 party labels and five joint lists separate. Parties can pool votes for seat allocation within a constituency.
 - `independents` gives the combined results of independent candidates. Where Finland groups other nominations together, `combined_nominations` replaces `independents`. It counts as one category when summing the results. It cannot identify a specific ballot list.
-- In [Greece in 1999](docs/GR-EP-1999.md#national-return), `unclassified_nominations` covers the 56,879 valid votes left after the Ministry’s 24 named rows. In the United Kingdom in [1999](docs/GB-EP-1999.md) and [2004](docs/GB-EP-2004.md) it covers votes grouped together for smaller lists and individual nominations. Count these separately from known independent votes. None of these groups received seats.
+- In Greece, `unclassified_nominations` covers 25,736 valid votes in [1994](docs/GR-EP-1994.md#national-return) and 56,879 in [1999](docs/GR-EP-1999.md#national-return) outside the 24 named rows in each return. In the United Kingdom in [1994](docs/GB-EP-1994.md#great-britain) it covers 19 nominations with 50,403 votes. In [1999](docs/GB-EP-1999.md) and [2004](docs/GB-EP-2004.md) it covers votes grouped together for smaller lists and individual nominations. Count these separately from known independent votes. None of these groups received seats.
 
 Sum `votes` and `seats` across all reported groups to reproduce credited votes and initial seats. See the [2024 election notes](#european-parliament-in-2024) for valid votes outside the lists and ballots with several votes. Sum `candidates` when the group counts are available. `results.candidates_source` cites the candidate counts. These count candidacies, not party members or distinct people across elections. The absence of an ID does not imply zero votes.
 
@@ -397,6 +406,8 @@ The published Riigikogu rates of 63.7% in 2019 and 63.5% in 2023 are not directl
 With `jsonschema` installed, run `python3 -B -m unittest discover -s tools` from this repository. Check out `parties` and `parliaments` alongside this repository to verify legal entity IDs, `term_id` links and election dates. Each link test is skipped if its corresponding repository is absent. The shared validator checks schema and flags. The shared timeline checks `assembly_id` links and polling dates against assembly openings. [Dataset checks](https://github.com/poliitika/.github#dataset-checks)
 
 ## License
+
+For 1994 we used [Ikaria News and ParlGov](docs/GR-EP-1994.md#reuse), the [Italian declarations and district returns](docs/IT-EP-1994.md#identity-and-reuse) and [British constituency tables and the ARK count](docs/GB-EP-1994.md#identity-and-reuse). Adaptations of the cited Wikipedia tables remain under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). For 1995 we selected election facts from [Statistics Sweden](docs/SE-EP-1995.md). Källa: SCB.
 
 For 1994 we checked the [Belgian federal returns and CRISP studies](docs/BE-EP-1994.md#reuse), the [French Ministry, DILA and France Politique](docs/FR-EP-1994.md#identity-and-reuse) and [Luxembourg’s government bulletin, election portal and STATEC tables](docs/LU-EP-1994.md#reuse). The French ministry workbooks and DILA texts use Licence Ouverte 1.0 and 2.0 respectively. We compared [Dutch list totals and order](docs/NL-EP-1994.md) using the Kiesraad (CC0), DNPP and the cited revisions by Wikipedia contributors. Adaptations of those tables remain under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 

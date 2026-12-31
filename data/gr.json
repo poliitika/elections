@@ -168,7 +168,15 @@
     "https://results.elections.europa.eu/data-sheets/csv/1999-2004/election-results/parties.csv",
     "https://ikarianews.gr/archives/47561",
     "https://publications.europa.eu/resource/cellar/164a4184-9685-435f-9413-b59309c55ba7.0005.01/DOC_1",
-    "https://publications.europa.eu/resource/cellar/164a4184-9685-435f-9413-b59309c55ba7.0006.01/DOC_1"
+    "https://publications.europa.eu/resource/cellar/164a4184-9685-435f-9413-b59309c55ba7.0006.01/DOC_1",
+    "https://publications.europa.eu/resource/cellar/c2632c9a-2ef5-4077-9a5f-6c240d2a6313.0006.02/DOC_1",
+    "https://ikarianews.gr/archives/47573",
+    "https://www.parlgov.org/data/parlgov-development_csv-utf-8/election.csv",
+    "https://www.parlgov.org/data/parlgov-development_csv-utf-8/election_result.csv",
+    "https://results.elections.europa.eu/data-sheets/json/1994-1999/election-results/el.json",
+    "https://results.elections.europa.eu/data-sheets/csv/1994-1999/election-results/parties.csv",
+    "https://publications.europa.eu/resource/cellar/6718f7c1-a055-4180-9c27-14a016690baf.0003.01/DOC_1",
+    "https://publications.europa.eu/resource/cellar/6718f7c1-a055-4180-9c27-14a016690baf.0004.01/DOC_1"
   ],
   "elections": {
     "gr:election:european-parliament:1999": {
@@ -1895,6 +1903,232 @@
           "comment": "The Court and Ministry agree on all 31 list sizes. At original positions 7 and 9 on list 31 the name strings differ after normalisation. Neither position won a seat. The reason remains unverified.",
           "checked_on": "2026-12-30",
           "source": "https://www.areiospagos.gr/ekloges_2024_euro/%CE%91%CE%9D%CE%91%CE%9A%CE%97%CE%A1%CE%A5%CE%9E%CE%97%20%CE%95%CE%A5%CE%A1%CE%A9%CE%95%CE%9A%CE%9B%CE%9F%CE%93%CE%95%CE%A3%201_2024_signed.pdf"
+        }
+      ]
+    },
+    "gr:election:european-parliament:1994": {
+      "election_date": "1994-06-12",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 9550596,
+      "voters": 6803884,
+      "turnout_percent": 71.24,
+      "valid_ballots": 6532591,
+      "invalid_ballots": 271293,
+      "electoral_districts": 1,
+      "candidate_basis": "unverified",
+      "seats": 25,
+      "districts": {
+        "1": {
+          "name": "Επικράτεια",
+          "elected_candidates": 25,
+          "turnout_denominator": 9550596,
+          "voters": 6803884,
+          "turnout_percent": 71.24,
+          "valid_ballots": 6532591
+        }
+      },
+      "results": {
+        "source": "https://ikarianews.gr/archives/47573",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "ΠΑΝΕΛΛΗΝΙΟ ΣΟΣΙΑΛΙΣΤΙΚΟ ΚΙΝΗΜΑ",
+            "kind": "party_or_association",
+            "votes": 2458619,
+            "seats": 10
+          },
+          {
+            "name": "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ",
+            "kind": "party_or_association",
+            "votes": 2133372,
+            "seats": 9
+          },
+          {
+            "name": "ΠΟΛΙΤΙΚΗ ΑΝΟΙΞΗ",
+            "kind": "party_or_association",
+            "votes": 564778,
+            "seats": 2
+          },
+          {
+            "name": "ΚΟΜΜΟΥΝΙΣΤΙΚΟ ΚΟΜΜΑ ΕΛΛΑΔΟΣ",
+            "kind": "party_or_association",
+            "votes": 410741,
+            "seats": 2
+          },
+          {
+            "name": "ΣΥΝΑΣΠΙΣΜΟΣ",
+            "kind": "party_or_association",
+            "votes": 408066,
+            "seats": 2
+          },
+          {
+            "name": "ΔΗΜΟΚΡΑΤΙΚΗ ΑΝΑΝΕΩΣΗ",
+            "kind": "party_or_association",
+            "votes": 182522,
+            "seats": 0
+          },
+          {
+            "name": "ΕΝΩΣΗ ΚΕΝΤΡΩΩΝ",
+            "kind": "party_or_association",
+            "votes": 77951,
+            "seats": 0
+          },
+          {
+            "name": "ΕΘΝΙΚΟ ΚΟΜΜΑ-ΕΠΕΝ",
+            "kind": "party_or_association",
+            "votes": 50748,
+            "seats": 0
+          },
+          {
+            "name": "ΚΟΛΛΑΤΟΣ",
+            "kind": "party_or_association",
+            "votes": 45870,
+            "seats": 0
+          },
+          {
+            "name": "ΚΟΜΜΑ ΕΛΛΗΝΩΝ ΚΥΝΗΓΩΝ",
+            "kind": "party_or_association",
+            "votes": 41157,
+            "seats": 0
+          },
+          {
+            "name": "ΕΝΩΣΗ ΟΙΚΟΛΟΓΩΝ",
+            "kind": "party_or_association",
+            "votes": 22790,
+            "seats": 0
+          },
+          {
+            "name": "ΛΑΪΚΕΣ ΕΥΡΩΠΑΪΚΕΣ ΚΟΙΝΩΝΙΚΕΣ ΟΜΑΔΕΣ",
+            "kind": "party_or_association",
+            "votes": 18648,
+            "seats": 0
+          },
+          {
+            "name": "ΠΟΛΙΤΙΚΗ ΟΙΚΟΛΟΓΙΑ",
+            "kind": "party_or_association",
+            "votes": 17017,
+            "seats": 0
+          },
+          {
+            "name": "ΑΡΙΣΤΕΡΗ ΚΙΝΗΣΗ ΚΑΤΑ ΤΗΣ ΕΟΚ",
+            "kind": "party_or_association",
+            "votes": 14007,
+            "seats": 0
+          },
+          {
+            "name": "ΜΑΡΞΙΣΤΙΚΟ ΛΕΝΙΝΙΣΤΙΚΟ ΚΟΜΜΟΥΝΙΣΤΙΚΟ ΚΟΜΜΑ ΕΛΛΑΔΟΣ",
+            "kind": "party_or_association",
+            "votes": 9639,
+            "seats": 0
+          },
+          {
+            "name": "ΟΙΚΟΛΟΓΙΚΗ ΑΝΑΓΕΝΝΗΣΗ",
+            "kind": "party_or_association",
+            "votes": 9233,
+            "seats": 0
+          },
+          {
+            "name": "ΚΙΝΗΣΗ ΠΟΛΙΤΩΝ",
+            "kind": "party_or_association",
+            "votes": 8902,
+            "seats": 0
+          },
+          {
+            "name": "ΔΗΜΟΚΡΑΤΙΚΟ ΚΟΜΜΑ",
+            "kind": "party_or_association",
+            "votes": 7908,
+            "seats": 0
+          },
+          {
+            "name": "ΧΡΥΣΗ ΑΥΓΗ",
+            "kind": "party_or_association",
+            "votes": 7264,
+            "seats": 0
+          },
+          {
+            "name": "ΟΡΓΑΝΩΣΗ ΓΙΑ ΤΗΝ ΑΝΑΣΥΓΚΡΟΤΗΣΗ ΤΟΥ ΚΚΕ",
+            "kind": "party_or_association",
+            "votes": 5956,
+            "seats": 0
+          },
+          {
+            "name": "ΕΥΡΩΠΑΪΚΗ ΟΜΟΣΠΟΝΔΙΑ ΟΡΑΜΑ",
+            "kind": "party_or_association",
+            "votes": 4834,
+            "seats": 0
+          },
+          {
+            "name": "ΕΘΝΙΚΙΣΤΙΚΗ ΣΥΜΠΑΡΑΤΑΞΗ",
+            "kind": "party_or_association",
+            "votes": 3601,
+            "seats": 0
+          },
+          {
+            "name": "ΟΛΥΜΠΙΣΜΟΣ",
+            "kind": "party_or_association",
+            "votes": 3153,
+            "seats": 0
+          },
+          {
+            "name": "ΑΥΤΟΔΥΝΑΜΟ ΚΙΝΗΜΑ ΕΠΑΝΑΣΤΑΤΙΚΗ ΠΟΛΙΤΙΚΗΣ",
+            "kind": "party_or_association",
+            "votes": 79,
+            "seats": 0
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        },
+        "unclassified_nominations": {
+          "votes": 25736,
+          "seats": 0,
+          "district_votes": {
+            "1": 25736
+          },
+          "district_seats": {
+            "1": 0
+          }
+        }
+      },
+      "flags": [
+        {
+          "field": "candidate_basis",
+          "checked_on": "2026-12-31",
+          "comment": "The report gives 24 named results and one combined row. The original list sizes and total number of candidates remain unverified.",
+          "source": "https://ikarianews.gr/archives/47573"
+        },
+        {
+          "field": "turnout_percent",
+          "checked_on": "2026-12-31",
+          "comment": "The European Parliament reports 73.18%. Ikaria News and ParlGov agree on 6,803,884 voters among 9,550,596 registered, giving 71.24%. The difference remains unexplained.",
+          "source": "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv"
+        },
+        {
+          "field": "invalid_ballots",
+          "checked_on": "2026-12-31",
+          "comment": "The total includes 144,126 invalid and 127,167 blank papers. The latter account for 1.87% of ballots cast. The report prints 4.63%.",
+          "source": "https://ikarianews.gr/archives/47573"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "The 24 named lists received 6,506,855 valid votes. The report groups 25,736 further votes under ΛΟΙΠΑ. The original national return, list numbers and court proclamation remain unverified.",
+          "source": "https://ikarianews.gr/archives/47573"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "ParlGov election 613 confirms the seven largest vote counts and all five winning lists.",
+          "source": "https://www.parlgov.org/data/parlgov-development_csv-utf-8/election_result.csv"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "The European Parliament decision of 15 November 1994 confirms 25 Greek mandates as of 25 October. We used the electoral report for the initial winners.",
+          "source": "https://publications.europa.eu/resource/cellar/6718f7c1-a055-4180-9c27-14a016690baf.0003.01/DOC_1"
         }
       ]
     }

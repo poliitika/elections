@@ -53,7 +53,20 @@
     "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/0e86c42f-7e78-4e2b-81be-eefc0b891c19/download/european-parliament-election-results-1999.pdf",
     "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/091d1d9e-5fc0-4aaf-bf4a-ece369b15570/download/euros-1999-results.xlsx",
     "https://results.elections.europa.eu/data-sheets/json/1999-2004/election-results/ie.json",
-    "https://results.elections.europa.eu/data-sheets/csv/1999-2004/election-results/parties.csv"
+    "https://results.elections.europa.eu/data-sheets/csv/1999-2004/election-results/parties.csv",
+    "https://www.irishstatutebook.ie/eli/1977/act/30/enacted/en/print.html",
+    "https://www.irishstatutebook.ie/eli/1993/act/30/enacted/en/print.html",
+    "https://www.irishstatutebook.ie/eli/1994/si/75/made/en/print",
+    "https://www.irishstatutebook.ie/eli/1994/si/132/made/en/print",
+    "https://data.gov.ie/dataset/1994-european-parliament-election-results",
+    "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/9c8cc5b2-9313-4cff-8c6a-c9e33bad623f/download/european-parliament-election-results-1994.pdf",
+    "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/261a8312-b0e9-41c9-b1b9-f40ccff3c5e7/download/euros-1994-results.xlsx",
+    "https://results.elections.europa.eu/data-sheets/json/1994-1999/election-results/ie.json",
+    "https://results.elections.europa.eu/data-sheets/csv/1994-1999/election-results/parties.csv",
+    "https://electionsireland.org/result.cfm?election=1994E&cons=48",
+    "https://electionsireland.org/result.cfm?election=1994E&cons=524",
+    "https://electionsireland.org/result.cfm?election=1994E&cons=526",
+    "https://electionsireland.org/result.cfm?election=1994E&cons=527"
   ],
   "retrieved_on": "2026-12-31",
   "elections": {
@@ -1969,6 +1982,333 @@
           "checked_on": "2026-12-31",
           "comment": "Munster position 3 has the European group label E.L.D.R. on the first count. The national summary includes these 63,954 votes and the seat under Non-Party. The nine non-party candidates received 181,577 first preferences and won two seats.",
           "source": "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/0e86c42f-7e78-4e2b-81be-eefc0b891c19/download/european-parliament-election-results-1999.pdf"
+        }
+      ]
+    },
+    "ie:election:european-parliament:1994": {
+      "election_date": "1994-06-09",
+      "list_vote_target": "candidate",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 2631575,
+      "voters": 1157296,
+      "turnout_percent": 43.98,
+      "valid_ballots": 1137490,
+      "invalid_ballots": 19806,
+      "electoral_districts": 4,
+      "candidates": 52,
+      "candidate_basis": "stood",
+      "seats": 15,
+      "districts": {
+        "1": {
+          "name": "Dublin",
+          "allocated_seats": 4,
+          "elected_candidates": 4,
+          "turnout_denominator": 755486,
+          "voters": 280761,
+          "turnout_percent": 37.16,
+          "valid_ballots": 277844,
+          "candidates": 15
+        },
+        "2": {
+          "name": "Leinster",
+          "allocated_seats": 4,
+          "elected_candidates": 4,
+          "turnout_denominator": 624561,
+          "voters": 269044,
+          "turnout_percent": 43.08,
+          "valid_ballots": 262445,
+          "candidates": 12
+        },
+        "3": {
+          "name": "Munster",
+          "allocated_seats": 4,
+          "elected_candidates": 4,
+          "turnout_denominator": 755176,
+          "voters": 369890,
+          "turnout_percent": 48.98,
+          "valid_ballots": 364571,
+          "candidates": 16
+        },
+        "4": {
+          "name": "Connacht-Ulster",
+          "allocated_seats": 3,
+          "elected_candidates": 3,
+          "turnout_denominator": 496352,
+          "voters": 237601,
+          "turnout_percent": 47.87,
+          "valid_ballots": 232630,
+          "candidates": 9
+        }
+      },
+      "results": {
+        "source": "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/9c8cc5b2-9313-4cff-8c6a-c9e33bad623f/download/european-parliament-election-results-1994.pdf",
+        "candidates_source": "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/9c8cc5b2-9313-4cff-8c6a-c9e33bad623f/download/european-parliament-election-results-1994.pdf",
+        "district_votes_source": "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/9c8cc5b2-9313-4cff-8c6a-c9e33bad623f/download/european-parliament-election-results-1994.pdf",
+        "district_candidates_source": "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/9c8cc5b2-9313-4cff-8c6a-c9e33bad623f/download/european-parliament-election-results-1994.pdf",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Fianna Fáil",
+            "kind": "party",
+            "votes": 398066,
+            "candidates": 10,
+            "seats": 7,
+            "district_votes": {
+              "1": 57925,
+              "2": 87823,
+              "3": 153509,
+              "4": 98809
+            },
+            "district_candidates": {
+              "1": 3,
+              "2": 2,
+              "3": 3,
+              "4": 2
+            },
+            "district_seats": {
+              "1": 1,
+              "2": 2,
+              "3": 2,
+              "4": 2
+            }
+          },
+          {
+            "name": "Fine Gael",
+            "kind": "party",
+            "votes": 276095,
+            "candidates": 8,
+            "seats": 4,
+            "district_votes": {
+              "1": 66169,
+              "2": 72784,
+              "3": 68156,
+              "4": 68986
+            },
+            "district_candidates": {
+              "1": 2,
+              "2": 2,
+              "3": 2,
+              "4": 2
+            },
+            "district_seats": {
+              "1": 1,
+              "2": 1,
+              "3": 1,
+              "4": 1
+            }
+          },
+          {
+            "name": "Labour",
+            "kind": "party",
+            "votes": 124972,
+            "candidates": 6,
+            "seats": 1,
+            "district_votes": {
+              "1": 39093,
+              "2": 40567,
+              "3": 25486,
+              "4": 19826
+            },
+            "district_candidates": {
+              "1": 2,
+              "2": 2,
+              "3": 1,
+              "4": 1
+            },
+            "district_seats": {
+              "1": 1,
+              "2": 0,
+              "3": 0,
+              "4": 0
+            }
+          },
+          {
+            "name": "Green Party",
+            "kind": "party",
+            "votes": 90046,
+            "candidates": 4,
+            "seats": 2,
+            "district_votes": {
+              "1": 40388,
+              "2": 30997,
+              "3": 10033,
+              "4": 8628
+            },
+            "district_candidates": {
+              "1": 1,
+              "2": 1,
+              "3": 1,
+              "4": 1
+            },
+            "district_seats": {
+              "1": 1,
+              "2": 1,
+              "3": 0,
+              "4": 0
+            }
+          },
+          {
+            "name": "Progressive Democrats",
+            "kind": "party",
+            "votes": 73696,
+            "candidates": 4,
+            "seats": 0,
+            "district_votes": {
+              "1": 8212,
+              "2": 12591,
+              "3": 31674,
+              "4": 21219
+            },
+            "district_candidates": {
+              "1": 1,
+              "2": 1,
+              "3": 1,
+              "4": 1
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0
+            }
+          },
+          {
+            "name": "Democratic Left",
+            "kind": "party",
+            "votes": 39706,
+            "candidates": 2,
+            "seats": 0,
+            "district_votes": {
+              "1": 24133,
+              "2": 0,
+              "3": 15573,
+              "4": 0
+            },
+            "district_candidates": {
+              "1": 1,
+              "2": 0,
+              "3": 1,
+              "4": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0
+            }
+          },
+          {
+            "name": "Sinn Féin",
+            "kind": "party",
+            "votes": 33823,
+            "candidates": 4,
+            "seats": 0,
+            "district_votes": {
+              "1": 8190,
+              "2": 6523,
+              "3": 5171,
+              "4": 13939
+            },
+            "district_candidates": {
+              "1": 1,
+              "2": 1,
+              "3": 1,
+              "4": 1
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0
+            }
+          },
+          {
+            "name": "Workers' Party",
+            "kind": "party",
+            "votes": 22100,
+            "candidates": 2,
+            "seats": 0,
+            "district_votes": {
+              "1": 15830,
+              "2": 0,
+              "3": 6270,
+              "4": 0
+            },
+            "district_candidates": {
+              "1": 1,
+              "2": 0,
+              "3": 1,
+              "4": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0
+            }
+          },
+          {
+            "name": "Natural Law Party",
+            "kind": "party",
+            "votes": 4998,
+            "candidates": 4,
+            "seats": 0,
+            "district_votes": {
+              "1": 1705,
+              "2": 1180,
+              "3": 890,
+              "4": 1223
+            },
+            "district_candidates": {
+              "1": 1,
+              "2": 1,
+              "3": 1,
+              "4": 1
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0
+            }
+          }
+        ],
+        "independents": {
+          "votes": 73988,
+          "candidates": 8,
+          "seats": 1,
+          "district_votes": {
+            "1": 16199,
+            "2": 9980,
+            "3": 47809,
+            "4": 0
+          },
+          "district_candidates": {
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 0
+          },
+          "district_seats": {
+            "1": 0,
+            "2": 0,
+            "3": 1,
+            "4": 0
+          }
+        }
+      },
+      "flags": [
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "The workbook legend expands NP as National Party. The Munster declaration identifies its NP winner as Non-Party and the national report records an independent seat. We counted seven NP entries and one unlabelled Leinster entry as non-party. Their 73,988 first preferences and 4,998 for Natural Law make up the 78,986 under Others.",
+          "source": "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/261a8312-b0e9-41c9-b1b9-f40ccff3c5e7/download/euros-1994-results.xlsx"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "At Dublin count 10 the workbook transfer to position 1 is one short of the printed transfer. At Munster count 7 both sources show a transfer to position 6 that is 500 short of the change in the cumulative total. The cumulative totals balance. Neither discrepancy changes first preferences or the declared winners.",
+          "source": "https://opendata.housing.gov.ie/dataset/1bf37e9c-1bb9-45bc-afd4-7bd18b6e6611/resource/9c8cc5b2-9313-4cff-8c6a-c9e33bad623f/download/european-parliament-election-results-1994.pdf"
         }
       ]
     }

@@ -58,7 +58,13 @@
     "https://www.retsinformation.dk/eli/lta/1998/730",
     "https://www.retsinformation.dk/eli/lta/1998/709",
     "https://results.elections.europa.eu/data-sheets/json/1999-2004/election-results/dk.json",
-    "https://results.elections.europa.eu/data-sheets/csv/1999-2004/election-results/parties.csv"
+    "https://results.elections.europa.eu/data-sheets/csv/1999-2004/election-results/parties.csv",
+    "https://www.valg.im.dk/publikationer/europa-parlamentsvalget-den-9-juni-1994",
+    "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf",
+    "https://www.retsinformation.dk/eli/lta/1994/157",
+    "https://www.retsinformation.dk/eli/lta/1993/739",
+    "https://results.elections.europa.eu/data-sheets/json/1994-1999/election-results/dk.json",
+    "https://results.elections.europa.eu/data-sheets/csv/1994-1999/election-results/parties.csv"
   ],
   "retrieved_on": "2026-12-31",
   "elections": {
@@ -754,6 +760,122 @@
           "checked_on": "2026-12-31",
           "source": "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf",
           "comment": "Table 28 reports elected and substitute ranks. The original candidate register and printed ballot order remain unverified. The winning candidacies therefore omit ballot numbers."
+        }
+      ]
+    },
+    "dk:election:european-parliament:1994": {
+      "election_date": "1994-06-09",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 3994200,
+      "voters": 2113780,
+      "turnout_percent": 52.92,
+      "valid_ballots": 2079937,
+      "candidates": 183,
+      "invalid_ballots": 33843,
+      "electoral_districts": 1,
+      "candidate_basis": "stood",
+      "seats": 16,
+      "districts": {
+        "DK": {
+          "name": "Danmark",
+          "allocated_seats": 16,
+          "elected_candidates": 16,
+          "turnout_denominator": 3994200,
+          "voters": 2113780,
+          "turnout_percent": 52.92,
+          "valid_ballots": 2079937,
+          "candidates": 183
+        }
+      },
+      "results": {
+        "source": "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf",
+        "candidates_source": "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Socialdemokratiet",
+            "kind": "party",
+            "votes": 329202,
+            "seats": 3,
+            "candidates": 14
+          },
+          {
+            "name": "Det Radikale Venstre",
+            "kind": "party",
+            "votes": 176480,
+            "seats": 1,
+            "candidates": 20
+          },
+          {
+            "name": "Det Konservative Folkeparti",
+            "kind": "party",
+            "votes": 368890,
+            "seats": 3,
+            "candidates": 18
+          },
+          {
+            "name": "Centrum-Demokraterne",
+            "kind": "party",
+            "votes": 18365,
+            "seats": 0,
+            "candidates": 20
+          },
+          {
+            "name": "Socialistisk Folkeparti",
+            "kind": "party",
+            "votes": 178543,
+            "seats": 1,
+            "candidates": 19
+          },
+          {
+            "name": "JuniBevægelsen",
+            "kind": "party",
+            "votes": 316687,
+            "seats": 2,
+            "candidates": 20
+          },
+          {
+            "name": "Folkebevægelsen mod EF-Unionen",
+            "kind": "party",
+            "votes": 214735,
+            "seats": 2,
+            "candidates": 20
+          },
+          {
+            "name": "Kristeligt Folkeparti",
+            "kind": "party",
+            "votes": 22986,
+            "seats": 0,
+            "candidates": 20
+          },
+          {
+            "name": "Venstre, Danmarks Liberale Parti",
+            "kind": "party",
+            "votes": 394362,
+            "seats": 4,
+            "candidates": 12
+          },
+          {
+            "name": "Fremskridtspartiet",
+            "kind": "party",
+            "votes": 59687,
+            "seats": 0,
+            "candidates": 20
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "source": "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf",
+          "comment": "Table 24 reports the ranks of elected candidates and substitutes. The original candidate register and printed ballot positions remain unverified."
         }
       ]
     }

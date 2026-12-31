@@ -74,7 +74,16 @@
     "https://www.boe.es/boe/dias/1999/07/01/pdfs/A25068-25073.pdf",
     "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-14598",
     "https://www.boe.es/boe/dias/1999/07/01/pdfs/A25068-25068.pdf",
-    "https://results.elections.europa.eu/data-sheets/json/1999-2004/election-results/es.json"
+    "https://results.elections.europa.eu/data-sheets/json/1999-2004/election-results/es.json",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1994-8750",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672&p=19940331&tn=1",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1994-11234",
+    "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1994-15238",
+    "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21089-21094.pdf",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1994-15239",
+    "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21095-21095.pdf",
+    "https://results.elections.europa.eu/data-sheets/json/1994-1999/election-results/es.json"
   ],
   "retrieved_on": "2026-12-31",
   "elections": {
@@ -2059,6 +2068,314 @@
           "checked_on": "2026-12-30",
           "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-15344",
           "comment": "The 19 July correction gives 5,291,102 votes for Partido Socialista Obrero Español and 442,140 for Junts i Lliures per Europa. Both totals match the 52 reporting areas. Seat counts are unchanged."
+        }
+      ]
+    },
+    "es:election:european-parliament:1994": {
+      "election_date": "1994-06-12",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 31558724,
+      "voters": 18664053,
+      "turnout_percent": 59.14,
+      "valid_ballots": 18578415,
+      "invalid_ballots": 85640,
+      "electoral_districts": 1,
+      "candidates": 2042,
+      "candidate_basis": "list_entries",
+      "seats": 64,
+      "districts": {
+        "ES": {
+          "name": "España",
+          "allocated_seats": 64,
+          "elected_candidates": 64,
+          "turnout_denominator": 31558724,
+          "voters": 18664053,
+          "turnout_percent": 59.14,
+          "valid_ballots": 18578415,
+          "candidates": 2042
+        }
+      },
+      "results": {
+        "source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21089-21094.pdf",
+        "candidates_source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "PARTIDO REGIONALISTA EXTREMADURA UNIDA (EU)",
+            "kind": "party_or_association",
+            "votes": 13580,
+            "seats": 0,
+            "list_number": 1,
+            "candidates": 64
+          },
+          {
+            "name": "COALICIÓN NACIONALISTA (EAJ-PNV, CC, UV, PAR, CG, UM)",
+            "kind": "party_or_association",
+            "votes": 518532,
+            "seats": 2,
+            "list_number": 2,
+            "candidates": 64
+          },
+          {
+            "name": "IZQUIERDA UNIDA (IU)",
+            "kind": "party_or_association",
+            "votes": 2497671,
+            "seats": 9,
+            "list_number": 3,
+            "candidates": 64
+          },
+          {
+            "name": "PARTIU ASTURIANISTA (PAS)",
+            "kind": "party_or_association",
+            "votes": 14846,
+            "seats": 0,
+            "list_number": 4,
+            "candidates": 64
+          },
+          {
+            "name": "PARTIDO DE LA LEY NATURAL (PLN)",
+            "kind": "party_or_association",
+            "votes": 7845,
+            "seats": 0,
+            "list_number": 5,
+            "candidates": 64
+          },
+          {
+            "name": "POR LA EUROPA DE LOS PUEBLOS (EA, ERC, ACC, ENE, TC, PNC)",
+            "kind": "party_or_association",
+            "votes": 239339,
+            "seats": 0,
+            "list_number": 6,
+            "candidates": 64
+          },
+          {
+            "name": "BLOQUE NACIONALISTA GALEGO (BNG)",
+            "kind": "party_or_association",
+            "votes": 139221,
+            "seats": 0,
+            "list_number": 7,
+            "candidates": 64
+          },
+          {
+            "name": "FALANGE ESPAÑOLA INDEPENDIENTE (FEI)",
+            "kind": "party_or_association",
+            "votes": 5602,
+            "seats": 0,
+            "list_number": 8,
+            "candidates": 64
+          },
+          {
+            "name": "GRUPO VERDE (GV)",
+            "kind": "party_or_association",
+            "votes": 109567,
+            "seats": 0,
+            "list_number": 9,
+            "candidates": 64
+          },
+          {
+            "name": "HERRI BATASUNA (HB)",
+            "kind": "party_or_association",
+            "votes": 180324,
+            "seats": 0,
+            "list_number": 10,
+            "candidates": 58
+          },
+          {
+            "name": "UNIDAD REGIONALISTA DE CASTILLA Y LEON (URCL)",
+            "kind": "party_or_association",
+            "votes": 10019,
+            "seats": 0,
+            "list_number": 11,
+            "candidates": 64
+          },
+          {
+            "name": "AGRUPACION DE ELECTORES JOSE MARIA RUIZ-MATEOS (RUIZ-MATEOS)",
+            "kind": "party_or_association",
+            "votes": 82410,
+            "seats": 0,
+            "list_number": 12,
+            "candidates": 64
+          },
+          {
+            "name": "PARTIDO REGIONALISTA EXTREMEÑO (PREx)",
+            "kind": "party_or_association",
+            "votes": 4836,
+            "seats": 0,
+            "list_number": 13,
+            "candidates": 64
+          },
+          {
+            "name": "ELS VERDS (CONFEDERACIO ECOLOGISTA DE CATALUNYA) ELS VERDS (CEC)",
+            "kind": "party_or_association",
+            "votes": 42237,
+            "seats": 0,
+            "list_number": 14,
+            "candidates": 64
+          },
+          {
+            "name": "PARTIDO CARLISTA",
+            "kind": "party_or_association",
+            "votes": 4640,
+            "seats": 0,
+            "list_number": 15,
+            "candidates": 64
+          },
+          {
+            "name": "CONVERGENCIA I UNIO (CIU)",
+            "kind": "party_or_association",
+            "votes": 865913,
+            "seats": 3,
+            "list_number": 16,
+            "candidates": 64
+          },
+          {
+            "name": "PARTIDO OBRERO REVOLUCIONARIO (POR)",
+            "kind": "party_or_association",
+            "votes": 16144,
+            "seats": 0,
+            "list_number": 17,
+            "candidates": 64
+          },
+          {
+            "name": "COMUNION TRADICIONALISTA CARLISTA (CTC)",
+            "kind": "party_or_association",
+            "votes": 5226,
+            "seats": 0,
+            "list_number": 18,
+            "candidates": 64
+          },
+          {
+            "name": "PARTIDO HUMANISTA (PH)",
+            "kind": "party_or_association",
+            "votes": 7499,
+            "seats": 0,
+            "list_number": 20,
+            "candidates": 64
+          },
+          {
+            "name": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA (PCPE)",
+            "kind": "party_or_association",
+            "votes": 29692,
+            "seats": 0,
+            "list_number": 22,
+            "candidates": 64
+          },
+          {
+            "name": "PARTIDO JUSTICIA Y BIENESTAR",
+            "kind": "party_or_association",
+            "votes": 4992,
+            "seats": 0,
+            "list_number": 23,
+            "candidates": 64
+          },
+          {
+            "name": "FORO Y CDS",
+            "kind": "party_or_association",
+            "votes": 183418,
+            "seats": 0,
+            "list_number": 24,
+            "candidates": 64
+          },
+          {
+            "name": "PARTIDO POPULAR (PP)",
+            "kind": "party_or_association",
+            "votes": 7453900,
+            "seats": 28,
+            "list_number": 25,
+            "candidates": 64
+          },
+          {
+            "name": "FALANGE ESPAÑOLA DE LAS J.O.N.S (FE de las J.O.N.S.)",
+            "kind": "party_or_association",
+            "votes": 11733,
+            "seats": 0,
+            "list_number": 26,
+            "candidates": 64
+          },
+          {
+            "name": "ALTERNATIVA DEMOCRATA NACIONAL (ADN)",
+            "kind": "party_or_association",
+            "votes": 4689,
+            "seats": 0,
+            "list_number": 27,
+            "candidates": 64
+          },
+          {
+            "name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL (PSOE)",
+            "kind": "party_or_association",
+            "votes": 5719707,
+            "seats": 22,
+            "list_number": 29,
+            "candidates": 64
+          },
+          {
+            "name": "CAZA, PESCA, NATURALEZA Y TRADICIONES (CPNT)",
+            "kind": "party_or_association",
+            "votes": 29025,
+            "seats": 0,
+            "list_number": 30,
+            "candidates": 64
+          },
+          {
+            "name": "PARTIDO REGIONALISTA DEL PAIS LEONES (PREPAL)",
+            "kind": "party_or_association",
+            "votes": 6197,
+            "seats": 0,
+            "list_number": 31,
+            "candidates": 64
+          },
+          {
+            "name": "COALICION ANDALUCISTA PODER ANDALUZ",
+            "kind": "party_or_association",
+            "votes": 140445,
+            "seats": 0,
+            "list_number": 32,
+            "candidates": 64
+          },
+          {
+            "name": "COALICION POR UN NUEVO PARTIDO SOCIALISTA (CNPS)",
+            "kind": "party_or_association",
+            "votes": 7349,
+            "seats": 0,
+            "list_number": 33,
+            "candidates": 64
+          },
+          {
+            "name": "ALTERNATIVA GALEGA (AG)",
+            "kind": "party_or_association",
+            "votes": 4431,
+            "seats": 0,
+            "list_number": 34,
+            "candidates": 64
+          },
+          {
+            "name": "COALICION GPOR-PST (LVS)",
+            "kind": "party_or_association",
+            "votes": 3765,
+            "seats": 0,
+            "list_number": 35,
+            "candidates": 64
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "voters",
+          "checked_on": "2026-12-31",
+          "source": "https://www.boe.es/boe/dias/1994/06/30/pdfs/A21089-21094.pdf",
+          "comment": "Table I gives 18,664,053 voters. Its 18,364,794 list votes, 213,621 valid blanks and 85,640 invalid papers add to 18,664,055. The two-paper difference remains open. Albacete has 10 fewer papers than voters, Alicante 104 more and Ávila 92 fewer."
+        },
+        {
+          "field": "candidates",
+          "checked_on": "2026-12-31",
+          "source": "https://www.boe.es/boe/dias/1994/05/17/pdfs/A15143-15158.pdf",
+          "comment": "The 32 lists in the return account for 2,042 regular nomination positions. List 10 had 58. The other 31 had 64 each. The nomination notice also contains lists 19, 21 and 28, which have no separate vote columns in the return. We excluded them from the count. The reason for their absence remains unverified."
         }
       ]
     }

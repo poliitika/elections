@@ -273,6 +273,19 @@ In the Netherlands the local returns fall twelve votes short on list 8. We used 
 
 In Spain the valid and invalid papers account for 607 fewer voters than reported. In Barcelona the 36 lists add to 236 fewer votes than the summary reports. This difference cannot affect a seat. The valid total includes 357,567 blanks.
 
+## European Parliament in 1994
+
+The [twelve-country inventory](docs/EP-1994.md) accounts for all 567 seats. Four national results cover 120 initial winners.
+
+| Country | Poll | Voters | Valid ballots | Candidates | Seats | Checks |
+| --- | --- | ---: | ---: | ---: | ---: | --- |
+| [Denmark](data/dk.json) | 9 June | 2,113,780 | 2,079,937 | 183 | 16 | [Three alliances and 183 personal vote totals](docs/DK-EP-1994.md) |
+| [Ireland](data/ie.json) | 9 June | 1,157,296 | 1,137,490 | 52 | 15 | [Four constituencies and 36 counts](docs/IE-EP-1994.md) |
+| [Portugal](data/pt.json) | 12 June | 3,044,001 | 2,949,765 | Unknown | 25 | [Fourteen admitted lists and national declaration](docs/PT-EP-1994.md) |
+| [Spain](data/es.json) | 12 June | 18,664,053 | 18,578,415 | 2,042 entries | 64 | [Nominations, 52 reporting areas and proclamation](docs/ES-EP-1994.md) |
+
+Ireland’s cumulative totals balance in all 36 counts. Individual transfers differ by one vote in Dublin and 500 in Munster. In Spain the papers exceed the voter count by two. We traced the difference to Albacete, Alicante and Ávila. The return reports votes for 32 of the 35 numbered lists. We counted regular positions on those 32 lists.
+
 ## Estonia
 
 The following coverage and counting rules apply to Estonia only.
@@ -377,6 +390,8 @@ With `jsonschema` installed, run `python3 -B -m unittest discover -s tools` from
 
 ## License
 
+For 1994 we recalculated seat allocations and checked the winners against the returns of [Denmark’s Ministry of the Interior](docs/DK-EP-1994.md#reuse), [Portugal’s Comissão Nacional de Eleições](docs/PT-EP-1994.md#sources-and-reuse) and [Spain’s Junta Electoral Central](docs/ES-EP-1994.md#reuse). Basado en datos de la Agencia Estatal Boletín Oficial del Estado. Checked on 31 December 2026. Seat totals and directory checks © European Union – Source: European Parliament.
+
 For 1999 we checked the [Greek Ministry return and Ikaria News](docs/GR-EP-1999.md#national-return) and the [Italian declarations in the Gazzetta Ufficiale](docs/IT-EP-1999.md#allocation-and-declared-winners). We compared [ParlGov and the national and district tables by Italian Wikipedia contributors](docs/IT-EP-1999.md#district-votes-and-turnout). Adaptations of those tables remain under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 For 1999 we used the [Belgian Chamber and federal election returns](docs/BE-EP-1999.md#reuse), [France’s Ministry of the Interior and DILA](docs/FR-EP-1999.md#identity-and-reuse) (Licence Ouverte 1.0 and 2.0 respectively), the [Kiesraad](docs/NL-EP-1999.md#comparing-elections) (CC0) and [ARK](docs/GB-EP-1999.md#identity-and-reuse). We checked [Dutch preference changes](docs/NL-EP-1999.md#individual-awards) and recalculated [British regional results](docs/GB-EP-1999.md#regional-votes-and-seats) using the cited revisions by Wikipedia contributors. Adaptations of those tables remain under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
@@ -401,7 +416,7 @@ For [Greece in 2004](docs/GR-EP-2004.md#identity-check) we used the Ministry of 
 
 For [Latvia in 2004](docs/LV-EP-2004.md#sources-and-reuse) we checked the Central Election Commission’s returns, the nominations and Decision 37 published in Latvijas Vēstnesis. For the [Netherlands](docs/NL-EP-2004.md#individual-awards) we compared the Kiesraad’s CC0 results with the candidate tables by English and Dutch Wikipedia contributors. Adaptations of those tables remain under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-We selected and reformatted election facts from the Department of Housing, Local Government and Heritage’s [1999](https://data.gov.ie/dataset/1999-european-parliament-election-results), [2004](https://data.gov.ie/dataset/2004-european-parliament-election-results), [2009](https://data.gov.ie/dataset/2009-european-parliament-election-results) and [2024 European Parliament election results](https://data.gov.ie/dataset/2024-european-parliament-election-results). The department publishes the data under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The same licence applies to adaptations of that material.
+We selected and reformatted election facts from the Department of Housing, Local Government and Heritage’s [1994](https://data.gov.ie/dataset/1994-european-parliament-election-results), [1999](https://data.gov.ie/dataset/1999-european-parliament-election-results), [2004](https://data.gov.ie/dataset/2004-european-parliament-election-results), [2009](https://data.gov.ie/dataset/2009-european-parliament-election-results) and [2024 European Parliament election results](https://data.gov.ie/dataset/2024-european-parliament-election-results). The department publishes the data under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The same licence applies to adaptations of that material.
 
 For Cyprus in 2009 we summed polling centre returns from the [Ministry of the Interior](https://www.data.gov.cy/el/dataset/episima-apotelesmata-eyroeklogon-2009) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The Cyprus Mail reported the winners and three personal vote totals.
 

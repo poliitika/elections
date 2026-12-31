@@ -74,10 +74,171 @@
     "https://www.tribunalconstitucional.pt/tc/acordaos/19990253.html",
     "https://www.tribunalconstitucional.pt/tc/acordaos/19990255.html",
     "https://results.elections.europa.eu/data-sheets/json/1999-2004/election-results/pt.json",
-    "https://results.elections.europa.eu/data-sheets/csv/1999-2004/election-results/parties.csv"
+    "https://results.elections.europa.eu/data-sheets/csv/1999-2004/election-results/parties.csv",
+    "https://www.cne.pt/content/eleicoes-para-o-parlamento-europeu-1994",
+    "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf",
+    "https://www.cne.pt/sites/default/files/dl/ce_pe1994.pdf",
+    "https://www.cne.pt/sites/default/files/dl/cal_pe1994.pdf",
+    "https://www.tribunalconstitucional.pt/tc/acordaos/19940333.html",
+    "https://www.tribunalconstitucional.pt/tc/acordaos/19940336.html",
+    "https://www.tribunalconstitucional.pt/tc/acordaos/19940360.html",
+    "https://www.tribunalconstitucional.pt/tc/acordaos/19940361.html",
+    "https://results.elections.europa.eu/data-sheets/json/1994-1999/election-results/pt.json",
+    "https://results.elections.europa.eu/data-sheets/csv/1994-1999/election-results/parties.csv"
   ],
   "retrieved_on": "2026-12-31",
   "elections": {
+    "pt:election:european-parliament:1994": {
+      "election_date": "1994-06-12",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 8565822,
+      "voters": 3044001,
+      "turnout_percent": 35.54,
+      "valid_ballots": 2949765,
+      "invalid_ballots": 94236,
+      "candidate_basis": "unverified",
+      "electoral_districts": 1,
+      "seats": 25,
+      "districts": {
+        "1": {
+          "name": "Portugal",
+          "allocated_seats": 25,
+          "elected_candidates": 25,
+          "turnout_denominator": 8565822,
+          "voters": 3044001,
+          "turnout_percent": 35.54,
+          "valid_ballots": 2949765
+        }
+      },
+      "results": {
+        "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Movimento o Partido da Terra",
+            "kind": "party",
+            "votes": 12955,
+            "seats": 0
+          },
+          {
+            "name": "Partido de Solidariedade Nacional",
+            "kind": "party",
+            "votes": 11214,
+            "seats": 0
+          },
+          {
+            "name": "CDU — Coligação Democrática Unitária",
+            "kind": "alliance",
+            "votes": 340725,
+            "seats": 3
+          },
+          {
+            "name": "Partido do Centro Democrático Social-Partido Popular",
+            "kind": "party",
+            "votes": 379044,
+            "seats": 3
+          },
+          {
+            "name": "Partido Socialista Revolucionário",
+            "kind": "party",
+            "votes": 17780,
+            "seats": 0
+          },
+          {
+            "name": "Movimento para a Unidade dos Trabalhadores",
+            "kind": "party",
+            "votes": 2893,
+            "seats": 0
+          },
+          {
+            "name": "Partido Comunista dos Trabalhadores Portugueses",
+            "kind": "party",
+            "votes": 24022,
+            "seats": 0
+          },
+          {
+            "name": "Política XXI",
+            "kind": "party",
+            "votes": 12402,
+            "seats": 0
+          },
+          {
+            "name": "Partido Socialista",
+            "kind": "party",
+            "votes": 1061560,
+            "seats": 10
+          },
+          {
+            "name": "Partido Democrático do Atlântico",
+            "kind": "party",
+            "votes": 7127,
+            "seats": 0
+          },
+          {
+            "name": "Partido Social-Democrata",
+            "kind": "party",
+            "votes": 1046918,
+            "seats": 9
+          },
+          {
+            "name": "Partido Popular Monárquico",
+            "kind": "party",
+            "votes": 8300,
+            "seats": 0
+          },
+          {
+            "name": "União Democrática Popular",
+            "kind": "party",
+            "votes": 18884,
+            "seats": 0
+          },
+          {
+            "name": "Partido Renovador Democrático",
+            "kind": "party",
+            "votes": 5941,
+            "seats": 0
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "invalid_ballots",
+          "checked_on": "2026-12-31",
+          "comment": "The total combines 48,916 blank ballots and 45,320 null ballots.",
+          "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf"
+        },
+        {
+          "field": "candidate_basis",
+          "checked_on": "2026-12-31",
+          "comment": "The Constitutional Court confirmed the admission of 14 lists. The complete lists and final number of regular candidates remain unverified.",
+          "source": "https://www.tribunalconstitucional.pt/tc/acordaos/19940361.html"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "The court set the draw for 21 April. We retained the order in the CNE return and left official list numbers open.",
+          "source": "https://www.tribunalconstitucional.pt/tc/acordaos/19940333.html"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "The 25 winning entries follow the order within each list in the official map of 1 July 1994. The original candidate positions remain unverified.",
+          "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1994.pdf"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "The CNE register of elected candidates confirms the names and order on all four winning lists.",
+          "source": "https://www.cne.pt/sites/default/files/dl/ce_pe1994.pdf"
+        }
+      ]
+    },
     "pt:election:european-parliament:2014": {
       "election_date": "2014-05-25",
       "list_vote_target": "list",

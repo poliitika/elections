@@ -63,7 +63,38 @@
     "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000436663",
     "https://static.data.gouv.fr/resources/elections-europeennes-2004-571359/68e5ccc6-02e9-4993-ac5b-db270437af1e/20140507-035935/c210dfa60ff8d121f022ac64da8490648f3c774e9e46907f05cedbd43d1f0e.xls",
     "https://static.data.gouv.fr/resources/elections-europeennes-2004-571366/153e42e0-5795-4a32-a27f-77dbba7cbdf6/20140507-035936/b8b9cde91b95802dc0092d4a76c10dbf5b0b0fae8e4ccafc6ffb33397e8053.xls",
-    "https://static.data.gouv.fr/resources/elections-europeennes-2004-resultats-par-bureaux-de-vote/20150925-111042/ER04_BVot.txt"
+    "https://static.data.gouv.fr/resources/elections-europeennes-2004-resultats-par-bureaux-de-vote/20150925-111042/ER04_BVot.txt",
+    "https://www.data.gouv.fr/datasets/elections-europeennes-1999-571373",
+    "https://www.data.gouv.fr/datasets/elections-europeennes-1999-571371",
+    "https://www.data.gouv.fr/datasets/elections-europeennes-1999-resultats-par-bureaux-de-vote",
+    "https://static.data.gouv.fr/resources/elections-europeennes-1999-571371/bb155c25-5666-41b2-b059-fca522278d66/20140507-035935/d907ec8071c5f153de8235efa65df560bb269425132521c079657794a0c62a.xls",
+    "https://static.data.gouv.fr/resources/elections-europeennes-1999-571373/8e2d61b1-7d96-4d0d-b004-2e022be082af/20140507-035935/3888cc021dbcd12339c3f1b46d06a13488ec311d7c2599b25559d48b8eee31.xls",
+    "https://static.data.gouv.fr/resources/elections-europeennes-1999-resultats-par-bureaux-de-vote/20150925-112413/ER99_Bvot.txt",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211187",
+    "https://www.senat.fr/rap/l99-231/l99-231.html",
+    "https://www.senat.fr/rap/l02-192/l02-192_mono.html",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561593",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000198204",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000198345",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378987",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000744864",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000198346",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000744816",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561594",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000198347",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561595",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378988",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000744817",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378989",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000559907",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000198348",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561596",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561597",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378990",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561732",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000198349",
+    "https://results.elections.europa.eu/data-sheets/csv/1999-2004/election-results/seats-breakdown-groups/fr.csv"
   ],
   "retrieved_on": "2026-12-31",
   "elections": {
@@ -10115,6 +10146,230 @@
           "source": "https://static.data.gouv.fr/resources/elections-europeennes-2004-resultats-par-bureaux-de-vote/20150925-111042/ER04_BVot.txt",
           "checked_on": "2026-12-31",
           "comment": "The polling station file omits four overseas territories. It also differs from the final figures by four voters in Vosges and 23 valid votes in Hautes-Pyrénées."
+        }
+      ]
+    },
+    "fr:election:european-parliament:1999": {
+      "election_date": "1999-06-13",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 40132517,
+      "voters": 18766155,
+      "turnout_percent": 46.76,
+      "valid_ballots": 17647172,
+      "candidates": 1740,
+      "invalid_ballots": 1118983,
+      "candidate_basis": "registered",
+      "electoral_districts": 1,
+      "seats": 87,
+      "districts": {
+        "FE": {
+          "name": "France entière",
+          "allocated_seats": 87,
+          "elected_candidates": 87,
+          "turnout_denominator": 40132517,
+          "voters": 18766155,
+          "turnout_percent": 46.76,
+          "valid_ballots": 17647172,
+          "candidates": 1740
+        }
+      },
+      "results": {
+        "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867",
+        "candidates_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561593",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Liste présentée par Lutte ouvrière et la Ligue communiste révolutionnaire",
+            "kind": "party_or_association",
+            "list_number": 1,
+            "votes": 914811,
+            "seats": 5,
+            "candidates": 87
+          },
+          {
+            "name": "Combat pour l'emploi",
+            "kind": "party_or_association",
+            "list_number": 2,
+            "votes": 178064,
+            "seats": 0,
+            "candidates": 87
+          },
+          {
+            "name": "Européens d'accord Français d'abord Mégret l'avenir",
+            "kind": "party_or_association",
+            "list_number": 3,
+            "votes": 578837,
+            "seats": 0,
+            "candidates": 87
+          },
+          {
+            "name": "L'écologie, Les Verts, Daniel Cohn-Bendit et Dominique Voynet",
+            "kind": "party_or_association",
+            "list_number": 4,
+            "votes": 1715729,
+            "seats": 9,
+            "candidates": 87
+          },
+          {
+            "name": "Construisons notre Europe",
+            "kind": "party_or_association",
+            "list_number": 5,
+            "votes": 3874231,
+            "seats": 22,
+            "candidates": 87
+          },
+          {
+            "name": "Bouge l'Europe ! La liste conduite par Robert HUE",
+            "kind": "party_or_association",
+            "list_number": 6,
+            "votes": 1196491,
+            "seats": 6,
+            "candidates": 87
+          },
+          {
+            "name": "Liste présentée par le Parti fédéraliste intitulée : \"Vive le fédéralisme !\"",
+            "kind": "party_or_association",
+            "list_number": 7,
+            "votes": 0,
+            "seats": 0,
+            "candidates": 87
+          },
+          {
+            "name": "Avec l'Europe, prenons une France d'avance",
+            "kind": "party_or_association",
+            "list_number": 8,
+            "votes": 1638999,
+            "seats": 9,
+            "candidates": 87
+          },
+          {
+            "name": "C.P.N.T. (Chasse, Pêche, Nature, Traditions)",
+            "kind": "party_or_association",
+            "list_number": 9,
+            "votes": 1195863,
+            "seats": 6,
+            "candidates": 87
+          },
+          {
+            "name": "Moins d'impôts maintenant ! Liste indépendante des partis soutenue par le rassemblement des contribuables français",
+            "kind": "party_or_association",
+            "list_number": 10,
+            "votes": 312450,
+            "seats": 0,
+            "candidates": 87
+          },
+          {
+            "name": "L.E.P.E.N. - FRONT NATIONAL avec Jean-Marie Le Pen pour une France libre changeons d'Europe !",
+            "kind": "party_or_association",
+            "list_number": 11,
+            "votes": 1005285,
+            "seats": 5,
+            "candidates": 87
+          },
+          {
+            "name": "Liste de la LIGUE NATIONALISTE",
+            "kind": "party_or_association",
+            "list_number": 12,
+            "votes": 683,
+            "seats": 0,
+            "candidates": 87
+          },
+          {
+            "name": "97.2 : MI OU, MI MWEN",
+            "kind": "party_or_association",
+            "list_number": 13,
+            "votes": 1707,
+            "seats": 0,
+            "candidates": 87
+          },
+          {
+            "name": "Liste du Parti Humaniste",
+            "kind": "party_or_association",
+            "list_number": 14,
+            "votes": 1995,
+            "seats": 0,
+            "candidates": 87
+          },
+          {
+            "name": "Liste du Parti de la Loi Naturelle",
+            "kind": "party_or_association",
+            "list_number": 15,
+            "votes": 71409,
+            "seats": 0,
+            "candidates": 87
+          },
+          {
+            "name": "L'UNION POUR L'EUROPE, l'opposition unie avec le RPR et Démocratie Libérale",
+            "kind": "party_or_association",
+            "list_number": 16,
+            "votes": 2263201,
+            "seats": 12,
+            "candidates": 87
+          },
+          {
+            "name": "Ecologie le choix de la vie Liste présentée par le Mouvement Ecologiste Indépendant",
+            "kind": "party_or_association",
+            "list_number": 17,
+            "votes": 268038,
+            "seats": 0,
+            "candidates": 87
+          },
+          {
+            "name": "Rassemblement pour la France et l'Indépendance de l'Europe",
+            "kind": "party_or_association",
+            "list_number": 18,
+            "votes": 2304544,
+            "seats": 13,
+            "candidates": 87
+          },
+          {
+            "name": "VIVANT ENERGIE FRANCE Liste conduite par Gérard MAUDRUX",
+            "kind": "party_or_association",
+            "list_number": 19,
+            "votes": 124561,
+            "seats": 0,
+            "candidates": 87
+          },
+          {
+            "name": "POLITIQUE DE VIE POUR L'EUROPE Collectif Associations Citoyennes",
+            "kind": "party_or_association",
+            "list_number": 20,
+            "votes": 274,
+            "seats": 0,
+            "candidates": 87
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "invalid_ballots",
+          "source": "https://static.data.gouv.fr/resources/elections-europeennes-1999-571373/8e2d61b1-7d96-4d0d-b004-2e022be082af/20140507-035935/3888cc021dbcd12339c3f1b46d06a13488ec311d7c2599b25559d48b8eee31.xls",
+          "checked_on": "2026-12-31",
+          "comment": "Rows 4,823, 24,383 and 28,656 undercount blank and invalid papers by 4, 25 and 15 respectively. The departmental, canton and legislative constituency tables agree with voters minus valid votes."
+        },
+        {
+          "field": "valid_ballots",
+          "source": "https://static.data.gouv.fr/resources/elections-europeennes-1999-resultats-par-bureaux-de-vote/20150925-112413/ER99_Bvot.txt",
+          "checked_on": "2026-12-31",
+          "comment": "The polling station file omits six reporting units and counts 121 fewer valid votes in the 100 covered units than the departmental table."
+        },
+        {
+          "field": "valid_ballots",
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000211867",
+          "comment": "The commission corrected counting and ballot classification errors and excluded one commune. Compared with the Ministry’s departmental workbook the proclamation gives 385 more registered voters, 33 more voters and 7,227 fewer valid votes. Both counts give the same seats."
+        },
+        {
+          "field": "candidates",
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561593",
+          "comment": "The 30 May register comprises 20 separate notices. The candidates source points to the notice for list 1. Each list has 87 registered positions. See the country note for all notices."
         }
       ]
     }

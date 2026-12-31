@@ -52,7 +52,18 @@
     "https://zoek.officielebekendmakingen.nl/stb-1989-423.pdf",
     "https://www.kiesraad.nl/actueel/nieuws/2004/05/04/kiesraad-keurt-kandidatenlijsten-voor-verkiezing-europees-parlement-goed",
     "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989",
-    "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0006.02/DOC_2"
+    "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0006.02/DOC_2",
+    "https://www.verkiezingsuitslagen.nl/verkiezingen/detail/EP19990610",
+    "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19990610/stemregio/663255",
+    "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19990610/gemeenten",
+    "https://www.verkiezingsuitslagen.nl/verkiezingen/detail/EP19990610/664175",
+    "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.html",
+    "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
+    "https://www.parlement.com/verkiezingen-en-zetelverdeling-europees-parlement-1999-nederland",
+    "https://results.elections.europa.eu/data-sheets/csv/1999-2004/election-results/parties.csv",
+    "https://results.elections.europa.eu/data-sheets/json/1999-2004/election-results/nl.json",
+    "https://publications.europa.eu/resource/cellar/164a4184-9685-435f-9413-b59309c55ba7.0006.01/DOC_1",
+    "https://nl.wikipedia.org/wiki/Special:PermanentLink/70818103"
   ],
   "elections": {
     "nl:election:european-parliament:2019": {
@@ -1029,6 +1040,157 @@
         }
       ],
       "candidates": 276
+    },
+    "nl:election:european-parliament:1999": {
+      "election_date": "1999-06-10",
+      "list_vote_target": "candidate",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 11862864,
+      "voters": 3560764,
+      "turnout_percent": 30.02,
+      "valid_ballots": 3544408,
+      "invalid_ballots": 16356,
+      "electoral_districts": 1,
+      "candidate_basis": "stood",
+      "seats": 31,
+      "candidates": 252,
+      "districts": {
+        "1": {
+          "name": "Nederland",
+          "elected_candidates": 31,
+          "turnout_denominator": 11862864,
+          "voters": 3560764,
+          "turnout_percent": 30.02,
+          "valid_ballots": 3544408,
+          "candidates": 252
+        }
+      },
+      "results": {
+        "source": "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19990610/stemregio/663255",
+        "candidates_source": "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "CDA - Europese Volkspartij",
+            "kind": "party_or_association",
+            "list_number": 1,
+            "votes": 954898,
+            "seats": 9,
+            "candidates": 30
+          },
+          {
+            "name": "P.v.d.A./Europese Sociaaldemocraten",
+            "kind": "party_or_association",
+            "list_number": 2,
+            "votes": 712929,
+            "seats": 6,
+            "candidates": 18
+          },
+          {
+            "name": "VVD - Europese Liberaal-Democraten",
+            "kind": "party_or_association",
+            "list_number": 3,
+            "votes": 698050,
+            "seats": 6,
+            "candidates": 28
+          },
+          {
+            "name": "D66",
+            "kind": "party_or_association",
+            "list_number": 4,
+            "votes": 205623,
+            "seats": 2,
+            "candidates": 21
+          },
+          {
+            "name": "SGP, GPV en RPF",
+            "kind": "party_or_association",
+            "list_number": 5,
+            "votes": 309612,
+            "seats": 3,
+            "candidates": 30
+          },
+          {
+            "name": "GROENLINKS",
+            "kind": "party_or_association",
+            "list_number": 6,
+            "votes": 419869,
+            "seats": 4,
+            "candidates": 24
+          },
+          {
+            "name": "CD/Conservatieve Democraten",
+            "kind": "party_or_association",
+            "list_number": 7,
+            "votes": 17740,
+            "seats": 0,
+            "candidates": 23
+          },
+          {
+            "name": "Lijst 8",
+            "kind": "party_or_association",
+            "list_number": 8,
+            "votes": 10580,
+            "seats": 0,
+            "candidates": 1
+          },
+          {
+            "name": "Europees Verkiezers Platform Nederland",
+            "kind": "party_or_association",
+            "list_number": 9,
+            "votes": 13234,
+            "seats": 0,
+            "candidates": 24
+          },
+          {
+            "name": "SP (Socialistische Partij)",
+            "kind": "party_or_association",
+            "list_number": 10,
+            "votes": 178642,
+            "seats": 1,
+            "candidates": 30
+          },
+          {
+            "name": "DE EUROPESE PARTIJ",
+            "kind": "party_or_association",
+            "list_number": 11,
+            "votes": 23231,
+            "seats": 0,
+            "candidates": 23
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "results",
+          "source": "https://www.verkiezingsuitslagen.nl/verkiezingen/detail/EP19990610/664175",
+          "checked_on": "2026-12-31",
+          "comment": "The separate return reports 11,354 valid votes but its ten list rows total 11,342. List 8 is absent there and under G9999 in the municipal CSV. Its national total exceeds the local sum by 12. We used the national return."
+        },
+        {
+          "field": "results",
+          "source": "https://zoek.officielebekendmakingen.nl/stcrt-1999-91-p7-SC18884.pdf",
+          "checked_on": "2026-12-31",
+          "comment": "The register gives list 8 a number and one candidate without a list label. We kept the printed heading and counted it among the eleven lists."
+        },
+        {
+          "field": "invalid_ballots",
+          "source": "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19990610/stemregio/663255",
+          "checked_on": "2026-12-31",
+          "comment": "The national file reports 16,356 blank papers. We combined the 16,022 blanks reported by the provinces and 334 invalid papers in the separate return."
+        },
+        {
+          "field": "results",
+          "source": "https://nl.wikipedia.org/wiki/Special:PermanentLink/70818103",
+          "checked_on": "2026-12-31",
+          "comment": "The initial positions follow the national list allocations and two reported preference changes. The official register and the European Parliament credential decision corroborate all 31 names. Individual vote totals and the original Dutch declaration remain unverified."
+        }
+      ]
     }
   }
 }

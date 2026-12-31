@@ -83,7 +83,14 @@
     "https://resultatselection.belgium.be/xml/2004_ParlementEurope.xml",
     "https://api.electionresults.belgium.be/election-level?ElectionDates=2004-06-13&Types=ParlementEurope&Descriptions=Country&Detailed=true",
     "https://api.electionresults.belgium.be/election-level?ElectionDates=2004-06-13&Types=ParlementEurope&Descriptions=ElectoralCollege&Detailed=true",
-    "https://results.elections.europa.eu/data-sheets/csv/2004-2009/election-results/seats-breakdown-parties/be.csv"
+    "https://results.elections.europa.eu/data-sheets/csv/2004-2009/election-results/seats-breakdown-parties/be.csv",
+    "https://resultatselection.belgium.be/xml/1999_ParlementEurope.xml",
+    "https://api.electionresults.belgium.be/election-level?ElectionDates=1999-06-13&Types=ParlementEurope&Descriptions=Country&Detailed=true",
+    "https://api.electionresults.belgium.be/election-level?ElectionDates=1999-06-13&Types=ParlementEurope&Descriptions=ElectoralCollege&Detailed=true",
+    "https://api.electionresults.belgium.be/election-level?ElectionDates=1999-06-13&Types=ParlementEurope&Descriptions=Canton&Detailed=true&PageSize=250",
+    "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf",
+    "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013002.pdf",
+    "https://results.elections.europa.eu/data-sheets/csv/1999-2004/election-results/seats-breakdown-parties/be.csv"
   ],
   "retrieved_on": "2026-12-31",
   "elections": {
@@ -3182,6 +3189,521 @@
           "checked_on": "2026-12-31",
           "source": "https://api.electionresults.belgium.be/election-level?ElectionDates=2004-06-13&Types=ParlementEurope&Descriptions=ElectoralCollege&Detailed=true",
           "comment": "The college API sets hasCandidateData to false for all 22 lists. The candidate endpoint nevertheless returns all 193 principal and 146 substitute positions, in agreement with the XML."
+        }
+      ]
+    },
+    "be:election:european-parliament:1999": {
+      "election_date": "1999-06-13",
+      "list_vote_target": "list",
+      "turnout_basis": "unverified",
+      "turnout_percent": 91.05,
+      "valid_ballots": 6223142,
+      "electoral_districts": 3,
+      "candidate_basis": "unverified",
+      "seats": 25,
+      "districts": {
+        "L12025": {
+          "name": "Nederlands Kiescollege",
+          "allocated_seats": 14,
+          "elected_candidates": 14,
+          "valid_ballots": 3872424
+        },
+        "L92094": {
+          "name": "College électoral français",
+          "allocated_seats": 10,
+          "elected_candidates": 10,
+          "valid_ballots": 2313818
+        },
+        "L63023": {
+          "name": "Collège électoral germanophone",
+          "allocated_seats": 1,
+          "elected_candidates": 1,
+          "valid_ballots": 36900
+        }
+      },
+      "results": {
+        "source": "https://api.electionresults.belgium.be/election-level?ElectionDates=1999-06-13&Types=ParlementEurope&Descriptions=ElectoralCollege&Detailed=true",
+        "district_votes_source": "https://api.electionresults.belgium.be/election-level?ElectionDates=1999-06-13&Types=ParlementEurope&Descriptions=ElectoralCollege&Detailed=true",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "AGA-GRO",
+            "kind": "party_or_association",
+            "votes": 464042,
+            "district_votes": {
+              "L12025": 464042,
+              "L92094": 0,
+              "L63023": 0
+            },
+            "seats": 2,
+            "district_seats": {
+              "L12025": 2,
+              "L92094": 0,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "SP",
+            "kind": "party_or_association",
+            "votes": 550237,
+            "district_votes": {
+              "L12025": 550237,
+              "L92094": 0,
+              "L63023": 0
+            },
+            "seats": 2,
+            "district_seats": {
+              "L12025": 2,
+              "L92094": 0,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "VLD",
+            "kind": "party_or_association",
+            "votes": 847099,
+            "district_votes": {
+              "L12025": 847099,
+              "L92094": 0,
+              "L63023": 0
+            },
+            "seats": 3,
+            "district_seats": {
+              "L12025": 3,
+              "L92094": 0,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "VLAAMS BLOK",
+            "kind": "party_or_association",
+            "votes": 584392,
+            "district_votes": {
+              "L12025": 584392,
+              "L92094": 0,
+              "L63023": 0
+            },
+            "seats": 2,
+            "district_seats": {
+              "L12025": 2,
+              "L92094": 0,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "VU-ID",
+            "kind": "party_or_association",
+            "votes": 471238,
+            "district_votes": {
+              "L12025": 471238,
+              "L92094": 0,
+              "L63023": 0
+            },
+            "seats": 2,
+            "district_seats": {
+              "L12025": 2,
+              "L92094": 0,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "CVP",
+            "kind": "party_or_association",
+            "votes": 839720,
+            "district_votes": {
+              "L12025": 839720,
+              "L92094": 0,
+              "L63023": 0
+            },
+            "seats": 3,
+            "district_seats": {
+              "L12025": 3,
+              "L92094": 0,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "PVDA-AE",
+            "kind": "party_or_association",
+            "votes": 21966,
+            "district_votes": {
+              "L12025": 21966,
+              "L92094": 0,
+              "L63023": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "PNPB",
+            "kind": "party_or_association",
+            "votes": 17095,
+            "district_votes": {
+              "L12025": 17095,
+              "L92094": 0,
+              "L63023": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "VIVANT",
+            "kind": "party_or_association",
+            "votes": 68305,
+            "district_votes": {
+              "L12025": 67107,
+              "L92094": 0,
+              "L63023": 1198
+            },
+            "seats": 0,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "SOLIDE",
+            "kind": "party_or_association",
+            "votes": 9528,
+            "district_votes": {
+              "L12025": 9528,
+              "L92094": 0,
+              "L63023": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "ECOLO",
+            "kind": "party_or_association",
+            "votes": 531592,
+            "district_votes": {
+              "L12025": 0,
+              "L92094": 525316,
+              "L63023": 6276
+            },
+            "seats": 3,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 3,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "PRL-FDF",
+            "kind": "party_or_association",
+            "votes": 624445,
+            "district_votes": {
+              "L12025": 0,
+              "L92094": 624445,
+              "L63023": 0
+            },
+            "seats": 3,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 3,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "PS",
+            "kind": "party_or_association",
+            "votes": 596567,
+            "district_votes": {
+              "L12025": 0,
+              "L92094": 596567,
+              "L63023": 0
+            },
+            "seats": 3,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 3,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "PSC",
+            "kind": "party_or_association",
+            "votes": 307912,
+            "district_votes": {
+              "L12025": 0,
+              "L92094": 307912,
+              "L63023": 0
+            },
+            "seats": 1,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 1,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "VIVANT.",
+            "kind": "party_or_association",
+            "votes": 55133,
+            "district_votes": {
+              "L12025": 0,
+              "L92094": 55133,
+              "L63023": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "FN",
+            "kind": "party_or_association",
+            "votes": 94848,
+            "district_votes": {
+              "L12025": 0,
+              "L92094": 94848,
+              "L63023": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "FNB",
+            "kind": "party_or_association",
+            "votes": 24792,
+            "district_votes": {
+              "L12025": 0,
+              "L92094": 24792,
+              "L63023": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "PNPb.",
+            "kind": "party_or_association",
+            "votes": 10458,
+            "district_votes": {
+              "L12025": 0,
+              "L92094": 10458,
+              "L63023": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "PC",
+            "kind": "party_or_association",
+            "votes": 25539,
+            "district_votes": {
+              "L12025": 0,
+              "L92094": 25539,
+              "L63023": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "PCN",
+            "kind": "party_or_association",
+            "votes": 2720,
+            "district_votes": {
+              "L12025": 0,
+              "L92094": 2720,
+              "L63023": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "DEBOUT",
+            "kind": "party_or_association",
+            "votes": 46088,
+            "district_votes": {
+              "L12025": 0,
+              "L92094": 46088,
+              "L63023": 0
+            },
+            "seats": 0,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "PFF",
+            "kind": "party_or_association",
+            "votes": 7234,
+            "district_votes": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 7234
+            },
+            "seats": 0,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "SP.",
+            "kind": "party_or_association",
+            "votes": 4215,
+            "district_votes": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 4215
+            },
+            "seats": 0,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "CSP-EVP",
+            "kind": "party_or_association",
+            "votes": 13456,
+            "district_votes": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 13456
+            },
+            "seats": 1,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 1
+            }
+          },
+          {
+            "name": "P.D.B.",
+            "kind": "party_or_association",
+            "votes": 3661,
+            "district_votes": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 3661
+            },
+            "seats": 0,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "JUROPA",
+            "kind": "party_or_association",
+            "votes": 788,
+            "district_votes": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 788
+            },
+            "seats": 0,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 0
+            }
+          },
+          {
+            "name": "PAB-AE",
+            "kind": "party_or_association",
+            "votes": 72,
+            "district_votes": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 72
+            },
+            "seats": 0,
+            "district_seats": {
+              "L12025": 0,
+              "L92094": 0,
+              "L63023": 0
+            }
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "district_votes": {
+            "L12025": 0,
+            "L92094": 0,
+            "L63023": 0
+          },
+          "seats": 0,
+          "district_seats": {
+            "L12025": 0,
+            "L92094": 0,
+            "L63023": 0
+          }
+        }
+      },
+      "flags": [
+        {
+          "field": "valid_ballots",
+          "checked_on": "2026-12-31",
+          "source": "https://api.electionresults.belgium.be/election-level?ElectionDates=1999-06-13&Types=ParlementEurope&Descriptions=Country&Detailed=true",
+          "comment": "The federal national figure of 6,186,242 covers the Dutch and French colleges only. The German college adds 36,900 valid ballots, also confirmed by its two cantons. All three colleges sum to 6,223,142."
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "source": "https://resultatselection.belgium.be/xml/1999_ParlementEurope.xml",
+          "comment": "The national list rows omit the German votes for ECOLO and VIVANT. We used the college returns for all 29 entries under 27 labels. The canton file lacks Zaventem and gives no blank count for Meise."
+        },
+        {
+          "field": "turnout_basis",
+          "checked_on": "2026-12-31",
+          "source": "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv",
+          "comment": "The European Parliament reports 91.05%. The federal national totals exclude the German college. Adding it gives 6,680,079 votes cast for 7,343,464 registered, or 90.97%. Participation, invalid ballots and the turnout denominator remain open."
+        },
+        {
+          "field": "candidate_basis",
+          "checked_on": "2026-12-31",
+          "source": "https://resultatselection.belgium.be/fr/information",
+          "comment": "The federal return has no candidate rows for 1999. The proclamation names winners and substitutes. The total number of principals, original ballot positions and personal marks remain unverified."
+        },
+        {
+          "field": "seats",
+          "checked_on": "2026-12-31",
+          "source": "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf",
+          "comment": "The 1 July proclamation records 25 initial awards. The Chamber’s 14 October update replaces four winners. We excluded all replacements."
         }
       ]
     }

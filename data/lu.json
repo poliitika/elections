@@ -60,7 +60,17 @@
     "https://data.legilux.public.lu/file/eli-etat-leg-memorial-1999-29-fr-pdf.pdf",
     "https://data.legilux.public.lu/file/eli-etat-leg-memorial-2003-30-fr-pdf.pdf",
     "https://data.legilux.public.lu/file/eli-etat-leg-memorial-2004-13-fr-pdf.pdf",
-    "https://data.legilux.public.lu/file/eli-etat-leg-memorial-2004-82-fr-pdf.pdf"
+    "https://data.legilux.public.lu/file/eli-etat-leg-memorial-2004-82-fr-pdf.pdf",
+    "https://elections.public.lu/fr/elections-europeennes/1994.html",
+    "https://elections.public.lu/fr/elections-europeennes/1994/candidats.html",
+    "https://sip.gouvernement.lu/dam-assets/publications/bulletin/1994/BID_1994_special_elections/BID_1994_elections_legislatives.pdf",
+    "https://elections.public.lu/fr/elections-europeennes/1994/bureaux-vote.html",
+    "https://elections.public.lu/fr/elections-europeennes/1994/resultats.html",
+    "https://elections.public.lu/fr/elections-europeennes/1994/resultats/communes/grevenmacher.html",
+    "https://lustat.statec.lu/rest/data/LU1,DF_C7201,/.?format=csvfilewithlabels&startPeriod=1994&endPeriod=1994",
+    "https://lustat.statec.lu/rest/data/LU1,DF_C7202,/.?format=csvfilewithlabels&startPeriod=1994&endPeriod=1994",
+    "https://results.elections.europa.eu/data-sheets/csv/1994-1999/election-results/seats-breakdown-parties/lu.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/1994-1999/election-results/parties.csv"
   ],
   "elections": {
     "lu:election:european-parliament:2014": {
@@ -853,6 +863,138 @@
           "checked_on": "2026-12-31",
           "source": "https://elections.public.lu/fr/elections-europeennes/1999/resultats/circonscriptions/unique.html",
           "comment": "The public return marks six winners. All 84 personal vote totals reconcile with the local returns. The signed final count remains unchecked. We omitted provisional personal vote counts from individual records."
+        }
+      ]
+    },
+    "lu:election:european-parliament:1994": {
+      "election_date": "1994-06-12",
+      "list_vote_target": "list_or_candidates",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 224031,
+      "voters": 198370,
+      "turnout_percent": 88.55,
+      "valid_ballots": 178643,
+      "invalid_ballots": 19727,
+      "electoral_districts": 1,
+      "voting_districts": 757,
+      "candidates": 120,
+      "candidate_basis": "stood",
+      "seats": 6,
+      "districts": {
+        "1": {
+          "name": "Le Grand-Duché de Luxembourg",
+          "elected_candidates": 6,
+          "turnout_denominator": 224031,
+          "voters": 198370,
+          "turnout_percent": 88.55,
+          "valid_ballots": 178643,
+          "candidates": 120
+        }
+      },
+      "results": {
+        "source": "https://sip.gouvernement.lu/dam-assets/publications/bulletin/1994/BID_1994_special_elections/BID_1994_elections_legislatives.pdf",
+        "candidates_source": "https://elections.public.lu/fr/elections-europeennes/1994/candidats.html",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "LSAP - d'Sozialisten",
+            "kind": "party_or_association",
+            "list_number": 1,
+            "votes": 251500,
+            "seats": 2,
+            "candidates": 12
+          },
+          {
+            "name": "National Bewegung",
+            "kind": "party_or_association",
+            "list_number": 2,
+            "votes": 24141,
+            "seats": 0,
+            "candidates": 12
+          },
+          {
+            "name": "Déi Gréng - GLEI-GAP",
+            "kind": "party_or_association",
+            "list_number": 3,
+            "votes": 110888,
+            "seats": 1,
+            "candidates": 12
+          },
+          {
+            "name": "CSV - Chrëschtlech Sozial Vollekspartei",
+            "kind": "party_or_association",
+            "list_number": 4,
+            "votes": 319462,
+            "seats": 2,
+            "candidates": 12
+          },
+          {
+            "name": "ADR - Aktiounskomitee fir Demokratie a Rentegerechtegkeet",
+            "kind": "party_or_association",
+            "list_number": 5,
+            "votes": 70470,
+            "seats": 0,
+            "candidates": 12
+          },
+          {
+            "name": "KPL - Kommunistesch Partei vu Lëtzebuerg",
+            "kind": "party_or_association",
+            "list_number": 6,
+            "votes": 16559,
+            "seats": 0,
+            "candidates": 12
+          },
+          {
+            "name": "DP - Demokratesch Partei",
+            "kind": "party_or_association",
+            "list_number": 7,
+            "votes": 190977,
+            "seats": 1,
+            "candidates": 12
+          },
+          {
+            "name": "GLS - Groupement fir d’Lëtzebuerger Souveränitéit",
+            "kind": "party_or_association",
+            "list_number": 8,
+            "votes": 12091,
+            "seats": 0,
+            "candidates": 12
+          },
+          {
+            "name": "Nei Lénk",
+            "kind": "party_or_association",
+            "list_number": 9,
+            "votes": 9421,
+            "seats": 0,
+            "candidates": 12
+          },
+          {
+            "name": "N.O.M.P. - Neutral an onofhängeg Mënscherechterpartei",
+            "kind": "party_or_association",
+            "list_number": 10,
+            "votes": 8765,
+            "seats": 0,
+            "candidates": 12
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "source": "https://lustat.statec.lu/rest/data/LU1,DF_C7201,/.?format=csvfilewithlabels&startPeriod=1994&endPeriod=1994",
+          "comment": "The government bulletin gives 190,977 votes for list 7 and 5,724 list marks for list 10. STATEC gives 190,997 and 5,274 respectively and includes an extra 18,631 votes under SL08, absent from the ten nominations and the bulletin. We used the bulletin."
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "source": "https://elections.public.lu/fr/elections-europeennes/1994/resultats.html",
+          "comment": "The 118 provisional local returns total 989,913 votes, compared with 1,014,274 in the national bulletin. Individual list rows give 2,000 fewer again because the Grevenmacher page omits list 1. We used the national results."
         }
       ]
     }

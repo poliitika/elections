@@ -275,14 +275,22 @@ In Spain the valid and invalid papers account for 607 fewer voters than reported
 
 ## European Parliament in 1994
 
-The [twelve-country inventory](docs/EP-1994.md) accounts for all 567 seats. Four national results cover 120 initial winners.
+The [twelve-country inventory](docs/EP-1994.md) accounts for all 567 seats. Eight national results cover 269 seats. We verified 238 initial winners in seven countries and the allocation of 31 seats by list in the Netherlands.
 
 | Country | Poll | Voters | Valid ballots | Candidates | Seats | Checks |
 | --- | --- | ---: | ---: | ---: | ---: | --- |
+| [Belgium](data/be.json) | 12 June | 6,537,968 | 5,966,755 | Unknown | 25 | [Three colleges and reported winners](docs/BE-EP-1994.md) |
 | [Denmark](data/dk.json) | 9 June | 2,113,780 | 2,079,937 | 183 | 16 | [Three alliances and 183 personal vote totals](docs/DK-EP-1994.md) |
+| [France](data/fr.json) | 12 June | 20,603,735 | 19,502,840 | 1,740 | 87 | [Closed lists and gaps in the electronic notices](docs/FR-EP-1994.md) |
 | [Ireland](data/ie.json) | 9 June | 1,157,296 | 1,137,490 | 52 | 15 | [Four constituencies and 36 counts](docs/IE-EP-1994.md) |
+| [Luxembourg](data/lu.json) | 12 June | 198,370 | 178,643 | 120 | 6 | [Government bulletin and personal votes](docs/LU-EP-1994.md) |
+| [Netherlands](data/nl.json) | 9 June | 4,146,730 | 4,133,557 | Unknown | 31 | [National allocation and 6,908 local rows](docs/NL-EP-1994.md) |
 | [Portugal](data/pt.json) | 12 June | 3,044,001 | 2,949,765 | Unknown | 25 | [Fourteen admitted lists and national declaration](docs/PT-EP-1994.md) |
 | [Spain](data/es.json) | 12 June | 18,664,053 | 18,578,415 | 2,042 entries | 64 | [Nominations, 52 reporting areas and proclamation](docs/ES-EP-1994.md) |
+
+In Belgium we checked all 208 cantons and recalculated seats by language college. In France we used the Ministry’s 106 reporting areas. They give 52.76% turnout against the European Parliament’s 52.71%. The electronic proclamation omits 39 winning names. In Luxembourg the government bulletin supplies all 120 personal vote counts.
+
+The Dutch national and local totals agree. The European Parliament decision lists 30 Dutch mandates as of 25 October. We left the individual results open pending the original declaration.
 
 Ireland’s cumulative totals balance in all 36 counts. Individual transfers differ by one vote in Dublin and 500 in Munster. In Spain the papers exceed the voter count by two. We traced the difference to Albacete, Alicante and Ávila. The return reports votes for 32 of the 35 numbered lists. We counted regular positions on those 32 lists.
 
@@ -389,6 +397,8 @@ The published Riigikogu rates of 63.7% in 2019 and 63.5% in 2023 are not directl
 With `jsonschema` installed, run `python3 -B -m unittest discover -s tools` from this repository. Check out `parties` and `parliaments` alongside this repository to verify legal entity IDs, `term_id` links and election dates. Each link test is skipped if its corresponding repository is absent. The shared validator checks schema and flags. The shared timeline checks `assembly_id` links and polling dates against assembly openings. [Dataset checks](https://github.com/poliitika/.github#dataset-checks)
 
 ## License
+
+For 1994 we checked the [Belgian federal returns and CRISP studies](docs/BE-EP-1994.md#reuse), the [French Ministry, DILA and France Politique](docs/FR-EP-1994.md#identity-and-reuse) and [Luxembourg’s government bulletin, election portal and STATEC tables](docs/LU-EP-1994.md#reuse). The French ministry workbooks and DILA texts use Licence Ouverte 1.0 and 2.0 respectively. We compared [Dutch list totals and order](docs/NL-EP-1994.md) using the Kiesraad (CC0), DNPP and the cited revisions by Wikipedia contributors. Adaptations of those tables remain under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 For 1994 we recalculated seat allocations and checked the winners against the returns of [Denmark’s Ministry of the Interior](docs/DK-EP-1994.md#reuse), [Portugal’s Comissão Nacional de Eleições](docs/PT-EP-1994.md#sources-and-reuse) and [Spain’s Junta Electoral Central](docs/ES-EP-1994.md#reuse). Basado en datos de la Agencia Estatal Boletín Oficial del Estado. Checked on 31 December 2026. Seat totals and directory checks © European Union – Source: European Parliament.
 

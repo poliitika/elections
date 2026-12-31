@@ -94,7 +94,32 @@
     "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378990",
     "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561732",
     "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000198349",
-    "https://results.elections.europa.eu/data-sheets/csv/1999-2004/election-results/seats-breakdown-groups/fr.csv"
+    "https://results.elections.europa.eu/data-sheets/csv/1999-2004/election-results/seats-breakdown-groups/fr.csv",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000348291",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000183372",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000548660",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731231",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000548661",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731194",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000548833",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731230",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731233",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000183373",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731232",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000183371",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000548303",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731236",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731234",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000548696",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731235",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365124",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000731195",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000183374",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365652",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450",
+    "https://static.data.gouv.fr/resources/elections-europeennes-1994-571375/acc6454a-7c2b-48fb-8804-3dd16c8260eb/20140507-035934/731f811041ca58d053c67bad14c4221dcaf840ed2c19ade99ce67e25e8da97.xls",
+    "https://static.data.gouv.fr/resources/elections-europeennes-1994-571377/1047be53-8d86-4d48-a276-9bad7ecf9f20/20140507-035934/086e01daf0bd7bc346d85f623f2c4a42e28a7f3909ae9cc45db464b76b0626.xls",
+    "https://www.france-politique.fr/elections-europeennes-1994.htm"
   ],
   "retrieved_on": "2026-12-31",
   "elections": {
@@ -10370,6 +10395,230 @@
           "checked_on": "2026-12-31",
           "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561593",
           "comment": "The 30 May register comprises 20 separate notices. The candidates source points to the notice for list 1. Each list has 87 registered positions. See the country note for all notices."
+        }
+      ]
+    },
+    "fr:election:european-parliament:1994": {
+      "election_date": "1994-06-12",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 39049804,
+      "voters": 20603735,
+      "turnout_percent": 52.76,
+      "valid_ballots": 19502840,
+      "candidates": 1740,
+      "invalid_ballots": 1100895,
+      "candidate_basis": "registered",
+      "electoral_districts": 1,
+      "seats": 87,
+      "districts": {
+        "FE": {
+          "name": "France entière",
+          "allocated_seats": 87,
+          "elected_candidates": 87,
+          "turnout_denominator": 39049804,
+          "voters": 20603735,
+          "turnout_percent": 52.76,
+          "valid_ballots": 19502840,
+          "candidates": 1740
+        }
+      },
+      "results": {
+        "source": "https://static.data.gouv.fr/resources/elections-europeennes-1994-571375/acc6454a-7c2b-48fb-8804-3dd16c8260eb/20140507-035934/731f811041ca58d053c67bad14c4221dcaf840ed2c19ade99ce67e25e8da97.xls",
+        "candidates_source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000548660",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "LUTTE OUVRIERE",
+            "kind": "party_or_association",
+            "list_number": 1,
+            "votes": 443107,
+            "seats": 0,
+            "candidates": 87
+          },
+          {
+            "name": "POUR L'EUROPE DES TRAVAILLEURS ET DE LA DEMOCRATIE SOUTENUE PAR LE PARTI DES TRAVAILLEURS",
+            "kind": "party_or_association",
+            "list_number": 2,
+            "votes": 85023,
+            "seats": 0,
+            "candidates": 87
+          },
+          {
+            "name": "LISTE PRESENTEE PAR LE PARTI COMMUNISTE FRANCAIS",
+            "kind": "party_or_association",
+            "list_number": 3,
+            "votes": 1343125,
+            "seats": 7,
+            "candidates": 87
+          },
+          {
+            "name": "L'EUROPE SOLIDAIRE",
+            "kind": "party_or_association",
+            "list_number": 4,
+            "votes": 2825967,
+            "seats": 15,
+            "candidates": 87
+          },
+          {
+            "name": "L'AUTRE POLITIQUE",
+            "kind": "party_or_association",
+            "list_number": 5,
+            "votes": 495493,
+            "seats": 0,
+            "candidates": 87
+          },
+          {
+            "name": "ENERGIE RADICALE AVEC BERNARD TAPIE",
+            "kind": "party_or_association",
+            "list_number": 6,
+            "votes": 2346541,
+            "seats": 13,
+            "candidates": 87
+          },
+          {
+            "name": "UNION DES ECOLOGISTES POUR L'EUROPE PRESENTEE PAR LES VERTS, SOUTENUE PAR LA S.P.A. ET ECOLOGIE AUTREMENT",
+            "kind": "party_or_association",
+            "list_number": 7,
+            "votes": 575605,
+            "seats": 0,
+            "candidates": 87
+          },
+          {
+            "name": "GENERATION ECOLOGIE POUR L'EUROPE, LES VOIES ECOLOGISTES AVEC BRICE LALONDE",
+            "kind": "party_or_association",
+            "list_number": 8,
+            "votes": 392668,
+            "seats": 0,
+            "candidates": 87
+          },
+          {
+            "name": "LISTE DU RASSEMBLEMENT DE L'OUTRE-MER ET DES MINORITES",
+            "kind": "party_or_association",
+            "list_number": 9,
+            "votes": 37266,
+            "seats": 0,
+            "candidates": 87
+          },
+          {
+            "name": "LISTE REGIONALISTE ET FEDERALISTE REGIONS ET PEUPLES SOLIDAIRES",
+            "kind": "party_or_association",
+            "list_number": 10,
+            "votes": 76607,
+            "seats": 0,
+            "candidates": 87
+          },
+          {
+            "name": "CHASSE-PECHE-NATURE-TRADITIONS",
+            "kind": "party_or_association",
+            "list_number": 11,
+            "votes": 771712,
+            "seats": 0,
+            "candidates": 87
+          },
+          {
+            "name": "DEMOCRATES POUR LES ETATS-UNIS D'EUROPE CONDUITE PAR ARMAND TOUATI",
+            "kind": "party_or_association",
+            "list_number": 12,
+            "votes": 70327,
+            "seats": 0,
+            "candidates": 87
+          },
+          {
+            "name": "EUROPE POUR TOUS",
+            "kind": "party_or_association",
+            "list_number": 13,
+            "votes": 1293,
+            "seats": 0,
+            "candidates": 87
+          },
+          {
+            "name": "L'EMPLOI D'ABORD! AVEC GERARD TOUATI",
+            "kind": "party_or_association",
+            "list_number": 14,
+            "votes": 125376,
+            "seats": 0,
+            "candidates": 87
+          },
+          {
+            "name": "LISTE DU PARTI DE LA LOI NATURELLE",
+            "kind": "party_or_association",
+            "list_number": 15,
+            "votes": 103602,
+            "seats": 0,
+            "candidates": 87
+          },
+          {
+            "name": "POLITIQUE DE VIE POUR L'EUROPE",
+            "kind": "party_or_association",
+            "list_number": 16,
+            "votes": 58222,
+            "seats": 0,
+            "candidates": 87
+          },
+          {
+            "name": "L'EUROPE COMMENCE A SARAJEVO",
+            "kind": "party_or_association",
+            "list_number": 17,
+            "votes": 305872,
+            "seats": 0,
+            "candidates": 87
+          },
+          {
+            "name": "L'UNION U.D.F.-R.P.R.",
+            "kind": "party_or_association",
+            "list_number": 18,
+            "votes": 4987686,
+            "seats": 28,
+            "candidates": 87
+          },
+          {
+            "name": "LISTE DE LA MAJORITE POUR L'AUTRE EUROPE",
+            "kind": "party_or_association",
+            "list_number": 19,
+            "votes": 2405916,
+            "seats": 13,
+            "candidates": 87
+          },
+          {
+            "name": "CONTRE L'EUROPE DE MAASTRICHT, ALLEZ LA FRANCE!",
+            "kind": "party_or_association",
+            "list_number": 20,
+            "votes": 2051432,
+            "seats": 11,
+            "candidates": 87
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000365450",
+          "comment": "The commission adjusted some returns. The electronic proclamation refers to the printed tables. These counts use the Ministry’s 106 reporting units. The list numbers indicate workbook column order.",
+          "field": "results"
+        },
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv",
+          "comment": "Parliament gives 52.71%. The Ministry’s registered and voting totals give 52.76%.",
+          "field": "turnout_percent"
+        },
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://static.data.gouv.fr/resources/elections-europeennes-1994-571377/1047be53-8d86-4d48-a276-9bad7ecf9f20/20140507-035934/086e01daf0bd7bc346d85f623f2c4a42e28a7f3909ae9cc45db464b76b0626.xls",
+          "comment": "The commune rows give 3,324 more blank or invalid ballots than the departmental totals. We used the departmental counts, which agree with the constituency and canton tables.",
+          "field": "invalid_ballots"
+        },
+        {
+          "checked_on": "2026-12-31",
+          "source": "https://www.senat.fr/rap/l99-231/l99-231.html",
+          "comment": "All 20 lists required 87 candidates. The electronic notices show all positions on 18 lists. For lists 8 and 20 we used the statutory length.",
+          "field": "candidates"
         }
       ]
     }

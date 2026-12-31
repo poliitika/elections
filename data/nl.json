@@ -63,7 +63,21 @@
     "https://results.elections.europa.eu/data-sheets/csv/1999-2004/election-results/parties.csv",
     "https://results.elections.europa.eu/data-sheets/json/1999-2004/election-results/nl.json",
     "https://publications.europa.eu/resource/cellar/164a4184-9685-435f-9413-b59309c55ba7.0006.01/DOC_1",
-    "https://nl.wikipedia.org/wiki/Special:PermanentLink/70818103"
+    "https://nl.wikipedia.org/wiki/Special:PermanentLink/70818103",
+    "https://www.verkiezingsuitslagen.nl/verkiezingen/detail/EP19940609",
+    "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19940609/stemregio/663261",
+    "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19940609/stemregio/664172",
+    "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19940609/gemeenten",
+    "https://www.rug.nl/research/dnpp/verkiezingen/europees-parlement/europese-verkiezingen-van-9-juni-1994",
+    "https://www.rug.nl/research/dnpp/verkiezingen/europees-parlement/europese-verkiezingen-1994",
+    "https://www.parlement.com/verkiezingen-en-zetelverdeling-europees-parlement-1994-nederland",
+    "https://results.elections.europa.eu/data-sheets/json/1994-1999/election-results/nl.json",
+    "https://results.elections.europa.eu/data-sheets/csv/1994-1999/election-results/parties.csv",
+    "https://nl.wikipedia.org/wiki/Special:PermanentLink/70116718",
+    "https://en.wikipedia.org/wiki/Special:PermanentLink/1366126906",
+    "https://nl.wikipedia.org/wiki/Special:PermanentLink/68300076",
+    "https://publications.europa.eu/resource/cellar/6718f7c1-a055-4180-9c27-14a016690baf.0004.01/DOC_1",
+    "https://www.europarl.europa.eu/meps/en/directory/4"
   ],
   "elections": {
     "nl:election:european-parliament:2019": {
@@ -1189,6 +1203,144 @@
           "source": "https://nl.wikipedia.org/wiki/Special:PermanentLink/70818103",
           "checked_on": "2026-12-31",
           "comment": "The initial positions follow the national list allocations and two reported preference changes. The official register and the European Parliament credential decision corroborate all 31 names. Individual vote totals and the original Dutch declaration remain unverified."
+        }
+      ]
+    },
+    "nl:election:european-parliament:1994": {
+      "election_date": "1994-06-09",
+      "list_vote_target": "candidate",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 11618677,
+      "voters": 4146730,
+      "turnout_percent": 35.69,
+      "valid_ballots": 4133557,
+      "invalid_ballots": 13173,
+      "candidate_basis": "unverified",
+      "electoral_districts": 1,
+      "seats": 31,
+      "districts": {
+        "1": {
+          "name": "Nederland",
+          "allocated_seats": 31,
+          "elected_candidates": 31,
+          "turnout_denominator": 11618677,
+          "voters": 4146730,
+          "turnout_percent": 35.69,
+          "valid_ballots": 4133557
+        }
+      },
+      "results": {
+        "source": "https://www.verkiezingsuitslagen.nl/uitslag/verkiezing/EP19940609/stemregio/663261",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "CDA",
+            "kind": "party_or_association",
+            "list_number": 1,
+            "votes": 1271855,
+            "seats": 10
+          },
+          {
+            "name": "PvdA",
+            "kind": "party_or_association",
+            "list_number": 2,
+            "votes": 945869,
+            "seats": 8
+          },
+          {
+            "name": "VVD",
+            "kind": "party_or_association",
+            "list_number": 3,
+            "votes": 740443,
+            "seats": 6
+          },
+          {
+            "name": "D66",
+            "kind": "party_or_association",
+            "list_number": 4,
+            "votes": 481843,
+            "seats": 4
+          },
+          {
+            "name": "SGP/GPV/RPF",
+            "kind": "party_or_association",
+            "list_number": 5,
+            "votes": 322793,
+            "seats": 2
+          },
+          {
+            "name": "Een Betere Toekomst",
+            "kind": "party_or_association",
+            "list_number": 6,
+            "votes": 11547,
+            "seats": 0
+          },
+          {
+            "name": "SP",
+            "kind": "party_or_association",
+            "list_number": 7,
+            "votes": 55311,
+            "seats": 0
+          },
+          {
+            "name": "De Groenen",
+            "kind": "party_or_association",
+            "list_number": 8,
+            "votes": 97206,
+            "seats": 0
+          },
+          {
+            "name": "Lijst de Groen",
+            "kind": "party_or_association",
+            "list_number": 9,
+            "votes": 8844,
+            "seats": 0
+          },
+          {
+            "name": "Centrumdemocraten",
+            "kind": "party_or_association",
+            "list_number": 10,
+            "votes": 43299,
+            "seats": 0
+          },
+          {
+            "name": "GROENLINKS",
+            "kind": "party_or_association",
+            "list_number": 11,
+            "votes": 154547,
+            "seats": 1
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "turnout_percent",
+          "checked_on": "2026-12-31",
+          "comment": "The DNPP table gives 35.6%. Dividing the Kiesraad voter count by the electorate gives 35.69% to two decimal places, matching the European Parliament turnout file.",
+          "source": "https://www.rug.nl/research/dnpp/verkiezingen/europees-parlement/europese-verkiezingen-1994"
+        },
+        {
+          "field": "candidate_basis",
+          "checked_on": "2026-12-31",
+          "comment": "The Kiesraad return covers eleven lists. It gives no individual results or count of candidates. The original nominations remain unverified.",
+          "source": "https://www.verkiezingsuitslagen.nl/verkiezingen/detail/EP19940609"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "List numbers follow the published ballot order, corroborated by the DNPP list of lead candidates. Labels use the Kiesraad national return. The original ballot remains unverified.",
+          "source": "https://nl.wikipedia.org/wiki/Special:PermanentLink/70116718"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "The national return gives 31 seats. Annex 1 to the European Parliament decision lists 30 Dutch mandates as of 25 October. All individual awards await verification against the Dutch declaration.",
+          "source": "https://publications.europa.eu/resource/cellar/6718f7c1-a055-4180-9c27-14a016690baf.0004.01/DOC_1"
         }
       ]
     }

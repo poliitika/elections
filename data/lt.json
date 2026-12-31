@@ -290,9 +290,30 @@
     "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai4938.html",
     "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai5084.html",
     "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai4870.html",
-    "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai5041.html"
+    "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai5041.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/rezultatai_daugiamand_apygardose1turas.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/404_lt/KandidatuSarasai/index.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai/index.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rinkimu_diena/index.html",
+    "https://results.elections.europa.eu/data-sheets/json/2009-2014/election-results/lt.json",
+    "https://www.europarl.europa.eu/ftu/pdf/en/FTU_1.3.4.pdf",
+    "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3565.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3583.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3574.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3566.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3585.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3572.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3560.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3611.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3567.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3553.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3557.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3573.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3616.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3612.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3570.html"
   ],
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "elections": {
     "lt:election:parliament:2024": {
       "election_date": "2024-10-13",
@@ -1955,6 +1976,178 @@
           "checked_on": "2026-12-30",
           "comment": "Article 11 establishes one national constituency. We use 1 as its local key. VRK reports the results by municipality and polling district.",
           "source": "https://aceproject.org/ero-en/regions/europe/LT/republic-of-lithuania-law-on-elections-to-the-2"
+        }
+      ]
+    },
+    "lt:election:european-parliament:2009": {
+      "election_date": "2009-06-07",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 2692397,
+      "voters": 564803,
+      "turnout_percent": 20.98,
+      "valid_ballots": 550017,
+      "candidates": 262,
+      "invalid_ballots": 14786,
+      "electoral_districts": 1,
+      "voting_districts": 2035,
+      "candidate_basis": "stood",
+      "seats": 12,
+      "districts": {
+        "1": {
+          "name": "Lietuva",
+          "elected_candidates": 12,
+          "turnout_denominator": 2692397,
+          "voters": 564803,
+          "turnout_percent": 20.98,
+          "valid_ballots": 550017,
+          "candidates": 262
+        }
+      },
+      "results": {
+        "source": "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/rezultatai_daugiamand_apygardose1turas.html",
+        "candidates_source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/404_lt/KandidatuSarasai/index.html",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Tautos prisikėlimo partija",
+            "kind": "party",
+            "list_number": 1,
+            "votes": 5717,
+            "seats": 0,
+            "candidates": 10
+          },
+          {
+            "name": "\"FRONTO\" PARTIJA",
+            "kind": "party",
+            "list_number": 2,
+            "votes": 13341,
+            "seats": 0,
+            "candidates": 11
+          },
+          {
+            "name": "Partija Tvarka ir teisingumas",
+            "kind": "party",
+            "list_number": 3,
+            "votes": 67237,
+            "seats": 2,
+            "candidates": 24
+          },
+          {
+            "name": "Lietuvos socialdemokratų partija",
+            "kind": "party",
+            "list_number": 4,
+            "votes": 102347,
+            "seats": 3,
+            "candidates": 24
+          },
+          {
+            "name": "Žemaičių partija",
+            "kind": "party",
+            "list_number": 5,
+            "votes": 6961,
+            "seats": 0,
+            "candidates": 8
+          },
+          {
+            "name": "Lietuvos centro partija",
+            "kind": "party",
+            "list_number": 6,
+            "votes": 17004,
+            "seats": 0,
+            "candidates": 19
+          },
+          {
+            "name": "Lietuvos Respublikos liberalų sąjūdis",
+            "kind": "party",
+            "list_number": 7,
+            "votes": 40502,
+            "seats": 1,
+            "candidates": 24
+          },
+          {
+            "name": "Lietuvos lenkų rinkimų akcija",
+            "kind": "party",
+            "list_number": 8,
+            "votes": 46293,
+            "seats": 1,
+            "candidates": 24
+          },
+          {
+            "name": "Pilietinės demokratijos partija",
+            "kind": "party",
+            "list_number": 9,
+            "votes": 7425,
+            "seats": 0,
+            "candidates": 8
+          },
+          {
+            "name": "Krikščionių konservatorių socialinė sąjunga",
+            "kind": "party",
+            "list_number": 10,
+            "votes": 16108,
+            "seats": 0,
+            "candidates": 10
+          },
+          {
+            "name": "Tėvynės sąjunga - Lietuvos krikščionys demokratai",
+            "kind": "party",
+            "list_number": 11,
+            "votes": 147756,
+            "seats": 4,
+            "candidates": 24
+          },
+          {
+            "name": "Darbo partija",
+            "kind": "party",
+            "list_number": 12,
+            "votes": 48368,
+            "seats": 1,
+            "candidates": 21
+          },
+          {
+            "name": "Tautinė partija LIETUVOS KELIAS",
+            "kind": "party",
+            "list_number": 13,
+            "votes": 1568,
+            "seats": 0,
+            "candidates": 9
+          },
+          {
+            "name": "Liberalų ir centro sąjunga",
+            "kind": "party",
+            "list_number": 14,
+            "votes": 19105,
+            "seats": 0,
+            "candidates": 24
+          },
+          {
+            "name": "Lietuvos valstiečių liaudininkų sąjunga",
+            "kind": "party",
+            "list_number": 15,
+            "votes": 10285,
+            "seats": 0,
+            "candidates": 22
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "districts",
+          "source": "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/rezultatai_daugiamand_apygardose1turas.html",
+          "checked_on": "2026-12-31",
+          "comment": "VRK assigned all 12 seats in a single national count. We use 1 as the district key. The 60 municipal totals are reporting units."
+        },
+        {
+          "field": "candidates",
+          "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/404_lt/KandidatuSarasai/index.html",
+          "checked_on": "2026-12-31",
+          "comment": "The register and the preference tables omit positions 8 and 12 on list 2 and position 8 on list 5. The 262 entries retain their original numbers. The reason for the gaps is unverified."
         }
       ]
     }

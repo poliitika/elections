@@ -41,9 +41,24 @@
     "https://arquivo.pt/wayback/20240617145121id_/https://volby.statistics.sk/ep/ep2014/EP-dv/Tabulka5_sk.html",
     "https://arquivo.pt/wayback/20240617180630id_/https://volby.statistics.sk/opendata/eup/2014/EUP_2014_tab04.csv",
     "https://arquivo.pt/wayback/20240617180620id_/https://volby.statistics.sk/opendata/eup/2014/EUP_2014_tab02.csv",
-    "https://arquivo.pt/wayback/20240617180625id_/https://volby.statistics.sk/opendata/eup/2014/EUP_2014_tab03.csv"
+    "https://arquivo.pt/wayback/20240617180625id_/https://volby.statistics.sk/opendata/eup/2014/EUP_2014_tab03.csv",
+    "https://static.slov-lex.sk/static/SK/ZZ/2003/331/20090401.html",
+    "https://web.archive.org/web/20211021234950id_/https://volby.statistics.sk/ep/ep2009/files/metodika.pdf",
+    "https://web.archive.org/web/20221202031857id_/https://volby.statistics.sk/ep/ep2009/info/koalicie08c7.html?lang=sk",
+    "https://web.archive.org/web/20210108230014id_/https://volby.statistics.sk/ep/ep2009/info/regkand_slov.html",
+    "https://web.archive.org/web/20150317021023id_/http://volby.statistics.sk:80/ep/ep2009/sr/tab108c7.html?lang=sk",
+    "https://web.archive.org/web/20150317021003id_/http://volby.statistics.sk:80/ep/ep2009/obvod/tab208c7.html?lang=sk",
+    "https://web.archive.org/web/20150317021013id_/http://volby.statistics.sk:80/ep/ep2009/okres/tab208c7.html?lang=sk",
+    "https://web.archive.org/web/20141020085833id_/http://volby.statistics.sk/ep/ep2009/sr/tab308c7.html?lang=sk",
+    "https://web.archive.org/web/20150317021008id_/http://volby.statistics.sk:80/ep/ep2009/obvod/tab908c7.html?lang=sk",
+    "https://web.archive.org/web/20150317021018id_/http://volby.statistics.sk:80/ep/ep2009/okres/tab908c7.html?lang=sk",
+    "https://web.archive.org/web/20240308103836id_/https://volby.statistics.sk/opendata/eup/2009/EUP_2009_tab09.csv",
+    "https://web.archive.org/web/20150317021034id_/http://volby.statistics.sk:80/ep/ep2009/sr/tab408c7.html?lang=sk",
+    "https://web.archive.org/web/20150317021040id_/http://volby.statistics.sk:80/ep/ep2009/sr/tab5c719.html",
+    "https://web.archive.org/web/20150317021044id_/http://volby.statistics.sk:80/ep/ep2009/sr/tab608c7.html?lang=sk",
+    "https://web.archive.org/web/20150317021049id_/http://volby.statistics.sk:80/ep/ep2009/sr/tab708c7.html?lang=sk"
   ],
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "elections": {
     "sk:election:european-parliament:2014": {
       "election_date": "2014-05-24",
@@ -907,6 +922,194 @@
           "checked_on": "2026-12-30",
           "comment": "The ministry published 308 registered positions. List 7 withdrew all 15 entries and position 15 on list 1 withdrew. The commission retained list 7 with zero credited votes.",
           "source": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/WEP24_ZmenyKL.pdf"
+        }
+      ]
+    },
+    "sk:election:european-parliament:2009": {
+      "election_date": "2009-06-06",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 4345773,
+      "voters": 853533,
+      "turnout_percent": 19.64,
+      "valid_envelopes": 852517,
+      "valid_ballots": 826782,
+      "candidates": 184,
+      "candidate_basis": "registered",
+      "electoral_districts": 1,
+      "voting_districts": 5906,
+      "seats": 13,
+      "districts": {
+        "1": {
+          "name": "Slovenská republika",
+          "allocated_seats": 13,
+          "elected_candidates": 13,
+          "turnout_denominator": 4345773,
+          "voters": 853533,
+          "turnout_percent": 19.64,
+          "valid_envelopes": 852517,
+          "valid_ballots": 826782,
+          "candidates": 184
+        }
+      },
+      "results": {
+        "source": "https://web.archive.org/web/20141020085833id_/http://volby.statistics.sk/ep/ep2009/sr/tab308c7.html?lang=sk",
+        "candidates_source": "https://web.archive.org/web/20221202031857id_/https://volby.statistics.sk/ep/ep2009/info/koalicie08c7.html?lang=sk",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Ľudová strana - Hnutie za demokratické Slovensko",
+            "kind": "party",
+            "list_number": 1,
+            "votes": 74241,
+            "seats": 1,
+            "candidates": 13
+          },
+          {
+            "name": "Sloboda a Solidarita",
+            "kind": "party",
+            "list_number": 2,
+            "votes": 39016,
+            "seats": 0,
+            "candidates": 13
+          },
+          {
+            "name": "SMER - sociálna demokracia",
+            "kind": "party",
+            "list_number": 3,
+            "votes": 264722,
+            "seats": 5,
+            "candidates": 13
+          },
+          {
+            "name": "Strana zelených",
+            "kind": "party",
+            "list_number": 4,
+            "votes": 17482,
+            "seats": 0,
+            "candidates": 13
+          },
+          {
+            "name": "Slovenská demokratická a kresťanská únia - Demokratická strana",
+            "kind": "party",
+            "list_number": 5,
+            "votes": 140426,
+            "seats": 2,
+            "candidates": 12
+          },
+          {
+            "name": "Demokratická strana",
+            "kind": "party",
+            "list_number": 6,
+            "votes": 2398,
+            "seats": 0,
+            "candidates": 12
+          },
+          {
+            "name": "MISIA 21 - Hnutie kresťanskej solidarity",
+            "kind": "party",
+            "list_number": 7,
+            "votes": 3515,
+            "seats": 0,
+            "candidates": 1
+          },
+          {
+            "name": "Agrárna strana vidieka",
+            "kind": "party",
+            "list_number": 8,
+            "votes": 3721,
+            "seats": 0,
+            "candidates": 4
+          },
+          {
+            "name": "Konzervatívni demokrati Slovenska - Občianska konzervatívna strana",
+            "kind": "alliance",
+            "list_number": 9,
+            "votes": 17409,
+            "seats": 0,
+            "candidates": 13
+          },
+          {
+            "name": "Strana maďarskej koalície - Magyar Koalíció Pártja",
+            "kind": "party",
+            "list_number": 10,
+            "votes": 93750,
+            "seats": 2,
+            "candidates": 13
+          },
+          {
+            "name": "Komunistická strana Slovenska",
+            "kind": "party",
+            "list_number": 11,
+            "votes": 13643,
+            "seats": 0,
+            "candidates": 12
+          },
+          {
+            "name": "Slovenská národná strana",
+            "kind": "party",
+            "list_number": 13,
+            "votes": 45960,
+            "seats": 1,
+            "candidates": 13
+          },
+          {
+            "name": "LIGA, občiansko-liberálna strana",
+            "kind": "party",
+            "list_number": 14,
+            "votes": 2373,
+            "seats": 0,
+            "candidates": 13
+          },
+          {
+            "name": "Strana demokratickej ľavice",
+            "kind": "party",
+            "list_number": 15,
+            "votes": 5158,
+            "seats": 0,
+            "candidates": 13
+          },
+          {
+            "name": "Slobodné Fórum",
+            "kind": "party",
+            "list_number": 16,
+            "votes": 13063,
+            "seats": 0,
+            "candidates": 13
+          },
+          {
+            "name": "Kresťanskodemokratické hnutie",
+            "kind": "party",
+            "list_number": 17,
+            "votes": 89905,
+            "seats": 2,
+            "candidates": 13
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "valid_envelopes",
+          "checked_on": "2026-12-31",
+          "source": "https://web.archive.org/web/20150317021023id_/http://volby.statistics.sk:80/ep/ep2009/sr/tab108c7.html?lang=sk",
+          "comment": "Of 853,533 participants, 852,517 returned an envelope. The difference of 25,735 between returned envelopes and valid votes does not establish a count of physical invalid papers."
+        },
+        {
+          "field": "candidates",
+          "checked_on": "2026-12-31",
+          "source": "https://web.archive.org/web/20210108230014id_/https://volby.statistics.sk/ep/ep2009/info/regkand_slov.html",
+          "comment": "The register reports 184 candidates and displays the first 150. The preference return adds all 13 positions on list 17. Individual status remains unverified for positions 6–13 on list 15 and the 13 positions on list 16. The count covers registrations."
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "source": "https://web.archive.org/web/20221202031857id_/https://volby.statistics.sk/ep/ep2009/info/koalicie08c7.html?lang=sk",
+          "comment": "The official list index and results both skip number 12. The reason remains unverified. We kept the original numbers of the 16 participating lists."
         }
       ]
     }

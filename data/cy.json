@@ -1,6 +1,6 @@
 {
   "country_code": "cy",
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "sources": [
     "https://arquivo.pt/wayback/20240617182046id_/http://www.cylaw.org/nomoi/enop/non-ind/2004_1_10/full.html",
     "https://arquivo.pt/wayback/20241026132249id_/http://www.cylaw.org/nomoi/enop/non-ind/1979_1_72/full.html",
@@ -54,7 +54,18 @@
     "https://www.sigmalive.com/news/politics/1229374/afta-einai-ta-telika-apotelesmata-gia-tis-euroekloges",
     "https://www.sigmalive.com/news/politics/569851/live-anakiryxthikan-oi-eksi-eurovouleftes-ta-pososta-ton-kommaton",
     "https://www.sigmalive.com/news/politics/570084/aftoi-einai-oi-eksi-neoeklegentes-eurovouleftes-tis-kd",
-    "https://www.sigmalive.com/news/politics/euroekloges/565971/euroekloges-ypovlithikan-oi-72-ypopsifiotites"
+    "https://www.sigmalive.com/news/politics/euroekloges/565971/euroekloges-ypovlithikan-oi-72-ypopsifiotites",
+    "https://results.elections.moi.gov.cy/greek/european_elections_2009_58/islandwide",
+    "https://www.data.gov.cy/el/dataset/episima-apotelesmata-eyroeklogon-2009",
+    "https://www.data.gov.cy/sites/default/files/%CE%95%CF%85%CF%81%CF%89%CE%B5%CE%BA%CE%BB%CE%BF%CE%B3%CE%AD%CF%82%202009%20-%20results.txt",
+    "https://results.elections.moi.gov.cy/english/european_elections_2009_58/islandwide",
+    "https://archive.cyprus-mail.com/2009/05/15/candidates-register-for-euro-election/",
+    "https://archive.cyprus-mail.com/2009/06/05/ready-to-vote/",
+    "https://archive.cyprus-mail.com/2009/06/05/we-don-t-know-where-to-vote/",
+    "https://archive.cyprus-mail.com/2009/06/10/beach-was-not-the-only-factor-in-low-poll-turnout/",
+    "https://archive.cyprus-mail.com/2009/06/10/crossroads-for-diko/",
+    "https://results.elections.europa.eu/data-sheets/json/2009-2014/election-results/cy.json",
+    "https://results.elections.europa.eu/data-sheets/csv/2009-2014/election-results/parties.csv"
   ],
   "elections": {
     "cy:election:european-parliament:2014": {
@@ -476,6 +487,131 @@
           "comment": "The Reporter preference table gives 65 fewer votes for the successful independent than the Ministry return. We use the Ministry total. The difference remains unexplained.",
           "checked_on": "2026-12-30",
           "source": "https://reporter.com.cy/article/2024/6/10/780072/auta-einai-ta-telika-apotelesmata-ton-euroeklogon/"
+        }
+      ]
+    },
+    "cy:election:european-parliament:2009": {
+      "election_date": "2009-06-06",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 526060,
+      "voters": 312479,
+      "turnout_percent": 59.4,
+      "valid_ballots": 306325,
+      "candidates": 47,
+      "invalid_ballots": 6154,
+      "electoral_districts": 1,
+      "candidate_basis": "stood",
+      "seats": 6,
+      "districts": {
+        "0": {
+          "name": "ΠΑΓΚΥΠΡΙΑ",
+          "elected_candidates": 6,
+          "turnout_denominator": 526060,
+          "voters": 312479,
+          "turnout_percent": 59.4,
+          "valid_ballots": 306325,
+          "candidates": 47
+        }
+      },
+      "results": {
+        "source": "https://results.elections.moi.gov.cy/greek/european_elections_2009_58/islandwide",
+        "candidates_source": "https://archive.cyprus-mail.com/2009/05/15/candidates-register-for-euro-election/",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "ΔΗΜΟΚΡΑΤΙΚΟΣ ΣΥΝΑΓΕΡΜΟΣ (ΔΗ.ΣΥ)",
+            "kind": "party_or_association",
+            "votes": 109209,
+            "seats": 2,
+            "candidates": 6
+          },
+          {
+            "name": "ΑΚΕΛ-ΑΡΙΣΤΕΡΑ-ΝΕΕΣ ΔΥΝΑΜΕΙΣ",
+            "kind": "party_or_association",
+            "votes": 106922,
+            "seats": 2,
+            "candidates": 6
+          },
+          {
+            "name": "ΔΗΜΟΚΡΑΤΙΚΟ ΚΟΜΜΑ (ΔΗ.ΚΟ)",
+            "kind": "party_or_association",
+            "votes": 37625,
+            "seats": 1,
+            "candidates": 6
+          },
+          {
+            "name": "ΕΔΕΚ ΚΙΝΗΜΑ ΣΟΣΙΑΛΔΗΜΟΚΡΑΤΩΝ",
+            "kind": "party_or_association",
+            "votes": 30169,
+            "seats": 1,
+            "candidates": 6
+          },
+          {
+            "name": "ΕΥΡΩΠΑΪΚΟ ΚΟΜΜΑ (ΕΥΡΩ.ΚΟ)",
+            "kind": "party_or_association",
+            "votes": 12630,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "ΚΙΝΗΜΑ ΟΙΚΟΛΟΓΩΝ ΠΕΡΙΒΑΛΛΟΝΤΙΣΤΩΝ",
+            "kind": "party_or_association",
+            "votes": 4602,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "ΚΙΝΗΜΑ ΕΠΑΝΕΝΩΣΗΣ ΚΥΠΡΟΥ",
+            "kind": "party_or_association",
+            "votes": 1139,
+            "seats": 0,
+            "candidates": 4
+          },
+          {
+            "name": "ΕΘΝΙΚΟ ΛΑΪΚΟ ΜΕΤΩΠΟ (Ε.ΛΑ.Μ)",
+            "kind": "party_or_association",
+            "votes": 663,
+            "seats": 0,
+            "candidates": 2
+          }
+        ],
+        "independents": {
+          "votes": 3366,
+          "seats": 0,
+          "candidates": 5
+        }
+      },
+      "flags": [
+        {
+          "field": "invalid_ballots",
+          "checked_on": "2026-12-31",
+          "comment": "The total combines 4,226 invalid and 1,928 blank ballots. The 122 challenged ballots accepted as valid already count toward the valid vote.",
+          "source": "https://www.data.gov.cy/sites/default/files/%CE%95%CF%85%CF%81%CF%89%CE%B5%CE%BA%CE%BB%CE%BF%CE%B3%CE%AD%CF%82%202009%20-%20results.txt"
+        },
+        {
+          "field": "voters",
+          "checked_on": "2026-12-31",
+          "comment": "The Ministry gives 306,230 plus 6,249 voters. Centre absence figures exclude only the first component from the electorate. The national and six area figures exclude both.",
+          "source": "https://www.data.gov.cy/sites/default/files/%CE%95%CF%85%CF%81%CF%89%CE%B5%CE%BA%CE%BB%CE%BF%CE%B3%CE%AD%CF%82%202009%20-%20results.txt"
+        },
+        {
+          "field": "turnout_percent",
+          "checked_on": "2026-12-31",
+          "comment": "The Ministry and European Parliament give 59.40%. The report of the six initial awards gives 59.64%.",
+          "source": "https://archive.cyprus-mail.com/2009/06/10/beach-was-not-the-only-factor-in-low-poll-turnout/"
+        },
+        {
+          "field": "candidates",
+          "checked_on": "2026-12-31",
+          "comment": "The 14 May registrations comprise 42 candidates on eight lists and five independents. The printed ballot and individual positions remain unverified.",
+          "source": "https://archive.cyprus-mail.com/2009/05/15/candidates-register-for-euro-election/"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "The national return gives the votes for each list and independent. The report of the final announcement identifies all six initial winners. Three preference counts remain unverified.",
+          "source": "https://archive.cyprus-mail.com/2009/06/10/beach-was-not-the-only-factor-in-low-poll-turnout/"
         }
       ]
     }

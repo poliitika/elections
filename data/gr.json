@@ -1,6 +1,6 @@
 {
   "country_code": "gr",
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "sources": [
     "https://ekloges-prev.singularlogic.eu/2019/dyn/e/21.js",
     "https://ekloges-prev.singularlogic.eu/2019/dyn/e/ep_1.js",
@@ -134,9 +134,258 @@
     "https://ekloges-prev.singularlogic.eu/may2014/stat/e/cd_0.js",
     "https://ekloges-prev.singularlogic.eu/may2014/dyn/e/epik_ec_1.js",
     "https://ekloges-prev.singularlogic.eu/may2014/dyn/e/21.js",
-    "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv"
+    "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv",
+    "https://ekloges-prev.singularlogic.eu/e2009/pages/index.html",
+    "https://api.et.gr/apiLAW/1/1981/1180/pdf",
+    "https://api.et.gr/apiLAW/1/1994/2196/pdf",
+    "https://api.et.gr/apiFEK/2/2009/1004/pdf",
+    "https://ekloges-prev.singularlogic.eu/e2009/pages/epikratia_data.html",
+    "https://ekloges-prev.singularlogic.eu/e2009/stat/ep_party.js",
+    "https://ekloges-prev.singularlogic.eu/e2009/dyn/epik.js",
+    "https://ekloges-prev.singularlogic.eu/e2009/dyn/ep_1.js",
+    "https://ekloges-prev.singularlogic.eu/e2009/dyn/party_1.js",
+    "https://results.elections.europa.eu/data-sheets/csv/2009-2014/election-results/parties.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/2009-2014/election-results/results-parties/results-parties-el.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/2009-2014/election-results/seats-breakdown-parties/el.csv",
+    "https://www.protothema.gr/naked-city/genikes-eidiseis/article/32310/ypopshfioi-eyroboyleytes-toy-pasok/",
+    "https://www.protothema.gr/naked-city/genikes-eidiseis/article/32300/h-m-giannakoy-epikefalhs-toy-eyropshfodeltioy-ths-nd/",
+    "https://www.protothema.gr/naked-city/genikes-eidiseis/article/30916/kke-o-th-pafilhs-epikefalhs-toy-eyropshfodeltioy/",
+    "https://www.protothema.gr/naked-city/genikes-eidiseis/article/31634/anakoinothhke-to-eyropshfodeltio-toy-syn/",
+    "https://www.protothema.gr/naked-city/genikes-eidiseis/article/31780/h-n-tzabella-epikefalhs-sto-pshfodeltio-toy-laos/",
+    "https://www.protothema.gr/naked-city/genikes-eidiseis/article/31779/to-eyropshfodeltio-ton-oikologon-prasinon/",
+    "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/",
+    "https://www.protothema.gr/naked-city/genikes-eidiseis/article/34811/oi-eklegmenoi-ellhnes-eyroboyleytes/"
   ],
   "elections": {
+    "gr:election:european-parliament:2009": {
+      "election_date": "2009-06-07",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 10014795,
+      "voters": 5261749,
+      "turnout_percent": 52.54,
+      "valid_ballots": 5127896,
+      "invalid_ballots": 133853,
+      "electoral_districts": 1,
+      "candidate_basis": "unverified",
+      "voting_districts": 20532,
+      "seats": 22,
+      "districts": {
+        "1": {
+          "name": "Επικράτεια",
+          "elected_candidates": 22,
+          "turnout_denominator": 10014795,
+          "voters": 5261749,
+          "turnout_percent": 52.54,
+          "valid_ballots": 5127896
+        }
+      },
+      "results": {
+        "source": "https://ekloges-prev.singularlogic.eu/e2009/dyn/epik.js",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Νέα Δημοκρατία",
+            "kind": "party_or_association",
+            "votes": 1656085,
+            "seats": 8,
+            "candidates": 22
+          },
+          {
+            "name": "ΠΑ.ΣΟ.Κ",
+            "kind": "party_or_association",
+            "votes": 1879229,
+            "seats": 8,
+            "candidates": 22
+          },
+          {
+            "name": "Κ.Κ.Ε.",
+            "kind": "party_or_association",
+            "votes": 428151,
+            "seats": 2,
+            "candidates": 22
+          },
+          {
+            "name": "ΣΥ.ΡΙΖ.Α",
+            "kind": "party_or_association",
+            "votes": 240971,
+            "seats": 1,
+            "candidates": 22
+          },
+          {
+            "name": "ΛΑ.Ο.Σ",
+            "kind": "party_or_association",
+            "votes": 366616,
+            "seats": 2,
+            "candidates": 22
+          },
+          {
+            "name": "ΟΙΚΟΛΟΓΟΙ ΠΡΑΣΙΝΟΙ",
+            "kind": "party_or_association",
+            "votes": 178960,
+            "seats": 1,
+            "candidates": 22
+          },
+          {
+            "name": "Δράση",
+            "kind": "party_or_association",
+            "votes": 38908,
+            "seats": 0
+          },
+          {
+            "name": "Πανελλήνιο Μακεδονικό Μέτωπο",
+            "kind": "party_or_association",
+            "votes": 65141,
+            "seats": 0
+          },
+          {
+            "name": "Α.Σ.Κ.Ε.",
+            "kind": "party_or_association",
+            "votes": 5618,
+            "seats": 0
+          },
+          {
+            "name": "Κόμμα Φιλελευθέρων",
+            "kind": "party_or_association",
+            "votes": 6489,
+            "seats": 0
+          },
+          {
+            "name": "Δημ. Βεργής ΕΛΛΗΝΕΣ ΟΙΚΟΛΟΓΟΙ",
+            "kind": "party_or_association",
+            "votes": 31165,
+            "seats": 0
+          },
+          {
+            "name": "Εργατικό Επαναστικό Κόμμα (ΕΕΚ Τροτσκιστές)",
+            "kind": "party_or_association",
+            "votes": 6042,
+            "seats": 0
+          },
+          {
+            "name": "φιλελεύθερη συμμαχία",
+            "kind": "party_or_association",
+            "votes": 4319,
+            "seats": 0
+          },
+          {
+            "name": "Ενωση Κεντρώων",
+            "kind": "party_or_association",
+            "votes": 19686,
+            "seats": 0
+          },
+          {
+            "name": "Λαικός Σύνδεσμος - Χρυσή Αυγή",
+            "kind": "party_or_association",
+            "votes": 23609,
+            "seats": 0
+          },
+          {
+            "name": "Κοινωνία",
+            "kind": "party_or_association",
+            "votes": 7928,
+            "seats": 0
+          },
+          {
+            "name": "ΜΑΡΞΙΣΤΙΚΟ-ΛΕΝΙΝΙΣΤΙΚΟ ΚΚΕ",
+            "kind": "party_or_association",
+            "votes": 13138,
+            "seats": 0
+          },
+          {
+            "name": "Ευρωπαϊκή Ελεύθερη Συμμαχία – Ουράνιο Τόξο",
+            "kind": "party_or_association",
+            "votes": 4512,
+            "seats": 0
+          },
+          {
+            "name": "Κόμμα Ελλήνων Κυνηγών (Φύση - Κυνήγι - Ψάρεμα - Παράδοση)",
+            "kind": "party_or_association",
+            "votes": 64824,
+            "seats": 0
+          },
+          {
+            "name": "Αντικαπιταλιστική Αριστερή Συνεργασία (ΑΝΤ.ΑΡ.ΣΥ.Α.)",
+            "kind": "party_or_association",
+            "votes": 21988,
+            "seats": 0
+          },
+          {
+            "name": "Ο.Α.Κ.Κ.Ε. Οργάνωση για την Ανασυγκρότηση του ΚΚΕ",
+            "kind": "party_or_association",
+            "votes": 2797,
+            "seats": 0
+          },
+          {
+            "name": "Οικολόγοι Ελλάδας",
+            "kind": "party_or_association",
+            "votes": 33292,
+            "seats": 0
+          },
+          {
+            "name": "Ελληνική Ενότητα",
+            "kind": "party_or_association",
+            "votes": 3001,
+            "seats": 0
+          },
+          {
+            "name": "Ελληνικό Κίνημα Αμεσης Δημοκρατίας",
+            "kind": "party_or_association",
+            "votes": 7934,
+            "seats": 0
+          },
+          {
+            "name": "Λ.ε.υ.κ.ό",
+            "kind": "party_or_association",
+            "votes": 10488,
+            "seats": 0
+          },
+          {
+            "name": "Πατριωτικό Ανθρωπιστικό Κίνημα (ΠΑ.ΝΑ.Κ)",
+            "kind": "party_or_association",
+            "votes": 800,
+            "seats": 0
+          },
+          {
+            "name": "Κόμμα Νέων",
+            "kind": "party_or_association",
+            "votes": 6205,
+            "seats": 0
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "candidate_basis",
+          "checked_on": "2026-12-31",
+          "comment": "The six lists that won seats each announced 22 candidates. The Ministry gives votes and seats for all 27 lists. We could not verify the sizes of the other 21 lists or the national candidate total.",
+          "source": "https://ekloges-prev.singularlogic.eu/e2009/dyn/epik.js"
+        },
+        {
+          "field": "invalid_ballots",
+          "checked_on": "2026-12-31",
+          "comment": "The Ministry records 72,919 invalid ballots and 60,934 blank ballots separately.",
+          "source": "https://ekloges-prev.singularlogic.eu/e2009/dyn/epik.js"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "List labels follow the Ministry display order. Official ballot numbers remain unverified.",
+          "source": "https://ekloges-prev.singularlogic.eu/e2009/stat/ep_party.js"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "The European Parliament reports 32.29% for EL01. The Ministry counts 1,656,085 votes out of 5,127,896, which rounds to 32.30%. Both sources give eight seats.",
+          "source": "https://results.elections.europa.eu/data-sheets/csv/2009-2014/election-results/results-parties/results-parties-el.csv"
+        }
+      ]
+    },
     "gr:election:european-parliament:2014": {
       "election_date": "2014-05-25",
       "list_vote_target": "list",

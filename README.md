@@ -153,23 +153,27 @@ Czech turnout counts voters issued official envelopes. In Luxembourg, 203,772 va
 
 ## European Parliament in 2009
 
-The [27-country inventory](docs/EP-2009.md) covers all 736 initial seats. We verified 300 winners across [Estonia](#estonia) and the 15 countries below. The later allocation under the Lisbon Treaty is separate.
+The [27-country inventory](docs/EP-2009.md) covers all 736 initial seats. We verified 353 winners across [Estonia](#estonia) and the 19 countries below. The later allocation under the Lisbon Treaty is separate.
 
 | Country | Poll | Voters | Valid ballots | Candidates | Seats | Checks |
 | --- | --- | ---: | ---: | ---: | ---: | --- |
 | [Austria](data/at.json) | 7 June | 2,925,132 | 2,864,621 | 272 | 17 | [National returns](docs/AT-EP-2009.md) |
 | [Belgium](data/be.json) | 7 June | 7,014,415 | 6,571,802 | 246 | 22 | [National returns](docs/BE-EP-2009.md) |
+| [Cyprus](data/cy.json) | 6 June | 312,479 | 306,325 | 47 | 6 | [National returns](docs/CY-EP-2009.md) |
 | [Czechia](data/cz.json) | 5–6 June | 2,371,009 | 2,358,934 | 708 | 22 | [National returns](docs/CZ-EP-2009.md) |
 | [Denmark](data/dk.json) | 7 June | 2,415,568 | 2,342,128 | 102 | 13 | [National returns](docs/DK-EP-2009.md) |
 | [Finland](data/fi.json) | 7 June | 1,672,434 | 1,664,831 | 241 | 13 | [National returns](docs/FI-EP-2009.md) |
+| [Greece](data/gr.json) | 7 June | 5,261,749 | 5,127,896 | Unverified | 22 | [National returns](docs/GR-EP-2009.md) |
 | [Hungary](data/hu.json) | 7 June | 2,921,779 | 2,896,179 | 330 | 22 | [National returns](docs/HU-EP-2009.md) |
 | [Ireland](data/ie.json) | 5 June | 1,875,920 | 1,829,313 | 44 | 12 | [National returns](docs/IE-EP-2009.md) |
 | [Latvia](data/lv.json) | 6 June | 797,219 | 777,084 | 186 | 8 | [National returns](docs/LV-EP-2009.md) |
+| [Lithuania](data/lt.json) | 7 June | 564,803 | 550,017 | 262 | 12 | [National returns](docs/LT-EP-2009.md) |
 | [Luxembourg](data/lu.json) | 7 June | 218,423 | 198,364 | 48 | 6 | [National returns](docs/LU-EP-2009.md) |
 | [Malta](data/mt.json) | 6 June | 254,039 | 248,169 | 34 | 5 | [National returns](docs/MT-EP-2009.md) |
 | [Netherlands](data/nl.json) | 4 June | 4,573,743 | 4,553,864 | 289 | 25 | [National returns](docs/NL-EP-2009.md) |
 | [Poland](data/pl.json) | 7 June | 7,497,296 | 7,364,763 | 1,293 | 50 | [National returns](docs/PL-EP-2009.md) |
 | [Portugal](data/pt.json) | 7 June | 3,568,943 | 3,333,195 | 286 | 22 | [National returns](docs/PT-EP-2009.md) |
+| [Slovakia](data/sk.json) | 6 June | 853,533 | 826,782 | 184 | 13 | [National returns](docs/SK-EP-2009.md) |
 | [Slovenia](data/si.json) | 7 June | 482,136 | 463,472 | 81 | 7 | [National returns](docs/SI-EP-2009.md) |
 | [Spain](data/es.json) | 7 June | 15,935,147 | 15,835,767 | 1,750 | 50 | [National returns](docs/ES-EP-2009.md) |
 
@@ -279,6 +283,8 @@ With `jsonschema` installed, run `python3 -B -m unittest discover -s tools` from
 ## License
 
 We selected and reformatted election facts from the Department of Housing, Local Government and Heritage’s [2009](https://data.gov.ie/dataset/2009-european-parliament-election-results) and [2024 European Parliament election results](https://data.gov.ie/dataset/2024-european-parliament-election-results). The department publishes the data under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The same licence applies to adaptations of that material.
+
+For Cyprus in 2009 we summed polling centre returns from the [Ministry of the Interior](https://www.data.gov.cy/el/dataset/episima-apotelesmata-eyroeklogon-2009) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The Cyprus Mail reported the winners and three personal vote totals.
 
 For Belgium we used the Service public fédéral Intérieur / Federale Overheidsdienst Binnenlandse Zaken college returns. For Romania we used the Central Electoral Bureau’s ballot and declaration. For Malta in 2009 we used the University of Malta’s [Malta Elections project](https://www.um.edu.mt/r/projects/maltaelections/elections/mep/elect2009). For later elections we checked the first counts reported by the Times of Malta, the TVM declaration report and the European Parliament’s [election confirmation](https://valletta.europarl.europa.eu/home/meps.html).
 

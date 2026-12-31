@@ -1,6 +1,6 @@
 {
   "country_code": "lu",
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "sources": [
     "https://download.data.public.lu/resources/elections-legislatives-2024-donnees-officielles/20240624-100852/20240617-elec-ue-2024-tableau-resultats-officiels.xlsx",
     "https://download.data.public.lu/resources/liste-des-candidats-pour-les-elections-europeennes-2024/20240606-090022/eur-2024-06-06-07-45-49-345.xml",
@@ -21,7 +21,16 @@
     "https://elections.public.lu/dam-assets/fr/elections-europeennes/2014/resultats-officiels/RECENSEMENT_GENERAL_2014.pdf",
     "https://elections.public.lu/fr/elections-europeennes/2014/resultats.html",
     "https://data.public.lu/api/1/datasets/elections-europeennes-2014-donnees-officieuses/",
-    "https://elections.public.lu/opendata/europeennes/2014/2014-europeennes.xml"
+    "https://elections.public.lu/opendata/europeennes/2014/2014-europeennes.xml",
+    "https://elections.public.lu/fr/elections-europeennes/2009/resultats-officiels.html",
+    "https://elections.public.lu/dam-assets/fr/elections-europeennes/2009/resultats-officiels/recensement_general.pdf",
+    "https://elections.public.lu/fr/elections-europeennes/2009/candidats.html",
+    "https://elections.public.lu/fr/elections-europeennes/2009/resultats/circonscriptions/unique.html",
+    "https://elections.public.lu/fr/elections-europeennes/2009/electeurs-inscrits.html",
+    "https://elections.public.lu/fr/elections-europeennes/2009/bureaux-vote.html",
+    "https://data.legilux.public.lu/file/eli-etat-leg-memorial-2009-38-fr-pdf.pdf",
+    "https://results.elections.europa.eu/data-sheets/json/turnout.json",
+    "https://results.elections.europa.eu/data-sheets/json/2009-2014/election-results/lu.json"
   ],
   "elections": {
     "lu:election:european-parliament:2014": {
@@ -458,6 +467,140 @@
           "source": "https://data.legilux.public.lu/eli/etat/leg/recueil/elections/20230506/fr/pdf",
           "checked_on": "2026-12-30",
           "comment": "Each voter could cast up to six votes across lists. The 1,384,190 votes include 875,064 list votes and 509,126 personal marks."
+        }
+      ]
+    },
+    "lu:election:european-parliament:2009": {
+      "election_date": "2009-06-07",
+      "list_vote_target": "list_or_candidates",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 240669,
+      "voters": 218423,
+      "turnout_percent": 90.76,
+      "valid_ballots": 198364,
+      "invalid_ballots": 20059,
+      "electoral_districts": 1,
+      "voting_districts": 819,
+      "candidates": 48,
+      "candidate_basis": "stood",
+      "seats": 6,
+      "districts": {
+        "1": {
+          "name": "Le Grand-Duché de Luxembourg",
+          "elected_candidates": 6,
+          "turnout_denominator": 240669,
+          "voters": 218423,
+          "turnout_percent": 90.76,
+          "valid_ballots": 198364,
+          "candidates": 48
+        }
+      },
+      "results": {
+        "source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2009/resultats-officiels/recensement_general.pdf",
+        "candidates_source": "https://elections.public.lu/fr/elections-europeennes/2009/candidats.html",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "KPL d'Kommunisten",
+            "kind": "party_or_association",
+            "list_number": 1,
+            "votes": 17304,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "déi gréng",
+            "kind": "party_or_association",
+            "list_number": 2,
+            "votes": 189523,
+            "seats": 1,
+            "candidates": 6
+          },
+          {
+            "name": "ADR Alternativ Demokratesch Reformpartei",
+            "kind": "party_or_association",
+            "list_number": 3,
+            "votes": 83168,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "LSAP D'SOZIALISTEN",
+            "kind": "party_or_association",
+            "list_number": 4,
+            "votes": 219349,
+            "seats": 1,
+            "candidates": 6
+          },
+          {
+            "name": "DP",
+            "kind": "party_or_association",
+            "list_number": 5,
+            "votes": 210107,
+            "seats": 1,
+            "candidates": 6
+          },
+          {
+            "name": "déi Lénk",
+            "kind": "party_or_association",
+            "list_number": 6,
+            "votes": 37929,
+            "seats": 0,
+            "candidates": 6
+          },
+          {
+            "name": "CSV Chrëschtlech Sozial Vollekspartei",
+            "kind": "party_or_association",
+            "list_number": 7,
+            "votes": 353094,
+            "seats": 3,
+            "candidates": 6
+          },
+          {
+            "name": "BIERGERLESCHT",
+            "kind": "party_or_association",
+            "list_number": 8,
+            "votes": 15558,
+            "seats": 0,
+            "candidates": 6
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "turnout_denominator",
+          "checked_on": "2026-12-31",
+          "comment": "The general return on page 5 reports 240,669 registered electors. The 1 June roll totals 240,676 and the election-night count reports 240,673.",
+          "source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2009/resultats-officiels/recensement_general.pdf"
+        },
+        {
+          "field": "invalid_ballots",
+          "checked_on": "2026-12-31",
+          "comment": "Includes 11,889 blank and 8,170 null ballots.",
+          "source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2009/resultats-officiels/recensement_general.pdf"
+        },
+        {
+          "field": "voting_districts",
+          "checked_on": "2026-12-31",
+          "comment": "The 116 municipal counts on 5 June total 819 polling bureaus. The national results portal reports all 819.",
+          "source": "https://elections.public.lu/fr/elections-europeennes/2009/bureaux-vote.html"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "We use the final 1,126,032 votes on 22 June. The provisional total was 1,121,305. The final count includes 609,420 votes from list boxes and 516,612 personal marks. Only personal marks enter preference_votes.",
+          "source": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2009/resultats-officiels/recensement_general.pdf"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "The European Parliament agrees on seats but gives different vote shares. The leading list has 31.33% there and 31.36% in the national final count.",
+          "source": "https://results.elections.europa.eu/data-sheets/json/2009-2014/election-results/lu.json"
         }
       ]
     }

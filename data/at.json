@@ -30,9 +30,41 @@
     "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/wahlkalender_eu_wahl_2014_letztfassung_mit_aenderungen.pdf",
     "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000138&Artikel=23a&FassungVom=2014-05-25",
     "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=2014-04-11",
-    "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=2014-05-25"
+    "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=2014-05-25",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/start.html#pk_02",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/start.html#pk_05",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/start.html#pk_08",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/start.html#pk_09",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/ergebnis_e.zip",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/euw_2009_broschre.pdf",
+    "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/2009-2014/election-results/seats-breakdown-parties/at.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/2009-2014/election-results/parties.csv",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/euw_09_wahlkalender.pdf",
+    "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000138&Artikel=23a&FassungVom=2009-06-07",
+    "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=2009-05-01",
+    "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001436&FassungVom=2009-06-07",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/stimmzettel.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/verlautbarung_der_bundeswahlbehrde_ber_die_zuweisung_zweier_weiterer_mandate.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/euw_2009_vorzugsstimmene.zip",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/spoe.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/oevp.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/martin.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/gruene.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/fpoe.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/kpoe.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/julis.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/bzoe.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/euw_2009_vz_spoe.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/euw_2009_vz_oevp.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/euw_2009_vz_martin.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/euw_2009_vz_gruene.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/euw_2009_vz_fpoe.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/euw_2009_vz_kpoe.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/euw_2009_vz_julis.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/files/euw_2009_vz_bzoe.pdf"
   ],
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "elections": {
     "at:election:european-parliament:2014": {
       "election_date": "2014-05-25",
@@ -343,6 +375,109 @@
             "kind": "party",
             "list_number": 7,
             "votes": 104246,
+            "seats": 0,
+            "candidates": 42
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      }
+    },
+    "at:election:european-parliament:2009": {
+      "election_date": "2009-06-07",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 6362761,
+      "voters": 2925132,
+      "turnout_percent": 45.97,
+      "valid_ballots": 2864621,
+      "candidates": 272,
+      "invalid_ballots": 60511,
+      "candidate_basis": "stood",
+      "electoral_districts": 1,
+      "voting_districts": 121,
+      "seats": 17,
+      "districts": {
+        "G00000": {
+          "name": "Österreich",
+          "allocated_seats": 17,
+          "elected_candidates": 17,
+          "turnout_denominator": 6362761,
+          "voters": 2925132,
+          "turnout_percent": 45.97,
+          "valid_ballots": 2864621,
+          "candidates": 272
+        }
+      },
+      "results": {
+        "source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/start.html#pk_02",
+        "candidates_source": "https://www.bmi.gv.at/412/europawahlen/europawahl_2009/start.html#pk_05",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Sozialdemokratische Partei Österreichs",
+            "kind": "party",
+            "list_number": 1,
+            "votes": 680041,
+            "seats": 4,
+            "candidates": 42
+          },
+          {
+            "name": "Österreichische Volkspartei",
+            "kind": "party",
+            "list_number": 2,
+            "votes": 858921,
+            "seats": 6,
+            "candidates": 42
+          },
+          {
+            "name": "Liste \"Dr. Martin - für Demokratie, Kontrolle, Gerechtigkeit\"",
+            "kind": "party",
+            "list_number": 3,
+            "votes": 506092,
+            "seats": 3,
+            "candidates": 4
+          },
+          {
+            "name": "Die Grünen - Die Grüne Alternative",
+            "kind": "party",
+            "list_number": 4,
+            "votes": 284505,
+            "seats": 2,
+            "candidates": 42
+          },
+          {
+            "name": "Freiheitliche Partei Österreichs",
+            "kind": "party",
+            "list_number": 5,
+            "votes": 364207,
+            "seats": 2,
+            "candidates": 42
+          },
+          {
+            "name": "Kommunistische Partei Österreichs - Europäische Linke",
+            "kind": "party",
+            "list_number": 6,
+            "votes": 18926,
+            "seats": 0,
+            "candidates": 41
+          },
+          {
+            "name": "Junge Liberale Österreich",
+            "kind": "party",
+            "list_number": 7,
+            "votes": 20668,
+            "seats": 0,
+            "candidates": 17
+          },
+          {
+            "name": "BZÖ - Mag. Ewald Stadler",
+            "kind": "party",
+            "list_number": 8,
+            "votes": 131261,
             "seats": 0,
             "candidates": 42
           }

@@ -85,6 +85,7 @@ class CountryTest(unittest.TestCase):
             ('fr', 2014, 101, 74, 3753), ('gb', 2014, 39, 73, 747), ('ie', 2014, 10, 11, 41),
             ('it', 2014, 12, 73, 807), ('lu', 2014, 9, 6, 54), ('pl', 2014, 12, 51, 1277), ('pt', 2014, 16, 21, 336),
             ('si', 2014, 16, 8, 118),
+            ('at', 2009, 8, 17, 272), ('cz', 2009, 33, 22, 708), ('lu', 2009, 8, 6, 48),
         ]:
             with self.subTest(country=cc, year=year):
                 data = json.loads((ROOT / f'data/{cc}.json').read_text(encoding='utf-8'))
@@ -115,7 +116,7 @@ class CountryTest(unittest.TestCase):
                                  totals.get(cc, (0, 0, 0)))
                 credited = sum(g['votes'] for g in groups) + independent['votes']
                 if cc == 'lu':
-                    expected = {2014: (203772, 1172614), 2024: (238602, 1384190)}
+                    expected = {2009: (198364, 1126032), 2014: (203772, 1172614), 2024: (238602, 1384190)}
                     self.assertEqual((row['valid_ballots'], credited), expected[year])
                     self.assertLessEqual(credited, 6 * row['valid_ballots'])
                 else:
@@ -156,6 +157,10 @@ class CountryTest(unittest.TestCase):
                         for code, district in row['districts'].items():
                             self.assertEqual(sum(g['district_' + field][code] for g in local_groups), district[local])
                 self.assertEqual(sum(g['seats'] for g in groups) + independent['seats'], seats)
+                if year == 2009 and cc == 'cz':
+                    self.assertEqual(row['valid_envelopes'], 2369137)
+                    self.assertEqual([(g['list_number'], g['votes'], g['seats']) for g in groups
+                                      if not g['candidates']], [(17, 1501, 0)])
                 if cc == 'fr' and year == 2014:
                     self.assertEqual(row['valid_ballots'], 18955761)
                     self.assertEqual(sum(v > 0 for g in groups for v in g['district_candidates'].values()), 193)

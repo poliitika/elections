@@ -151,6 +151,18 @@ For [Romania](docs/RO-EP-2014.md), we verified 5,566,616 valid votes and the dis
 
 Czech turnout counts voters issued official envelopes. In Luxembourg, 203,772 valid papers yielded 1,172,614 votes across lists and candidates. In Slovenia the number of participants exceeded the number of papers by 314. We use the final national totals for the allocation.
 
+## European Parliament in 2009
+
+The [27-country inventory](docs/EP-2009.md) covers all 736 initial seats. We verified 51 winners across [Estonia](#estonia) and the three countries below. The later allocation under the Lisbon Treaty is separate.
+
+| Country | Poll | Voters | Valid ballots | Candidates | Seats | Checks |
+| --- | --- | ---: | ---: | ---: | ---: | --- |
+| [Austria](data/at.json) | 7 June | 2,925,132 | 2,864,621 | 272 | 17 | [National returns](docs/AT-EP-2009.md) |
+| [Czechia](data/cz.json) | 5–6 June | 2,371,009 | 2,358,934 | 708 | 22 | [National returns](docs/CZ-EP-2009.md) |
+| [Luxembourg](data/lu.json) | 7 June | 218,423 | 198,364 | 48 | 6 | [National returns](docs/LU-EP-2009.md) |
+
+Czech turnout counts envelopes issued. Of the 740 registered candidates, 708 remained eligible. Luxembourg’s voters could cast up to six votes each. The final count gives 1,126,032 votes on 198,364 valid papers.
+
 ## Estonia
 
 The following coverage and counting rules apply to Estonia only.

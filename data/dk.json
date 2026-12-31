@@ -35,9 +35,20 @@
     "https://results.elections.europa.eu/data-sheets/csv/2014-2019/election-results/seats-breakdown-parties/dk.csv",
     "https://results.elections.europa.eu/data-sheets/csv/2014-2019/election-results/parties.csv",
     "https://results.elections.europa.eu/data-sheets/csv/2014-2019/election-results/results-parties/results-parties-dk.csv",
-    "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv"
+    "https://results.elections.europa.eu/data-sheets/csv/turnout/turnout-country.csv",
+    "https://www.valg.im.dk/valgmyndigheder/valg-og-folkeafstemninger-2009-2019/valg-til-europa-parlamentet-2009",
+    "https://www.valg.im.dk/media/18703/bekendtgoerelse-nr-1002-af-8-oktober-2008-om-fastsaettelse-af-datoen-for-afholdelse-af-valg-til-europa-parlamentet.pdf",
+    "https://www.retsinformation.dk/eli/lta/2009/143/pdf",
+    "https://www.valg.im.dk/media/18682/vejledning-om-afholdelse-af-europa-parlamentsvalg-den-7-juni-2009.pdf",
+    "https://www.valg.im.dk/media/18698/oversigt-over-tidsfrister.pdf",
+    "https://www.retsinformation.dk/eli/lta/2009/263/pdf",
+    "https://www.valg.im.dk/media/18674/brev-til-kommunalbestyrelser-og-valgbestyrelser-om-folketingets-godkendelse-af-europa-parlamentsvalget-den-7-juni-2009.pdf",
+    "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf",
+    "https://results.elections.europa.eu/data-sheets/csv/2009-2014/election-results/seats-breakdown-parties/dk.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/2009-2014/election-results/parties.csv",
+    "https://results.elections.europa.eu/data-sheets/csv/2009-2014/election-results/results-parties/results-parties-dk.csv"
   ],
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "elections": {
     "dk:election:european-parliament:2019": {
       "election_date": "2019-05-26",
@@ -377,6 +388,128 @@
           "source": "https://www.valg.im.dk/nyhedsarkiv/2014/maj/endelig-opgoerelse-af-europa-parlamentsvalget-den-25-maj-2014",
           "checked_on": "2026-12-30",
           "comment": "The Ministry announcement differs by one letter in the first name of the second winner on list V. The approved ballot list and Statistics Denmark table 18 agree on the spelling and position 13. The snapshot uses that spelling."
+        }
+      ]
+    },
+    "dk:election:european-parliament:2009": {
+      "election_date": "2009-06-07",
+      "list_vote_target": "list",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 4057100,
+      "voters": 2415568,
+      "turnout_percent": 59.54,
+      "valid_ballots": 2342128,
+      "candidates": 102,
+      "invalid_ballots": 73440,
+      "electoral_districts": 1,
+      "candidate_basis": "stood",
+      "seats": 13,
+      "voting_districts": 1583,
+      "districts": {
+        "DK": {
+          "name": "Danmark",
+          "allocated_seats": 13,
+          "elected_candidates": 13,
+          "turnout_denominator": 4057100,
+          "voters": 2415568,
+          "turnout_percent": 59.54,
+          "valid_ballots": 2342128,
+          "candidates": 102
+        }
+      },
+      "results": {
+        "source": "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf",
+        "candidates_source": "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Socialdemokratiet",
+            "kind": "party",
+            "votes": 503439,
+            "seats": 4,
+            "candidates": 10
+          },
+          {
+            "name": "Det Radikale Venstre",
+            "kind": "party",
+            "votes": 100094,
+            "seats": 0,
+            "candidates": 13
+          },
+          {
+            "name": "Det Konservative Folkeparti",
+            "kind": "party",
+            "votes": 297199,
+            "seats": 1,
+            "candidates": 12
+          },
+          {
+            "name": "SF - Socialistisk Folkeparti",
+            "kind": "party",
+            "votes": 371603,
+            "seats": 2,
+            "candidates": 13
+          },
+          {
+            "name": "Liberal Alliance",
+            "kind": "party",
+            "votes": 13796,
+            "seats": 0,
+            "candidates": 3
+          },
+          {
+            "name": "JuniBevægelsen",
+            "kind": "party",
+            "votes": 55459,
+            "seats": 0,
+            "candidates": 7
+          },
+          {
+            "name": "Folkebevægelsen mod EU",
+            "kind": "party",
+            "votes": 168555,
+            "seats": 1,
+            "candidates": 20
+          },
+          {
+            "name": "Dansk Folkeparti",
+            "kind": "party",
+            "votes": 357942,
+            "seats": 2,
+            "candidates": 10
+          },
+          {
+            "name": "Venstre, Danmarks Liberale Parti",
+            "kind": "party",
+            "votes": 474041,
+            "seats": 3,
+            "candidates": 14
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "source": "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf",
+          "comment": "Statistics Denmark, table 18, identifies elected candidates and substitutes by rank. The original candidate register and printed ballot order remain unverified. The winning candidacies therefore omit ballot numbers."
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "source": "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf",
+          "comment": "Section 2.4 gives different spellings for the fourth winner on A and the second on O. It also reverses the second and third ranks on A and V. We use the names and elected ranks in table 18. The personal vote totals confirm those ranks."
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "source": "https://results.elections.europa.eu/data-sheets/csv/2009-2014/election-results/results-parties/results-parties-dk.csv",
+          "comment": "The European Parliament vote shares differ from the shares of valid votes in the national return. We use Statistics Denmark’s final vote counts in tables 2 and 18. The two sources agree on the seat totals."
         }
       ]
     }

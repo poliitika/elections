@@ -33,10 +33,294 @@
     "https://www.irishstatutebook.ie/eli/1997/act/2/enacted/en/print.html",
     "https://www.irishstatutebook.ie/eli/2014/act/2/enacted/en/print.html",
     "https://www.irishstatutebook.ie/eli/2014/si/39/made/en/print",
-    "https://www.irishstatutebook.ie/eli/2019/act/7/enacted/en/print.html"
+    "https://www.irishstatutebook.ie/eli/2019/act/7/enacted/en/print.html",
+    "https://data.gov.ie/dataset/2009-european-parliament-election-results",
+    "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/e94b736e-6861-4283-9bbb-73bc2b5dfe8f/download/european-parliament-election-results-2009.pdf",
+    "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/cc7d63a4-6357-4c0c-901d-579fa7ec8ec4/download/euros-2009-results.xlsx",
+    "https://www.irishstatutebook.ie/eli/2009/act/4/enacted/en/print.html",
+    "https://www.irishstatutebook.ie/eli/2009/si/82/made/en/print",
+    "https://www.irishstatutebook.ie/eli/2009/si/179/made/en/print",
+    "https://results.elections.europa.eu/data-sheets/csv/2009-2014/election-results/seats-breakdown-parties/ie.csv"
   ],
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "elections": {
+    "ie:election:european-parliament:2009": {
+      "election_date": "2009-06-05",
+      "list_vote_target": "candidate",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 3199289,
+      "voters": 1875920,
+      "turnout_percent": 58.64,
+      "valid_ballots": 1829313,
+      "invalid_ballots": 46607,
+      "electoral_districts": 4,
+      "candidates": 44,
+      "candidate_basis": "stood",
+      "seats": 12,
+      "districts": {
+        "1": {
+          "name": "Dublin",
+          "allocated_seats": 3,
+          "elected_candidates": 3,
+          "turnout_denominator": 812465,
+          "voters": 412684,
+          "turnout_percent": 50.79,
+          "valid_ballots": 406630,
+          "candidates": 10
+        },
+        "2": {
+          "name": "East",
+          "allocated_seats": 3,
+          "elected_candidates": 3,
+          "turnout_denominator": 778502,
+          "voters": 442291,
+          "turnout_percent": 56.81,
+          "valid_ballots": 429249,
+          "candidates": 11
+        },
+        "3": {
+          "name": "North-West",
+          "allocated_seats": 3,
+          "elected_candidates": 3,
+          "turnout_denominator": 805626,
+          "voters": 510982,
+          "turnout_percent": 63.43,
+          "valid_ballots": 495307,
+          "candidates": 13
+        },
+        "4": {
+          "name": "South",
+          "allocated_seats": 3,
+          "elected_candidates": 3,
+          "turnout_denominator": 802696,
+          "voters": 509963,
+          "turnout_percent": 63.53,
+          "valid_ballots": 498127,
+          "candidates": 10
+        }
+      },
+      "results": {
+        "source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/e94b736e-6861-4283-9bbb-73bc2b5dfe8f/download/european-parliament-election-results-2009.pdf",
+        "candidates_source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/e94b736e-6861-4283-9bbb-73bc2b5dfe8f/download/european-parliament-election-results-2009.pdf",
+        "district_votes_source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/e94b736e-6861-4283-9bbb-73bc2b5dfe8f/download/european-parliament-election-results-2009.pdf",
+        "district_candidates_source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/e94b736e-6861-4283-9bbb-73bc2b5dfe8f/download/european-parliament-election-results-2009.pdf",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Fianna Fáil",
+            "kind": "party",
+            "votes": 440562,
+            "candidates": 8,
+            "seats": 3,
+            "district_votes": {
+              "1": 74302,
+              "2": 105778,
+              "3": 125628,
+              "4": 134854
+            },
+            "district_candidates": {
+              "1": 2,
+              "2": 2,
+              "3": 2,
+              "4": 2
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 1,
+              "3": 1,
+              "4": 1
+            }
+          },
+          {
+            "name": "Fine Gael",
+            "kind": "party",
+            "votes": 532889,
+            "candidates": 7,
+            "seats": 4,
+            "district_votes": {
+              "1": 96715,
+              "2": 172217,
+              "3": 117657,
+              "4": 146300
+            },
+            "district_candidates": {
+              "1": 1,
+              "2": 2,
+              "3": 2,
+              "4": 2
+            },
+            "district_seats": {
+              "1": 1,
+              "2": 1,
+              "3": 1,
+              "4": 1
+            }
+          },
+          {
+            "name": "Labour",
+            "kind": "party",
+            "votes": 254669,
+            "candidates": 4,
+            "seats": 3,
+            "district_votes": {
+              "1": 83471,
+              "2": 78338,
+              "3": 28708,
+              "4": 64152
+            },
+            "district_candidates": {
+              "1": 1,
+              "2": 1,
+              "3": 1,
+              "4": 1
+            },
+            "district_seats": {
+              "1": 1,
+              "2": 1,
+              "3": 0,
+              "4": 1
+            }
+          },
+          {
+            "name": "Sinn Féin",
+            "kind": "party",
+            "votes": 205613,
+            "candidates": 5,
+            "seats": 0,
+            "district_votes": {
+              "1": 47928,
+              "2": 47499,
+              "3": 45515,
+              "4": 64671
+            },
+            "district_candidates": {
+              "1": 1,
+              "2": 2,
+              "3": 1,
+              "4": 1
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0
+            }
+          },
+          {
+            "name": "Green Party",
+            "kind": "party",
+            "votes": 34585,
+            "candidates": 2,
+            "seats": 0,
+            "district_votes": {
+              "1": 19086,
+              "2": 0,
+              "3": 0,
+              "4": 15499
+            },
+            "district_candidates": {
+              "1": 1,
+              "2": 0,
+              "3": 0,
+              "4": 1
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0
+            }
+          },
+          {
+            "name": "Socialist Party",
+            "kind": "party",
+            "votes": 50510,
+            "candidates": 1,
+            "seats": 1,
+            "district_votes": {
+              "1": 50510,
+              "2": 0,
+              "3": 0,
+              "4": 0
+            },
+            "district_candidates": {
+              "1": 1,
+              "2": 0,
+              "3": 0,
+              "4": 0
+            },
+            "district_seats": {
+              "1": 1,
+              "2": 0,
+              "3": 0,
+              "4": 0
+            }
+          },
+          {
+            "name": "Libertas",
+            "kind": "party",
+            "votes": 99709,
+            "candidates": 3,
+            "seats": 0,
+            "district_votes": {
+              "1": 13514,
+              "2": 18557,
+              "3": 67638,
+              "4": 0
+            },
+            "district_candidates": {
+              "1": 1,
+              "2": 1,
+              "3": 1,
+              "4": 0
+            },
+            "district_seats": {
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0
+            }
+          }
+        ],
+        "independents": {
+          "votes": 210776,
+          "candidates": 14,
+          "seats": 1,
+          "district_votes": {
+            "1": 21104,
+            "2": 6860,
+            "3": 110161,
+            "4": 72651
+          },
+          "district_candidates": {
+            "1": 2,
+            "2": 3,
+            "3": 6,
+            "4": 3
+          },
+          "district_seats": {
+            "1": 0,
+            "2": 0,
+            "3": 1,
+            "4": 0
+          }
+        }
+      },
+      "flags": [
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "North-West positions 3 and 9 and South position 9 have no party label in either first count. Adding their votes to the labelled non-party entries gives the published non-party totals of 110,161 and 72,651 respectively. All seven party totals reconcile separately.",
+          "source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/e94b736e-6861-4283-9bbb-73bc2b5dfe8f/download/european-parliament-election-results-2009.pdf"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "For North-West position 1 the national summary has one more letter in the surname than the constituency count and declaration. We kept the spelling shared by the first count, the declaration and the workbook.",
+          "source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/e94b736e-6861-4283-9bbb-73bc2b5dfe8f/download/european-parliament-election-results-2009.pdf"
+        }
+      ]
+    },
     "ie:election:european-parliament:2014": {
       "election_date": "2014-05-23",
       "list_vote_target": "candidate",

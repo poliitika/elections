@@ -1,6 +1,6 @@
 {
   "country_code": "mt",
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "sources": [
     "https://datawrapper.dwcdn.net/E5IUT/3/",
     "https://datawrapper.dwcdn.net/E5IUT/3/dataset.csv",
@@ -29,7 +29,11 @@
     "https://www.um.edu.mt/__data/assets/excel_doc/0017/216323/mep2014.xls",
     "https://www.um.edu.mt/__data/assets/excel_doc/0006/216429/mep2014transfers.xls",
     "https://www.um.edu.mt/__data/assets/excel_doc/0009/180558/mep-turnout.xls",
-    "https://results.elections.europa.eu/data-sheets/json/2014-2019/election-results/mt.json"
+    "https://results.elections.europa.eu/data-sheets/json/2014-2019/election-results/mt.json",
+    "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/elect2009",
+    "https://www.um.edu.mt/__data/assets/excel_doc/0004/180553/mep2009.xls",
+    "https://www.um.edu.mt/r/projects/maltaelections/acknowledgements",
+    "https://results.elections.europa.eu/data-sheets/json/2009-2014/election-results/mt.json"
   ],
   "elections": {
     "mt:election:european-parliament:2014": {
@@ -347,6 +351,139 @@
           "comment": "The Times of Malta first-count chart leaves one unsuccessful candidate without a number. The national figures use TVM’s full report, including 527 votes for ABBA.",
           "checked_on": "2026-12-30",
           "source": "https://datawrapper.dwcdn.net/E5IUT/3/dataset.csv"
+        }
+      ]
+    },
+    "mt:election:european-parliament:2009": {
+      "election_date": "2009-06-06",
+      "list_vote_target": "candidate",
+      "turnout_basis": "all_registered",
+      "turnout_denominator": 322411,
+      "voters": 254039,
+      "turnout_percent": 78.79,
+      "valid_ballots": 248169,
+      "candidates": 34,
+      "invalid_ballots": 5870,
+      "electoral_districts": 1,
+      "candidate_basis": "stood",
+      "seats": 5,
+      "districts": {
+        "MT": {
+          "name": "Malta",
+          "elected_candidates": 5,
+          "turnout_denominator": 322411,
+          "voters": 254039,
+          "turnout_percent": 78.79,
+          "valid_ballots": 248169,
+          "candidates": 34
+        }
+      },
+      "results": {
+        "source": "https://www.um.edu.mt/__data/assets/excel_doc/0004/180553/mep2009.xls",
+        "candidates_source": "https://www.um.edu.mt/__data/assets/excel_doc/0004/180553/mep2009.xls",
+        "parties": {},
+        "other_lists": [
+          {
+            "name": "Partit Laburista",
+            "kind": "party",
+            "votes": 135917,
+            "seats": 3,
+            "candidates": 12
+          },
+          {
+            "name": "Partit Nazzjonalista",
+            "kind": "party",
+            "votes": 100486,
+            "seats": 2,
+            "candidates": 10
+          },
+          {
+            "name": "Alternattiva Demokratika",
+            "kind": "party",
+            "votes": 5802,
+            "seats": 0,
+            "candidates": 2
+          },
+          {
+            "name": "Imperium Europa",
+            "kind": "party",
+            "votes": 3637,
+            "seats": 0,
+            "candidates": 2
+          },
+          {
+            "name": "National Alliance",
+            "kind": "party",
+            "votes": 1595,
+            "seats": 0,
+            "candidates": 3
+          },
+          {
+            "name": "Libertas",
+            "kind": "party",
+            "votes": 298,
+            "seats": 0,
+            "candidates": 1
+          },
+          {
+            "name": "Aleanza Liberal-Demokratika",
+            "kind": "party",
+            "votes": 189,
+            "seats": 0,
+            "candidates": 1
+          },
+          {
+            "name": "Alpha Liberal Party",
+            "kind": "party",
+            "votes": 118,
+            "seats": 0,
+            "candidates": 1
+          },
+          {
+            "name": "tal-Ajkla",
+            "kind": "party",
+            "votes": 80,
+            "seats": 0,
+            "candidates": 1
+          },
+          {
+            "name": "K.U.L. Ewropa",
+            "kind": "party",
+            "votes": 47,
+            "seats": 0,
+            "candidates": 1
+          }
+        ],
+        "independents": {
+          "votes": 0,
+          "seats": 0,
+          "candidates": 0
+        }
+      },
+      "flags": [
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "Votes are first preferences. The 29 counts determine five original winners. The conditional sixth seat is excluded.",
+          "source": "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/elect2009"
+        },
+        {
+          "field": "districts",
+          "checked_on": "2026-12-31",
+          "comment": "MT is a local key for Malta’s single national electoral division.",
+          "source": "https://www.um.edu.mt/__data/assets/pdf_file/0010/180559/mep-act.pdf"
+        },
+        {
+          "field": "invalid_ballots",
+          "checked_on": "2026-12-31",
+          "comment": "The outcome table gives 5,870 invalid ballots and 1.87%. The count reconciles with the turnout and valid ballots. It is 2.31% of ballots cast.",
+          "source": "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/elect2009"
+        },
+        {
+          "field": "results",
+          "checked_on": "2026-12-31",
+          "comment": "The workbook key gives two expansions each for ALD and Alpha. We used the second for ALD and the first for Alpha.",
+          "source": "https://www.um.edu.mt/__data/assets/excel_doc/0004/180553/mep2009.xls"
         }
       ]
     }
